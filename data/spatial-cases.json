@@ -1509,5 +1509,261 @@
       ],
       "reading": "人像有固定座標，潮水卻反覆改變可見範圍，因此同一場所可以多次閱讀。潮位也限制可到達區域，規劃類似展演時可用固定岸上站點維持可達性，讓遠觀本身構成完整體驗。"
     }
+  },
+  {
+    "svg": "mass-moca-building-six",
+    "kind": "工業再生",
+    "t": "MASS MoCA｜六號廠房採光井",
+    "sub": "北亞當斯，美國",
+    "data": "既有工業廠區轉作當代藝術館，六號廠房於 2017 年整修開放，修復了歷史採光井並更新頂部天窗。",
+    "move": "以原採光井作跨樓層定位點，讓觀眾回到中庭再選擇展間。",
+    "take": "在再生廠房剖面標出可跨層互見的站點，再實測亮中庭轉入投影展間的過渡距離。",
+    "beats": [
+      "抵達廠區",
+      "跨入廠房",
+      "在中庭找方向",
+      "轉進展間",
+      "回望採光井"
+    ],
+    "link": "https://massmoca.org/event/building-6-architecture/",
+    "src": "MASS MoCA",
+    "date": "2026-11-29",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/MASS_MoCA_Building_6_Atrium.jpg/960px-MASS_MoCA_Building_6_Atrium.jpg",
+    "alt": "六號廠房改造後的室內中庭",
+    "credit": "Marball135｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:MASS_MoCA_Building_6_Atrium.jpg",
+    "system": {
+      "form": [
+        "舊廠殼",
+        "採光井",
+        "各層展區"
+      ],
+      "route": [
+        "廠區",
+        "中庭定位",
+        "分層展間",
+        "回到中庭"
+      ],
+      "perception": [
+        "頂部天窗",
+        "跨層遠望",
+        "展間控光"
+      ],
+      "reading": "採光井把自然光引進廠房深處，也提供可重複辨認的參照點。亮度落差會影響暗展入口的辨識，可保留中庭採光，再於暗展前加入折角與漸暗區。"
+    }
+  },
+  {
+    "svg": "pitt-rivers-display-court",
+    "kind": "展示設計",
+    "t": "皮特里弗斯博物館｜密集展櫃與跨層總覽",
+    "sub": "牛津，英國",
+    "data": "三層樓的維多利亞時期館舍保留歷史展櫃，櫃中密集陳列來自不同地區與時期的物件。",
+    "move": "讓觀眾在展櫃並置中比較物件，再用上層視角理解整體陳列密度。",
+    "take": "選三件類似用途的物件做比較櫃，同時給每件獨立的製作者、來源與使用脈絡。",
+    "beats": [
+      "跨入主展庭",
+      "尋找比較主題",
+      "在展櫃前短停",
+      "上樓",
+      "俯看展庭"
+    ],
+    "link": "https://www.prm.ox.ac.uk/sites/default/files/prm/documents/media/access_leaflet.pdf",
+    "src": "牛津大學皮特里弗斯博物館",
+    "date": "2026-11-29",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Interior_of_Pitt_Rivers_Museum_2015.JPG/1280px-Interior_of_Pitt_Rivers_Museum_2015.JPG",
+    "alt": "從上層看博物館主展庭與展櫃",
+    "credit": "Geni｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Pitt_Rivers_Museum_2015.JPG",
+    "system": {
+      "form": [
+        "中央展庭",
+        "展櫃群",
+        "上層環廊"
+      ],
+      "route": [
+        "入口",
+        "櫃間移動",
+        "近看",
+        "跨層回望"
+      ],
+      "perception": [
+        "櫃面亮度",
+        "物件細節",
+        "俯瞰櫃群"
+      ],
+      "reading": "密集陳列縮短比較距離，卻可能讓觀眾只注意物件的相似外形。可把比較線索放在櫃外、把個別脈絡放在物件旁，並從坐姿與站姿檢查玻璃反光。"
+    }
+  },
+  {
+    "svg": "castel-del-monte-octagon",
+    "kind": "歷史建築",
+    "t": "蒙特城堡｜八角庭院與環狀房間",
+    "sub": "安德里亞，義大利",
+    "data": "城堡立於岩丘上。八角平面由八座角塔及中央露天八角庭院組成。",
+    "move": "把中心庭院作為辨認方位的參照，讓各室透過開口與明暗差異連成段落。",
+    "take": "用模型測試重複房間之間的定位。若兩個轉角看起來相同，就加一個能回望中央的停留點。",
+    "beats": [
+      "由山丘外側接近",
+      "跨過入口",
+      "辨認八角中庭",
+      "沿房間移動",
+      "從門洞回望中庭"
+    ],
+    "link": "https://whc.unesco.org/en/list/398/",
+    "src": "UNESCO 世界遺產中心",
+    "date": "2026-11-29",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Castel_del_Monte_.jpg/960px-Castel_del_Monte_.jpg",
+    "alt": "由蒙特城堡八角庭院向上看石造立面",
+    "credit": "Leon Petrosyan｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Castel_del_Monte_.jpg",
+    "system": {
+      "form": [
+        "八角外殼",
+        "角塔與環列房間",
+        "中央庭院"
+      ],
+      "route": [
+        "外部接近",
+        "入堡",
+        "庭院定向",
+        "環列房間"
+      ],
+      "perception": [
+        "外部輪廓",
+        "室內陰影",
+        "露天亮面",
+        "門洞框景"
+      ],
+      "reading": "重複幾何讓觀眾容易理解整體，局部相似也會增加迷路機會。規劃歷史空間展覽時，可保留幾個望回中庭的視點，再用各室展件建立獨特方向提示。"
+    }
+  },
+  {
+    "svg": "tirpitz-dune-courtyard",
+    "kind": "地下光庭",
+    "t": "Tirpitz 博物館｜沙丘切口與下沉光庭",
+    "sub": "布洛萬，丹麥",
+    "data": "BIG 將四個地下展區嵌入沙丘，以中央下沉庭院銜接各館並引入日光。",
+    "move": "讓觀眾沿地景切口下行，抵達庭院後能辨認展區入口並按自己的順序選館。",
+    "take": "在剖面同時畫出下行、門口眩光與雨天停留位置，確認光庭在不同天候仍適合分流。",
+    "beats": [
+      "從沙丘上接近",
+      "沿切口下降",
+      "在光庭定向",
+      "選擇展區",
+      "回光庭換展"
+    ],
+    "link": "https://css.big.dk/projects/tirpitz-museum-2640",
+    "src": "Bjarke Ingels Group",
+    "date": "2026-11-29",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tirpitz_Museum_exterior_01.jpg/1280px-Tirpitz_Museum_exterior_01.jpg",
+    "alt": "Tirpitz 博物館外部實景",
+    "credit": "Sintakso｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Tirpitz_Museum_exterior_01.jpg",
+    "system": {
+      "form": [
+        "沙丘覆土",
+        "切入步道",
+        "下沉庭院",
+        "四展區"
+      ],
+      "route": [
+        "地表",
+        "下行",
+        "庭院分流",
+        "展廳"
+      ],
+      "perception": [
+        "露天高亮",
+        "切口框景",
+        "庭院側光",
+        "各展區"
+      ],
+      "reading": "中央庭院讓地下空間共享日光與方向感，也讓觀眾可反覆選路。露天節點受風雨與亮度波動影響，可為換展動線另設遮蔭停留邊，並測試易辨識的入口照明。"
+    }
+  },
+  {
+    "svg": "high-museum-piano-daylight",
+    "kind": "光線與典藏",
+    "t": "亞特蘭大 High Museum｜皮亞諾擴建的採光屋頂",
+    "sub": "亞特蘭大，美國",
+    "data": "Renzo Piano Building Workshop 為 High Museum 擴建館舍，以屋頂採光構件將漫射日光導入展間。",
+    "move": "將光分布交由屋頂構件處理，再依各展件耐光度選擇位置與展示周期。",
+    "take": "用展牆網格量測日光時段的垂直照度，標記受光最穩定區與應限制累積曝光的區域。",
+    "beats": [
+      "從廣場辨認新翼",
+      "入館轉層",
+      "進入天光展間",
+      "近讀作品",
+      "退出時回看光場"
+    ],
+    "link": "https://www.rpbw.com/project/high-museum-expansion",
+    "src": "Renzo Piano Building Workshop",
+    "date": "2026-11-29",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Rodin%27s_%22The_Shade%22_at_the_High_Museum_of_Art_with_the_High%27s_Renzo_Piano_wing_in_the_background.jpg/1280px-Rodin%27s_%22The_Shade%22_at_the_High_Museum_of_Art_with_the_High%27s_Renzo_Piano_wing_in_the_background.jpg",
+    "alt": "亞特蘭大 High Museum 廣場的羅丹雕塑與皮亞諾設計的新翼",
+    "credit": "Marc Merlin｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Rodin's_%22The_Shade%22_at_the_High_Museum_of_Art_with_the_High's_Renzo_Piano_wing_in_the_background.jpg",
+    "system": {
+      "form": [
+        "公共廣場",
+        "擴建展翼",
+        "屋頂採光構件",
+        "作品展牆"
+      ],
+      "route": [
+        "廣場",
+        "入口",
+        "天光展間",
+        "近讀"
+      ],
+      "perception": [
+        "屋頂接收天空光",
+        "漫射入室",
+        "展牆反射"
+      ],
+      "reading": "屋頂採光把較柔和的自然光送到展牆，但光量仍會隨時段變化。布展時可按作品材質分配日光區及可控區，並以實測累積曝光修正輪替週期。"
+    }
+  },
+  {
+    "svg": "bondi-sculpture-by-the-sea",
+    "kind": "地方藝術祭",
+    "t": "雪梨海濱雕塑展｜邦代至塔瑪拉瑪",
+    "sub": "雪梨，澳洲",
+    "data": "Sculpture by the Sea 利用邦代至塔瑪拉瑪約兩公里的海岸步道串起戶外雕塑，讓海岸地景成為展場。",
+    "move": "借用步道轉折與海景，把作品分配到不同抵達角度，讓觀眾沿線建立觀看順序。",
+    "take": "在海岸路線圖標出第一次看見作品的位置與可停留的路肩，試走尖峰時段並調整窄處配置。",
+    "beats": [
+      "由海岸入口進場",
+      "沿步道遠望",
+      "過轉角看見作品",
+      "在較寬處停留",
+      "接續往下一段海灣"
+    ],
+    "link": "https://sculpturebythesea.com/bondi/",
+    "src": "Sculpture by the Sea",
+    "date": "2026-11-29",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sculpture_By_The_Sea%2C_Bondi%2C_Sydney_2017.jpg/1280px-Sculpture_By_The_Sea%2C_Bondi%2C_Sydney_2017.jpg",
+    "alt": "2017 年邦代海濱雕塑展現場",
+    "credit": "Ashishlohorung｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sculpture_By_The_Sea,_Bondi,_Sydney_2017.jpg",
+    "system": {
+      "form": [
+        "既有海岸步道",
+        "轉折與開口",
+        "雕塑停留點"
+      ],
+      "route": [
+        "入口",
+        "沿岸前行",
+        "作品短停",
+        "回到主路"
+      ],
+      "perception": [
+        "海平線",
+        "轉角顯露",
+        "近讀材質"
+      ],
+      "reading": "海景提供遠距背景，路線轉向會讓雕塑逐步顯露。狹窄路段若同時承擔拍照與穿越就容易壅塞，可把需要長停的作品放到拓寬點，並在抵達前保留側向預覽。"
+    }
   }
 ]
