@@ -31476,5 +31476,297 @@
     "rawText": "【來源事實】Whitney 官方指出展期為 2026 年 11 月 21 日至 2027 年 3 月 28 日，展覽同時在線上與實體展廳呈現，收錄超過 100 件為 artport 委託的作品。\n\n【策展推論】以 Whitney artport 25 週年展為案例，分拆作品的程式、網路、介面、節奏與社群依賴，練習判斷哪些部分必須在線運作。\n\n【原創模擬】替作品畫一張依賴圖，將每個元件標為必要、可替代或可失效，再用線上原版、模擬版與文件版三路並存。 今日任務：挑一件網路作品，列出它的五個技術依賴，並寫出其中一項失效時的最低可行展示方案。",
     "notionUrl": "https://app.notion.com/p/42534a20271a81f2bdf8c8697060aa6e?pvs=204",
     "notionId": "42534a20-271a-81f2-bdf8-c8697060aa6e"
+  },
+  {
+    "id": "daily-2026-11-29-curator",
+    "date": "2026-11-29",
+    "category": "專業策展人課題",
+    "lens": "身份框架壓力測試／跨世代差異矩陣",
+    "source": {
+      "name": "MoMA PS1",
+      "title": "Hard Art",
+      "url": "https://press.moma.org/exhibition/hard-art/",
+      "accessedAt": "2026-11-29",
+      "sourceType": "英文官方展覽／活動頁"
+    },
+    "title": "當策展以「黑人抽象」建立跨世代譜系，如何避免用身份標籤抹平每位藝術家的形式差異與政治立場？",
+    "summary": "以 MoMA PS1《Hard Art》為案例，練習同時呈現群體歷史、形式譜系與藝術家之間不可被統一的分歧。",
+    "sourceFact": "【來源事實】MoMA PS1 官方指出《Hard Art》於 2026 年 11 月 5 日開幕、展至 2027 年 3 月 15 日，匯集 40 多位藝術家、90 多件作品，追索 1969 年至今美國黑人藝術家與抽象藝術的關係。",
+    "coreHypothesis": "若展覽在共同歷史框架內保留作品的形式、世代與政治分歧，身份分類就能成為研究入口，而非結論。",
+    "underlyingNeed": "讓被制度忽略的藝術史被看見，同時維持藝術家個別實踐的複雜度。",
+    "realConstraints": "群展篇幅有限、身份名詞易被媒體簡化、觀眾可能預設黑人藝術必須具象表態、跨世代脈絡不對稱。",
+    "leverage": "建立「共同條件／形式差異／政治分歧」三欄作品矩陣，迫使每件作品至少保留一項不可被群體敘事吸收的特質。",
+    "questions": [
+      "展名中的「Hard」指向形式難度、政治壓力，還是觀看者的理解門檻？",
+      "哪些作品因身份框架而獲得新脈絡，哪些反而被縮小？",
+      "展覽如何證明 1969 年是合理起點，而非方便的時間切割？",
+      "三個世代之間真正延續的是形式、制度處境，還是策展人的推論？",
+      "抽象藝術的「不透明」如何成為拒絕被代表的策略？",
+      "哪些藝術家反對以黑人身份統一解讀其作品？",
+      "作品標籤是否先談形式，再談身份與政治脈絡？",
+      "同一材料在不同世代中承擔了哪些不同風險？",
+      "展場動線是否把差異排成進步史或單一路線？",
+      "撤掉群體標籤後，每件作品還能提出什麼獨立問題？"
+    ],
+    "strategy": "先用共同制度條件建立歷史框架，再替每件作品寫出一項形式差異與一項政治分歧；導覽與標籤避免把身份當作作品意義的終點。",
+    "task": "選三件跨世代作品，各寫一張「共同條件、形式差異、政治分歧」卡片，刪除任何可互換到其他作品的句子。",
+    "training": "75 分鐘：15 分鐘讀官方展覽敘述，20 分鐘做三欄矩陣，20 分鐘互換作品標籤測試，20 分鐘重寫一段不以身份結論收尾的牆文。",
+    "caseStudy": {
+      "realWorld": true,
+      "country": "美國",
+      "location": "MoMA PS1, New York",
+      "title": "Hard Art",
+      "statusAsOf": "2026-11-29",
+      "latestUpdate": "展覽自 2026-11-05 展至 2027-03-15，官方已發布展場照片與完整藝術家名單。",
+      "references": [
+        "https://press.moma.org/exhibition/hard-art/"
+      ],
+      "photos": [
+        {
+          "url": "https://press.moma.org/wp-content/uploads/2026/03/PS1_102826_022-2-2000x1500.jpg",
+          "caption": "《Hard Art》展場照；畫面包含 Howardena Pindell 與 Senga Nengudi 作品",
+          "credit": "Courtesy MoMA PS1；Photo: Kris Graves",
+          "sourceUrl": "https://press.moma.org/exhibition/hard-art/",
+          "verifiedAt": "2026-11-29"
+        }
+      ]
+    },
+    "rawText": "【來源事實】MoMA PS1 官方指出《Hard Art》於 2026 年 11 月 5 日開幕、展至 2027 年 3 月 15 日，匯集 40 多位藝術家、90 多件作品，追索 1969 年至今美國黑人藝術家與抽象藝術的關係。\n\n【策展推論】群體身份可以建立被忽略的藝術史，但必須同時保存作品之間的形式差異與政治分歧。\n\n【原創模擬】建立「共同條件／形式差異／政治分歧」三欄矩陣。今日任務：選三件跨世代作品，各寫一張矩陣卡片，刪除任何可互換到其他作品的句子。",
+    "notionUrl": "https://app.notion.com/p/42634a20271a81c996c0f476bc60210e?pvs=204",
+    "notionId": "42634a20-271a-81c9-96c0-f476bc60210e"
+  },
+  {
+    "id": "daily-2026-11-29-family",
+    "date": "2026-11-29",
+    "category": "親子觀展訓練",
+    "lens": "雙語觀看協議／多聲部描述",
+    "source": {
+      "name": "Smithsonian National Portrait Gallery",
+      "title": "Portrait Gallery Kids",
+      "url": "https://npg.si.edu/about-us/press-release/smithsonian%E2%80%99s-national-portrait-gallery-announces-nov-dec-programs",
+      "accessedAt": "2026-11-29",
+      "sourceType": "英文官方展覽／活動頁"
+    },
+    "title": "雙語親子活動如何不只翻譯詞彙，也讓不同語言家庭用自己的方式描述人物與身份？",
+    "summary": "以 National Portrait Gallery 的英西雙語親子活動為案例，練習讓孩子先用熟悉語言觀察，再比較兩種語言如何強調不同關係與情緒。",
+    "sourceFact": "【來源事實】National Portrait Gallery 官方公告顯示 Portrait Gallery Kids 於 2026 年 11 月每週一舉行，以細看、動手活動、音樂與故事時間讓家庭參與，並明確標示以英語與西班牙語進行。",
+    "coreHypothesis": "若雙語活動允許家庭先以熟悉語言形成觀察，再互相翻譯意義而非逐字對照，孩子會更敢提出自己的觀看證據。",
+    "underlyingNeed": "讓不同語言背景的家庭都能成為作品解釋者，而不是被動跟隨單一權威語言。",
+    "realConstraints": "帶領者語言能力有限、翻譯會拉長節奏、孩子年齡差異大、身份詞彙可能沒有一對一對應。",
+    "leverage": "使用「先看—母語說—另一語言重述—找差異」四步雙語觀看協議。",
+    "questions": [
+      "孩子第一眼注意到人物的哪個細節？",
+      "用熟悉語言描述時，哪個詞最準確？",
+      "另一種語言有完全相同的詞嗎？",
+      "兩種說法各自強調了什麼關係或情緒？",
+      "孩子能用姿勢或聲音補足翻譯不到的部分嗎？",
+      "家長的解釋是否蓋過孩子的觀察？",
+      "作品中的姓名、服飾與背景如何影響身份判斷？",
+      "如果人物能選擇自己的稱呼，他會怎麼說？",
+      "活動材料是否同時支持讀、聽、說與動手做？",
+      "離場前，家庭能帶走哪一句由自己創造的雙語描述？"
+    ],
+    "strategy": "每件肖像先給兩分鐘無翻譯觀察，再由家庭用熟悉語言說證據；第二輪只翻譯意思，最後保留無法完全對應的詞。",
+    "task": "選一幅人物圖像，和孩子各寫一句熟悉語言描述，再找出一個無法逐字翻譯但值得保留的詞。",
+    "training": "45 分鐘：5 分鐘安靜看，10 分鐘母語描述，10 分鐘互譯，10 分鐘用動作補充，10 分鐘製作一張雙語人物卡。",
+    "caseStudy": {
+      "realWorld": true,
+      "country": "美國",
+      "location": "Smithsonian National Portrait Gallery, Washington, DC",
+      "title": "Portrait Gallery Kids",
+      "statusAsOf": "2026-11-29",
+      "latestUpdate": "2026 年 11 月每週一 11:30–12:30 舉行，免費並鼓勵登記，活動以英語與西班牙語進行。",
+      "references": [
+        "https://npg.si.edu/about-us/press-release/smithsonian%E2%80%99s-national-portrait-gallery-announces-nov-dec-programs"
+      ],
+      "photos": [
+        {
+          "url": "https://npg.si.edu/sites/default/files/styles/medium/public/promotion/npg-00930.jpg?itok=xL-GISsM",
+          "caption": "National Portrait Gallery 親子教育活動：館員帶領兒童進行手作",
+          "credit": "Smithsonian National Portrait Gallery；官方頁未列攝影者",
+          "sourceUrl": "https://npg.si.edu/about-us/press-release/smithsonian%E2%80%99s-national-portrait-gallery-announces-nov-dec-programs",
+          "verifiedAt": "2026-11-29"
+        }
+      ]
+    },
+    "rawText": "【來源事實】National Portrait Gallery 官方公告顯示 Portrait Gallery Kids 於 2026 年 11 月每週一舉行，以細看、動手活動、音樂與故事時間讓家庭參與，並以英語與西班牙語進行。\n\n【策展推論】雙語教育若只逐字翻譯，可能仍由單一語言控制觀看；保留不可完全對應的詞，反而能擴大理解。\n\n【原創模擬】使用「先看—母語說—另一語言重述—找差異」四步協議。今日任務：和孩子各寫一句描述，再找出一個無法逐字翻譯但值得保留的詞。",
+    "notionUrl": "https://app.notion.com/p/42634a20271a8188a3dcf740d3f42fc3?pvs=204",
+    "notionId": "42634a20-271a-8188-a3dc-f740d3f42fc3"
+  },
+  {
+    "id": "daily-2026-11-29-life",
+    "date": "2026-11-29",
+    "category": "人生策展課題",
+    "lens": "工作室價值盤點／痕跡取捨",
+    "source": {
+      "name": "The Museum of Modern Art",
+      "title": "Brancusi: The Artist and His Studio",
+      "url": "https://www.moma.org/calendar/exhibitions/5910",
+      "accessedAt": "2026-11-29",
+      "sourceType": "英文官方展覽／活動頁"
+    },
+    "title": "如果工作室也是一件自我策展的作品，你願意讓哪些工具、半成品與生活痕跡代表自己？",
+    "summary": "以 Brancusi 工作室為案例，把日常空間視為價值排序：哪些物件支持持續實驗、哪些只維持過去形象、哪些痕跡值得留下。",
+    "sourceFact": "【來源事實】MoMA 官方指出《Brancusi: The Artist and His Studio》展期為 2026 年 10 月 25 日至 2027 年 2 月 27 日；Brancusi 的巴黎工作室兼具生活、工作、會客與展示功能，他在 1957 年把完整內容遺贈法國，以保存空間整體性。",
+    "coreHypothesis": "若整理空間時依照未來行動而非物品身分取捨，工作室能從收藏過去轉成支持下一步實驗的工具。",
+    "underlyingNeed": "讓生活環境真實反映現在的價值與工作方式，而不是被慣性、紀念性或外界期待佔滿。",
+    "realConstraints": "物件承載情感、空間有限、半成品難以判斷、工作與生活邊界混合、保存可能凍結改變。",
+    "leverage": "以「正在使用／等待實驗／只剩形象／可被釋放」四區盤點空間。",
+    "questions": [
+      "每天真正被你使用的三件工具是什麼？",
+      "哪個半成品仍在提問，哪個只是讓你內疚？",
+      "哪些物件維持的是別人對你的想像？",
+      "工作、休息、會客與展示在空間中如何互相干擾？",
+      "你留下的是原作、方法，還是某段生活證據？",
+      "如果只能保留十件物品，哪一項價值會最清楚？",
+      "空間中的空白是否足以容納下一個實驗？",
+      "哪些痕跡應被保存，哪些應允許消失？",
+      "把工作室變成紀念碑會犧牲什麼生命力？",
+      "今天移走一件物品，會替哪個未來行動騰出位置？"
+    ],
+    "strategy": "不按物品類型整理，而按未來作用分成四區；每個保留項目必須對應一個正在進行或即將開始的行動。",
+    "task": "拍一張工作桌照片，將畫面中的物件標成四區，今天移走一件「只剩形象」的物品。",
+    "training": "60 分鐘：10 分鐘拍照與編號，15 分鐘四區分類，15 分鐘辨識情感阻力，10 分鐘移走一件物品，10 分鐘記錄空間如何改變下一步行動。",
+    "caseStudy": {
+      "realWorld": true,
+      "country": "法國／美國",
+      "location": "Atelier Brancusi, Paris／The Museum of Modern Art, New York",
+      "title": "Brancusi: The Artist and His Studio",
+      "statusAsOf": "2026-11-29",
+      "latestUpdate": "展覽自 2026-10-25 展至 2027-02-27；Centre Pompidou 工作室整體在整修期間有罕見借展。",
+      "references": [
+        "https://www.moma.org/calendar/exhibitions/5910",
+        "https://press.moma.org/exhibition/brancusi/"
+      ],
+      "photos": [
+        {
+          "url": "https://press.moma.org/wp-content/uploads/2026/04/Brancusi_PH-854_lead_rs-1.jpg",
+          "caption": "Constantin Brancusi 在工作室中的自畫像，周圍可見《Endless Columns I–IV》《Fish》《Leda》",
+          "credit": "Centre Pompidou；Digital Image © CNAC/MNAM, Dist. RMN-Grand Palais / Art Resource, NY；© Succession Brancusi (Adagp) 2026",
+          "sourceUrl": "https://press.moma.org/exhibition/brancusi/",
+          "verifiedAt": "2026-11-29"
+        }
+      ]
+    },
+    "rawText": "【來源事實】MoMA 官方指出《Brancusi: The Artist and His Studio》展期為 2026 年 10 月 25 日至 2027 年 2 月 27 日；其巴黎工作室兼具生活、工作、會客與展示功能，並於 1957 年完整遺贈法國。\n\n【策展推論】空間整理若只保存形象，可能把仍在生長的生活凍結成紀念碑。\n\n【原創模擬】使用「正在使用／等待實驗／只剩形象／可被釋放」四區盤點。今日任務：拍一張工作桌照片，今天移走一件「只剩形象」的物品。",
+    "notionUrl": "https://app.notion.com/p/42634a20271a81399bd8e30bfdf9df70?pvs=204",
+    "notionId": "42634a20-271a-8139-9bd8-e30bfdf9df70"
+  },
+  {
+    "id": "daily-2026-11-29-participation",
+    "date": "2026-11-29",
+    "category": "國際民眾參與實作",
+    "lens": "文化主體權檢核／回報契約",
+    "source": {
+      "name": "Smithsonian National Museum of American History",
+      "title": "Nyob Zoo Xyoo Tshiab! Blessings from the Hmong New Year Table",
+      "url": "https://www.americanhistory.si.edu/events/calendar/nyob-zoo-xyoo-tshiab-blessings-hmong-new-year-table",
+      "accessedAt": "2026-11-29",
+      "sourceType": "英文官方展覽／活動頁"
+    },
+    "title": "以飲食、音樂與節慶邀請社群進入博物館時，如何讓文化傳承者決定敘事，而不是只被安排表演？",
+    "summary": "以 Smithsonian 苗族新年活動為案例，檢查誰定義主題、誰擁有影像與知識、參與者獲得什麼回報，以及活動後留下哪些關係。",
+    "sourceFact": "【來源事實】Smithsonian 官方活動於 2026 年 11 月 8 日舉行，由 Diane Moua 示範苗族料理、Tiffany Xyooj 演唱與食材及遷徙相關的民歌，KaYing Yang 主持；官方標示活動直接參與程度為低。",
+    "coreHypothesis": "若文化傳承者能共同決定主題、語言、影像使用與後續保存方式，節慶活動較可能成為共同知識生產，而非短期文化展示。",
+    "underlyingNeed": "讓離散社群在公共機構中擁有敘事權、知識控制權與可持續的合作關係。",
+    "realConstraints": "單次活動時間短、博物館品牌與流程主導、料理與表演易被去脈絡化、影像授權及報酬需事前協議。",
+    "leverage": "在活動前簽一頁「文化主體權契約」：決策權、署名、報酬、影像使用、典藏回看與撤回機制。",
+    "questions": [
+      "活動主題與名稱由誰決定？",
+      "料理與歌謠的哪些知識不適合公開或錄影？",
+      "主持人如何避免把傳承者轉成被訪問的素材？",
+      "參與者能否使用自己的語言與分類方式？",
+      "博物館如何支付時間、知識與情感勞動？",
+      "活動影像與食譜的權利由誰持有？",
+      "觀眾的提問可能觸及哪些刻板印象？",
+      "「低直接參與」是否仍能產生互惠關係？",
+      "活動結束後，社群可以修改或撤回哪些內容？",
+      "六個月後，機構與參與者之間還留下什麼？"
+    ],
+    "strategy": "共同製作活動腳本與權利表，將主持權、敏感知識、攝影範圍、報酬、典藏存取與撤回條件在公開前確認。",
+    "task": "為一場社群文化活動起草一頁權利表，至少寫出三項由文化傳承者保留的最終決定權。",
+    "training": "90 分鐘：20 分鐘畫利害關係人圖，20 分鐘列知識與勞動投入，20 分鐘寫權利表，15 分鐘做刻板提問壓力測試，15 分鐘設計六個月後回訪。",
+    "caseStudy": {
+      "realWorld": true,
+      "country": "美國",
+      "location": "National Museum of American History, Washington, DC",
+      "title": "Nyob Zoo Xyoo Tshiab! Blessings from the Hmong New Year Table",
+      "statusAsOf": "2026-11-29",
+      "latestUpdate": "活動已於 2026-11-08 完成；官方活動頁保留節目、參與者與無障礙資訊。",
+      "references": [
+        "https://www.americanhistory.si.edu/events/calendar/nyob-zoo-xyoo-tshiab-blessings-hmong-new-year-table"
+      ],
+      "photos": [
+        {
+          "url": "https://www.americanhistory.si.edu/sites/default/files/styles/page_hero/public/2026-10/DgAJgly8x486CZ6N4hUMk8cA.jpg?h=b69e0e0e&itok=vxh5OBGi",
+          "caption": "「Nyob Zoo Xyoo Tshiab!」苗族新年餐桌活動官方主圖",
+          "credit": "Smithsonian National Museum of American History；官方頁未列攝影者",
+          "sourceUrl": "https://www.americanhistory.si.edu/events/calendar/nyob-zoo-xyoo-tshiab-blessings-hmong-new-year-table",
+          "verifiedAt": "2026-11-29"
+        }
+      ]
+    },
+    "rawText": "【來源事實】Smithsonian 官方活動於 2026 年 11 月 8 日舉行，由 Diane Moua 示範苗族料理、Tiffany Xyooj 演唱與食材及遷徙相關的民歌，KaYing Yang 主持；官方標示直接參與程度為低。\n\n【策展推論】文化活動只有在傳承者能決定敘事、影像與保存方式時，才可能超越短期展示。\n\n【原創模擬】使用一頁「文化主體權契約」。今日任務：至少寫出三項由文化傳承者保留的最終決定權。",
+    "notionUrl": "https://app.notion.com/p/42634a20271a810dbba6dd30fefbeb81?pvs=204",
+    "notionId": "42634a20-271a-810d-bba6-dd30fefbeb81"
+  },
+  {
+    "id": "daily-2026-11-29-thinking",
+    "date": "2026-11-29",
+    "category": "策展思考訓練",
+    "lens": "視覺證據拆解／不確定性標示",
+    "source": {
+      "name": "The Museum of Modern Art",
+      "title": "Full Disclosure: The Edge of Information Design",
+      "url": "https://www.moma.org/calendar/exhibitions/5926",
+      "accessedAt": "2026-11-29",
+      "sourceType": "英文官方展覽／活動頁"
+    },
+    "title": "資訊圖表愈清楚就愈可信嗎？策展如何讓觀眾看見資料選擇、演算法與不確定性？",
+    "summary": "以 MoMA《Full Disclosure》為案例，把資訊設計拆成資料來源、選擇規則、視覺編碼與缺失值，辨識清楚外觀如何製造過度確信。",
+    "sourceFact": "【來源事實】MoMA 官方指出《Full Disclosure》展期為 2026 年 9 月 27 日至 2027 年 6 月 13 日，展出 30 件數位與類比資訊設計，討論設計者如何把原始資料轉成可理解的視覺故事。",
+    "coreHypothesis": "若每張圖表同時揭露資料來源、取捨與不確定性，觀眾較能把清楚視覺當作可檢驗的主張，而非客觀事實。",
+    "underlyingNeed": "在資料密集環境中培養觀眾追問視覺證據形成過程的能力。",
+    "realConstraints": "展場閱讀時間短、方法說明易過載、演算法可能專有、資料缺口常無法完全補齊。",
+    "leverage": "使用「資料—轉譯—遺漏—影響」四步卡，讓任何資訊圖表都可被快速反向拆解。",
+    "questions": [
+      "這張圖表的原始資料由誰、在什麼條件下收集？",
+      "哪些人或事件因分類方式而消失？",
+      "顏色、尺度與排序正在引導哪一種結論？",
+      "缺失值被留白、估算，還是悄悄刪除？",
+      "視覺上的精確度是否超過資料本身的精確度？",
+      "演算法或人工判斷各自介入了哪一步？",
+      "如果改用另一個基準線，故事會如何翻轉？",
+      "觀眾能否追溯圖表到原始資料與方法？",
+      "美感是否降低了觀眾對權力與偏誤的警覺？",
+      "策展標籤應如何標示未知，而不讓觀眾放棄理解？"
+    ],
+    "strategy": "替每件資訊設計配置一張四步卡：資料來源、轉譯規則、被遺漏內容、可能影響；再用第二種尺度或排序做反例。",
+    "task": "挑一張今天看到的圖表，列出它的資料來源、三項視覺選擇與一項未呈現的不確定性。",
+    "training": "60 分鐘：10 分鐘盲讀圖表，15 分鐘追來源，15 分鐘重畫另一尺度，10 分鐘標記缺失值，10 分鐘比較兩版造成的判斷差異。",
+    "caseStudy": {
+      "realWorld": true,
+      "country": "美國",
+      "location": "The Museum of Modern Art, New York",
+      "title": "Full Disclosure: The Edge of Information Design",
+      "statusAsOf": "2026-11-29",
+      "latestUpdate": "展覽於一樓免費展廳展至 2027-06-13，官方發布作品與展場影像。",
+      "references": [
+        "https://www.moma.org/calendar/exhibitions/5926",
+        "https://press.moma.org/exhibition/fulldisclosure/"
+      ],
+      "photos": [
+        {
+          "url": "https://press.moma.org/wp-content/uploads/2026/06/MoMA_Full-Disclosure_Installation-View_2000px_001.jpg",
+          "caption": "《Full Disclosure: The Edge of Information Design》展場照",
+          "credit": "Photo by Robert Gerhardt © The Museum of Modern Art, New York",
+          "sourceUrl": "https://press.moma.org/exhibition/fulldisclosure/",
+          "verifiedAt": "2026-11-29"
+        }
+      ]
+    },
+    "rawText": "【來源事實】MoMA 官方指出《Full Disclosure》展期為 2026 年 9 月 27 日至 2027 年 6 月 13 日，展出 30 件數位與類比資訊設計。\n\n【策展推論】資訊圖表的清楚外觀可能掩蓋資料選擇、分類權力與未知。\n\n【原創模擬】使用「資料—轉譯—遺漏—影響」四步卡。今日任務：挑一張圖表，列出資料來源、三項視覺選擇與一項未呈現的不確定性。",
+    "notionUrl": "https://app.notion.com/p/42634a20271a8132b7fafb99baf6914e?pvs=204",
+    "notionId": "42634a20-271a-8132-b7fa-fb99baf6914e"
   }
 ]
