@@ -1765,5 +1765,264 @@
       ],
       "reading": "海景提供遠距背景，路線轉向會讓雕塑逐步顯露。狹窄路段若同時承擔拍照與穿越就容易壅塞，可把需要長停的作品放到拓寬點，並在抵達前保留側向預覽。"
     }
+  },
+  {
+    "svg": "oberhausen-gasometer",
+    "kind": "工業再生",
+    "t": "奧伯豪森儲氣塔｜圓筒內的垂直觀看",
+    "sub": "奧伯豪森，德國",
+    "data": "工業儲氣塔如今作為展覽場地，圓筒內的巨大挑空提供大型裝置的展示尺度。",
+    "move": "將可遠觀的作品放入挑空，沿外圈分布短停點，讓觀眾比較不同角度與高度的尺度感。",
+    "take": "畫一張圓形平面與一張剖面，標出首次看見作品、完整看見輪廓及轉身離開的位置。",
+    "beats": [
+      "辨認塔身",
+      "由底部入塔",
+      "看見挑空",
+      "沿邊移動比較角度",
+      "回望中央"
+    ],
+    "link": "https://www.gasometer.de/en",
+    "src": "Gasometer Oberhausen",
+    "date": "2026-11-30",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Gasometer_Oberhausen_-_Innen.JPG/1280px-Gasometer_Oberhausen_-_Innen.JPG",
+    "alt": "奧伯豪森儲氣塔展覽空間內部",
+    "credit": "GuidoR｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Gasometer_Oberhausen_-_Innen.JPG",
+    "system": {
+      "form": [
+        "圓筒外殼",
+        "底部入口",
+        "大挑空",
+        "周邊觀看帶"
+      ],
+      "route": [
+        "外部接近",
+        "入塔",
+        "沿邊移動",
+        "中央回望"
+      ],
+      "perception": [
+        "暗色外殼",
+        "挑空遠視",
+        "裝置焦點"
+      ],
+      "reading": "圓筒減少方向上的主次差異，中央作品能成為各角度共有的地標。圓形邊界也可能使出口在遠處不易辨認，可把導引放回周邊連續帶，並在昏暗條件下試走。"
+    }
+  },
+  {
+    "svg": "vienna-mak-bentwood-display",
+    "kind": "展示設計",
+    "t": "維也納 MAK｜曲木椅的剪影展示",
+    "sub": "維也納，奧地利",
+    "data": "MAK 的歷史主義與新藝術常設展由 Barbara Bloom 於 1993 年布置，將曲木扶手椅的剪影投映在半透明隔板上。",
+    "move": "先讓椅子輪廓成為辨識線索，再引導近看彎木構件與接合，建立從形到工法的閱讀。",
+    "take": "用一張透光布做兩款椅子的剪影，邀請觀眾先比輪廓，再翻看構件及製作說明。",
+    "beats": [
+      "抵達常設展",
+      "看見椅形",
+      "沿隔板前行",
+      "近讀椅身構件",
+      "回望並比較"
+    ],
+    "link": "https://www.mak.at/exhibition/historicismartnouveau",
+    "src": "MAK 維也納應用藝術博物館",
+    "date": "2026-11-30",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/20260412_%C3%96sterreichisches_Museum_f%C3%BCr_Angewandte_Kunst_05.jpg/1280px-20260412_%C3%96sterreichisches_Museum_f%C3%BCr_Angewandte_Kunst_05.jpg",
+    "alt": "維也納 MAK 展出的成列木椅實景",
+    "credit": "Flocci Nivis｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:20260412_%C3%96sterreichisches_Museum_f%C3%BCr_Angewandte_Kunst_05.jpg",
+    "system": {
+      "form": [
+        "常設展間",
+        "半透明隔板",
+        "曲木家具"
+      ],
+      "route": [
+        "入場",
+        "讀剪影",
+        "沿板移動",
+        "近看家具"
+      ],
+      "perception": [
+        "背光",
+        "平面剪影",
+        "立體細部"
+      ],
+      "reading": "半透明隔板能抽出輪廓供比較，也會壓低材質與工法資訊。可在剪影之後設近看位置，並測試觀眾能否從輪廓找到對應椅件。"
+    }
+  },
+  {
+    "svg": "paris-sainte-chapelle-upper",
+    "kind": "歷史建築",
+    "t": "巴黎聖禮拜堂｜上下兩層與彩窗",
+    "sub": "巴黎，法國",
+    "data": "巴黎聖禮拜堂是一座哥德式建築，上層以 15 扇彩繪玻璃窗及西側玫瑰窗形成主要視覺界面。",
+    "move": "以樓層轉換組織視覺節奏，再讓觀眾由全幅色光轉向單扇窗的敘事。",
+    "take": "在歷史建築導覽先標出整體觀景點，再把細節圖放到可停靠的側邊，測試動線會否被堵住。",
+    "beats": [
+      "進入下層",
+      "前往上層",
+      "看見整片彩窗",
+      "辨認一組圖像",
+      "回看西端"
+    ],
+    "link": "https://www.sainte-chapelle.fr/en/discover/a-closer-look-at-the-sainte-chapelle",
+    "src": "法國國家古蹟中心",
+    "date": "2026-11-30",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sainte-Chapelle%2C_Paris%2C_upper_chapel_detail.jpg/1280px-Sainte-Chapelle%2C_Paris%2C_upper_chapel_detail.jpg",
+    "alt": "巴黎聖禮拜堂上層室內細部",
+    "credit": "Gerda Arendt｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sainte-Chapelle,_Paris,_upper_chapel_detail.jpg",
+    "system": {
+      "form": [
+        "下層禮拜堂",
+        "垂直連接",
+        "上層高廳",
+        "彩窗"
+      ],
+      "route": [
+        "下層",
+        "轉層",
+        "整體觀看",
+        "側邊細讀"
+      ],
+      "perception": [
+        "較低亮度",
+        "彩窗透光",
+        "高位圖像"
+      ],
+      "reading": "轉層之後的色光把注意力抬高，窗格的圖像因距離遠而難細讀。可在地面提供局部對照圖，讓觀眾先觀察真實光線，再補讀敘事。"
+    }
+  },
+  {
+    "svg": "helsingor-maritime-dry-dock",
+    "kind": "地下光庭",
+    "t": "丹麥海事博物館｜乾船塢與下沉橋道",
+    "sub": "赫爾辛格，丹麥",
+    "data": "BIG 將博物館設在歷史乾船塢周圍的地下，保留船塢中央空間，橋道及坡道跨越其上並連接展區。",
+    "move": "把空船塢保留為地景尺度參照，讓觀眾在跨橋及下行時多角度重讀同一空間。",
+    "take": "畫坡道視線與展間照明的剖面，標出從室外進室內的過渡點與跨橋停留範圍。",
+    "beats": [
+      "沿地表接近",
+      "俯視船塢",
+      "跨橋下行",
+      "入地下展區",
+      "回望船塢"
+    ],
+    "link": "https://big.dk/projects/danish-maritime-museum-1699",
+    "src": "Bjarke Ingels Group",
+    "date": "2026-11-30",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Maritime_Museum_of_Denmark_April_2026_01.jpg/1280px-Maritime_Museum_of_Denmark_April_2026_01.jpg",
+    "alt": "丹麥海事博物館的歷史乾船塢與跨越橋道",
+    "credit": "ArildV｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Maritime_Museum_of_Denmark_April_2026_01.jpg",
+    "system": {
+      "form": [
+        "地表",
+        "乾船塢空間",
+        "跨越橋道",
+        "地下展區"
+      ],
+      "route": [
+        "抵達船塢邊",
+        "橋道換層",
+        "進展廳",
+        "回望"
+      ],
+      "perception": [
+        "天空直光",
+        "塢壁陰影",
+        "橋上斜視",
+        "展間焦點"
+      ],
+      "reading": "保留船塢空間能讓原有的尺度持續可讀，橋道則增加觀看角度。橋上停看會和穿越互相干擾，可在匯入展間前安排側向停留點，並檢查明暗過渡。"
+    }
+  },
+  {
+    "svg": "louvre-abu-dhabi-rain-of-light",
+    "kind": "光線與典藏",
+    "t": "阿布達比羅浮宮｜穹頂光雨與館藏展室",
+    "sub": "阿布達比，阿拉伯聯合大公國",
+    "data": "Jean Nouvel 設計的博物館以多層星形構件組成穹頂，光穿過構件形成光雨，穹頂下設館舍及公共通行空間。",
+    "move": "讓公共通行區承接移動光斑及遠景，進入展室後再依藏品需求設置光環境。",
+    "take": "在同一平剖面標出日照可達區、入口視覺適應區與作品面，按時段量測並比對。",
+    "beats": [
+      "抵達館區",
+      "進入穹頂陰影",
+      "看光斑移動",
+      "轉入館藏展室",
+      "回到公共通行區"
+    ],
+    "link": "https://www.louvreabudhabi.ae/-/media/documents-2024/louvreabudhabi_educatorsvisitguide_2024-2025_eng.pdf?rev=-1",
+    "src": "Louvre Abu Dhabi",
+    "date": "2026-11-30",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Visitors_at_Louvre_Abu_Dhabi.jpg/1280px-Visitors_at_Louvre_Abu_Dhabi.jpg",
+    "alt": "阿布達比羅浮宮公共通行空間中的觀眾",
+    "credit": "Tasos Lekkas｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Visitors_at_Louvre_Abu_Dhabi.jpg",
+    "system": {
+      "form": [
+        "多層穹頂",
+        "公共通道",
+        "各館藏展室"
+      ],
+      "route": [
+        "入口",
+        "穹頂下移動",
+        "入展室",
+        "回公共區"
+      ],
+      "perception": [
+        "直射日光",
+        "層疊過濾",
+        "移動光斑",
+        "藏品控光"
+      ],
+      "reading": "穹頂削弱整片直射日照，同時保留隨時間位移的亮斑。明暗反差可能延遲入室後的視覺適應，可將第一件精細展品往內退，並用現場量測決定入室照明。"
+    }
+  },
+  {
+    "svg": "singapore-biennale-distripark",
+    "kind": "地方藝術祭",
+    "t": "新加坡雙年展｜丹戎巴葛物流園區節點",
+    "sub": "新加坡",
+    "data": "2022 年新加坡雙年展《Natasha》使用丹戎巴葛物流園區的新加坡美術館場址，同時在南部島嶼等不同地點安排作品與活動。",
+    "move": "以固定場館銜接分散展點，讓觀眾在館內完成短行程，也能從館內取得換場資訊。",
+    "take": "把地方藝術祭路線畫成步行、公共運輸和船行三層，標示各段時間並安排可獨立完成的短線。",
+    "beats": [
+      "抵達物流園區",
+      "辨認美術館入口",
+      "觀看館內作品",
+      "查閱跨區路線",
+      "選擇離場或續訪"
+    ],
+    "link": "https://www.singaporeartmuseum.sg/-/media/SAM/Files/Press-Release/2022-PR/Media-Release-Singapore-Biennale-2022-Natasha.pdf?inline=1",
+    "src": "Singapore Art Museum",
+    "date": "2026-11-30",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Singapore_Art_Museum_at_Tanjong_Pagar_Distripark.jpg/1280px-Singapore_Art_Museum_at_Tanjong_Pagar_Distripark.jpg",
+    "alt": "丹戎巴葛物流園區的新加坡美術館場址",
+    "credit": "Sgconlaw｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Art_Museum_at_Tanjong_Pagar_Distripark.jpg",
+    "system": {
+      "form": [
+        "物流園區",
+        "館舍展廳",
+        "城市交通",
+        "離島展點"
+      ],
+      "route": [
+        "園區到達",
+        "入館",
+        "館內停留",
+        "跨址選擇"
+      ],
+      "perception": [
+        "園區立面辨認",
+        "入口門檻",
+        "展室聚焦",
+        "戶外界面"
+      ],
+      "reading": "固定館舍降低首次到訪的定位成本，分散場址則增加交通和時間門檻。可把換場資訊放在展覽出口前，並提供完整的短線與可續接的長線。"
+    }
   }
 ]
