@@ -31768,5 +31768,242 @@
     "rawText": "【來源事實】MoMA 官方指出《Full Disclosure》展期為 2026 年 9 月 27 日至 2027 年 6 月 13 日，展出 30 件數位與類比資訊設計。\n\n【策展推論】資訊圖表的清楚外觀可能掩蓋資料選擇、分類權力與未知。\n\n【原創模擬】使用「資料—轉譯—遺漏—影響」四步卡。今日任務：挑一張圖表，列出資料來源、三項視覺選擇與一項未呈現的不確定性。",
     "notionUrl": "https://app.notion.com/p/42634a20271a8132b7fafb99baf6914e?pvs=204",
     "notionId": "42634a20-271a-8132-b7fa-fb99baf6914e"
+  },
+  {
+    "id": "daily-2026-11-30-curator-studio-process",
+    "daily": true,
+    "date": "2026-11-30",
+    "category": "專業策展人課題",
+    "lens": "過程敘事與歷史責任",
+    "source": "MoMA｜Philip Guston: In the Studio（官方展覽與新聞資料）",
+    "title": "當藝術家的晚期作品被策展成一場「在工作室裡」的追索，展覽如何呈現反覆、懷疑與歷史焦慮，而不是替創作過程補上一條過度順暢的進步線？",
+    "summary": "把工作室理解為不斷試錯、回返與承受時代壓力的現場，策展重點便不是替作品排出英雄式成長史，而是讓觀眾看見創作判斷如何在不確定中形成。",
+    "questions": [
+      "展覽用哪些作品或檔案證明藝術家曾經猶豫、回返或否定自己？",
+      "作品的排列是否把創作變化誤寫成必然進步？",
+      "哪些日常物件在不同年代反覆出現，又如何改變含義？",
+      "藝術家面對政治暴力與歷史焦慮時，作品是在指認、轉譯還是逃避？",
+      "策展文字如何區分藝術家的自述、作品可見證據與後來研究者的推論？",
+      "觀眾能否比較同一母題的多次嘗試，而不只看代表作？",
+      "工作室的孤立條件如何影響作品，又有哪些外部世界仍然進入其中？",
+      "哪些未完成、失敗或不一致的材料值得公開？",
+      "展覽是否替藝術家補上他本人未曾承認的整齊結論？",
+      "若拿掉年代標籤，觀眾還能從形式與主題辨認創作正在改變什麼？"
+    ],
+    "strategy": "使用「證據—轉折—殘留」三層編排：先列出可直接觀察的形式與母題，再標示創作轉折的年代與條件，最後保留仍無法解釋的矛盾，避免把生涯敘事封閉成單一路線。",
+    "task": "挑一位藝術家的 6 件同母題作品，做一張「回返地圖」：只標示物件、形式、年代、外部事件與未知處，暫時禁止使用「成熟」「突破」「巔峰」等評價詞。",
+    "training": "把一段藝術家生涯介紹拆成 12 張卡：4 張事實、4 張推論、4 張空白問題；請另一位讀者重新排序，觀察你的原始順序暗藏了什麼因果預設。",
+    "caseStudy": "【來源事實】MoMA 的《Philip Guston: In the Studio》於 2026 年 11 月 21 日至 2027 年 2 月 7 日展出，聚焦 Guston 1970 年代晚期作品中的日常物件、眼睛與手等反覆母題，並把其創作描述為觀看、記憶、懷疑與製作的持續搜尋。【策展推論】案例提醒策展人，工作室不是隔絕歷史的避難所；重複母題可被當作思考證據，但不應被硬接成目的論。【原創模擬】以六件作品做回返地圖，測試觀眾是否能在不依賴英雄敘事時理解創作變化。",
+    "sourceFact": "MoMA 官方資料指出，展覽由 Lydia Mullin 與 Elizabeth Wickham 組織，展期為 2026-11-21 至 2027-02-07；展覽呈現 Guston 將日常物件、記憶、夢境與歷史焦慮帶入 1970 年代繪畫的過程。",
+    "coreHypothesis": "如果把反覆出現的母題、刪改與不一致並列，觀眾可能比閱讀線性生涯年表更能理解創作判斷。",
+    "underlyingNeed": "策展需要一套能保存不確定、失敗與回返的敘事方法。",
+    "realConstraints": "作品選擇通常受館藏、借展與展場限制；藝術家自述也不能被當成唯一真相，政治脈絡需要可核實資料支撐。",
+    "leverage": "建立可跨藝術家重複使用的「回返地圖」，以母題、形式、時代條件與未知四欄取代單線成長史。",
+    "statusAsOf": "2026-11-30",
+    "latestUpdate": "MoMA 官網與新聞頁於 2026-11-30 仍列展期至 2027-02-07，並已公布展場照片。",
+    "references": [
+      "https://www.moma.org/calendar/exhibitions/5962",
+      "https://press.moma.org/exhibition/philipguston-inthestudio/"
+    ],
+    "photos": [
+      {
+        "url": "https://press.moma.org/wp-content/uploads/2026/11/PHILIP_GUSTON_003_PRESS-400x300.jpeg",
+        "caption": "《Philip Guston: In the Studio》展場照片",
+        "credit": "Photo by Jonathan Dorado © The Museum of Modern Art, New York",
+        "sourceUrl": "https://press.moma.org/exhibition/philipguston-inthestudio/",
+        "verifiedDate": "2026-11-30"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方資料指出，展覽由 Lydia Mullin 與 Elizabeth Wickham 組織，展期為 2026-11-21 至 2027-02-07；展覽呈現 Guston 將日常物件、記憶、夢境與歷史焦慮帶入 1970 年代繪畫的過程。\n\n【策展推論】如果把反覆出現的母題、刪改與不一致並列，觀眾可能比閱讀線性生涯年表更能理解創作判斷。\n\n【原創模擬】挑一位藝術家的 6 件同母題作品，做一張「回返地圖」：只標示物件、形式、年代、外部事件與未知處，暫時禁止使用「成熟」「突破」「巔峰」等評價詞。\n\n【案例】【來源事實】MoMA 的《Philip Guston: In the Studio》於 2026 年 11 月 21 日至 2027 年 2 月 7 日展出，聚焦 Guston 1970 年代晚期作品中的日常物件、眼睛與手等反覆母題，並把其創作描述為觀看、記憶、懷疑與製作的持續搜尋。【策展推論】案例提醒策展人，工作室不是隔絕歷史的避難所；重複母題可被當作思考證據，但不應被硬接成目的論。【原創模擬】以六件作品做回返地圖，測試觀眾是否能在不依賴英雄敘事時理解創作變化。\n\n【來源】https://www.moma.org/calendar/exhibitions/5962\nhttps://press.moma.org/exhibition/philipguston-inthestudio/"
+  },
+  {
+    "id": "daily-2026-11-30-family-animation-frames",
+    "daily": true,
+    "date": "2026-11-30",
+    "category": "親子觀展訓練",
+    "lens": "逐格觀察與動作推理",
+    "source": "MoMA｜It’s Alive! A Century of Animation from the Collection（官方展覽資料）",
+    "title": "孩子看動畫展時，如何從「喜歡哪個角色」走向觀察一格格圖像如何製造動作、節奏與情緒？",
+    "summary": "親子不必先懂動畫史；只要學會在兩格之間找差異、預測下一格並用身體重演，角色偏好就能變成對時間、節奏與製作方法的理解。",
+    "questions": [
+      "這個角色在前後兩格之間改變了哪三個細節？",
+      "如果少掉中間一格，動作會變快、變慢還是變得跳躍？",
+      "線條、顏色與背景如何幫助你感到速度？",
+      "角色的情緒是由臉、姿勢、聲音還是剪接造成？",
+      "手繪痕跡與數位畫面帶來什麼不同感受？",
+      "哪一個動作可以由親子用身體重演？",
+      "孩子能否猜出動畫師先畫關鍵姿勢，還是先畫所有細節？",
+      "同一段動作若換成三格或十格，故事會怎麼改變？",
+      "展場同時展示原稿與影片時，應先看哪一個，為什麼？",
+      "離場前，孩子能否用四張紙做出一個有開始、轉折與結束的微動畫？"
+    ],
+    "strategy": "使用「停格—比較—預測—重演」循環：停在兩張相鄰圖像，比較差異，預測下一格，再用身體重演節奏；最後才補上作品年代與技術名詞。",
+    "task": "拿四張便利貼畫同一圓點的四個位置，快速翻動；親子各自改動一格，觀察速度、方向或情緒如何改變，並說出改動的證據。",
+    "training": "選一段 5 秒動畫，無聲播放三次：第一次只看位置，第二次只看形狀，第三次只看節奏；孩子與成人各寫一個「我原本沒看到」的發現。",
+    "caseStudy": "【來源事實】MoMA《It’s Alive! A Century of Animation from the Collection》自 2026 年 8 月 1 日展至 2027 年夏季，涵蓋逾百年、35 位以上藝術家與動畫工作者；展覽並展示製作圖、原畫與影片，另曾安排 UNIQLO Family Day。【策展推論】把完成影片與製作材料並置，能讓兒童從角色消費轉向理解動作如何被製造；但成人若急著講歷史，可能壓過孩子自己的比較能力。【原創模擬】以四張便利貼建立最小逐格動畫。",
+    "sourceFact": "MoMA 官方資料說明展覽呈現超過 100 年的動畫發展、35 位以上創作者，強調紐約作為動畫創新中心，並連結 2026-10-21 至 2027-05 的動畫典藏放映系列。",
+    "coreHypothesis": "親子先做逐格比較再學術語，可能更容易理解動畫是由可觀察的差異與時間安排構成。",
+    "underlyingNeed": "家庭需要一個不靠專業術語、又能把喜好轉成證據的共同觀看方法。",
+    "realConstraints": "影片播放速度、展場擁擠與版權限制可能妨礙停格觀察；不同年齡兒童的精細動作能力也不同。",
+    "leverage": "「停格—比較—預測—重演」可套用動畫、連環圖、動態裝置與短影音。",
+    "statusAsOf": "2026-11-30",
+    "latestUpdate": "MoMA 官網於 2026-11-30 仍列展期至 2027 年夏季，相關典藏放映持續至 2027 年 5 月。",
+    "references": [
+      "https://www.moma.org/calendar/exhibitions/5920",
+      "https://press.moma.org/film-media/itsalive/",
+      "https://www.moma.org/calendar/film/5939"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDYvMDEvN3U3dGRvN3A4eF9GMjAyNi40My4xanBnLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4NjY3XiAtZ3Jhdml0eSBDZW50ZXIgLWNyb3AgMjAwMHg2NjcrMCswIl1d/F2026.43.1jpg.jpg?sha=43c8efec0dbbc3a7",
+        "caption": "Buzzco Productions／Buzzco Associates，MTV cell setup: Astronauts，約 1983；《It’s Alive!》官方展覽主圖",
+        "credit": "The Museum of Modern Art, New York；Buzzco/Perpetual Motion Collection, Gift of Buzzco Associates, Inc., 2013",
+        "sourceUrl": "https://www.moma.org/calendar/exhibitions/5920",
+        "verifiedDate": "2026-11-30"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方資料說明展覽呈現超過 100 年的動畫發展、35 位以上創作者，強調紐約作為動畫創新中心，並連結 2026-10-21 至 2027-05 的動畫典藏放映系列。\n\n【策展推論】親子先做逐格比較再學術語，可能更容易理解動畫是由可觀察的差異與時間安排構成。\n\n【原創模擬】拿四張便利貼畫同一圓點的四個位置，快速翻動；親子各自改動一格，觀察速度、方向或情緒如何改變，並說出改動的證據。\n\n【案例】【來源事實】MoMA《It’s Alive! A Century of Animation from the Collection》自 2026 年 8 月 1 日展至 2027 年夏季，涵蓋逾百年、35 位以上藝術家與動畫工作者；展覽並展示製作圖、原畫與影片，另曾安排 UNIQLO Family Day。【策展推論】把完成影片與製作材料並置，能讓兒童從角色消費轉向理解動作如何被製造；但成人若急著講歷史，可能壓過孩子自己的比較能力。【原創模擬】以四張便利貼建立最小逐格動畫。\n\n【來源】https://www.moma.org/calendar/exhibitions/5920\nhttps://press.moma.org/film-media/itsalive/\nhttps://www.moma.org/calendar/film/5939"
+  },
+  {
+    "id": "daily-2026-11-30-life-creative-partnership",
+    "daily": true,
+    "date": "2026-11-30",
+    "category": "人生策展課題",
+    "lens": "合作關係與個體署名",
+    "source": "Tate｜Vanessa Bell & Duncan Grant: Inside Bloomsbury（官方展覽出版與海報資料）",
+    "title": "長期合作的兩個人如何在共享生活與創作時，既保留共同世界，也不讓彼此的名字與成就互相遮蔽？",
+    "summary": "人生中的共同創作不是把兩個人合併成一個品牌，而是持續標記共同決定、個別判斷與彼此影響，讓關係成為資源而不是遮蔽。",
+    "questions": [
+      "你們共同建立了哪些方法、空間或生活條件？",
+      "哪些作品或決定明確屬於其中一人？",
+      "外界是否因性別、名氣或角色分工而低估某一方？",
+      "共同署名能否準確反映實際勞動？",
+      "彼此的美學影響如何被承認，又不抹去差異？",
+      "家務、情緒支持與社交網絡如何支撐創作？",
+      "你們需要哪些獨立時間與空間才能繼續合作？",
+      "衝突時，哪些決定可以共同談，哪些必須各自保留？",
+      "回顧共同歷史時，誰擁有文件、照片與敘述權？",
+      "如果要做一場雙人回顧展，如何讓觀眾同時看見關係與兩條不同路徑？"
+    ],
+    "strategy": "建立「共同／個別／互相影響」三欄檔案：每個重要作品、決定與生活節點只能先放一欄，再補上證據與另一方的看法；每季檢查一次署名、資源與不可見勞動是否失衡。",
+    "task": "選一個長期合作關係，列出最近 10 個成果或決定，分到共同、個別、互相影響三欄；挑一項署名與實際勞動不一致的地方，今天完成一次校正。",
+    "training": "兩位合作夥伴各自用 15 分鐘畫一條時間線，再交換標註「我沒看見的你的工作」；最後只共同寫一段 100 字、不把兩人寫成同一人的關係說明。",
+    "caseStudy": "【來源事實】Tate Britain 的《Vanessa Bell & Duncan Grant: Inside Bloomsbury》自 2026 年 11 月 12 日展至 2027 年 4 月 11 日；Tate 官方出版資料稱兩人的創作夥伴關係延續逾 50 年，展覽含 250 件以上作品，涵蓋繪畫、家具、陶瓷與織品，並重現 Duncan Grant 的工作室。【策展推論】雙人展若只強調「共同生活」，可能再次遮蔽個別作者性與不對稱勞動；若只分開陳列，又會失去關係如何生成作品的證據。【原創模擬】以三欄檔案檢查署名與不可見勞動。",
+    "sourceFact": "Tate 官方展覽出版與海報資料列出展期 2026-11-12 至 2027-04-11，並說明展覽追蹤 Bell 與 Grant 超過 50 年的創作夥伴關係，呈現逾 250 件作品及 Grant 工作室的重現。",
+    "coreHypothesis": "三欄檔案若同時保留共同成果、個別路徑與互相影響，可能比單純雙人品牌更公平地呈現合作。",
+    "underlyingNeed": "長期夥伴需要被看見的不只是成果，還有分工、支持、署名與個別自主。",
+    "realConstraints": "私人關係資料可能不完整或帶有回顧偏見；性別與名聲會影響檔案保存，合作雙方也未必同意同一版本。",
+    "leverage": "「共同／個別／互相影響」三欄可重複用於伴侶、團隊、師生與跨域合作的季度回顧。",
+    "statusAsOf": "2026-11-30",
+    "latestUpdate": "Tate 官方訂票頁與商品資料於 2026-11-30 仍列展期至 2027-04-11；展覽已於 2026-11-12 開幕。",
+    "references": [
+      "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-duncan-grant",
+      "https://shop.tate.org.uk/vanessa-bell-and-duncan-grant-hardback-exhibition-book/321602.html",
+      "https://shop.tate.org.uk/vanessa-bell-and-duncan-grant-inside-bloomsbury-exhibition-poster/353599.html"
+    ],
+    "photos": [
+      {
+        "url": "https://shop.tate.org.uk/dw/image/v2/BBPB_PRD/on/demandware.static/-/Sites-TateMasterShop/default/dw1c6bc901/vanessa-bell-and-duncan-grant-exhibition-353599poster-.jpg?sw=556",
+        "caption": "《Vanessa Bell & Duncan Grant: Inside Bloomsbury》Tate 官方展覽海報",
+        "credit": "Vanessa Bell, Self-Portrait, c.1915 © 2026 Estate of Vanessa Bell / DACS；Duncan Grant, Self-Portrait, c.1920（完整權利資訊見 Tate 來源頁）",
+        "sourceUrl": "https://shop.tate.org.uk/vanessa-bell-and-duncan-grant-inside-bloomsbury-exhibition-poster/353599.html",
+        "verifiedDate": "2026-11-30"
+      }
+    ],
+    "rawText": "【來源事實】Tate 官方展覽出版與海報資料列出展期 2026-11-12 至 2027-04-11，並說明展覽追蹤 Bell 與 Grant 超過 50 年的創作夥伴關係，呈現逾 250 件作品及 Grant 工作室的重現。\n\n【策展推論】三欄檔案若同時保留共同成果、個別路徑與互相影響，可能比單純雙人品牌更公平地呈現合作。\n\n【原創模擬】選一個長期合作關係，列出最近 10 個成果或決定，分到共同、個別、互相影響三欄；挑一項署名與實際勞動不一致的地方，今天完成一次校正。\n\n【案例】【來源事實】Tate Britain 的《Vanessa Bell & Duncan Grant: Inside Bloomsbury》自 2026 年 11 月 12 日展至 2027 年 4 月 11 日；Tate 官方出版資料稱兩人的創作夥伴關係延續逾 50 年，展覽含 250 件以上作品，涵蓋繪畫、家具、陶瓷與織品，並重現 Duncan Grant 的工作室。【策展推論】雙人展若只強調「共同生活」，可能再次遮蔽個別作者性與不對稱勞動；若只分開陳列，又會失去關係如何生成作品的證據。【原創模擬】以三欄檔案檢查署名與不可見勞動。\n\n【來源】https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-duncan-grant\nhttps://shop.tate.org.uk/vanessa-bell-and-duncan-grant-hardback-exhibition-book/321602.html\nhttps://shop.tate.org.uk/vanessa-bell-and-duncan-grant-inside-bloomsbury-exhibition-poster/353599.html"
+  },
+  {
+    "id": "daily-2026-11-30-participation-handwork-open-house",
+    "daily": true,
+    "date": "2026-11-30",
+    "category": "國際民眾參與實作",
+    "lens": "手作參與與知識回饋",
+    "source": "Smithsonian American Art Museum｜Handwork: Contemporary Craft Open House／Handwork（官方活動與展覽資料）",
+    "title": "公共開放日同時有藝術家對談、手作與尋寶時，如何讓參與者理解工藝知識，而不是只帶走一件成品？",
+    "summary": "把手作活動從娛樂升級為公共學習，需要讓參與者看見材料、技術、勞動與選擇，並把自己的觀察回饋給藝術家、館方或下一位參與者。",
+    "questions": [
+      "參與者製作的東西與展覽中的工藝方法有何具體連結？",
+      "活動開始前，誰能先說明材料從哪裡來、如何被加工？",
+      "藝術家對談如何避免變成單向講座？",
+      "尋寶任務是在找答案，還是在訓練比較與描述？",
+      "成人與兒童是否都能用自己的經驗提出有效問題？",
+      "活動費用、時間、年齡與語言門檻排除了誰？",
+      "參與者的作品或回饋最後會去哪裡？",
+      "館方能從現場問題中學到什麼，並調整後續解說？",
+      "如何承認手作背後的技術、勞動與文化歸屬？",
+      "活動結束後，參與者是否能說出一項材料判斷，而不只說好玩？"
+    ],
+    "strategy": "採用「看—問—做—回饋」四段流程：先比較兩件館藏工藝，再向藝術家或材料卡提出問題，接著只做一個關鍵技術步驟，最後留下可被後續參與者接續的材料觀察。",
+    "task": "設計一張 20 分鐘開放日任務卡：5 分鐘找兩件不同材料作品、5 分鐘寫出一個技術問題、5 分鐘完成一個微型材料實驗、5 分鐘把發現貼回公共知識牆。",
+    "training": "找 3 位測試者完成任務卡，記錄他們最後說的是「我做了什麼」還是「我理解了什麼」；若前者多，修改提示，直到每人都能說出一項材料或勞動判斷。",
+    "caseStudy": "【來源事實】Smithsonian American Art Museum 的 Renwick Gallery 於 2026 年 11 月 13 日舉行免費《Handwork: Contemporary Craft Open House》，安排策展團隊與參展藝術家在場交流，並提供全齡手作與尋寶；同期《Handwork》展出 51 件館藏，其中逾 30 件為新入藏，展廳以感知、觸摸、移動、聆聽與記憶組織。【策展推論】若手作、對談與尋寶彼此連結，開放日可以把休閒活動轉成材料識讀；但沒有回饋機制時，參與仍容易停在一次性消費。【原創模擬】以公共知識牆保存參與者的材料發現。",
+    "sourceFact": "官方活動資料列出開放日時間為 2026-11-13 11:00–14:00、免費，參與者可與策展人及藝術家交談，並參加手作與尋寶；官方展覽頁說明《Handwork》為持續展出，含 51 件作品與逾 30 件新入藏。",
+    "coreHypothesis": "把手作前後都連回作品與材料判斷，參與者可能更能辨認工藝背後的知識與勞動。",
+    "underlyingNeed": "公共活動需要把短暫參與轉成可留下、可回用的共同知識。",
+    "realConstraints": "開放日已結束，現場成效資料未公開；活動規模、無障礙、語言與人力條件會限制深度。",
+    "leverage": "「看—問—做—回饋」可移植到各種博物館開放日，並以參與者留下的材料判斷取代單純人次。",
+    "statusAsOf": "2026-11-30",
+    "latestUpdate": "開放日已於 2026-11-13 結束；《Handwork: Contemporary Craft at the Renwick Gallery》截至 2026-11-30 仍為 ongoing。",
+    "references": [
+      "https://my.si.edu/events/handwork-contemporary-craft-open-house-206413392",
+      "https://americanart.si.edu/exhibitions/handwork"
+    ],
+    "photos": [
+      {
+        "url": "https://d3ec1vt3scx7rr.cloudfront.net/files/styles/ui_large/public/press/images/image/1783451471/SAAM-2025.8A-M_1.jpg?itok=xUNs5z6t",
+        "caption": "Jan Yager，《Tiara of Useful Knowledge》，2006；《Handwork》官方主視覺",
+        "credit": "Smithsonian American Art Museum；© 2006 Jan Yager",
+        "sourceUrl": "https://americanart.si.edu/exhibitions/handwork",
+        "verifiedDate": "2026-11-30"
+      }
+    ],
+    "rawText": "【來源事實】官方活動資料列出開放日時間為 2026-11-13 11:00–14:00、免費，參與者可與策展人及藝術家交談，並參加手作與尋寶；官方展覽頁說明《Handwork》為持續展出，含 51 件作品與逾 30 件新入藏。\n\n【策展推論】把手作前後都連回作品與材料判斷，參與者可能更能辨認工藝背後的知識與勞動。\n\n【原創模擬】設計一張 20 分鐘開放日任務卡：5 分鐘找兩件不同材料作品、5 分鐘寫出一個技術問題、5 分鐘完成一個微型材料實驗、5 分鐘把發現貼回公共知識牆。\n\n【案例】【來源事實】Smithsonian American Art Museum 的 Renwick Gallery 於 2026 年 11 月 13 日舉行免費《Handwork: Contemporary Craft Open House》，安排策展團隊與參展藝術家在場交流，並提供全齡手作與尋寶；同期《Handwork》展出 51 件館藏，其中逾 30 件為新入藏，展廳以感知、觸摸、移動、聆聽與記憶組織。【策展推論】若手作、對談與尋寶彼此連結，開放日可以把休閒活動轉成材料識讀；但沒有回饋機制時，參與仍容易停在一次性消費。【原創模擬】以公共知識牆保存參與者的材料發現。\n\n【來源】https://my.si.edu/events/handwork-contemporary-craft-open-house-206413392\nhttps://americanart.si.edu/exhibitions/handwork"
+  },
+  {
+    "id": "daily-2026-11-30-thinking-polyphonic-scroll",
+    "daily": true,
+    "date": "2026-11-30",
+    "category": "策展思考訓練",
+    "lens": "多聲敘事與閱讀節奏",
+    "source": "MoMA／Kiran Nadar Museum of Art｜Nilima Sheikh: Fractured Skies（官方展覽資料）",
+    "title": "當影像、文字與紋樣在長卷中同時發聲，策展如何安排閱讀順序，又不把分裂的歷史壓成單一故事？",
+    "summary": "多聲敘事不是把更多材料堆在一起，而是設計可往返、停頓與改變視角的閱讀節奏，讓互相矛盾的見證仍能保有位置。",
+    "questions": [
+      "觀眾第一眼會被影像、文字還是紋樣吸引？",
+      "哪一種材料提供事件，哪一種材料提供情緒或記憶？",
+      "閱讀順序若從左到右，是否偷渡了單線因果？",
+      "哪些片段必須保持互相矛盾，而不被策展文字統整？",
+      "觀眾需要多少背景才不會把複雜歷史當成純美學？",
+      "長卷、雙面或多片式作品如何改變身體移動與觀看時間？",
+      "引用文學、檔案與口述時，來源層級是否清楚？",
+      "如何讓女性、地方或離散經驗不只成為主敘事的註腳？",
+      "哪一段沉默應被看見，而不是用更多文字填滿？",
+      "展場能否提供至少兩條合法閱讀路徑，讓不同觀眾形成不同但可辯論的關係？"
+    ],
+    "strategy": "建立「聲部譜」：把影像、文字、紋樣、檔案與空白視為五個聲部，逐段標記誰主導、誰回應、誰缺席；用兩條不同動線測試是否都能形成可理解但不相同的敘事。",
+    "task": "拿一件含圖文的作品或檔案群，畫出兩條閱讀路徑：一條從事件開始，一條從感官細節開始；各寫 80 字導讀，檢查兩者是否都沒有代替當事人下結論。",
+    "training": "把同一主題分成 10 張卡：3 張可核實事實、3 張見證、2 張意象、2 張空白；先排成線性，再排成可往返的空間結構，比較哪種結構暴露更多矛盾。",
+    "caseStudy": "【來源事實】《Nilima Sheikh: Fractured Skies》由 MoMA 與新德里 Kiran Nadar Museum of Art 共同組織，於 2026 年 9 月 27 日至 2027 年 6 月 13 日在 MoMA 展出；作品以長卷、蛋彩、文字與模板紋樣交織，處理克什米爾、暴力、離散、失落與人際連結。【策展推論】多層材料的價值不在於資訊量，而在於能否讓證據、記憶與詩性互相校正。【原創模擬】以聲部譜和雙路徑導讀測試非線性閱讀。",
+    "sourceFact": "MoMA 官方資料指出，展覽包含《Each Night Put Kashmir in Your Dreams》《Home, Land》與新委託的《Shahid/Witness》三組作品，藝術家以研究、檔案、文學與區域經驗建構多層敘事。",
+    "coreHypothesis": "如果展場把不同材料標成可辨識的聲部，觀眾可能在不被單一結論控制的情況下理解歷史張力。",
+    "underlyingNeed": "觀眾需要同時取得方向感與保留自主判讀的空間。",
+    "realConstraints": "過少背景會美學化創傷，過多解說又可能壓過作品；翻譯與引用必須尊重來源、語境與權利。",
+    "leverage": "「聲部譜＋雙路徑」能重複套用於任何由圖像、文字、檔案與口述構成的展覽。",
+    "statusAsOf": "2026-11-30",
+    "latestUpdate": "MoMA 官網於 2026-11-30 仍列展期至 2027-06-13，並提供展覽及裝置影像。",
+    "references": [
+      "https://www.moma.org/calendar/exhibitions/5932",
+      "https://press.moma.org/exhibition/nilima-sheikh-fractured-skies/"
+    ],
+    "photos": [
+      {
+        "url": "https://press.moma.org/wp-content/uploads/2026/07/NILIMA_SHEIKH_MOMA_PRESS_007-640x480.jpg",
+        "caption": "《Nilima Sheikh: Fractured Skies》展場照片",
+        "credit": "The Museum of Modern Art, New York（官方新聞圖庫；完整攝影與版權資訊見來源頁）",
+        "sourceUrl": "https://press.moma.org/exhibition/nilima-sheikh-fractured-skies/",
+        "verifiedDate": "2026-11-30"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方資料指出，展覽包含《Each Night Put Kashmir in Your Dreams》《Home, Land》與新委託的《Shahid/Witness》三組作品，藝術家以研究、檔案、文學與區域經驗建構多層敘事。\n\n【策展推論】如果展場把不同材料標成可辨識的聲部，觀眾可能在不被單一結論控制的情況下理解歷史張力。\n\n【原創模擬】拿一件含圖文的作品或檔案群，畫出兩條閱讀路徑：一條從事件開始，一條從感官細節開始；各寫 80 字導讀，檢查兩者是否都沒有代替當事人下結論。\n\n【案例】【來源事實】《Nilima Sheikh: Fractured Skies》由 MoMA 與新德里 Kiran Nadar Museum of Art 共同組織，於 2026 年 9 月 27 日至 2027 年 6 月 13 日在 MoMA 展出；作品以長卷、蛋彩、文字與模板紋樣交織，處理克什米爾、暴力、離散、失落與人際連結。【策展推論】多層材料的價值不在於資訊量，而在於能否讓證據、記憶與詩性互相校正。【原創模擬】以聲部譜和雙路徑導讀測試非線性閱讀。\n\n【來源】https://www.moma.org/calendar/exhibitions/5932\nhttps://press.moma.org/exhibition/nilima-sheikh-fractured-skies/"
   }
 ]
