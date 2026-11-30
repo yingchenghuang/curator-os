@@ -2024,5 +2024,260 @@
       ],
       "reading": "固定館舍降低首次到訪的定位成本，分散場址則增加交通和時間門檻。可把換場資訊放在展覽出口前，並提供完整的短線與可續接的長線。"
     }
+  },
+  {
+    "svg": "venice-punta-dogana",
+    "kind": "工業再生",
+    "t": "威尼斯海關藝術館｜倉間與混凝土展室",
+    "sub": "威尼斯，義大利",
+    "data": "舊海關倉庫位於大運河入口，經安藤忠雄改造為皮諾典藏的展覽場館，保留歷史倉間並置入新的混凝土空間。",
+    "move": "用連續倉間建立觀看節奏，再以材質切換標示展覽段落。",
+    "take": "在舊倉庫平面上標出每道原門洞，選一處不遮斷原有視線的位置作為新段落入口。",
+    "beats": [
+      "沿水岸辨認倉庫",
+      "跨入展館",
+      "穿越連續倉間",
+      "進入混凝土展室",
+      "回望舊結構"
+    ],
+    "link": "https://www.pinaultcollection.com/palazzograssi/en/punta-della-dogana",
+    "src": "Pinault Collection",
+    "date": "2026-12-01",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Punta_della_dogana_venice.jpg/1280px-Punta_della_dogana_venice.jpg",
+    "alt": "威尼斯舊海關倉庫改建藝術館的外部實景",
+    "credit": "Abxbay｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Punta_della_dogana_venice.jpg",
+    "system": {
+      "form": [
+        "三角形倉庫基地",
+        "歷史倉間",
+        "混凝土展室"
+      ],
+      "route": [
+        "水岸",
+        "入口",
+        "連續倉間",
+        "展室停留"
+      ],
+      "perception": [
+        "水岸遠望",
+        "門洞框景",
+        "材質與亮度切換"
+      ],
+      "reading": "連續門洞讓觀眾預見下一段空間，新舊材質交界可提示換場。倉間重複也可能讓人失去方向，可在轉折處保留一個可辨認的窗景或材料接縫。"
+    }
+  },
+  {
+    "svg": "rijksmuseum-gallery-of-honour",
+    "kind": "展示設計",
+    "t": "阿姆斯特丹國家博物館｜榮譽畫廊",
+    "sub": "阿姆斯特丹，荷蘭",
+    "data": "榮譽畫廊以長廊串接兩側壁龕式展間，端部通往《夜巡》展室。",
+    "move": "端景先建立方向，側龕容許觀眾在完成主線前暫時離開人流、近看作品。",
+    "take": "先測試入口是否看見端景，再退一步檢查側龕招牌能否讓觀眾察覺有其他觀看選擇。",
+    "beats": [
+      "走進長廊",
+      "遠望端景",
+      "轉入側龕",
+      "回主軸",
+      "抵達端部展室"
+    ],
+    "link": "https://www.rijksmuseum.nl/en/visit/inside-the-museum/gallery-of-honour",
+    "src": "Rijksmuseum",
+    "date": "2026-12-01",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Gallery_of_Honour%2C_Rijksmuseum_Amsterdam.jpg/1280px-Gallery_of_Honour%2C_Rijksmuseum_Amsterdam.jpg",
+    "alt": "阿姆斯特丹國家博物館榮譽畫廊室內",
+    "credit": "Joseolgon｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Gallery_of_Honour,_Rijksmuseum_Amsterdam.jpg",
+    "system": {
+      "form": [
+        "縱向長廊",
+        "兩側展龕",
+        "端部展室"
+      ],
+      "route": [
+        "入口定向",
+        "側龕短停",
+        "回到主軸",
+        "抵達端部"
+      ],
+      "perception": [
+        "長距端景",
+        "側向框景",
+        "近讀畫面"
+      ],
+      "reading": "端景能降低找路成本，也容易讓人略過側龕。可在側龕入口安排一件從主軸即能預覽的作品，再將長停與解說往內退，減少與穿越人流重疊。"
+    }
+  },
+  {
+    "svg": "florence-palazzo-vecchio-great-hall",
+    "kind": "歷史建築",
+    "t": "佛羅倫斯舊宮｜五百人大廳",
+    "sub": "佛羅倫斯，義大利",
+    "data": "大廳建於十五世紀末，十六世紀在科西莫一世委託下由瓦薩里主持裝飾改造，壁面與天花共同構成圖像敘事。",
+    "move": "先保留足夠距離讓人建立全廳印象，再以單一壁面與高處畫面組織分段導覽。",
+    "take": "在歷史展廳選入口、側邊與對角三個站位，測試各自可完整辨認的畫面與文字。",
+    "beats": [
+      "穿過門檻",
+      "辨認廳的長向",
+      "停看一側壁面",
+      "抬頭對照天花",
+      "從對角回望"
+    ],
+    "link": "https://musefirenze.it/en/exhibits/the-great-hall-giorgio-vasari-for-cosimo-i-de-medici/",
+    "src": "佛羅倫斯 MUS.E",
+    "date": "2026-12-01",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Firenze_Palazzo_Vecchio_Interno_Salone_dei_Cinquecento_02.jpg/1280px-Firenze_Palazzo_Vecchio_Interno_Salone_dei_Cinquecento_02.jpg",
+    "alt": "佛羅倫斯舊宮五百人大廳實景",
+    "credit": "Zairon｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Firenze_Palazzo_Vecchio_Interno_Salone_dei_Cinquecento_02.jpg",
+    "system": {
+      "form": [
+        "室外城區",
+        "舊宮入口",
+        "長形大廳",
+        "壁畫與天花"
+      ],
+      "route": [
+        "入廳",
+        "沿邊走",
+        "側邊停留",
+        "斜向回望"
+      ],
+      "perception": [
+        "長向全景",
+        "側牆圖像",
+        "高位天花"
+      ],
+      "reading": "高位圖像可與牆面共同建立宏大的敘事尺度，細節卻會受仰角與距離限制。可在靠邊的站位提供局部圖像對照，保留主廳中央通行與全景觀看。"
+    }
+  },
+  {
+    "svg": "athens-acropolis-excavation",
+    "kind": "地下光庭",
+    "t": "雅典衛城博物館｜下層遺構與玻璃視窗",
+    "sub": "雅典，希臘",
+    "data": "博物館保留基地發掘的古代街區遺址。觀眾可透過玻璃地坪和平台俯看，另有下層考古展區。",
+    "move": "以俯看建立遺址全貌，再讓下層的近距觀看補足牆基、街道與物件的關係。",
+    "take": "畫一張跨標高視線剖面，分別標示站姿與坐姿可見的遺構，以及玻璃反光最明顯的位置。",
+    "beats": [
+      "接近入口",
+      "由上層俯看",
+      "轉往下層",
+      "沿遺構邊界細看",
+      "回想上層所見"
+    ],
+    "link": "https://www.theacropolismuseum.gr/en/exhibit-halls/archaeological-excavation",
+    "src": "Acropolis Museum",
+    "date": "2026-12-01",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Athens_Acropolis_Museum_Excavation.jpg/1280px-Athens_Acropolis_Museum_Excavation.jpg",
+    "alt": "雅典衛城博物館建築下方的考古遺址",
+    "credit": "Yair-haklai｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_Museum_Excavation.jpg",
+    "system": {
+      "form": [
+        "上部館舍",
+        "透明地坪與平台",
+        "下層遺址",
+        "考古展示"
+      ],
+      "route": [
+        "上層接近",
+        "俯看",
+        "下層轉換",
+        "沿遺構細看"
+      ],
+      "perception": [
+        "上方日光",
+        "玻璃反射與透視",
+        "下層近景"
+      ],
+      "reading": "上下兩個標高讓同一遺址先被理解成街區，再被讀成構造。玻璃反光與踩踏感可能使部分觀眾避開俯看，可另留有欄邊的觀看點，讓兩條路都可讀到相同內容。"
+    }
+  },
+  {
+    "svg": "washington-nga-east-building-daylight",
+    "kind": "光線與典藏",
+    "t": "華盛頓國家藝廊東館｜中庭天光與塔樓展廳",
+    "sub": "華盛頓特區，美國",
+    "data": "東館有採光中庭及設天窗的塔樓展廳。館方曾於塔樓展廳整理展出 Alexander Calder 的雕塑與活動雕塑。",
+    "move": "中庭天光先服務方向辨認。進入塔樓展廳後，再利用作品與牆面的對比辨讀懸吊雕塑輪廓與投影。",
+    "take": "在雕塑下方與展牆各設量測點，記錄晴陰變化，再決定何處陳列敏感媒材。",
+    "beats": [
+      "進入中庭",
+      "辨認跨層方向",
+      "前往塔樓",
+      "比較雕塑輪廓與投影",
+      "回到中庭"
+    ],
+    "link": "https://www.nga.gov/exhibitions/alexander-calder-0",
+    "src": "National Gallery of Art",
+    "date": "2026-12-01",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/East_Building_of_the_National_Gallery_of_Art%2C_atrium.jpg/960px-East_Building_of_the_National_Gallery_of_Art%2C_atrium.jpg",
+    "alt": "華盛頓國家藝廊東館的採光中庭",
+    "credit": "Difference engine｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:East_Building_of_the_National_Gallery_of_Art,_atrium.jpg",
+    "system": {
+      "form": [
+        "中庭",
+        "垂直交通",
+        "塔樓展廳",
+        "屋頂天窗"
+      ],
+      "route": [
+        "入口",
+        "中庭定向",
+        "轉層",
+        "展廳近看"
+      ],
+      "perception": [
+        "中庭天光",
+        "展廳頂光",
+        "輪廓與投影"
+      ],
+      "reading": "中庭亮度可成為跨樓層的地標，展廳頂光則可能讓雕塑投影隨日照改變。轉用時可保留公共區的日光參照，再按作品媒材量測展牆和作品位置的照度。"
+    }
+  },
+  {
+    "svg": "lyon-fete-des-lumieres-terreaux",
+    "kind": "地方藝術祭",
+    "t": "里昂燈光節｜沃土廣場",
+    "sub": "里昂，法國",
+    "data": "沃土廣場是里昂燈光節的重要節點，廣場邊緣的美術館立面曾在節期作為夜間光影展演的界面。",
+    "move": "將夜間人流的接近、正面停留與離場轉向視為一條動線，讓建築立面與觀眾距離共同決定觀看。",
+    "take": "在廣場平面畫出立面視錐與穿越路線，先試走人群停下與散場時如何錯開。",
+    "beats": [
+      "沿街接近",
+      "從街口看見亮面",
+      "進入廣場選角度",
+      "停留看立面",
+      "從側邊離開"
+    ],
+    "link": "https://www.fetedeslumieres.lyon.fr/en/lieu/place-des-terreaux",
+    "src": "Fête des Lumières",
+    "date": "2026-12-01",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/F%C3%AAte_des_Lumi%C3%A8res_%28Lyon%2C_2025%2C_place_des_Terreaux%29.jpg/1280px-F%C3%AAte_des_Lumi%C3%A8res_%28Lyon%2C_2025%2C_place_des_Terreaux%29.jpg",
+    "alt": "2025 年里昂燈光節沃土廣場上被照亮的美術館立面",
+    "credit": "Corentin Eustacchi｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:F%C3%AAte_des_Lumi%C3%A8res_(Lyon,_2025,_place_des_Terreaux).jpg",
+    "system": {
+      "form": [
+        "接近街道",
+        "開放廣場",
+        "館舍立面"
+      ],
+      "route": [
+        "街口預覽",
+        "入場",
+        "正面停留",
+        "側向離場"
+      ],
+      "perception": [
+        "暗街轉場",
+        "立面亮面",
+        "側向視差"
+      ],
+      "reading": "立面將視線集中向同一方向，廣場可容納多角度觀看，也容易因正面停留形成瓶頸。可另設側向退出線並標示較寬的次要觀看點，讓離場者避開仍在抵達的人流。"
+    }
   }
 ]
