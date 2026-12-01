@@ -2279,5 +2279,262 @@
       ],
       "reading": "立面將視線集中向同一方向，廣場可容納多角度觀看，也容易因正面停留形成瓶頸。可另設側向退出線並標示較寬的次要觀看點，讓離場者避開仍在抵達的人流。"
     }
+  },
+  {
+    "svg": "brussels-wiels-blomme",
+    "kind": "工業再生",
+    "t": "布魯塞爾 WIELS｜釀酒廠變成當代藝術中心",
+    "sub": "布魯塞爾，比利時",
+    "data": "當代藝術中心進駐 Wielemans-Ceuppens 啤酒廠的 Blomme 大樓，場館用途包含展覽、駐村與教育。",
+    "move": "保留工業建築作為抵達的辨認線索，再按活動性質安排公共區與展間。",
+    "take": "在舊廠平面先分出可自由通行的公共區與須控制光、聲的展間，再沿同一路線檢查兩者的入口是否清楚。",
+    "beats": [
+      "沿街辨認廠房",
+      "進入公共接待區",
+      "確認活動方向",
+      "轉入展間",
+      "回望舊廠構造"
+    ],
+    "link": "https://wiels.org/en/about-wiels/history",
+    "src": "WIELS",
+    "date": "2026-12-02",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Wiels.jpg/960px-Wiels.jpg",
+    "alt": "WIELS 當代藝術中心所在的舊釀酒廠外觀",
+    "credit": "Ruben alexander｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Wiels.jpg",
+    "system": {
+      "form": [
+        "工業廠房",
+        "公共接待區",
+        "展間與教育空間"
+      ],
+      "route": [
+        "街道",
+        "接待定向",
+        "展間分流",
+        "回到公共區"
+      ],
+      "perception": [
+        "立面凸顯",
+        "大廳尺度",
+        "展間光線收束"
+      ],
+      "reading": "既有廠房的外觀能在街道上提示場所歷史，入館後仍需要清楚分流。展演、教育與日常通行共用入口時，可用照明與門檻區分安靜展間和可停談的區域，並從接待區逐一測試入口辨識度。"
+    }
+  },
+  {
+    "svg": "young-va-town-square",
+    "kind": "展示設計",
+    "t": "倫敦 Young V&A｜中央廣場與兒童視線",
+    "sub": "倫敦，英國",
+    "data": "Young V&A 以中央廣場銜接展區，設有 Imagine、Play、Design 三座主題展廳。Play 展廳的小小博物館以幼兒眼高布置部分物件。",
+    "move": "讓中央廣場負責定向，再把幼兒可自主看見的物件放進遊戲展區，讓兒童率先決定停在哪裡。",
+    "take": "用幼兒、成人與坐姿三種眼高試看同一件展品，並在平面上標出照顧者可以陪同且不阻塞通道的位置。",
+    "beats": [
+      "抵達中央廣場",
+      "選擇 Play 展廳",
+      "降低視線探索",
+      "回到廣場會合",
+      "選擇下一展區"
+    ],
+    "link": "https://www.vam.ac.uk/info/young-va-visual-story",
+    "src": "Victoria and Albert Museum",
+    "date": "2026-12-02",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Interior_of_Young_V%26A_%28towards_the_entrance%29_2026-06-04.jpg/1280px-Interior_of_Young_V%26A_%28towards_the_entrance%29_2026-06-04.jpg",
+    "alt": "Young V&A 室內公共區朝入口方向的實景",
+    "credit": "Andy Li｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Young_V&A_(towards_the_entrance)_2026-06-04.jpg",
+    "system": {
+      "form": [
+        "中央廣場",
+        "主題展廳",
+        "低位展品"
+      ],
+      "route": [
+        "入口",
+        "廣場分流",
+        "幼兒近看",
+        "會合"
+      ],
+      "perception": [
+        "廣場遠景",
+        "展廳門檻",
+        "幼兒眼高"
+      ],
+      "reading": "中央廣場讓家庭分段選擇活動，幼兒眼高的展件則增加自主發現的機會。低位看點周圍容易形成成人停留圈，可將等候位置往後退，保留兒童與輪椅使用者的接近空間。"
+    }
+  },
+  {
+    "svg": "dessau-bauhaus-workshop-wing",
+    "kind": "歷史建築",
+    "t": "德紹包浩斯｜工作坊翼玻璃帷幕",
+    "sub": "德紹，德國",
+    "data": "格羅皮烏斯設計的包浩斯校舍於 1926 年開幕，工作坊翼以玻璃帷幕形成可從街角辨認的量體。",
+    "move": "將遠看的透明量體與近看的窗框、樓板節奏分成兩個閱讀段落。",
+    "take": "在歷史建築導覽畫出正面與斜角視線，請觀眾分別辨認樓層、窗格與內外活動的可見度。",
+    "beats": [
+      "從街道接近",
+      "先看玻璃轉角",
+      "平移比對窗格",
+      "近讀構件",
+      "退回街角看整體"
+    ],
+    "link": "https://bauhaus-dessau.de/en/exhibitions/glass-concrete-metal/",
+    "src": "Stiftung Bauhaus Dessau",
+    "date": "2026-12-02",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/2020-09-18-Bauhaus-Dessau-Werkstattfluegel-Ecke-1.jpg/1280px-2020-09-18-Bauhaus-Dessau-Werkstattfluegel-Ecke-1.jpg",
+    "alt": "德紹包浩斯工作坊翼的玻璃轉角",
+    "credit": "Gunnar Klack｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2020-09-18-Bauhaus-Dessau-Werkstattfluegel-Ecke-1.jpg",
+    "system": {
+      "form": [
+        "工作坊樓板",
+        "玻璃帷幕",
+        "街角界面"
+      ],
+      "route": [
+        "接近",
+        "街角停留",
+        "沿立面移動",
+        "退看"
+      ],
+      "perception": [
+        "外部反光",
+        "玻璃透視",
+        "構件節奏"
+      ],
+      "reading": "玻璃帷幕讓工作坊尺度在街上可讀，也會因天候與觀看角度出現反射，降低內部可見度。可把遠觀與近看站位分開，並以不同時段照片比較結構和材質如何被看見。"
+    }
+  },
+  {
+    "svg": "frankfurt-staedel-garden-halls",
+    "kind": "地下光庭",
+    "t": "法蘭克福施泰德博物館｜草坪下的花園展廳",
+    "sub": "法蘭克福，德國",
+    "data": "schneider+schumacher 將展廳放在花園下方，曲面頂板以 195 個圓形天窗引光。天窗同時出現在地表草坪。",
+    "move": "同一組開口在地面形成可辨認的圖案，在地下形成展廳天光，讓觀眾能對照兩個標高。",
+    "take": "把地面活動、天窗位置和地下展牆疊在同一張平面，再各挑三處量測照度與停留。",
+    "beats": [
+      "從花園辨認圓窗",
+      "進館下行",
+      "辨認頂光",
+      "沿展牆細看",
+      "返回地面對照"
+    ],
+    "link": "https://www.schneider-schumacher.com/projects/project-details/185-St%C3%A4del%20Museum%20Extension/",
+    "src": "schneider+schumacher",
+    "date": "2026-12-02",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/St%C3%A4del%2C_Frankfurt%2C_from_garden.jpg/1280px-St%C3%A4del%2C_Frankfurt%2C_from_garden.jpg",
+    "alt": "施泰德博物館花園側實景",
+    "credit": "Gerda Arendt｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:St%C3%A4del,_Frankfurt,_from_garden.jpg",
+    "system": {
+      "form": [
+        "花園草坪",
+        "圓形天窗",
+        "曲面頂板",
+        "地下展廳"
+      ],
+      "route": [
+        "地表觀看",
+        "館內下行",
+        "辨認頂光",
+        "展牆停留"
+      ],
+      "perception": [
+        "地表天光",
+        "圓窗漫入",
+        "作品面照度"
+      ],
+      "reading": "地下展廳承接了可隨天候變化的天光，草坪也保有公共用途。作品面照度仍應依媒材驗證，可將天光較明顯的區域用於定位及較耐光作品，並為敏感材質留可控展位。"
+    }
+  },
+  {
+    "svg": "bregenz-kunsthaus-daylight-ceilings",
+    "kind": "光線與典藏",
+    "t": "布雷根茲美術館｜玻璃外皮與漫射天花",
+    "sub": "布雷根茲，奧地利",
+    "data": "彼得・卒姆托設計的館舍將日光經玻璃外皮、內層玻璃與展間玻璃天花引入室內，展間可補充人工照明。",
+    "move": "用漫射頂光把觀看重心留在作品與展牆，再按媒材需要調整同一展間的展位與展期。",
+    "take": "為同一面展牆量測早中晚垂直照度，另記錄陰晴差異，再決定敏感作品的展位與照明設定。",
+    "beats": [
+      "從外側觀察玻璃",
+      "入館辨認樓層",
+      "進入展室",
+      "觀察頂光與作品",
+      "離館回看外皮"
+    ],
+    "link": "https://www.kunsthaus-bregenz.at/en/architecture",
+    "src": "Kunsthaus Bregenz",
+    "date": "2026-12-02",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kunsthaus_bregenz.jpg/1280px-Kunsthaus_bregenz.jpg",
+    "alt": "布雷根茲美術館玻璃外皮實景",
+    "credit": "Jjuergensen｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kunsthaus_bregenz.jpg",
+    "system": {
+      "form": [
+        "玻璃外皮",
+        "層間採光空間",
+        "玻璃天花",
+        "展廳"
+      ],
+      "route": [
+        "抵達外立面",
+        "入館換層",
+        "展廳觀看",
+        "回到地面"
+      ],
+      "perception": [
+        "天空光",
+        "外皮過濾",
+        "天花漫射",
+        "展牆"
+      ],
+      "reading": "多次過濾可削弱直射及方向性陰影，仍會保留天候帶來的亮度變化。展陳需依作品的光敏感度檢查累積曝光，公共通行區則可保留日光變化作為時間線索。"
+    }
+  },
+  {
+    "svg": "amsterdam-light-festival-solstice",
+    "kind": "地方藝術祭",
+    "t": "阿姆斯特丹燈光節｜運河上的《Solstice》",
+    "sub": "阿姆斯特丹，荷蘭",
+    "data": "Studio Vertigo 的《Solstice》曾在阿姆斯特丹燈光節於水道展出，現場可見船隻沿運河穿過發光裝置。",
+    "move": "將船上移動與岸邊停看設成兩種閱讀方式。前者體驗逐步靠近與穿越，後者觀察裝置、水面與船隻的互動。",
+    "take": "用平面分別畫出船上與岸上首次可見的位置，以及岸邊停留點與步行穿越線。",
+    "beats": [
+      "由運河沿線接近",
+      "遠看光形",
+      "隨船或沿岸變換角度",
+      "觀察穿越與倒影",
+      "離開後回望"
+    ],
+    "link": "https://amsterdamlightfestival.com/en/artworks/solstice",
+    "src": "Amsterdam Light Festival",
+    "date": "2026-12-02",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Boat_entering_%22Solstice%22_by_Studio_Vertigo_2024-11-29.jpg/960px-Boat_entering_%22Solstice%22_by_Studio_Vertigo_2024-11-29.jpg",
+    "alt": "2024 年阿姆斯特丹燈光節船隻駛入 Studio Vertigo《Solstice》",
+    "credit": "Andy Li｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Boat_entering_%22Solstice%22_by_Studio_Vertigo_2024-11-29.jpg",
+    "system": {
+      "form": [
+        "運河",
+        "發光裝置",
+        "船行通道",
+        "岸邊步行線"
+      ],
+      "route": [
+        "遠望",
+        "沿水道靠近",
+        "穿越或停看",
+        "回望"
+      ],
+      "perception": [
+        "暗色岸線",
+        "亮形",
+        "水面倒影",
+        "移動視差"
+      ],
+      "reading": "水上路徑能連續改變裝置的視角，岸邊觀看也可以成立，但容易被臨時停靠或人群遮擋。可把岸上兩處視點納入作品配置，一處讀整體，一處觀察船隻穿越，並在夜間試走確認兩點可達。"
+    }
   }
 ]
