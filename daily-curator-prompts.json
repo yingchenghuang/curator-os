@@ -32236,5 +32236,249 @@
       }
     ],
     "rawText": "【來源事實】古根漢官方說明此展為互動式裝置，包含首次公開的攝影、文字、影像與雕塑，展期為 2026-09-18 至 2027-03-14。\n【策展推論】自由路徑若包含明確必要節點與回返提示，可同時提升觀眾主動性並降低斷章取義。\n【原創模擬】把一個現有展覽畫成節點圖，標出 3 個必要節點、5 個自由分支與 2 個回返點，再用一位首次觀眾走一次最短路徑。；45 分鐘路徑壓力測試：用最短、最長、逆向、只看圖像四種路徑，記錄每種路徑會產生的誤讀。\n【查證日期】2026-12-01"
+  },
+  {
+    "id": "daily-2026-12-02-curator-decolonization-many-scales",
+    "daily": true,
+    "date": "2026-12-02",
+    "category": "專業策展人課題",
+    "lens": "去殖民建築史、國家敘事與多重尺度",
+    "source": "Museum of Modern Art（MoMA）官方展覽頁｜Architects of Liberation: Modernism in Western Africa",
+    "title": "當策展以現代建築講述西非去殖民與國家建構時，如何讓各國、各城市與使用者的差異可見，而不把「解放」整理成單一路線？",
+    "summary": "以 MoMA《Architects of Liberation》為案例，練習同時閱讀國家願景、建築形式、日常使用與歷史矛盾，避免把七個國家的複雜現代性壓成單一進步敘事。",
+    "questions": [
+      "展覽中的「解放」是由國家、建築師、使用者，還是後來的策展人定義？",
+      "七個國家的獨立時間、殖民經驗與城市條件有哪些不可互換的差異？",
+      "哪些建築證據支持國家追求進步與世界性的主張？",
+      "官方建築願景與實際使用者的生活經驗是否一致？",
+      "哪些由海外建築師設計的作品，需要如何處理作者與在地知識的權力關係？",
+      "模型、檔案照片與新拍攝影像各自能證明什麼，又遮蔽什麼？",
+      "泛非主義與非洲化在不同國家被如何翻譯，而不是如何被統一？",
+      "展覽是否同時呈現維護、改建、失敗或被拒絕的建築生命史？",
+      "觀眾如何分辨來源事實、國家宣傳、建築師主張與策展推論？",
+      "如果以城市居民的口述歷史重排展覽，現有章節會被如何改寫？"
+    ],
+    "strategy": "建立「四尺度並讀表」：每個案例同步標示國家願景、建築證據、日常使用與矛盾／缺席；跨國比較時先呈現差異，再提出共通模式。",
+    "task": "從展覽選三個不同國家的建築案例，各做一列四欄表：國家願景、可見的建築證據、使用者經驗、仍缺乏或互相矛盾的材料。",
+    "training": "60 分鐘多尺度重寫：先用 150 字寫國家層級敘事，再分別用建築師、維護者與一般使用者視角各寫 100 字，最後圈出四個版本中無法互相取代的資訊。",
+    "caseStudy": "【真實案例】MoMA《Architects of Liberation: Modernism in Western Africa》展出約 400 件建築圖、模型、檔案影像及新委製攝影與錄像，涵蓋塞內加爾、象牙海岸、迦納、多哥、貝南、奈及利亞與喀麥隆；展期至 2027-01-02。",
+    "sourceFact": "MoMA 官方頁面指出，展覽是首個大規模檢視現代建築如何參與非洲去殖民與解放的博物館展覽；近 400 件材料橫跨七國，並說明新獨立國家曾以現代建築投射進步、世界性與非洲化的自我形象。",
+    "coreHypothesis": "若策展同時保留國家、建築、使用與矛盾四個尺度，跨國展覽較不會把去殖民史簡化為單線進步故事。",
+    "underlyingNeed": "建立能比較跨國經驗又不抹平差異的策展方法，讓政治願景與日常生活都具證據位置。",
+    "realConstraints": "七國材料量巨大；檔案保存不均；使用者口述史與建築維護資料可能缺席；展場篇幅與觀眾時間有限。",
+    "leverage": "「國家願景／建築證據／日常使用／矛盾缺席」四欄可複用於城市史、公共建築與國家文化計畫。",
+    "statusAsOf": "2026-12-02",
+    "latestUpdate": "MoMA 官方頁面顯示展覽持續至 2027-01-02，並於 2026-12-02 舉辦 Expanded Perspectives Study Day。",
+    "references": [
+      "https://www.moma.org/calendar/exhibitions/5906"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDMvMzEvMTAzd2g4aTNvdF9NaWNoZWxfRmVneXZlcmVzX0NJQ0VTXzEuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHg2NjdeIC1ncmF2aXR5IENlbnRlciAtY3JvcCAyMDAweDY2NyswKzAiXV0/Michel-Fegyveres_CICES-1.jpg?sha=dc781e6b8faa7d63",
+        "caption": "Centre International du Commerce Extérieur du Sénégal（CICES），達卡，1971–74；MoMA 官方展覽主圖。",
+        "credit": "Jean-François Lamoureux、Jean Louis Marin；攝影 Michel Fegyveres；完整權利資訊見 MoMA 官方頁",
+        "source": "https://www.moma.org/calendar/exhibitions/5906",
+        "verified": "2026-12-02"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方頁面指出，展覽是首個大規模檢視現代建築如何參與非洲去殖民與解放的博物館展覽；近 400 件材料橫跨七國，並說明新獨立國家曾以現代建築投射進步、世界性與非洲化的自我形象。\n【策展推論】若策展同時保留國家、建築、使用與矛盾四個尺度，跨國展覽較不會把去殖民史簡化為單線進步故事。\n【原創模擬】從展覽選三個不同國家的建築案例，各做一列四欄表：國家願景、可見的建築證據、使用者經驗、仍缺乏或互相矛盾的材料。\n【查證日期】2026-12-02"
+  },
+  {
+    "id": "daily-2026-12-02-family-story-bridge",
+    "daily": true,
+    "date": "2026-12-02",
+    "category": "親子觀展訓練",
+    "lens": "敘事轉移、兒童自主與創作歷程",
+    "source": "Museum of Modern Art（MoMA）官方活動頁｜Family Story Time",
+    "title": "親子先聽故事再進展廳時，如何讓故事成為觀看作品的入口，而不是把每件作品硬套進同一個情節？",
+    "summary": "以 MoMA Family Story Time 的「故事—創作活動—展廳連結」流程為起點，練習同時找連結、矛盾與不相關，保留孩子拒絕套用故事的權利。",
+    "questions": [
+      "孩子記得故事中的哪個動作、材料、顏色或轉折？",
+      "作品中哪些細節真的支持與故事的連結？",
+      "哪一個作品細節反而與故事衝突？",
+      "孩子是否可以回答「我覺得沒有關係」，並說明理由？",
+      "成人提出的故事框架是否蓋過孩子先注意到的東西？",
+      "如果先看作品再聽故事，孩子的連結會有何不同？",
+      "如何把藝術家的創作歷程與故事角色的行動區分開？",
+      "活動紙是提供入口，還是在暗示唯一正確答案？",
+      "不同語言與家庭經驗會如何改變同一故事的連結？",
+      "觀展結束後，孩子能否用自己的新問題改寫故事？"
+    ],
+    "strategy": "採用「三連結、兩矛盾、一個不相關」：鼓勵孩子提出三項連結，同時保留兩項衝突與一項完全不相關，避免把故事變成答案。",
+    "task": "選一本孩子熟悉的繪本與一件作品，親子各寫三個連結、兩個矛盾與一個「沒有關係」；最後只追問彼此用了哪些視覺證據。",
+    "training": "20 分鐘雙順序實驗：一組先聽故事再看作品，另一組先看作品再聽故事；比較兩組最先注意的細節與問題是否不同。",
+    "caseStudy": "【真實案例】MoMA Family Story Time 先以故事引發思考、對話、動作與創作，再透過活動單讓家庭自行前往展廳連結作品；2026 年 12 月主題為 Artist’s Process，12 月 2 日場次為 10:30–11:00。",
+    "sourceFact": "MoMA 官方頁面指出活動建議 2 歲以上兒童與成人同行，先聽故事、探索材料／動作／色彩／形狀，再持活動單自行參觀展廳；2026-12-02 場次為 10:30–11:00。",
+    "coreHypothesis": "若親子被允許同時提出連結、衝突與不相關，故事能成為觀看入口，而不會成為套用在作品上的唯一解釋。",
+    "underlyingNeed": "讓故事支持幼兒進入藝術，同時保留作品的陌生性與孩子的自主判斷。",
+    "realConstraints": "活動僅 30 分鐘；孩子年齡與語言差異大；展廳作品選擇受當日開放與人流影響。",
+    "leverage": "「連結／矛盾／不相關」三分法可套用到故事、作品、新聞與跨科教學。",
+    "statusAsOf": "2026-12-02",
+    "latestUpdate": "MoMA 官方頁面列出 2026-12-02 10:30–11:00 場次，12 月主題為 Artist’s Process。",
+    "references": [
+      "https://www.moma.org/calendar/events/11892"
+    ],
+    "photos": [
+      {
+        "url": "https://production-gcp.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMDYvNWR2Zjhxc2RkZF9TdG9yeV9UaW1lX0RlYy5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSA3NzV4NTI1XiAtZ3Jhdml0eSBDZW50ZXIgLWNyb3AgNzc1eDUyNSswKzAiXV0/Story%20Time%20Dec.jpg?sha=0810b368a1b5f3b8",
+        "caption": "三位兒童使用蛋彩棒在紙張與銀色鋁箔上創作；MoMA Family Story Time 官方活動圖。",
+        "credit": "攝影 Alycia Kravitz；The Museum of Modern Art, New York；完整權利資訊見官方頁",
+        "source": "https://www.moma.org/calendar/events/11892",
+        "verified": "2026-12-02"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方頁面指出活動建議 2 歲以上兒童與成人同行，先聽故事、探索材料／動作／色彩／形狀，再持活動單自行參觀展廳；2026-12-02 場次為 10:30–11:00。\n【策展推論】若親子被允許同時提出連結、衝突與不相關，故事能成為觀看入口，而不會成為套用在作品上的唯一解釋。\n【原創模擬】選一本孩子熟悉的繪本與一件作品，親子各寫三個連結、兩個矛盾與一個「沒有關係」；最後只追問彼此用了哪些視覺證據。\n【查證日期】2026-12-02"
+  },
+  {
+    "id": "daily-2026-12-02-life-night-attention",
+    "daily": true,
+    "date": "2026-12-02",
+    "category": "人生策展課題",
+    "lens": "夜間注意力、感官環境與情緒多重性",
+    "source": "National Gallery of Art 官方展覽頁｜Nocturnes",
+    "title": "夜晚同時帶來安靜、想像與不安時，你如何策展自己的夜間注意力，既不浪漫化黑暗，也不讓焦慮占滿所有感受？",
+    "summary": "以 NGA《Nocturnes》的攝影、聲音、燈光與詩意回應為案例，練習把夜間經驗拆成感官、情緒、風險與行動，不強迫黑暗只代表療癒或恐懼。",
+    "questions": [
+      "夜晚讓我最先注意到的是光、聲音、空間，還是身體反應？",
+      "哪些不安來自真實風險，哪些來自記憶、媒體或想像？",
+      "我是否把他人的夜間危險浪漫化成自己的美感經驗？",
+      "同一個夜景對不同性別、身體、職業與居住者意味著什麼？",
+      "聲音與照明如何改變我對同一張影像的情緒判斷？",
+      "我能否同時保留平靜與不安，而不急著選一個正確感受？",
+      "夜間注意力何時讓我更敏銳，何時讓我陷入反覆焦慮？",
+      "什麼安全措施能增加探索，而不是把所有陌生感消除？",
+      "如果把夜晚寫成一首詩，哪些具體感官證據不可省略？",
+      "今晚可做哪個小行動，使感受轉成照顧自己或理解他人的能力？"
+    ],
+    "strategy": "建立「夜間四層筆記」：分開記錄感官事實、情緒名稱、真實風險與下一步行動；允許相反感受並存。",
+    "task": "今晚在安全地點觀察 15 分鐘，記下三個視覺細節、三個聲音、一個身體感受、一個真實風險與一個可立即完成的照顧行動。",
+    "training": "連續三晚以相同地點做 15 分鐘筆記：第一晚只記感官、第二晚加入情緒、第三晚加入風險與行動；比較哪一層最容易被想像替代。",
+    "caseStudy": "【真實案例】NGA《Nocturnes》呈現八位攝影家對夜晚的現代、電影式觀看，以委製音樂、特殊燈光與互動詩歌回應，邀請觀眾在寧靜、神祕與不安之間想像故事；展期至 2027-01-31。",
+    "sourceFact": "NGA 官方頁面指出展覽包含八位攝影家、委製聲音與特殊燈光，並邀請觀眾寫故事、詩或反思；Saam Gabbay 為每件作品創作獨特聲軌。",
+    "coreHypothesis": "將夜間經驗拆成感官、情緒、風險與行動，可同時保留想像力與現實判斷，避免浪漫化或災難化。",
+    "underlyingNeed": "在黑暗與不確定中培養細緻注意力、自我照顧與對他人處境的理解。",
+    "realConstraints": "不同地點的安全性差異；夜間觀察不適合所有人；感受高度主觀；不可把焦慮簡化為美學問題。",
+    "leverage": "「感官／情緒／風險／行動」四層筆記可用於夜間生活、旅行、城市觀察與壓力反思。",
+    "statusAsOf": "2026-12-02",
+    "latestUpdate": "NGA 官方頁面顯示展覽持續至 2027-01-31，入場免費且不需通行證。",
+    "references": [
+      "https://www.nga.gov/exhibitions/nocturnes"
+    ],
+    "photos": [
+      {
+        "url": "https://www.nga.gov/sites/default/files/styles/image_scale__md/public/2026-08/pde-24827-005-ppt-hd.jpg?itok=JNg3_akI",
+        "caption": "NGA《Nocturnes》展場：藍色投影與暗色空間包覆觀眾及攝影作品。",
+        "credit": "National Gallery of Art, Washington；攝影者／完整權利資訊見官方展覽頁",
+        "source": "https://www.nga.gov/exhibitions/nocturnes",
+        "verified": "2026-12-02"
+      },
+      {
+        "url": "https://www.nga.gov/sites/default/files/styles/image_scale__md/public/2026-08/pde-24827-001-ppt-hd.jpg?itok=D7JtvDxF",
+        "caption": "NGA《Nocturnes》展場：觀眾在深色牆面、長椅與分枝光影間觀看大型攝影。",
+        "credit": "National Gallery of Art, Washington；攝影者／完整權利資訊見官方展覽頁",
+        "source": "https://www.nga.gov/exhibitions/nocturnes",
+        "verified": "2026-12-02"
+      },
+      {
+        "url": "https://www.nga.gov/sites/default/files/styles/image_scale__md/public/2026-08/pde-24827-002-ppt-hd.jpg?itok=blWclntL",
+        "caption": "NGA《Nocturnes》展場互動詩歌區，觀眾可留下文字回應。",
+        "credit": "National Gallery of Art, Washington；攝影者／完整權利資訊見官方展覽頁",
+        "source": "https://www.nga.gov/exhibitions/nocturnes",
+        "verified": "2026-12-02"
+      }
+    ],
+    "rawText": "【來源事實】NGA 官方頁面指出展覽包含八位攝影家、委製聲音與特殊燈光，並邀請觀眾寫故事、詩或反思；Saam Gabbay 為每件作品創作獨特聲軌。\n【策展推論】將夜間經驗拆成感官、情緒、風險與行動，可同時保留想像力與現實判斷，避免浪漫化或災難化。\n【原創模擬】今晚在安全地點觀察 15 分鐘，記下三個視覺細節、三個聲音、一個身體感受、一個真實風險與一個可立即完成的照顧行動。\n【查證日期】2026-12-02"
+  },
+  {
+    "id": "daily-2026-12-02-participation-open-studio-evidence",
+    "daily": true,
+    "date": "2026-12-02",
+    "category": "國際民眾參與實作",
+    "lens": "開放式參與、可及性與學習證據",
+    "source": "National Gallery of Art 官方活動頁｜Open Studio",
+    "title": "當美術館把開放工作桌交給所有年齡與能力的訪客時，如何讓自由創作累積成可觀察的公共學習，而不是只留下大量成品？",
+    "summary": "以 NGA Open Studio 的免登記、全齡與全能力設定為案例，設計不打斷創作的觀察與回饋方法，讓機構看見選擇、試驗、合作與離場方式。",
+    "questions": [
+      "訪客如何理解自己可以自由加入、停留或離開？",
+      "材料與桌面配置讓哪些年齡與身體能力容易開始，哪些仍被排除？",
+      "自由創作中哪些行為可以作為探索、修正與合作的證據？",
+      "成人陪伴是支持孩子選擇，還是快速接管作品？",
+      "工作人員何時介入最有幫助，何時應保持距離？",
+      "不想帶走成品的人，能否以對話、觀察或共同整理完成參與？",
+      "如何記錄學習而不把訪客變成被監控的研究對象？",
+      "重複來訪者是否看得見前一次回饋如何改變材料或活動？",
+      "完成品、失敗嘗試與未完成作品是否得到同等尊重？",
+      "機構如何把觀察轉成下一輪配置與引導語的具體調整？"
+    ],
+    "strategy": "用低干擾「五點觀察表」記錄入場選擇、材料轉換、同儕互動、成人介入與離場方式；只記行為，不替參與者推定學習成果。",
+    "task": "為一張開放工作桌設計一頁觀察表，實地記錄 10 位參與者的開始方式、一次材料改變、一次互動、是否求助與離場方式。",
+    "training": "30 分鐘主持人校準：三位觀察者觀看同一段活動，各自只寫可見行為，再比較哪些句子偷渡了能力、興趣或學習的推論。",
+    "caseStudy": "【真實案例】NGA Open Studio 於東館一樓中庭提供免登記藝術創作，面向所有年齡與能力；2026-12-02 場次為 10:00–17:00，館方表示節日期間會持續更換創作專案。",
+    "sourceFact": "NGA 官方活動頁列出 2026-12-02 Open Studio，地點為 East Building Ground Level Atrium，不需登記，適合兒童、青少年與成人，並明確寫為所有年齡與能力設計。",
+    "coreHypothesis": "若開放式活動以低干擾行為證據回饋下一輪設計，就能在不犧牲自主性的情況下累積公共學習。",
+    "underlyingNeed": "讓自由參與不只被成品數量衡量，而能支持不同身體、節奏與互動方式。",
+    "realConstraints": "人流量大；停留時間不一；需保護隱私；工作人員無法逐一訪談；材料安全與清潔限制。",
+    "leverage": "「開始／轉換／互動／介入／離場」五點觀察可複用於工作坊、開放教室與公共藝術活動。",
+    "statusAsOf": "2026-12-02",
+    "latestUpdate": "NGA 官方活動頁列出 2026-12-02 10:00–17:00 場次，計畫持續至 2027-01-03。",
+    "references": [
+      "https://www.nga.gov/calendar/open-studio?evd=202612021500"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/4d077afb-8171-4576-ab84-942656b5ab25__4000/666%2C0%2C2668%2C2668/%21480%2C480/0/default.jpg",
+        "caption": "訪客在 NGA 東館參與 Open Studio 藝術創作；NGA 官方活動圖。",
+        "credit": "National Gallery of Art, Washington；攝影者／進一步權利資訊以官方活動頁為準",
+        "source": "https://www.nga.gov/calendar/open-studio?evd=202612021500",
+        "verified": "2026-12-02"
+      }
+    ],
+    "rawText": "【來源事實】NGA 官方活動頁列出 2026-12-02 Open Studio，地點為 East Building Ground Level Atrium，不需登記，適合兒童、青少年與成人，並明確寫為所有年齡與能力設計。\n【策展推論】若開放式活動以低干擾行為證據回饋下一輪設計，就能在不犧牲自主性的情況下累積公共學習。\n【原創模擬】為一張開放工作桌設計一頁觀察表，實地記錄 10 位參與者的開始方式、一次材料改變、一次互動、是否求助與離場方式。\n【查證日期】2026-12-02"
+  },
+  {
+    "id": "daily-2026-12-02-training-data-clarity-audit",
+    "daily": true,
+    "date": "2026-12-02",
+    "category": "策展思考訓練",
+    "lens": "資訊設計、可信度與省略責任",
+    "source": "Museum of Modern Art（MoMA）官方展覽頁｜Full Disclosure: The Edge of Information Design",
+    "title": "當資訊設計把龐大資料轉成一眼可懂的圖像時，策展如何辨認它是在增加理解，還是在用清晰感掩蓋選擇與偏差？",
+    "summary": "以 MoMA《Full Disclosure》為起點，把資料來源、排除條件、視覺編碼與替代表示方式逐一攤開，訓練對「看起來很清楚」保持證據敏感度。",
+    "questions": [
+      "圖像使用的原始資料由誰蒐集、為何蒐集、何時更新？",
+      "哪些人、事件或尺度在資料建立時就被排除？",
+      "顏色、排序、比例與座標軸如何引導注意力？",
+      "這張圖讓哪個結論變得容易，讓哪個反例變得難看見？",
+      "不確定性、缺失值與資料品質是否被視覺化？",
+      "觀眾能否追溯來源與設計決定，還是只能相信漂亮的結果？",
+      "互動與動畫增加了理解，還是只增加操作感與權威感？",
+      "如果用相同資料支持相反主張，設計者可能如何重畫？",
+      "什麼情況下文字、表格或多個小圖比單一強烈圖像更誠實？",
+      "策展文字如何區分資料事實、設計詮釋與機構立場？"
+    ],
+    "strategy": "執行「清晰度逆向稽核」：每張圖都附資料來源、排除項、視覺編碼、主要主張、不確定性與一個替代畫法。",
+    "task": "挑一張你常引用的圖表，逐項寫出資料來源、被排除的資料、三項編碼選擇、一個不確定性，以及一種可能導出不同結論的替代畫法。",
+    "training": "45 分鐘雙版本練習：以同一組資料製作兩張立場相反但都不造假的草圖，再寫下觀眾需要哪些揭露才能辨認差異。",
+    "caseStudy": "【真實案例】MoMA《Full Disclosure: The Edge of Information Design》探討當代設計者如何把原始資料轉成可理解的視覺故事，並指出資料視覺化同時涉及真相與信任；展期至 2027-06-13。",
+    "sourceFact": "MoMA 官方頁面明確指出「資料不是知識」，資料必須經由設計轉譯；在大數據與機構信任減弱的時代，來源與設計選擇尤其重要。",
+    "coreHypothesis": "若每個資訊圖都揭露來源、排除條件與替代表示方式，觀眾較能分辨理解提升與視覺權威之間的差異。",
+    "underlyingNeed": "讓策展中的資料視覺化既可讀又可追溯，不以清楚外觀取代證據透明。",
+    "realConstraints": "原始資料可能專有或不完整；展場閱讀時間短；互動作品的演算法與資料流程不易完整揭露。",
+    "leverage": "「來源／排除／編碼／不確定性／替代畫法」五項稽核可套用到圖表、地圖、AI 輸出與成效報告。",
+    "statusAsOf": "2026-12-02",
+    "latestUpdate": "MoMA 官方頁面顯示展覽持續至 2027-06-13。",
+    "references": [
+      "https://www.moma.org/calendar/exhibitions/5926"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDcvMjQvM3dpY2UyMG55N19DRV9Dcm9wX01PTUFfQklHLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4NjY3XiAtZ3Jhdml0eSBOb3J0aCAtY3JvcCAyMDAweDY2NyswKzgwIl1d/CE-Crop-MOMA-BIG.jpg?sha=7c11cdd923e60414",
+        "caption": "Kate Crawford、Vladan Joler《Calculating Empires》（2023）；MoMA《Full Disclosure》官方展覽圖。",
+        "credit": "© Kate Crawford and Vladan Joler；The Museum of Modern Art, New York；完整權利資訊見官方頁",
+        "source": "https://www.moma.org/calendar/exhibitions/5926",
+        "verified": "2026-12-02"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方頁面明確指出「資料不是知識」，資料必須經由設計轉譯；在大數據與機構信任減弱的時代，來源與設計選擇尤其重要。\n【策展推論】若每個資訊圖都揭露來源、排除條件與替代表示方式，觀眾較能分辨理解提升與視覺權威之間的差異。\n【原創模擬】挑一張你常引用的圖表，逐項寫出資料來源、被排除的資料、三項編碼選擇、一個不確定性，以及一種可能導出不同結論的替代畫法。\n【查證日期】2026-12-02"
   }
 ]
