@@ -32480,5 +32480,239 @@
       }
     ],
     "rawText": "【來源事實】MoMA 官方頁面明確指出「資料不是知識」，資料必須經由設計轉譯；在大數據與機構信任減弱的時代，來源與設計選擇尤其重要。\n【策展推論】若每個資訊圖都揭露來源、排除條件與替代表示方式，觀眾較能分辨理解提升與視覺權威之間的差異。\n【原創模擬】挑一張你常引用的圖表，逐項寫出資料來源、被排除的資料、三項編碼選擇、一個不確定性，以及一種可能導出不同結論的替代畫法。\n【查證日期】2026-12-02"
+  },
+  {
+    "id": "daily-2026-12-03-curator-artist-book-access",
+    "daily": true,
+    "date": "2026-12-03",
+    "category": "專業策展人課題",
+    "lens": "藝術家書、展示倫理與多感官閱讀",
+    "source": "Museum of Modern Art（MoMA）官方展覽頁｜The Surrealist Book: Tomorrow Lives in Mirrors",
+    "title": "當藝術家書同時是文字、物件與展覽空間時，策展如何讓觀眾既能閱讀內容、理解材質，又不把脆弱書頁變成只能遠看的標本？",
+    "summary": "以 MoMA《The Surrealist Book》為案例，把藝術家書拆成文字、翻頁、材質、裝幀與空間五層，設計兼顧保存、可及性與閱讀節奏的展示介面。",
+    "questions": [
+      "這件書之所以重要，主要來自文字、圖像、裝幀、翻頁順序，還是它作為物件的尺度與重量？",
+      "玻璃櫃保護了什麼，又讓觀眾失去哪些翻閱、觸摸與時間經驗？",
+      "策展人替觀眾選定的跨頁是否足以代表整本書，哪些內容因此永遠不可見？",
+      "數位翻頁、錄像、複製本與朗讀各自能補足什麼，又會製造哪些新的失真？",
+      "觀眾需要多少歷史脈絡，才能理解超現實主義者為何把書當成實驗媒介？",
+      "視障、低視力、閱讀障礙與不同語言觀眾能從哪些替代介面進入作品？",
+      "展場如何同時容納短暫觀看與願意停留十分鐘以上的深度閱讀？",
+      "合作作者、藝術家、裝幀師與出版者的貢獻是否在標示中被公平呈現？",
+      "保存限制應該直接向觀眾說明，還是隱藏在看似完整的展示背後？",
+      "若只能新增一種可接近方式，應優先提供逐頁影像、觸覺樣本、聲音導讀，還是可翻閱複製本？"
+    ],
+    "strategy": "建立「五層閱讀剖面」：內容、序列、材質、裝幀、使用痕跡各自列出不可替代經驗，再為每一個被玻璃櫃切斷的經驗配置一種替代介面。",
+    "task": "選一件裝幀或藝術家書，畫出文字、翻頁、材質、裝幀與使用痕跡五層；每層各寫一個現場可見證據與一個替代接近方式。",
+    "training": "60 分鐘展示原型：先用單一跨頁與標籤做 A 版，再加入逐頁影像、聲音或可觸摸材料做 B 版；找三位測試者記錄他們實際讀到的差異。",
+    "caseStudy": "【真實案例】MoMA《The Surrealist Book: Tomorrow Lives in Mirrors》展出藝術家書、獨特模型、素描本與雕塑式裝幀，展期為 2026-10-04 至 2027-01-23；官方頁另提供 65 張裝置照片與無障礙相關活動資訊。",
+    "sourceFact": "MoMA 官方說明超現實主義藝術家與作家把書轉化為顛覆性藝術形式；展品包括特殊紙材、附加材料、模型、拼貼素描本與雕塑式裝幀。",
+    "coreHypothesis": "若先拆解藝術家書不可替代的多層經驗，再針對保存造成的缺口設計替代介面，觀眾能在不接觸原件下獲得更完整的閱讀。",
+    "underlyingNeed": "在保存責任與閱讀權之間建立透明、可操作的平衡。",
+    "realConstraints": "紙本怕光且翻閱會磨損；展櫃只能固定少數頁面；影像與複製本也受版權及製作成本限制。",
+    "leverage": "「內容／序列／材質／裝幀／使用痕跡」五層模型可複用於手稿、檔案、攝影冊與脆弱文獻。",
+    "statusAsOf": "2026-12-03",
+    "latestUpdate": "MoMA 官方展覽頁顯示展覽現正展出至 2027-01-23，並列出 65 張裝置照片與 2026-12-12 自動繪畫及藝術家書工作坊。",
+    "references": [
+      "https://www.moma.org/calendar/exhibitions/5918",
+      "https://press.moma.org/exhibition/the-surrealist-book/"
+    ],
+    "photos": [
+      {
+        "url": "https://press.moma.org/wp-content/uploads/2026/06/459_2022_CC-Press_2000px-640x480.jpg",
+        "caption": "《The Surrealist Book: Tomorrow Lives in Mirrors》官方新聞圖片；作品與完整權利資訊請依 MoMA Press Office 圖說核對。",
+        "credit": "The Museum of Modern Art, New York；相關創作者與權利資訊見官方 Press Kit",
+        "source": "https://press.moma.org/exhibition/the-surrealist-book/",
+        "verified": "2026-12-03"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方說明超現實主義藝術家與作家把書轉化為顛覆性藝術形式；展品包括特殊紙材、附加材料、模型、拼貼素描本與雕塑式裝幀，展期至 2027-01-23。\n【策展推論】若先拆解藝術家書不可替代的多層經驗，再針對保存造成的缺口設計替代介面，觀眾能在不接觸原件下獲得更完整的閱讀。\n【原創模擬】選一件藝術家書，畫出五層閱讀剖面並測試兩種展示原型。\n【查證日期】2026-12-03"
+  },
+  {
+    "id": "daily-2026-12-03-training-studio-reconstruction",
+    "daily": true,
+    "date": "2026-12-03",
+    "category": "策展思考訓練",
+    "lens": "工作室重建、原境與策展編排",
+    "source": "Museum of Modern Art（MoMA）官方展覽頁｜Brancusi: The Artist and His Studio",
+    "title": "當工作室被完整搬進美術館，策展如何區分藝術家的歷史配置、後世重建與當代展覽重新編排？",
+    "summary": "以 MoMA《Brancusi: The Artist and His Studio》為案例，訓練把原始證據、重建決定與當代策展詮釋分層標示，避免把重建場景誤認成未經改動的歷史現場。",
+    "questions": [
+      "哪些作品、底座、工具與家具確實曾在同一時間出現在工作室？",
+      "現有配置依據藝術家照片、檔案、見證，還是後來保存機構的判斷？",
+      "藝術家生前不斷調整的位置，應被凍結在哪一個時間點？",
+      "移入白盒子後，光線、距離、入口與觀看高度改變了哪些關係？",
+      "重建是追求空間相似、工作過程相似，還是作品關係相似？",
+      "哪些缺失物件被省略、代替或以文字補足？",
+      "觀眾如何一眼分辨歷史照片、原件、複製品與當代展示支架？",
+      "工作室的生活痕跡是否被過度美化成藝術家的神話？",
+      "若同一雕塑在不同時期有不同底座與位置，展覽如何呈現變動而非固定答案？",
+      "策展團隊的重建決定應公開到什麼程度，才能讓觀眾自行判斷證據強弱？"
+    ],
+    "strategy": "用「三色證據圖」標示：綠色為可直接查證的歷史關係，黃色為合理但不唯一的推論，紅色為當代展示需求；所有空間決定都要落在其中一層。",
+    "task": "選一張藝術家工作室照片與一張當代展場照，列出 12 個空間關係，分成歷史證據、策展推論與展示工程三類。",
+    "training": "45 分鐘重建辯論：兩組使用同一批照片與清單各畫一個配置，交換後逐項指出對方在哪裡把推論寫成事實。",
+    "caseStudy": "【真實案例】MoMA《Brancusi: The Artist and His Studio》於 2026-10-25 至 2027-02-27 展出，結合 MoMA 藏品與 Centre Pompidou Atelier Brancusi 的罕見外借雕塑、家具、底座、影像、照片、工具與檔案。",
+    "sourceFact": "MoMA 官方頁說明 Brancusi 的巴黎工作室兼具生活、工作、接待與展覽功能；他於 1957 年把全部內容遺贈法國，希望保存工作室的整體性。",
+    "coreHypothesis": "若重建展覽把可證事實、策展推論與展示工程分層揭露，觀眾較不會把當代配置當成唯一真實歷史。",
+    "underlyingNeed": "保留工作室整體關係，同時維持歷史證據的可追溯性。",
+    "realConstraints": "原場地無法移動；照片只記錄局部時刻；外借與安全條件會迫使配置改變。",
+    "leverage": "三色證據圖可套用到歷史室內、遺址復原、藝術家故居與檔案展。",
+    "statusAsOf": "2026-12-03",
+    "latestUpdate": "MoMA 官方頁顯示展覽持續至 2027-02-27，並列出 2026-12-04、12-11、12-18 的 Drop-in Drawing 活動。",
+    "references": [
+      "https://www.moma.org/calendar/exhibitions/5910",
+      "https://press.moma.org/exhibition/brancusi/"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDYvMjkvN2p2OHVscnRnaV9CcmFuY3VzaV9QSF84NTRfbGVhZF9oaWdoX3Jlcy5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDY2N14gLWdyYXZpdHkgQ2VudGVyIC1jcm9wIDIwMDB4NjY3KzArMCJdXQ/Brancusi_PH-854_lead_high-res.jpg?sha=daeae47235be716a",
+        "caption": "Constantin Brancusi，工作室自拍照，與《Endless Columns I–IV》《Fish》《Leda》，約 1934；MoMA 官方展覽圖。",
+        "credit": "Centre Pompidou, MNAM-CCI, Constantin Brancusi Bequest；Digital image © CNAC/MNAM, Dist. RMN-Grand Palais/Art Resource, NY；© Succession Brancusi / ADAGP",
+        "source": "https://www.moma.org/calendar/exhibitions/5910",
+        "verified": "2026-12-03"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方說明 Brancusi 的工作室兼具生活、工作、接待與展覽功能，並在 1957 年整體遺贈法國；本展展期至 2027-02-27。\n【策展推論】若重建展覽把可證事實、策展推論與展示工程分層揭露，觀眾較不會把當代配置當成唯一真實歷史。\n【原創模擬】用三色證據圖比較一張歷史工作室照片與一張當代展場照。\n【查證日期】2026-12-03"
+  },
+  {
+    "id": "daily-2026-12-03-participation-student-curatorial-authority",
+    "daily": true,
+    "date": "2026-12-03",
+    "category": "國際民眾參與實作",
+    "lens": "學生共策展、館藏近用與決策權",
+    "source": "National Gallery of Art 官方展覽頁｜In the Library: Reimagining America by Design",
+    "title": "當大學生被邀請以館藏與檔案設計展覽時，機構如何真正分享選件與詮釋權，而不是只把學生作品放在既定框架裡？",
+    "summary": "以 National Gallery of Art 與 George Washington University 學生合作的《Reimagining America by Design》為案例，將學生參與拆成近用、選擇、署名、公開與回饋五種可查證權力。",
+    "questions": [
+      "學生能接觸哪些館藏與檔案，哪些仍因保存、權限或時間而不可見？",
+      "展覽問題由學生提出，還是機構先設定後再邀請回應？",
+      "學生是否能淘汰館方偏好的物件，並說明自己的選擇？",
+      "教師、研究員與館員在哪些節點保留否決權？",
+      "學生的姓名、研究與設計貢獻是否在現場與網頁被清楚署名？",
+      "合作過程中的分歧、失敗與修改是否成為展覽的一部分？",
+      "沒有專業策展語言的學生如何獲得足夠支持，而不被代寫？",
+      "觀眾能否看見學生選件如何改變對既有館藏分類的理解？",
+      "展覽結束後，學生的研究成果與資料能否持續被引用？",
+      "下一輪合作會根據這一輪學生回饋改變哪些制度或流程？"
+    ],
+    "strategy": "建立「參與權力帳本」，逐項記錄資料近用權、提問權、選件權、否決權、署名權與後續使用權，避免只用參與人數證明共策展。",
+    "task": "拿一個既有合作案，畫出六種權力目前由機構、專家或參與者誰持有，再選一項可在下一次會議正式移交的權力。",
+    "training": "90 分鐘共選件演練：參與者與館員各提三件物件，先各自寫理由，再用公開規則選出四件；完整記錄被否決的理由與最終誰有決定權。",
+    "caseStudy": "【真實案例】NGA 於 2026 年春季與 George Washington University Corcoran School 學生進行一學期合作；學生研究館藏、檔案與圖書館資源並自行設計展覽。《Research & Process》之後，第二階段《Work & Play》於 2026-11-02 至 12-31 展出。",
+    "sourceFact": "NGA 官方頁列出學生策展者 Jet Inglis、Gabi Maldonado、Gigi Pilla、Abby Turner、Sophia Wegmann-Gatarz、Polyxeni Ziazia，並說明他們與教師及館方研究人員合作。",
+    "coreHypothesis": "若合作案明確移交可查證的選擇與署名權，學生策展會從教育展示轉成真正影響館藏敘事的共同生產。",
+    "underlyingNeed": "讓非館員參與者的知識能改變機構選件、分類與公共敘事。",
+    "realConstraints": "館藏保存與調件規範；學期時間有限；學生研究經驗不同；機構仍負法律與安全責任。",
+    "leverage": "六權帳本可複用於居民共策展、青年委員會、校館合作與參與式公共藝術。",
+    "statusAsOf": "2026-12-03",
+    "latestUpdate": "NGA 官方頁顯示《Work & Play》階段於 2026-11-02 至 12-31 展出，地點為 East Building Ground Level Library Atrium。",
+    "references": [
+      "https://www.nga.gov/exhibitions/library-reimagining-america-design"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/8b47929e-5c55-4712-ba2f-bd08a0425360/0%2C95%2C4257%2C2840/%21950%2C634/0/default.jpg",
+        "caption": "《Index of American Design》相關物件水彩：灰色扣帶鞋與紅色鞋底；NGA 官方展覽故事圖。",
+        "credit": "National Gallery of Art, Washington；作品與權利資訊以官方頁面為準",
+        "source": "https://www.nga.gov/exhibitions/library-reimagining-america-design",
+        "verified": "2026-12-03"
+      }
+    ],
+    "rawText": "【來源事實】NGA 官方頁說明六位 Corcoran 學生研究館藏、檔案與圖書館資源並設計展覽；第二階段《Work & Play》展至 2026-12-31。\n【策展推論】若合作案明確移交可查證的選擇與署名權，學生策展會從教育展示轉成真正影響館藏敘事的共同生產。\n【原創模擬】為既有合作案建立六權帳本並移交一項真實決策權。\n【查證日期】2026-12-03"
+  },
+  {
+    "id": "daily-2026-12-03-family-story-object-correction",
+    "daily": true,
+    "date": "2026-12-03",
+    "category": "親子觀展訓練",
+    "lens": "繪本連結、細節證據與想像修正",
+    "source": "The Metropolitan Museum of Art 官方活動頁｜Storytime at The Met—Winter Joy!",
+    "title": "親子聽完繪本再看館藏時，如何讓孩子用作品細節修正故事想像，而不是只尋找和故事一樣的圖像？",
+    "summary": "以 The Met 2026-12-03 的《Storytime—Winter Joy!》為案例，用「先猜、找證據、再改寫」三步驟，讓繪本成為觀看入口，同時保留作品自身的時間、材料與文化差異。",
+    "questions": [
+      "故事讀完後，孩子最先記得的是角色、情緒、顏色還是事件？",
+      "館藏物件與繪本之間真正可比較的是哪一個細節，而不是整體主題？",
+      "孩子能指出作品中支持自己想法的形狀、姿勢、材質或光線嗎？",
+      "作品有哪些細節明確反駁或改變了原先的故事猜測？",
+      "成人會不會太快提供正確答案，讓孩子失去修正自己的機會？",
+      "同一件作品能否容納兩個不同但都有細節證據的故事？",
+      "如何說明作品與繪本來自不同年代或文化，而不讓差異變成考題？",
+      "還不會完整說話的幼兒能用指、比、動作或聲音表達哪些觀察？",
+      "故事連結何時幫助停留，何時反而遮住作品材質與尺度？",
+      "離開前，孩子能否說出自己改變了一個什麼想法，以及是哪個細節造成改變？"
+    ],
+    "strategy": "使用「猜測—證據—改寫」卡：先讓孩子說一個故事猜測，再找兩個作品細節，最後保留或修改原先說法。",
+    "task": "挑一件館藏圖像與一本熟悉繪本，請孩子先說兩者可能的連結，再只憑三個可見細節重寫一句新故事。",
+    "training": "20 分鐘親子輪替：第一次由孩子找細節、成人改寫；第二次交換角色。最後比較誰比較常用作品證據，誰比較常直接講答案。",
+    "caseStudy": "【真實案例】The Met 官方行事曆列出 2026-12-03 10:15 與 11:00 兩場《Storytime at The Met—Winter Joy!》，以繪本閱讀連結館藏物件，地點為 The Met Fifth Avenue，隨門票免費參加。",
+    "sourceFact": "The Met 官方說明 Storytime 每週二、四舉行，透過 picture-book readings 連結館藏物件；2026-12-03 共有兩個場次。",
+    "coreHypothesis": "若繪本之後要求孩子用作品細節修正原先猜測，故事能成為觀察的跳板，而不是替作品預先決定意義。",
+    "underlyingNeed": "讓幼兒的想像力與證據觀察同時被尊重。",
+    "realConstraints": "幼兒語言發展差異大；活動時間短；團體環境容易由少數孩子或成人主導。",
+    "leverage": "「猜測／證據／改寫」三步卡可用於故事時間、親子導覽、課堂圖像閱讀與家庭觀展。",
+    "statusAsOf": "2026-12-03",
+    "latestUpdate": "The Met 官方行事曆顯示當日兩場活動，後續 12-08、12-10、12-15、12-17 仍有同系列場次。",
+    "references": [
+      "https://www.metmuseum.org/events/calendar",
+      "https://www.metmuseum.org/visit-guides/families/programs-and-resources"
+    ],
+    "photos": [
+      {
+        "url": "https://www.metmuseum.org/_next/image?q=75&url=https%3A%2F%2Fengage.metmuseum.org%2Fmedia%2Fx5fjojrz%2Fstorytime-81st-st.jpg&w=3840",
+        "caption": "幼兒圍坐聆聽說故事者朗讀繪本；The Met《Storytime at The Met》官方活動圖。",
+        "credit": "The Metropolitan Museum of Art；攝影者未於活動頁標示",
+        "source": "https://www.metmuseum.org/events/calendar",
+        "verified": "2026-12-03"
+      }
+    ],
+    "rawText": "【來源事實】The Met 官方行事曆列出 2026-12-03 10:15 與 11:00 兩場 Storytime，以繪本閱讀連結館藏物件。\n【策展推論】若繪本之後要求孩子用作品細節修正原先猜測，故事能成為觀察的跳板，而不是替作品預先決定意義。\n【原創模擬】用猜測、兩個可見證據與改寫句完成一次親子觀看。\n【查證日期】2026-12-03"
+  },
+  {
+    "id": "daily-2026-12-03-life-cloud-attention-journal",
+    "daily": true,
+    "date": "2026-12-03",
+    "category": "人生策展課題",
+    "lens": "天空觀察、情緒投射與日常檔案",
+    "source": "The Metropolitan Museum of Art 官方展覽頁｜Chasing Clouds",
+    "title": "每天的天空都在改變，你如何把看雲變成一套分辨觀察、情緒投射與記憶的生活策展練習？",
+    "summary": "以 The Met《Chasing Clouds》為起點，把每天三分鐘的天空記錄分成可見事實、情緒聯想與個人記憶，建立不把感受誤當觀察、也不壓抑感受的日常檔案。",
+    "questions": [
+      "今天的雲在形狀、層次、方向、亮度與速度上有哪些可見特徵？",
+      "哪些描述是任何人都可能核對的觀察，哪些是只有你知道的聯想？",
+      "當天的天氣與身體狀態如何改變你對同一片天空的感受？",
+      "照片捕捉了哪些細節，又刪除了哪些移動、風、溫度與時間感？",
+      "你是否習慣只在天空壯觀時記錄，而忽略灰暗、普通與過渡狀態？",
+      "一週後重看同一張雲圖，你的情緒解讀會改變嗎？",
+      "科學分類與詩意命名能否並存，而不互相冒充？",
+      "如果不拍照，只用三句話或一張速寫，你會注意到什麼不同？",
+      "哪些天空記憶其實與地點、人物或人生階段綁在一起？",
+      "三十天後，你想保留的是最美的天空，還是最能顯示自己注意力變化的記錄？"
+    ],
+    "strategy": "每天使用三欄雲誌：第一欄只寫可見事實，第二欄寫情緒與比喻，第三欄寫被喚起的記憶；月底再策展，不在當下急著判斷好壞。",
+    "task": "今天選一個固定視點觀察天空三分鐘，分別寫下五個可見事實、三個情緒聯想與一段記憶，附一張未加濾鏡的照片或速寫。",
+    "training": "連續七天同一時間、同一位置記錄；第八天遮住日期重新排序，檢查你是按天氣、情緒還是敘事需求在組織生活。",
+    "caseStudy": "【真實案例】The Met《Chasing Clouds》於 2026-09-14 至 2027-02-28 展出，從十九世紀初油彩速寫、繪畫與素描一路談到攝影技術與 Alfred Stieglitz 的《Equivalents》，比較藝術與科學如何表述變動的天空。",
+    "sourceFact": "The Met 官方指出，早期攝影無法直接捕捉天空時，攝影師會手繪天空或合併底片；二十世紀初技術進步後，雲景攝影才更接近繪畫的表現力。",
+    "coreHypothesis": "若把可見事實、情緒投射與個人記憶分欄記錄，日常觀看能同時保留證據與詩意，而不讓兩者混成單一真相。",
+    "underlyingNeed": "建立一種可持續、低成本且不逃避現實的注意力練習。",
+    "realConstraints": "天候與視線不穩定；每天時間有限；手機照片容易替代真正觀察；個人情緒會回頭改寫記憶。",
+    "leverage": "三欄日誌可複用於街景、植物、通勤、聲音與家庭生活的日常策展。",
+    "statusAsOf": "2026-12-03",
+    "latestUpdate": "The Met 官方頁顯示展覽現正展出至 2027-02-28；12-04 另有《Drop-in Drawing—Sketching Skies》。",
+    "references": [
+      "https://www.metmuseum.org/exhibitions/chasing-clouds",
+      "https://www.metmuseum.org/press-releases/chasing-clouds"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.sanity.io/images/cctd4ker/production/91be37253c9bdd59510496cb2d2263e5693f992d-5120x5120.jpg?auto=format&fit=clip&q=75&w=3840",
+        "caption": "Jean-Michel Cels《Cloud Study in the Late Afternoon》（細節），1840；The Met《Chasing Clouds》官方展覽圖。",
+        "credit": "Thaw Collection；Jointly Owned by The Metropolitan Museum of Art and The Morgan Library & Museum；Gift of Eugene V. Thaw, 2016",
+        "source": "https://www.metmuseum.org/exhibitions/chasing-clouds",
+        "verified": "2026-12-03"
+      }
+    ],
+    "rawText": "【來源事實】The Met《Chasing Clouds》追蹤十九世紀初至二十世紀初藝術與攝影如何表述雲，展期至 2027-02-28。\n【策展推論】若把可見事實、情緒投射與個人記憶分欄記錄，日常觀看能同時保留證據與詩意，而不讓兩者混成單一真相。\n【原創模擬】以固定視點完成一份三欄雲誌並連續記錄七天。\n【查證日期】2026-12-03"
   }
 ]
