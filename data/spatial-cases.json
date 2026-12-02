@@ -2536,5 +2536,257 @@
       ],
       "reading": "水上路徑能連續改變裝置的視角，岸邊觀看也可以成立，但容易被臨時停靠或人群遮擋。可把岸上兩處視點納入作品配置，一處讀整體，一處觀察船隻穿越，並在夜間試走確認兩點可達。"
     }
+  },
+  {
+    "svg": "madrid-matadero-compound",
+    "kind": "工業再生",
+    "t": "馬德里 Matadero｜廠區院落與分館",
+    "sub": "馬德里，西班牙",
+    "data": "文化中心沿用市立屠宰場與牲畜市場的建築群，各棟容納電影、舞蹈、設計及其他文化用途。",
+    "move": "以院落及戶外通行空間連結各棟，讓觀眾能把一次入場拆成數個可自由選擇的段落。",
+    "take": "畫出戶外主線、各棟入口與可遮蔭停留點，試走閉館一棟時其餘動線是否仍完整。",
+    "beats": [
+      "辨認舊場入口",
+      "進入戶外公共區",
+      "選一棟入內",
+      "回到院落",
+      "續往另一棟"
+    ],
+    "link": "https://www.mataderomadrid.org/en/about-us-0",
+    "src": "Matadero Madrid",
+    "date": "2026-12-03",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Matadero_Madrid.jpg/1280px-Matadero_Madrid.jpg",
+    "alt": "馬德里 Matadero 舊屠宰場園區實景",
+    "credit": "AlesKubr2｜公眾領域｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Matadero_Madrid.jpg",
+    "system": {
+      "form": [
+        "工業建築群",
+        "共用戶外空間",
+        "獨立文化館舍"
+      ],
+      "route": [
+        "街道",
+        "院落分流",
+        "入館",
+        "回到戶外"
+      ],
+      "perception": [
+        "外部地標",
+        "院落遠視",
+        "分館入口"
+      ],
+      "reading": "舊廠房可各自營運，共用戶外路徑讓分散的節目仍能被理解成同一場園區經驗。場棟關閉或天候不佳時，戶外轉場易中斷，可用入口前的遮蔭點及跨館指引維持連續性。"
+    }
+  },
+  {
+    "svg": "british-museum-enlightenment",
+    "kind": "展示設計",
+    "t": "大英博物館｜啟蒙展廳與國王圖書館",
+    "sub": "倫敦，英國",
+    "data": "第 1 展廳設於原國王圖書館，歷史長廳以牆邊書架及展櫃並列呈現收藏。",
+    "move": "讓觀眾同時看見收藏曾如何被分類，以及個別物件的來源與知識脈絡。",
+    "take": "把一座展櫃做成兩層閱讀，先提示分類原則，再在實物旁交代來源與例外。",
+    "beats": [
+      "進入長廳",
+      "掃視書架與櫃列",
+      "選一櫃近讀",
+      "比較另一櫃",
+      "回望整體"
+    ],
+    "link": "https://www.britishmuseum.org/sites/default/files/2019-11/Sensoryneedsvisits_v.2_Nov2019.pdf#page=6",
+    "src": "British Museum",
+    "date": "2026-12-03",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/British_Museum_Room_1_Enlightenment.jpg/1280px-British_Museum_Room_1_Enlightenment.jpg",
+    "alt": "大英博物館啟蒙展廳的展櫃與長廳",
+    "credit": "Mendhak [민다ᄏ]｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:British_Museum_Room_1_Enlightenment.jpg",
+    "system": {
+      "form": [
+        "歷史長廳",
+        "牆側高書架",
+        "室內展櫃"
+      ],
+      "route": [
+        "入場總覽",
+        "櫃間移動",
+        "近讀",
+        "回望"
+      ],
+      "perception": [
+        "長軸遠景",
+        "玻璃櫃反射",
+        "低位細節"
+      ],
+      "reading": "長軸讓人迅速理解陳列規模，櫃內並置則縮短跨物件比較的距離。大量物件容易淹沒來源資訊，可把分類提問放在櫃外，並把來源與反例放到可停讀的位置。"
+    }
+  },
+  {
+    "svg": "versailles-hall-of-mirrors",
+    "kind": "歷史建築",
+    "t": "凡爾賽宮｜鏡廳的窗、反射與長軸",
+    "sub": "凡爾賽，法國",
+    "data": "鏡廳沿花園一側排列窗戶，對側配置鏡面拱間，並銜接宮殿大套房的參觀動線。",
+    "move": "以同一軸線安排長向前行與橫向轉身，讓觀眾比較窗景和鏡像如何放大空間。",
+    "take": "在平面上畫出窗、鏡及三個站位的視線，避開會把擁擠人群反射進主要觀看面的角度。",
+    "beats": [
+      "進入長廳",
+      "辨認長軸",
+      "轉看花園",
+      "對照鏡像",
+      "從端部回望"
+    ],
+    "link": "https://bienvenue.chateauversailles.fr/en/palace/to-see/214_hall-of-mirrors",
+    "src": "Château de Versailles",
+    "date": "2026-12-03",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Inside_the_Palace_of_Versailles_Aug_2026_-_Hall_of_Mirrors.jpg/960px-Inside_the_Palace_of_Versailles_Aug_2026_-_Hall_of_Mirrors.jpg",
+    "alt": "凡爾賽宮鏡廳實景",
+    "credit": "Heidi Meudt｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Inside_the_Palace_of_Versailles_Aug_2026_-_Hall_of_Mirrors.jpg",
+    "system": {
+      "form": [
+        "宮殿套房",
+        "長形鏡廳",
+        "窗列與鏡列"
+      ],
+      "route": [
+        "入廳",
+        "縱向步行",
+        "橫向轉身",
+        "端部回看"
+      ],
+      "perception": [
+        "花園自然光",
+        "鏡面反射",
+        "長廳視深"
+      ],
+      "reading": "鏡面反射窗景，讓身體在縱向移動時也感受到橫向延展。反射同時放大人群與亮點，導覽時可把細讀安排在偏離主軸的站位，保留走動與回望的空間。"
+    }
+  },
+  {
+    "svg": "frederiksberg-cisternerne-threshold",
+    "kind": "地下光庭",
+    "t": "費德列斯堡 Cisternerne｜公園入口與暗室",
+    "sub": "費德列斯堡，丹麥",
+    "data": "昔日地下蓄水設施改作場域特定展覽空間。地表入口位於公園內，館方指出地下光線稀少。",
+    "move": "以地表入口和地下明暗落差組織抵達節奏，將進入展覽前的視覺適應納入動線。",
+    "take": "畫出入口剖面和實際可達路線，試走亮處到第一件作品的過程，並為無法下行的觀眾提供地面觀看內容。",
+    "beats": [
+      "穿過公園",
+      "辨認地表入口",
+      "沿樓梯下行",
+      "在暗處重新定向",
+      "回到日光"
+    ],
+    "link": "https://frederiksbergmuseerne.dk/en/cisternerne/",
+    "src": "Frederiksbergmuseerne",
+    "date": "2026-12-03",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cisternerne_-_entrance.jpg/1280px-Cisternerne_-_entrance.jpg",
+    "alt": "Cisternerne 在公園內通往地下展場的入口",
+    "credit": "discosour｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cisternerne_-_entrance.jpg",
+    "system": {
+      "form": [
+        "公園地表",
+        "入口構造",
+        "地下蓄水室"
+      ],
+      "route": [
+        "地面接近",
+        "階梯下行",
+        "展場停留",
+        "返回公園"
+      ],
+      "perception": [
+        "露天日光",
+        "入口明暗交界",
+        "低亮地下空間"
+      ],
+      "reading": "光差使觀眾清楚感到從公園進入地下，也會降低短時間內對地面及指標的辨識。若轉用於暗展，可將適應區拉長並設置低亮導引。館方指出此場址無法以輪椅下行，地面可安排可及的補充展示。"
+    }
+  },
+  {
+    "svg": "sfmoma-daylight-landings",
+    "kind": "光線與典藏",
+    "t": "舊金山 SFMOMA｜採光樓梯與展廳轉場",
+    "sub": "舊金山，美國",
+    "data": "Snøhetta 擴建串接 Mario Botta 原館，館方以日光照亮樓梯及展廳平台，也配置戶外露台。",
+    "move": "讓日光服務換層與休息，展件觀看則依媒材所需條件安排在不同區段。",
+    "take": "在剖面對照平台亮度與鄰近作品面照度，測試晴天從樓梯走到第一件精細展品的適應距離。",
+    "beats": [
+      "入館",
+      "在採光處辨認方向",
+      "沿樓梯換層",
+      "進展廳看作品",
+      "回平台或露台"
+    ],
+    "link": "https://www.sfmoma.org/about/our-expansion-2016/architecture/",
+    "src": "SFMOMA",
+    "date": "2026-12-03",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Stairs_-_SF_MOMA.jpg/960px-Stairs_-_SF_MOMA.jpg",
+    "alt": "舊金山現代藝術博物館的樓梯實景",
+    "credit": "Juan Carlos Dominguez M｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Stairs_-_SF_MOMA.jpg",
+    "system": {
+      "form": [
+        "原館與擴建",
+        "採光樓梯與平台",
+        "展廳與露台"
+      ],
+      "route": [
+        "入口",
+        "樓梯換層",
+        "展廳停留",
+        "平台回返"
+      ],
+      "perception": [
+        "日光平台",
+        "展間門檻",
+        "作品面"
+      ],
+      "reading": "明亮平台能讓跨層動線易於辨認，也讓觀眾在換展時短暫休息。明暗反差可能影響入室細讀，可把第一個閱讀點往內退，並用實測照度安排敏感媒材。"
+    }
+  },
+  {
+    "svg": "chaumont-garden-festival-avatar",
+    "kind": "地方藝術祭",
+    "t": "羅亞爾河畔肖蒙國際花園節｜《Avatar》",
+    "sub": "肖蒙叙爾盧瓦爾，法國",
+    "data": "《Avatar》是 2026 年肖蒙國際花園節的花園案例，由 Alexis Tricoire 與 Romain Le Bescond 設計。",
+    "move": "以獨立花園作局部體驗，園區步道提供回到共同路線及比較相鄰作品的機會。",
+    "take": "在園區測試兩條短路線，記錄每座花園的首次可見點、最適合停看處及離開方向。",
+    "beats": [
+      "由園區步道接近",
+      "辨認入口",
+      "選擇觀看角度",
+      "停看植栽和介入",
+      "返回主路"
+    ],
+    "link": "https://domaine-chaumont.fr/sites/default/files/fichiers/dp_jardin_2026_tirage1.pdf#page=16",
+    "src": "Domaine de Chaumont-sur-Loire",
+    "date": "2026-12-03",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Chaumont_2026_03_01.jpg/1280px-Chaumont_2026_03_01.jpg",
+    "alt": "2026 年肖蒙國際花園節《Avatar》實景",
+    "credit": "Calips｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Chaumont_2026_03_01.jpg",
+    "system": {
+      "form": [
+        "園區步道",
+        "單座主題花園",
+        "作品與植栽"
+      ],
+      "route": [
+        "主徑",
+        "花園門檻",
+        "局部停看",
+        "回主徑"
+      ],
+      "perception": [
+        "入口框景",
+        "作品焦點",
+        "植栽前後景"
+      ],
+      "reading": "分散的花園容許觀眾自行安排比較，但入口太隱蔽時容易被略過，窄處也容易堵住。可在主徑留可辨認的預覽視線，把長時間觀看移到入口內側的寬處。"
+    }
   }
 ]
