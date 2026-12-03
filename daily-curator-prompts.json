@@ -32714,5 +32714,239 @@
       }
     ],
     "rawText": "【來源事實】The Met《Chasing Clouds》追蹤十九世紀初至二十世紀初藝術與攝影如何表述雲，展期至 2027-02-28。\n【策展推論】若把可見事實、情緒投射與個人記憶分欄記錄，日常觀看能同時保留證據與詩意，而不讓兩者混成單一真相。\n【原創模擬】以固定視點完成一份三欄雲誌並連續記錄七天。\n【查證日期】2026-12-03"
+  },
+  {
+    "id": "daily-2026-12-04-curator-responsive-ai-versioning",
+    "daily": true,
+    "date": "2026-12-04",
+    "category": "專業策展人課題",
+    "lens": "即時生成、版本治理與展示責任",
+    "source": "Museum of Modern Art（MoMA）官方展覽頁｜Pierre Huyghe: UUmwelt",
+    "title": "當作品會依觀眾凝視與即時資料持續生成新影像，策展人如何保存可追溯的版本，又不把活的系統凍結成一次性的展覽紀錄？",
+    "summary": "以 MoMA《Pierre Huyghe: UUmwelt》為案例，建立輸入、規則、輸出與事件四層版本紀錄，讓生成式作品的變動、責任與保存條件可被查證。",
+    "questions": [
+      "作品的核心究竟是演算法、訓練資料、感測器、即時輸入，還是某一次觀眾看見的輸出？",
+      "哪些變化屬於藝術家預先設定的可能範圍，哪些是系統故障或展示環境造成的偏差？",
+      "觀眾凝視成為輸入時，現場是否清楚告知感測方式、資料用途與保存期限？",
+      "每次生成的影像是否需要保存，還是只需保存能重現其條件的規則與時間戳？",
+      "若軟體、模型或硬體在展期中更新，作品版本應如何命名與對外說明？",
+      "策展文字應描述一個固定作品，還是描述觀眾可能遇見的狀態範圍？",
+      "機器學習輸出若出現傷害性、錯誤或意外內容，誰有權介入、暫停或修改？",
+      "攝影與錄像紀錄會不會把其中一個瞬間誤當成作品的完整面貌？",
+      "借展或重裝時，哪些參數必須完全相同，哪些可以依場地重新校準？",
+      "二十年後若原模型無法運作，保存的是原始體驗、技術邏輯，還是歷史證據？"
+    ],
+    "strategy": "建立「四層版本帳」：逐次記錄輸入條件、系統規則、可見輸出與現場事件；任何更新都附日期、責任人、原因與是否改變作品意義。",
+    "task": "選一件互動或生成式作品，畫出輸入、規則、輸出、事件四層圖，並為三種可能變動寫出要保存的最低證據。",
+    "training": "60 分鐘版本演練：模擬感測器失靈、模型更新與爭議輸出三個情境；每次決定是否暫停、記錄、修復或公開說明，再比較決策依據。",
+    "caseStudy": "【真實案例】MoMA《Pierre Huyghe: UUmwelt》現於雕塑花園展出至 2027-01-24。作品以 fMRI 腦活動資料和人工神經網路生成影像，並由觀眾凝視與癌細胞突變模擬資料即時影響影像的生成與排序。",
+    "sourceFact": "MoMA 官方說明《UUmwelt》使用機器學習、感測器與即時資料；觀眾凝視和癌細胞突變模擬是作品運作的輸入，展期至 2027-01-24。",
+    "coreHypothesis": "若把即時作品的輸入、規則、輸出與事件分層留存，策展團隊能同時維持作品的變動性、責任可追溯性與未來重裝條件。",
+    "underlyingNeed": "讓非固定媒材作品既能保持生命力，也能被問責、保存與重新展示。",
+    "realConstraints": "模型與硬體會淘汰；即時資料難以完整保存；觀眾資料涉及隱私；藝術家意圖不一定涵蓋所有意外輸出。",
+    "leverage": "四層版本帳可複用於互動裝置、AI 藝術、網路作品、現場表演與感測型公共藝術。",
+    "statusAsOf": "2026-12-04",
+    "latestUpdate": "MoMA 官方頁顯示展覽持續至 2027-01-24，並列出 9 張裝置照片與 2026-11-30 的技術、意識與回應式環境講座。",
+    "references": [
+      "https://www.moma.org/calendar/exhibitions/5912",
+      "https://www.moma.org/magazine/articles/1331"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDkvMTQvNXQzb2MxZnJlb18yLl9QaWVycmVfSHV5Z2hlX19VVW13ZWx0X18yMDE4X29uZ29pbmdfRGVlcF9pbWFnZV9yZWNvbnN0cnVjdGlvbnNfc2NyZWVuc19zZW5zb3JzX3NvdW5kX0V4aGliaXRpb25fdmlld3NfTW9NQV9TY3VscHR1cmVfZ2FyZGVuX05ld19Zb3JrXzIwMjZfQ291cnRlc3lfdGhlX2FydGlzdF9QaG90b19BbGV4X1l1ZHpvbi5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDY2N14gLWdyYXZpdHkgU291dGggLWNyb3AgMjAwMHg2NjcrMCs4MCJdXQ/2.-Pierre-Huyghe--_UUmwelt_--2018%E2%80%93ongoing_Deep-image-reconstructions--screens--sensors--sound_Exhibition-views--MoMA-Sculpture-garden--New-York--2026_Courtesy-the-artist_Photo-Alex-Yudzon.jpg?sha=5d3852ceae1d89c4",
+        "caption": "Pierre Huyghe《UUmwelt》（2018–持續）於 MoMA 雕塑花園的 2026 年展覽現場。",
+        "credit": "Courtesy the artist；© Kamitani Lab/Kyoto University and ATR；© Pierre Huyghe/ADAGP, 2026；Photo: Alex Yudzon",
+        "source": "https://www.moma.org/calendar/exhibitions/5912",
+        "verified": "2026-12-04"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方說明《UUmwelt》使用機器學習、感測器與即時資料；觀眾凝視和癌細胞突變模擬會影響影像生成與排序，展期至 2027-01-24。\n【策展推論】若把輸入、規則、輸出與事件分層留存，策展團隊可在不凍結作品的前提下保留責任與重裝證據。\n【原創模擬】為一件互動或生成作品建立四層版本帳，演練故障、更新與爭議輸出。\n【查證日期】2026-12-04"
+  },
+  {
+    "id": "daily-2026-12-04-training-observation-inference-ladder",
+    "daily": true,
+    "date": "2026-12-04",
+    "category": "策展思考訓練",
+    "lens": "細看、證據階梯與觀點修正",
+    "source": "National Gallery of Art 官方活動與館藏頁｜The Art of Looking: Pieter de Hooch, The Bedroom",
+    "title": "面對一幅看似日常的室內畫，策展人如何把可見細節、合理推論與文化脈絡分開，避免用熟悉的家庭故事蓋過作品證據？",
+    "summary": "以 NGA《The Art of Looking: Pieter de Hooch, The Bedroom》為案例，訓練用觀察、關係、推論、查證四階段建立詮釋，並在新證據出現時主動修正。",
+    "questions": [
+      "你能先列出十個不含情緒、身分與故事判斷的可見細節嗎？",
+      "門、窗、床、人物與光線之間形成了哪些可直接指出的空間關係？",
+      "你對人物關係與事件的判斷，分別依據哪一個細節？",
+      "哪些看似合理的家庭敘事，其實來自你自己的生活經驗？",
+      "作品的門檻、視線與房間套房如何控制觀眾看見資訊的順序？",
+      "若先遮住人物只看空間，你的敘事會改變嗎？",
+      "十七世紀荷蘭室內生活的歷史資料能證明什麼，又不能證明什麼？",
+      "另一位觀眾提出不同解讀時，哪一種分歧可以靠作品細節檢驗？",
+      "你能指出一個讓自己撤回或改寫原先解讀的新證據嗎？",
+      "策展標籤要如何保留不確定性，同時仍給觀眾足夠入口？"
+    ],
+    "strategy": "使用「證據四階」：先寫可見觀察，再寫元素關係，第三層才提出推論，最後以館藏與歷史資料查證；每個推論至少連回兩個可見證據。",
+    "task": "看《The Bedroom》三分鐘，寫十個可見細節、三個空間關係、兩個推論與一項待查證資料；刪除任何沒有證據的故事句。",
+    "training": "30 分鐘雙人互證：兩人各自完成四階表，交換後只圈出能在畫面中定位的證據，再各改寫一個過度推論。",
+    "caseStudy": "【真實案例】NGA 於 2026-12-04 舉辦一小時線上《The Art of Looking》，以 Pieter de Hooch 1658/1660 年《The Bedroom》為核心，邀請成人分享觀察、詮釋、問題與想法，訓練視覺素養及觀點採取。",
+    "sourceFact": "NGA 官方說明活動免費、公開、無須藝術史背景，對象為 18 歲以上成人；作品為 Widener Collection、館藏編號 1942.9.33。",
+    "coreHypothesis": "若先把觀察與推論分層，再要求每個解讀回到可定位的畫面證據，策展判斷會更透明，也更能容納多種觀點。",
+    "underlyingNeed": "建立既開放又有證據責任的共同觀看語言。",
+    "realConstraints": "線上影像無法呈現原作尺度與材質；歷史知識不對稱；團體討論時間有限。",
+    "leverage": "證據四階可複用於展覽標籤、評圖、公共對話、影像查核與田野訪談。",
+    "statusAsOf": "2026-12-04",
+    "latestUpdate": "NGA 官方活動頁列出 2026-12-04 13:00–14:00 線上場次；館藏頁顯示《The Bedroom》現於 West Building M50 展廳展出。",
+    "references": [
+      "https://www.nga.gov/calendar/art-looking-pieter-de-hooch-bedroom?evd=202608201958",
+      "https://www.nga.gov/artworks/1172-bedroom"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/b75ae2ae-7836-4a96-8863-9f2e1e4eea21/full/%211536%2C864/0/default.jpg",
+        "caption": "Pieter de Hooch《The Bedroom》，1658/1660，油彩畫布；NGA《The Art of Looking》活動主圖。",
+        "credit": "National Gallery of Art, Washington，Widener Collection，1942.9.33",
+        "source": "https://www.nga.gov/calendar/art-looking-pieter-de-hooch-bedroom?evd=202608201958",
+        "verified": "2026-12-04"
+      }
+    ],
+    "rawText": "【來源事實】NGA 於 2026-12-04 以 Pieter de Hooch《The Bedroom》舉辦公開線上對話，重點為深度觀看、視覺素養與觀點採取。\n【策展推論】先把可見觀察、元素關係、推論與外部查證分層，能降低把個人熟悉敘事誤當作品事實的風險。\n【原創模擬】完成十個細節、三個關係、兩個推論與一項查證的證據四階表。\n【查證日期】2026-12-04"
+  },
+  {
+    "id": "daily-2026-12-04-participation-steam-career-pathways",
+    "daily": true,
+    "date": "2026-12-04",
+    "category": "國際民眾參與實作",
+    "lens": "職涯透明、跨域參與與機構入口",
+    "source": "The Metropolitan Museum of Art 官方活動頁｜STEAM Career Lab",
+    "title": "當博物館邀請學生認識藝術與科學交會的職涯，如何讓活動不只提供勵志故事，而能留下可驗證的職能路徑、資源入口與後續行動？",
+    "summary": "以 The Met 2026《STEAM Career Lab》為案例，把職涯參與拆成角色、任務、技能、門檻、入口與下一步六格，讓學生看見機構工作背後的真實路徑。",
+    "questions": [
+      "學生能接觸哪些平常看不見的職務、工具與決策現場？",
+      "每位專業者是否展示一項真實工作任務，而不只講個人成功故事？",
+      "活動有沒有說明職務所需技能可以從哪些學校內外經驗開始累積？",
+      "學歷、實習、設備、語言與人脈門檻是否被誠實說明？",
+      "不同社經背景與身心條件的學生能否看見可行的替代路徑？",
+      "學生能否親手完成一個縮小但真實的職務片段？",
+      "博物館如何避免把 STEAM 簡化成科技替藝術增加趣味？",
+      "活動結束後是否提供聯絡窗口、開放資源、實習或後續學習入口？",
+      "學生的問題是否會回頭改變下一次活動內容或機構說明方式？",
+      "三個月後用什麼證據判斷學生真的跨出下一步，而不只當天覺得有趣？"
+    ],
+    "strategy": "建立「職涯六格卡」：角色、真實任務、核心技能、可見門檻、第一入口與七日內下一步；每位分享者都必須填滿六格。",
+    "task": "選一個博物館職務，訪談或查找一項真實任務，填完職涯六格卡，再設計一個 20 分鐘可讓學生親手嘗試的迷你任務。",
+    "training": "90 分鐘路徑工作坊：學生輪流體驗保存、科學分析、數位建模或展示設計任務，最後各自寫下七日內可完成的一個資源查找或技能練習。",
+    "caseStudy": "【真實案例】The Met 於 2026-12-04 13:30–16:30 舉辦《STEAM Career Lab》，邀請館內專業人員說明 STEM 如何與藝術交會，以及各自的職涯經驗與建議；官方 K–12 教師頁標示活動照片由 Filip Wolak 拍攝。",
+    "sourceFact": "The Met 官方行事曆列出活動於 The Met Fifth Avenue 舉行，目的為讓參與者認識博物館專業工作中 STEM 與藝術的交會。",
+    "coreHypothesis": "若職涯活動把真實任務、門檻與下一步入口一起公開，參與者較可能把短暫啟發轉成可執行的路徑。",
+    "underlyingNeed": "降低文化機構職涯的不透明與自我排除。",
+    "realConstraints": "活動只有三小時；職務種類多；未成年參與、設備安全與職場機密限制可體驗內容。",
+    "leverage": "職涯六格卡可複用於博物館開放日、青年委員會、校館合作與公共藝術職涯教育。",
+    "statusAsOf": "2026-12-04",
+    "latestUpdate": "The Met 官方行事曆與 K–12 Educator Programs 頁均列出 2026-12-04 13:30–16:30 的 STEAM Career Lab。",
+    "references": [
+      "https://www.metmuseum.org/events/calendar",
+      "https://www.metmuseum.org/it/hubs/k-12-educator-programs"
+    ],
+    "photos": [
+      {
+        "url": "https://www.metmuseum.org/_next/image?q=75&url=https%3A%2F%2Fengage.metmuseum.org%2Fmedia%2Fcewca1yb%2Fmetstudies_career-labs_marquee.jpg&w=3840",
+        "caption": "學生觀看工作人員示範科學概念；The Met《STEAM Career Lab》官方活動圖。",
+        "credit": "Photo by Filip Wolak；The Metropolitan Museum of Art",
+        "source": "https://www.metmuseum.org/events/calendar",
+        "verified": "2026-12-04"
+      }
+    ],
+    "rawText": "【來源事實】The Met 官方列出《STEAM Career Lab》於 2026-12-04 13:30–16:30 舉行，讓參與者認識 STEM 與藝術交會的博物館職涯。\n【策展推論】若職涯活動公開真實任務、能力門檻與後續入口，短暫啟發較可能轉成可追蹤行動。\n【原創模擬】以六格卡拆解一個博物館職務，設計 20 分鐘真實任務並安排七日內下一步。\n【查證日期】2026-12-04"
+  },
+  {
+    "id": "daily-2026-12-04-family-bilingual-repeat-and-notice",
+    "daily": true,
+    "date": "2026-12-04",
+    "category": "親子觀展訓練",
+    "lens": "雙語共讀、重複節奏與幼兒主導觀看",
+    "source": "National Gallery of Art 官方活動頁｜Storytime: Baby Bear, Baby Bear, What Do You See? / Oso bebé, oso bebé, ¿qué ves ahí?",
+    "title": "雙語故事在美術館被讀兩次時，親子如何把重複變成孩子主動預測、指認與比較的空間，而不是成人逐句翻譯的語言測驗？",
+    "summary": "以 NGA 雙語 Storytime 為案例，用預測、指認、模仿、比較四步驟，讓尚未流利說話的幼兒也能透過身體與圖像參與雙語觀看。",
+    "questions": [
+      "第一次朗讀時，孩子最常用眼神、手勢、聲音或移動回應哪一段？",
+      "第二種語言出現時，成人能否先停頓，讓孩子預測下一個動物、顏色或動作？",
+      "哪些圖像線索能讓孩子不靠翻譯也理解故事節奏？",
+      "孩子的指認、模仿與發聲是否被視為完整參與，而不只等待正確詞彙？",
+      "成人是否會因急著教單字而打斷孩子長時間觀看一個細節？",
+      "兩種語言的節奏、聲音與重複句型帶來哪些不同身體反應？",
+      "活動空間是否允許幼兒移動、暫離、餵奶與重新加入？",
+      "如何讓熟悉其中一種語言的家庭也成為彼此的資源，而非被分成會與不會？",
+      "共讀後能否找一件作品，只用顏色、形狀或動作延伸同樣的輪流節奏？",
+      "離開前，孩子主動發起了哪一次指、看、說或模仿，而不是只完成成人指令？"
+    ],
+    "strategy": "使用「四步共讀輪」：成人先停頓讓孩子預測，再接受任何指認方式，第三步一起模仿，最後才比較兩種語言或兩個圖像。",
+    "task": "挑一頁有重複句型的雙語繪本，讀第一種語言後停五秒，接受孩子用指、聲音或動作回應；第二遍只記錄孩子主動發起的三次參與。",
+    "training": "15 分鐘三輪練習：第一輪成人讀、孩子指；第二輪孩子選圖、成人模仿；第三輪到一件作品前，用相同節奏輪流說或做一個可見特徵。",
+    "caseStudy": "【真實案例】NGA 於 2026-12-04 10:00–11:00 在 East Building Atrium 舉辦《Baby Bear, Baby Bear, What Do You See? / Oso bebé, oso bebé, ¿qué ves ahí?》雙語 Storytime，故事以英語與西班牙語各讀一次，另有創意遊戲活動，免費且無須報名。",
+    "sourceFact": "NGA 官方說明活動歡迎所有年齡，特別是最年幼訪客與哺乳家長；兒童須由成人陪同，現場可停放嬰兒車。",
+    "coreHypothesis": "若成人把雙語重複設計成預測、指認與身體回應，而非逐句考核，幼兒能以自己的語言發展階段主動參與。",
+    "underlyingNeed": "讓不同語言與語言發展階段的家庭都能在公共文化空間被接住。",
+    "realConstraints": "幼兒注意力短；家庭語言能力不同；開放空間有聲響與移動；成人容易把活動變成教學測驗。",
+    "leverage": "四步共讀輪可複用於親子導覽、雙語教室、社區圖書館與低語言門檻的公共活動。",
+    "statusAsOf": "2026-12-04",
+    "latestUpdate": "NGA 官方頁顯示 2026-12-04 場次於 10:00–11:00 舉行，12-05 同時段另有一場。",
+    "references": [
+      "https://www.nga.gov/calendar/storytime-baby-bear-baby-bear-what-do-you-seeoso-bebe-oso-bebe-que-ves-ahi"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/4d077afb-8171-4576-ab84-942656b5ab25__4000/666%2C0%2C2668%2C2668/%21480%2C480/0/default.jpg",
+        "caption": "家庭與幼兒參加 National Gallery of Art Storytime；2026-12-04 雙語活動官方主圖。",
+        "credit": "National Gallery of Art, Washington；攝影者未於活動頁標示",
+        "source": "https://www.nga.gov/calendar/storytime-baby-bear-baby-bear-what-do-you-seeoso-bebe-oso-bebe-que-ves-ahi",
+        "verified": "2026-12-04"
+      }
+    ],
+    "rawText": "【來源事實】NGA 於 2026-12-04 舉辦英語與西班牙語雙語 Storytime，免費、無須報名，並包含創意遊戲活動。\n【策展推論】若雙語重複被設計成預測、指認與身體回應，幼兒能依自己的語言發展階段主動參與。\n【原創模擬】以四步共讀輪記錄孩子三次主動發起的觀看或回應。\n【查證日期】2026-12-04"
+  },
+  {
+    "id": "daily-2026-12-04-life-buried-ecology-memory-map",
+    "daily": true,
+    "date": "2026-12-04",
+    "category": "人生策展課題",
+    "lens": "消失地景、感官檔案與地方記憶",
+    "source": "Museum of Modern Art（MoMA）官方展覽頁｜Jakob Kudsk Steensen: Wetland",
+    "title": "當你生活的城市蓋在被填平或遺忘的自然地景上，如何從聲音、材料、地名與身體感受重建一份不把失落浪漫化的個人地方檔案？",
+    "summary": "以 MoMA《Jakob Kudsk Steensen: Wetland》為起點，建立證據、感官、口述與想像四層地方檔案，辨認城市表面下仍留下的自然與文化痕跡。",
+    "questions": [
+      "你每天經過的地點在道路、建築或填土之前曾是什麼環境？",
+      "現場還有哪些水流、土壤、植物、聲音或濕度證據可以直接觀察？",
+      "地名、方言、傳說與長者記憶保存了哪些地景線索？",
+      "哪些說法有地圖、檔案或標本支持，哪些只是合理想像？",
+      "城市工程讓哪些人受益，又讓哪些生物、社群或生活方式消失？",
+      "錄音、攝影與採樣分別會保留什麼，也會刪除什麼？",
+      "你是否只選擇美麗的殘跡，而忽略污染、排水、產權與治理衝突？",
+      "數位重建能幫助理解失落環境，還是會製造一個過度完整的幻象？",
+      "個人記憶與地方歷史衝突時，如何並列而不互相取代？",
+      "完成檔案後，你願意改變哪一個日常行動或公共提問？"
+    ],
+    "strategy": "建立「四層地方檔案」：可查證的地圖與資料、現場感官紀錄、口述記憶、清楚標示的想像重建；四層不混寫，最後才策展其關係。",
+    "task": "選一個熟悉街角，查一張舊地圖，現場錄 60 秒聲音、拍三種材料、詢問一段地方記憶，並把每項資料標成證據、感官、口述或想像。",
+    "training": "連續七天以同一路線記錄水、風、植物與人工排水痕跡；第八天畫出一張『看得見／被遮住』雙層地圖，附三個待查證問題。",
+    "caseStudy": "【真實案例】MoMA《Jakob Kudsk Steensen: Wetland》展出至 2027-03-07。作品《Berl-Berl》以柏林消失的濕地為題，結合剩餘濕地田野、自然史博物館合作、斯拉夫與索布神話、語言史、標本及聲音錄製，使用微距攝影測量、3D 掃描與遊戲引擎建構持續變動的數位地景。",
+    "sourceFact": "MoMA 官方指出，許多現代城市建於濕地之上；《Berl-Berl》把柏林濕地的岩石、植物、動物標本與田野錄音轉化為影像、節奏和歌聲。",
+    "coreHypothesis": "若把地方資料、感官、口述與想像分層，個人地景檔案能同時保留詩意與證據，並避免把消失環境浪漫化成無衝突的過去。",
+    "underlyingNeed": "重新建立生活與土地歷史、非人環境及公共責任的關係。",
+    "realConstraints": "舊地圖與口述可能互相矛盾；採樣有產權與生態倫理；數位工具成本高；日常時間有限。",
+    "leverage": "四層地方檔案可複用於搬家記憶、社區田野、公共藝術基地研究與家庭地方史。",
+    "statusAsOf": "2026-12-04",
+    "latestUpdate": "MoMA 官方頁顯示展覽持續至 2027-03-07，列出 17 張裝置照片及 2026-10-28 的藝術家訪談。",
+    "references": [
+      "https://www.moma.org/calendar/exhibitions/5936",
+      "https://press.moma.org/exhibition/jakob-kudsk-steensen/"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMDgvMjAvNmh6emFzdTJ4N19IaWdocmVzU2NyZWVuc2hvdDAwMTExX1dlYnBhZ2VfSW1hZ2UuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgMjAwMHg2NjdeIC1ncmF2aXR5IENlbnRlciAtY3JvcCAyMDAweDY2NyswKzAiXV0/HighresScreenshot00111_Webpage-Image.jpg?sha=26f17dead4bd26bb",
+        "caption": "Jakob Kudsk Steensen《Berl-Berl》（2021–持續）即時模擬畫面；MoMA《Wetland》官方展覽圖。",
+        "credit": "Originally commissioned by LAS Art Foundation；Courtesy the artist",
+        "source": "https://www.moma.org/calendar/exhibitions/5936",
+        "verified": "2026-12-04"
+      }
+    ],
+    "rawText": "【來源事實】MoMA《Wetland》說明《Berl-Berl》結合柏林濕地田野、自然史合作、神話與語言史、標本和錄音，建構持續變動的數位地景，展期至 2027-03-07。\n【策展推論】把資料、感官、口述與想像分層，可讓個人地方檔案保留詩意又不掩蓋證據與治理衝突。\n【原創模擬】選一個街角，以舊地圖、聲音、材料與口述完成四層地方檔案。\n【查證日期】2026-12-04"
   }
 ]
