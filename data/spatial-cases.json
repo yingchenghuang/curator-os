@@ -2788,5 +2788,254 @@
       ],
       "reading": "分散的花園容許觀眾自行安排比較，但入口太隱蔽時容易被略過，窄處也容易堵住。可在主徑留可辨認的預覽視線，把長時間觀看移到入口內側的寬處。"
     }
+  },
+  {
+    "svg": "dia-beacon-printing-factory",
+    "kind": "工業再生",
+    "t": "紐約州 Dia Beacon｜印刷廠的連續跨間",
+    "sub": "比肯，美國",
+    "data": "Dia Beacon 由納貝斯科紙盒印刷廠改造，展示 1960 年代以來的館藏及特展。",
+    "move": "利用連續跨間安排作品群，保留可回望的共同方向。",
+    "take": "先在原廠平面標出跨間，再畫兩條能避開作品觀看區的通行線。",
+    "beats": [
+      "沿街辨認廠房",
+      "進入接待區",
+      "穿過第一跨",
+      "側向比較作品",
+      "回到共同通道"
+    ],
+    "link": "https://www.diaart.org/visit/visit-our-locations-sites/dia-beacon-beacon-united-states/",
+    "src": "Dia Art Foundation",
+    "date": "2026-12-04",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Dia_Beacon_12.JPG/960px-Dia_Beacon_12.JPG",
+    "alt": "Dia Beacon 舊印刷廠館舍",
+    "credit": "Ɱ｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dia_Beacon_12.JPG",
+    "system": {
+      "form": [
+        "舊廠房",
+        "連續跨間",
+        "作品分區"
+      ],
+      "route": [
+        "接待",
+        "第一跨",
+        "分流停看",
+        "回到通道"
+      ],
+      "perception": [
+        "入口輪廓",
+        "跨間長視線",
+        "作品前近讀"
+      ],
+      "reading": "連續跨間可讓大型作品各自保有觀看距離，也可能使相鄰作品在視線上互相干擾。展前用一比一界帶測看從入口能同時看見哪些作品，再用局部遮擋控制並置。"
+    }
+  },
+  {
+    "svg": "getty-villa-peristyle",
+    "kind": "展示設計",
+    "t": "蓋蒂別墅｜柱廊與複製雕塑",
+    "sub": "洛杉磯，美國",
+    "data": "外柱廊花園以古羅馬別墅為參照，水池旁配置依出土青銅原作製作的複製雕塑。",
+    "move": "讓複製品與庭園的相對位置提示古代使用情境。",
+    "take": "替戶外複製品設置雙層標示，交代原件的出處及配置重建依據。",
+    "beats": [
+      "抵達柱廊",
+      "望見水池長軸",
+      "沿陰影側走",
+      "停看雕塑與園景",
+      "轉回室內展區"
+    ],
+    "link": "https://www.getty.edu/visit/villa/top-things-to-do/gardens/",
+    "src": "Getty",
+    "date": "2026-12-04",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Getty_Villa_-_Outer_Peristyle.jpg/960px-Getty_Villa_-_Outer_Peristyle.jpg",
+    "alt": "外柱廊花園、水池與兩側柱列",
+    "credit": "Dave & Margie Hill / Kleerup｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Getty_Villa_-_Outer_Peristyle.jpg",
+    "system": {
+      "form": [
+        "外柱廊",
+        "水池",
+        "雕塑與植栽"
+      ],
+      "route": [
+        "入口",
+        "柱廊漫行",
+        "選點停看",
+        "返回展區"
+      ],
+      "perception": [
+        "暗柱廊",
+        "亮水面",
+        "雕塑剪影"
+      ],
+      "reading": "水池長軸整合庭園，柱廊提供側向逐件比較的路徑。場景過於連貫時，訪客可能把重建配置視為確定史實，可讓標牌同時指出考古依據與推測部分。"
+    }
+  },
+  {
+    "svg": "hagia-sophia-dome",
+    "kind": "歷史建築",
+    "t": "伊斯坦堡聖索菲亞｜主穹頂下的抬頭視線",
+    "sub": "伊斯坦堡，土耳其",
+    "data": "主穹頂覆蓋中央大空間，室內可見穹頂下窗帶及懸吊燈具。",
+    "move": "透過上下兩層亮點，分析視線如何從近身尺度轉到穹頂。",
+    "take": "在既有大廳以可逆燈具做地面及高處兩組照明試驗。",
+    "beats": [
+      "抵達外部",
+      "越過入口",
+      "辨認中央高處",
+      "側移比較穹頂與窗帶",
+      "回望入口"
+    ],
+    "link": "https://www.ktb.gov.tr/EN-113776/ayasofya-hagia-sophia.html",
+    "src": "土耳其文化與觀光部",
+    "date": "2026-12-04",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Hagia_Sophia_-_Interior_with_the_main_dome.jpg/960px-Hagia_Sophia_-_Interior_with_the_main_dome.jpg",
+    "alt": "聖索菲亞主穹頂、窗帶與懸吊燈具",
+    "credit": "Alena Belova / Exhibo｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_-_Interior_with_the_main_dome.jpg",
+    "system": {
+      "form": [
+        "入口",
+        "中央大空間",
+        "主穹頂"
+      ],
+      "route": [
+        "越過門檻",
+        "中央辨向",
+        "側移回看"
+      ],
+      "perception": [
+        "吊燈",
+        "穹頂窗帶",
+        "穹頂最高點"
+      ],
+      "reading": "近身燈具提供尺度參照，較高窗帶則把目光拉離水平線。若每個停點都鼓勵抬頭，可能干擾通行，可把觀察站位設在主流線側邊。"
+    }
+  },
+  {
+    "svg": "chichu-open-courtyard",
+    "kind": "地下光庭",
+    "t": "直島地中美術館｜混凝土光庭",
+    "sub": "直島，日本",
+    "data": "安藤忠雄設計的美術館大部分埋入地面，採用自然光。實景照呈現露天混凝土光庭。",
+    "move": "把露天切口當成地下路線的重新定向點。",
+    "take": "在下沉展區規劃可望天的中繼點，比較晴天與陰天的辨向效果。",
+    "beats": [
+      "接近入口",
+      "進入地下通道",
+      "辨認天空開口",
+      "在庭緣停看",
+      "轉入下一段室內"
+    ],
+    "link": "https://www.benesse-artsite.jp/en/art/chichu.html",
+    "src": "Benesse Art Site Naoshima",
+    "date": "2026-12-04",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chichu_Art_Museum_Space_of_Fear_Courtyard_2025.jpg/960px-Chichu_Art_Museum_Space_of_Fear_Courtyard_2025.jpg",
+    "alt": "地中美術館露天混凝土光庭",
+    "credit": "Fotointheworld｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Chichu_Art_Museum_Space_of_Fear_Courtyard_2025.jpg",
+    "system": {
+      "form": [
+        "地表",
+        "下沉通道",
+        "露天光庭"
+      ],
+      "route": [
+        "地下接近",
+        "庭緣辨向",
+        "返回室內"
+      ],
+      "perception": [
+        "牆面陰影",
+        "天空開口",
+        "返回暗部"
+      ],
+      "reading": "光庭讓地下行走重新取得天空方向，牆上陰影也提供時間線索。強烈明暗反差可能降低標示可見性，可將關鍵指引置於光線較穩定的位置。"
+    }
+  },
+  {
+    "svg": "singapore-national-gallery-padang-atrium",
+    "kind": "光線與典藏",
+    "t": "新加坡國家美術館｜Padang 中庭的濾光",
+    "sub": "新加坡",
+    "data": "Padang 中庭位在舊市政廳與前最高法院之間，以玻璃及網狀屋頂過濾光線。",
+    "move": "以中庭亮度標定跨館轉場，為入展廳前建立適應段。",
+    "take": "在最亮的公共節點和首件敏感作品之間安排緩衝，量測展件面照度。",
+    "beats": [
+      "由廣場接近",
+      "進入中庭",
+      "辨認兩翼",
+      "轉往展廳門口",
+      "進入館藏展區"
+    ],
+    "link": "https://www.nationalgallery.sg/sg/en/architecture-and-history/padang-atrium.html",
+    "src": "National Gallery Singapore",
+    "date": "2026-12-04",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Padang_Atrium,_National_Gallery_Singapore_-_20151127-01.jpg/960px-Padang_Atrium,_National_Gallery_Singapore_-_20151127-01.jpg",
+    "alt": "新加坡國家美術館 Padang 中庭",
+    "credit": "Jacklee｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Padang_Atrium,_National_Gallery_Singapore_-_20151127-01.jpg",
+    "system": {
+      "form": [
+        "舊市政廳",
+        "連接中庭",
+        "前最高法院"
+      ],
+      "route": [
+        "廣場入口",
+        "中庭定向",
+        "展廳分流"
+      ],
+      "perception": [
+        "屋頂濾光",
+        "亮中庭",
+        "入口亮度過渡"
+      ],
+      "reading": "濾光屋頂使兩座舊樓之間的接縫成為可辨識的公共節點。天空亮度隨時間改變，入展注意力和館藏光曝仍須個別控制，可在入口加過渡段並以實測調整。"
+    }
+  },
+  {
+    "svg": "toronto-nuit-blanche-nathan-phillips",
+    "kind": "地方藝術祭",
+    "t": "多倫多白夜藝術節｜彌敦菲臘廣場",
+    "sub": "多倫多，加拿大",
+    "data": "多倫多市政府將 2023 年白夜藝術節定題為 Breaking Ground。現場紀錄顯示，彌敦菲臘廣場其中一處介入打開局部鋪面，露出地表下方。",
+    "move": "把日常被忽略的鋪面轉化成夜間觀看焦點。",
+    "take": "保留一圈側向觀看區和清楚的繞行動線，讓靠近觀看與穿越廣場可以並行。",
+    "beats": [
+      "由街道入場",
+      "辨認廣場輪廓",
+      "接近局部亮點",
+      "沿邊停看地表切口",
+      "繞回廣場通道"
+    ],
+    "link": "https://www.toronto.ca/news/city-of-toronto-is-breaking-ground-with-the-return-of-nuit-blanche-artist-applications-now-open/",
+    "src": "City of Toronto",
+    "date": "2026-12-04",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nuit_Blanche_Toronto_2023_%C3%A0_la_place_Nathan_Phillips_%C3%A0_c%C3%B4t%C3%A9_de_l%27h%C3%B4tel_de_ville_de_Toronto.jpg",
+    "alt": "2023 多倫多白夜藝術節彌敦菲臘廣場現場",
+    "credit": "Al12si｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nuit_Blanche_Toronto_2023_%C3%A0_la_place_Nathan_Phillips_%C3%A0_c%C3%B4t%C3%A9_de_l%27h%C3%B4tel_de_ville_de_Toronto.jpg",
+    "system": {
+      "form": [
+        "市政廣場",
+        "原鋪面",
+        "局部介入"
+      ],
+      "route": [
+        "街道",
+        "廣場",
+        "邊緣停看",
+        "繞回主路"
+      ],
+      "perception": [
+        "夜間廣場",
+        "局部照明",
+        "視線向下"
+      ],
+      "reading": "夜間局部亮度可使視線聚焦在腳下，聚集也可能遮住後排視野並阻斷橫向穿越。可讓觀眾沿側邊輪替，保留一條連續繞行路徑。"
+    }
   }
 ]
