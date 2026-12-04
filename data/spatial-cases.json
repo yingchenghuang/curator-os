@@ -3037,5 +3037,252 @@
       ],
       "reading": "夜間局部亮度可使視線聚焦在腳下，聚集也可能遮住後排視野並阻斷橫向穿越。可讓觀眾沿側邊輪替，保留一條連續繞行路徑。"
     }
+  },
+  {
+    "svg": "beijing-798-factory-hall",
+    "kind": "工業再生",
+    "t": "北京 798 藝術區｜舊廠房展廳",
+    "sub": "北京",
+    "data": "798 藝術區沿用大山子既有電子工廠園區。舊廠房已有轉作展廳的實例。",
+    "move": "讓園區街巷負責分流，再讓高跨廠房承接需要遠觀的展件。",
+    "take": "在入口標出通行與停看的兩條線，再從相鄰展間檢查聲音是否互相干擾。",
+    "beats": [
+      "沿園區街巷接近",
+      "辨認廠房入口",
+      "進入高跨空間",
+      "側移停看",
+      "返回街巷"
+    ],
+    "link": "https://english.beijing.gov.cn/forum/2026citytour/citytourright/202610/t20261002_4889380.html",
+    "src": "北京市政府",
+    "date": "2026-12-05",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/798%E5%B7%A5%E5%8E%82%E5%B1%95%E5%8E%85.jpg/960px-798%E5%B7%A5%E5%8E%82%E5%B1%95%E5%8E%85.jpg",
+    "alt": "北京 798 舊工廠展廳實景",
+    "credit": "Charlie fong｜公眾領域｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:798%E5%B7%A5%E5%8E%82%E5%B1%95%E5%8E%85.jpg",
+    "system": {
+      "form": [
+        "園區街巷",
+        "舊廠房",
+        "展廳分區"
+      ],
+      "route": [
+        "街巷",
+        "展廳入口",
+        "大跨觀看",
+        "回到街巷"
+      ],
+      "perception": [
+        "辨認廠房輪廓",
+        "看見高處構造",
+        "轉向展件"
+      ],
+      "reading": "舊廠房的大跨讓觀眾能退後讀到作品全貌，也使聲音和視線容易越過展示界線。可用可逆展牆形成局部停看區，並從隔壁展區測試聲音外溢。"
+    }
+  },
+  {
+    "svg": "london-hintze-hall-hope",
+    "kind": "展示設計",
+    "t": "倫敦自然史博物館｜藍鯨 Hope 的懸吊展示",
+    "sub": "倫敦，英國",
+    "data": "藍鯨 Hope 的骨骼懸吊在 Hintze Hall 上方，是大廳的主要展示之一。",
+    "move": "把大型標本提升到主要通道上方，讓觀眾能從不同位置比較骨骼輪廓。",
+    "take": "畫出入口、側邊和較高視點的視線剖面，分別安排整體辨識與局部解說。",
+    "beats": [
+      "入廳發現輪廓",
+      "走近抬頭",
+      "側移讀骨骼",
+      "從高處比較",
+      "回到地面展項"
+    ],
+    "link": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-display.html",
+    "src": "Natural History Museum",
+    "date": "2026-12-05",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Blue_whale_skeleton_Hope_Hintze_Hall_Natural_History_Museum_London_2025_dllu.jpg/960px-Blue_whale_skeleton_Hope_Hintze_Hall_Natural_History_Museum_London_2025_dllu.jpg",
+    "alt": "Hintze Hall 懸吊的藍鯨 Hope 骨骼",
+    "credit": "Daniel Lu｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Blue_whale_skeleton_Hope_Hintze_Hall_Natural_History_Museum_London_2025_dllu.jpg",
+    "system": {
+      "form": [
+        "公共大廳",
+        "上方吊掛",
+        "周邊觀點"
+      ],
+      "route": [
+        "入口遠望",
+        "側邊停看",
+        "高處比較"
+      ],
+      "perception": [
+        "先見輪廓",
+        "仰視骨骼",
+        "斜視辨構造"
+      ],
+      "reading": "懸吊把大型標本抬到通道上方，保留地面通行，也讓部分細節因仰角而難辨。可把精讀圖示放在側邊停留點，並從不同身高實測閱讀視線。"
+    }
+  },
+  {
+    "svg": "durham-cathedral-nave",
+    "kind": "歷史建築",
+    "t": "達勒姆座堂｜中殿的柱列與拱頂",
+    "sub": "達勒姆，英國",
+    "data": "中殿是座堂最大的區段，從北門進入時可見。柱列與肋拱構成連續跨間。",
+    "move": "把跨間當成步行的節拍，並利用側廊容納停留與回望。",
+    "take": "沿平面每跨標記可停位置，用短導覽測試觀眾分布。",
+    "beats": [
+      "從北門入內",
+      "辨認柱列",
+      "沿中殿前行",
+      "轉向側邊看拱頂",
+      "回望入口"
+    ],
+    "link": "https://www.durhamcathedral.co.uk/explore/the-cathedral-building-and-grounds/the-nave",
+    "src": "Durham Cathedral",
+    "date": "2026-12-05",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Durham_Cathedral_Nave.jpg/960px-Durham_Cathedral_Nave.jpg",
+    "alt": "達勒姆座堂中殿的柱列與拱頂",
+    "credit": "Michael D Beckwith｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Durham_Cathedral_Nave.jpg",
+    "system": {
+      "form": [
+        "北門",
+        "中殿柱列",
+        "側廊與肋拱"
+      ],
+      "route": [
+        "入口辨向",
+        "循跨間行走",
+        "側移回望"
+      ],
+      "perception": [
+        "柱間明暗",
+        "縱深視線",
+        "拱頂輪廓"
+      ],
+      "reading": "重複柱列提供縱向方向感，柱體也可能遮住側向展訊。沿用這種空間時，可把導引放在前方下一跨看得見的位置，把長時間導覽留在側邊。"
+    }
+  },
+  {
+    "svg": "graz-joanneum-sunken-entry",
+    "kind": "地下光庭",
+    "t": "格拉茲 Joanneumsviertel｜廣場切口與地下入口",
+    "sub": "格拉茲，奧地利",
+    "data": "Joanneumsviertel 將歷史館舍與圖書館連接成文化區。廣場透過玻璃圓形開口銜接地下訪客空間。",
+    "move": "把露天廣場變成地下入口的導引面，在下行前先揭示剖面關係。",
+    "take": "在下沉入口實測廣場兩個方向的可見性，並核對無階路線的指引位置。",
+    "beats": [
+      "走入廣場",
+      "辨認玻璃切口",
+      "沿入口下行",
+      "在地下定向",
+      "轉往目的館舍"
+    ],
+    "link": "https://www.museum-joanneum.at/en/about-us/joanneum-to-rent/joanneumsviertel",
+    "src": "Universalmuseum Joanneum",
+    "date": "2026-12-05",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Graz_Joanneumsviertel_Zugang_2025-04-11.jpg/960px-Graz_Joanneumsviertel_Zugang_2025-04-11.jpg",
+    "alt": "格拉茲 Joanneumsviertel 廣場的下沉入口",
+    "credit": "Herbert Ortner｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Graz_Joanneumsviertel_Zugang_2025-04-11.jpg",
+    "system": {
+      "form": [
+        "歷史館舍",
+        "廣場開口",
+        "地下訪客空間"
+      ],
+      "route": [
+        "穿越廣場",
+        "辨認入口",
+        "下行分流"
+      ],
+      "perception": [
+        "開放天空",
+        "玻璃邊界",
+        "地下亮區"
+      ],
+      "reading": "切口把日光和進入方向帶到地下，也可能在廣場上被誤認為獨立景觀構件。可讓入口標誌與切口同時進入視野，並從輪椅視高確認無階入口易於辨認。"
+    }
+  },
+  {
+    "svg": "kansas-bloch-light-lenses",
+    "kind": "光線與典藏",
+    "t": "納爾遜阿特金斯藝術博物館｜Bloch 館的採光透鏡",
+    "sub": "堪薩斯城，美國",
+    "data": "Bloch 館擴建以玻璃透鏡將自然光漫射至下方展廳。",
+    "move": "讓採光構件同時提示展廳的位置，並用不同照度區安排展件。",
+    "take": "畫出採光剖面，在展牆多點分時量測照度並據以配置光敏感展件。",
+    "beats": [
+      "沿外部接近",
+      "辨認玻璃體量",
+      "進館轉向",
+      "在展間停看",
+      "轉往下一展廳"
+    ],
+    "link": "https://www.bnim.com/projects/the-bloch-building/",
+    "src": "BNIM",
+    "date": "2026-12-05",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/43/Bloch_Building_Nelson-Atkins_Museum_Kansas_City.jpg",
+    "alt": "Bloch 館地面玻璃採光構件實景",
+    "credit": "Carol M. Highsmith｜公眾領域｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bloch_Building_Nelson-Atkins_Museum_Kansas_City.jpg",
+    "system": {
+      "form": [
+        "地景",
+        "玻璃透鏡",
+        "下方展廳"
+      ],
+      "route": [
+        "外部辨認",
+        "進館定向",
+        "循展廳移動"
+      ],
+      "perception": [
+        "室外日光",
+        "透鏡漫射",
+        "展面照度"
+      ],
+      "reading": "玻璃透鏡把光擴散到下方展廳，讓地下部分保留日光感。展品實際光曝仍隨位置和時段改變，可對展牆分點量測，再配置光敏感作品與遮光設備。"
+    }
+  },
+  {
+    "svg": "vivid-sydney-opera-sails",
+    "kind": "地方藝術祭",
+    "t": "繽紛雪梨燈光節｜歌劇院帆殼與港灣視點",
+    "sub": "雪梨，澳洲",
+    "data": "2019 年節慶以歌劇院帆殼作為 Andrew Thomas Huang《Austral Flora Ballet》的投影表面。",
+    "move": "以跨水面的觀看位置讀取整體投影，再利用近處視點觀看局部曲面。",
+    "take": "為大型投影選一遠一近兩個試看點，現場記錄遮擋與停留人潮。",
+    "beats": [
+      "抵達港邊",
+      "找到帆殼輪廓",
+      "移往遠觀位置",
+      "停看一輪投影",
+      "沿岸離開"
+    ],
+    "link": "https://stream.sydneyoperahouse.com/videos/lighting-of-the-sails-austral-flora-ballet-andrew-thomas-huang",
+    "src": "Sydney Opera House",
+    "date": "2026-12-05",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sydney_Opera_House_Vivid_01.jpg/960px-Sydney_Opera_House_Vivid_01.jpg",
+    "alt": "2019 繽紛雪梨燈光節歌劇院帆殼投影實景",
+    "credit": "MDRX｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Vivid_01.jpg",
+    "system": {
+      "form": [
+        "濱水步道",
+        "港灣水面",
+        "歌劇院帆殼"
+      ],
+      "route": [
+        "沿岸接近",
+        "遠處看全景",
+        "停留後分流"
+      ],
+      "perception": [
+        "夜間輪廓",
+        "曲面影像",
+        "跨水面視線"
+      ],
+      "reading": "跨水面觀看令多片帆殼能同時入眼，從近處則容易因曲率只看到片段。可讓遠觀點承擔完整敘事，近觀點展示細節，並把停看區退離主要通行線。"
+    }
   }
 ]
