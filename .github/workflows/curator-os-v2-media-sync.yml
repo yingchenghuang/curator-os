@@ -3,8 +3,14 @@ on:
   schedule:
     - cron: '30 21 * * *' # 05:30 Asia/Taipei, after 04:00 curator automation
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/refresh-v2.py
+      - .github/workflows/curator-os-v2-media-sync.yml
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: curator-os-v2-refresh
   cancel-in-progress: false
@@ -22,6 +28,7 @@ jobs:
       - name: Update image previews and unverified international news leads
         run: python scripts/refresh-v2.py
       - name: Commit refreshed data
+        id: snapshots
         run: |
           git config user.name "curator-os-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -30,4 +37,11 @@ jobs:
             git commit -m "Refresh CURATOR OS V2 daily images and international signals"
             git pull --rebase origin main
             git push origin main
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
+      # A GITHUB_TOKEN push does not start the branch-based Pages build.
+      - name: Request publication of refreshed snapshots
+        if: steps.snapshots.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
