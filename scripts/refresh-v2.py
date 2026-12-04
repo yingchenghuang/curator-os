@@ -65,40 +65,79 @@ def load_latest():
     print("Latest complete day:", latest)
     return [row for row in valid if row["date"] == latest]
 
+PREVIEW_RIGHTS = "Official-source image preview; reuse rights not established"
+
+def https_url(value):
+    if not isinstance(value, str):
+        return ""
+    value = value.strip()
+    try:
+        parts = urllib.parse.urlsplit(value)
+        if parts.scheme == "https" and parts.hostname and not parts.username and not parts.password:
+            return value
+    except ValueError:
+        pass
+    return ""
+
+def entries(value):
+    return value if isinstance(value, list) else []
+
+def preview_for(row):
+    case = row.get("caseStudy")
+    legacy = case if isinstance(case, dict) else {}
+    title = legacy.get("title") or row.get("case") or row["title"]
+    item = {"id": row["id"], "case": title, "rights": PREVIEW_RIGHTS}
+    # Reuse images already documented by the daily editor, rather than
+    # replacing a sourced exhibition image with a generic site preview.
+    for photo in entries(row.get("photos")):
+        if not isinstance(photo, dict):
+            continue
+        checked = photo.get("verified") or photo.get("verifiedDate")
+        if not isinstance(checked, str) or not checked:
+            continue
+        image = https_url(photo.get("url"))
+        source = https_url(photo.get("source"))
+        if image and source:
+            return {**item, "image": image, "source": source,
+                    "case": legacy.get("title") or photo.get("caption") or title,
+                    "credit": photo.get("credit", ""), "caption": photo.get("caption", ""),
+                    "checkedAt": checked}
+
+    seen = set()
+    for ref in entries(row.get("references")) + entries(legacy.get("references")):
+        source = https_url(ref.get("url") if isinstance(ref, dict) else ref)
+        if not source or source in seen:
+            continue
+        seen.add(source)
+        try:
+            parser = OpenGraphImage()
+            parser.feed(fetch(source).decode("utf-8", "replace")[:300_000])
+            image = https_url(urllib.parse.urljoin(source, parser.url)) if parser.url else ""
+            if image:
+                return {**item, "image": image, "source": source, "checkedAt": TODAY.isoformat()}
+        except Exception as error:
+            print("Image source unavailable:", row["id"], type(error).__name__)
+    return None
+
 def update_media(rows):
     old = {}
     path = DATA / "daily-media.json"
     if path.exists():
         try:
-            old = {row["id"]: row for row in json.loads(path.read_text(encoding="utf-8")).get("items", [])}
-        except (ValueError, KeyError, TypeError):
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(payload, dict):
+                old = {item["id"]: item for item in entries(payload.get("items"))
+                       if isinstance(item, dict) and isinstance(item.get("id"), str)
+                       and https_url(item.get("image")) and https_url(item.get("source"))}
+        except (OSError, ValueError):
             pass
     items = []
     for row in rows:
-        refs = (row.get("caseStudy") or {}).get("references") or []
-        if not refs:
-            continue
-        source = refs[0].get("url", "")
-        if not source.startswith("https://"):
-            continue
-        try:
-            parser = OpenGraphImage()
-            parser.feed(fetch(source).decode("utf-8", "replace")[:300_000])
-            image = urllib.parse.urljoin(source, parser.url) if parser.url else ""
-            if not image.startswith("https://"):
-                raise ValueError("No official HTTPS preview image")
-            items.append({
-                "id": row["id"],
-                "image": image,
-                "case": (row.get("caseStudy") or {}).get("title") or row["title"],
-                "source": source,
-                "checkedAt": TODAY.isoformat(),
-                "rights": "Official-source image preview; reuse rights not established"
-            })
-        except Exception as error:
-            print("Image preview unavailable:", row["id"], str(error)[:120])
-            if row["id"] in old:
-                items.append(old[row["id"]])
+        item = preview_for(row) or old.get(row["id"])
+        if item:
+            items.append(item)
+        else:
+            print("No sourced preview available:", row["id"])
     if items:
         write("daily-media.json", {"generatedAt": TODAY.isoformat(), "items": items})
     print("Daily preview images:", len(items))
