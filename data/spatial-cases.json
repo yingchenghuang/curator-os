@@ -3284,5 +3284,252 @@
       ],
       "reading": "跨水面觀看令多片帆殼能同時入眼，從近處則容易因曲率只看到片段。可讓遠觀點承擔完整敘事，近觀點展示細節，並把停看區退離主要通行線。"
     }
+  },
+  {
+    "svg": "caixaforum-madrid-power-station",
+    "kind": "工業再生",
+    "t": "馬德里 CaixaForum｜電廠磚殼與架空廣場",
+    "sub": "馬德里，西班牙",
+    "data": "Herzog & de Meuron 將原 Mediodía 發電廠改造為文化中心，保留歷史磚牆，並在抬高的量體下形成有遮蔽的入口廣場。",
+    "move": "把舊廠房基座打開，讓街道與館舍之間有一段可停留的公共門檻。",
+    "take": "在設計圖上疊合入口、廣場穿行線與排隊區，檢查活動時是否仍能自由穿越。",
+    "beats": [
+      "沿街接近",
+      "辨認舊磚牆",
+      "進入架空陰影",
+      "找到上行入口",
+      "進入展區"
+    ],
+    "link": "https://www.herzogdemeuron.com/projects/201-caixaforum-madrid/",
+    "src": "Herzog & de Meuron",
+    "date": "2026-12-06",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/CaixaForum_Madrid_1.jpg/960px-CaixaForum_Madrid_1.jpg",
+    "alt": "CaixaForum 舊電廠磚殼與架空入口廣場",
+    "credit": "Cillas｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:CaixaForum_Madrid_1.jpg",
+    "system": {
+      "form": [
+        "舊磚殼",
+        "架空廣場",
+        "垂直入口"
+      ],
+      "route": [
+        "街道",
+        "穿過廣場",
+        "轉入上層"
+      ],
+      "perception": [
+        "街道日光",
+        "基座陰影",
+        "入口亮點"
+      ],
+      "reading": "架空區兼具遮蔭與通行，因而能容納未打算入館的人。入口若藏在陰影深處，初訪者可能經過卻沒看見，可從街道兩端實測入口辨識度。"
+    }
+  },
+  {
+    "svg": "smithsonian-hope-diamond-case",
+    "kind": "展示設計",
+    "t": "史密森尼自然史博物館｜希望鑽石的玻璃展櫃",
+    "sub": "華盛頓特區，美國",
+    "data": "希望鑽石於 1958 年捐入史密森尼館藏，1997 年在 Harry Winston Gallery 展出。照片呈現鑽石在展櫃中的樣貌。",
+    "move": "用獨立展櫃集中觀看，再把較長的來源與材質說明放在周邊。",
+    "take": "以等尺寸模型測試三個觀看高度的反光，另外規劃可停讀的周邊解說位置。",
+    "beats": [
+      "抵達展區",
+      "辨認展櫃",
+      "側向選位",
+      "近看鑽石",
+      "轉到周邊讀解說"
+    ],
+    "link": "https://naturalhistory.si.edu/explore/collections/hope-diamond",
+    "src": "Smithsonian National Museum of Natural History",
+    "date": "2026-12-06",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hope_Diamond_Smithsonian.jpg/960px-Hope_Diamond_Smithsonian.jpg",
+    "alt": "史密森尼自然史博物館展出的希望鑽石",
+    "credit": "Kunalm｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Hope_Diamond_Smithsonian.jpg",
+    "system": {
+      "form": [
+        "展示區",
+        "玻璃展櫃",
+        "周邊解說"
+      ],
+      "route": [
+        "接近焦點",
+        "側向停看",
+        "退出近看區"
+      ],
+      "perception": [
+        "展櫃亮點",
+        "寶石反射",
+        "玻璃眩光"
+      ],
+      "reading": "單件展櫃能迅速集中注意力，也容易使人潮堆在正面。可測試多側視位與玻璃反光，並把閱讀時間較長的內容移到周邊。"
+    }
+  },
+  {
+    "svg": "chartres-cathedral-colored-light",
+    "kind": "歷史建築",
+    "t": "沙特爾主教座堂｜中殿尺度與彩窗",
+    "sub": "沙特爾，法國",
+    "data": "沙特爾主教座堂具有哥德式中殿，保存十二、十三世紀的彩色玻璃窗。",
+    "move": "讓中殿先建立空間尺度，再透過側向停點細讀彩窗。",
+    "take": "製作剖面標出坐姿與站姿看得到的窗區，為高處細節配置地面圖示。",
+    "beats": [
+      "從門廊入內",
+      "辨認中殿深度",
+      "側移調整視角",
+      "停看高窗",
+      "回望中殿"
+    ],
+    "link": "https://whc.unesco.org/en/list/81/",
+    "src": "UNESCO World Heritage Centre",
+    "date": "2026-12-06",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Chartres_-_cath%C3%A9drale,_int%C3%A9rieur_(01).jpg/500px-Chartres_-_cath%C3%A9drale,_int%C3%A9rieur_(01).jpg",
+    "alt": "沙特爾主教座堂中殿與高處彩窗",
+    "credit": "Fab5669｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Chartres_-_cath%C3%A9drale%2C_int%C3%A9rieur_%2801%29.jpg",
+    "system": {
+      "form": [
+        "門廊",
+        "中殿",
+        "高處彩窗"
+      ],
+      "route": [
+        "入內定向",
+        "向側邊移動",
+        "停看回望"
+      ],
+      "perception": [
+        "門廊明暗",
+        "中殿縱深",
+        "彩窗高光"
+      ],
+      "reading": "高窗把視線從地面路徑拉向上方，也讓細小圖像難從地面辨認。可用低位圖示先指出窗格，再引導觀眾沿視線找到對應位置。"
+    }
+  },
+  {
+    "svg": "gdansk-wwii-sunken-museum",
+    "kind": "地下光庭",
+    "t": "格但斯克二戰博物館｜廣場與地下展層",
+    "sub": "格但斯克，波蘭",
+    "data": "館舍位於 Bartoszewski 廣場。主要展示空間置於地下，地面以傾斜塔體形成城市地標。",
+    "move": "以廣場與地面可見塔體作下行前的定位參照，再在地下建立新的方向線索。",
+    "take": "在地面入口與地下轉折各設一張同方位地圖，實測初訪者是否能由展廳找到回程。",
+    "beats": [
+      "走入廣場",
+      "由塔體辨向",
+      "進館下行",
+      "在地下辨認展廳",
+      "回到地面定向"
+    ],
+    "link": "https://www.muzeum1939.pl/en/museum/locations/museum-building",
+    "src": "Museum of the Second World War in Gdańsk",
+    "date": "2026-12-06",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Museum_of_the_Second_World_War,_Gda%C5%84sk.jpg/960px-Museum_of_the_Second_World_War,_Gda%C5%84sk.jpg",
+    "alt": "格但斯克二戰博物館的地面入口廣場與塔體",
+    "credit": "Gerda Arendt｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Second_World_War%2C_Gda%C5%84sk.jpg",
+    "system": {
+      "form": [
+        "地面廣場",
+        "地標塔體",
+        "地下展層"
+      ],
+      "route": [
+        "沿廣場進場",
+        "下行",
+        "分流至展廳"
+      ],
+      "perception": [
+        "室外天空",
+        "塔體定位",
+        "地下視線收束"
+      ],
+      "reading": "主要展層下沉，地面廣場得以保留開放感。下行後城市參照消失，容易讓方向感中斷，可在入口與地下分流點沿用同一套方向標記。"
+    }
+  },
+  {
+    "svg": "whitney-high-line-terraces",
+    "kind": "光線與典藏",
+    "t": "紐約惠特尼美術館｜室內展廳與露台採光",
+    "sub": "紐約，美國",
+    "data": "Renzo Piano 設計的惠特尼美術館設有室內展廊，以及面向高架公園的戶外展覽空間和露台。",
+    "move": "把露台安排成觀看城市與調節參觀節奏的節點，入室後再集中讀作品。",
+    "take": "在露台門內外以相同時間量測照度，讓第一處閱讀點避開直接眩光。",
+    "beats": [
+      "由街道抵達",
+      "進入館內",
+      "通往高層展區",
+      "在露台停看",
+      "回到室內展廊"
+    ],
+    "link": "https://whitney.org/press/the-building",
+    "src": "Whitney Museum of American Art",
+    "date": "2026-12-06",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Whitney_Museum_and_end_of_High_Line.jpg/960px-Whitney_Museum_and_end_of_High_Line.jpg",
+    "alt": "惠特尼美術館與高架公園末端，右側可見退台",
+    "credit": "Beyond My Ken｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Whitney_Museum_and_end_of_High_Line.jpg",
+    "system": {
+      "form": [
+        "街道基座",
+        "室內展層",
+        "階梯式露台"
+      ],
+      "route": [
+        "到館",
+        "上行",
+        "露台停看",
+        "回展廳"
+      ],
+      "perception": [
+        "外部天光",
+        "城市遠景",
+        "室內展面"
+      ],
+      "reading": "室內外切換能讓觀眾重整方向、拉開觀看距離，但室外強光可能影響回到展廳的閱讀。可把第一件光敏感作品從露台門退開，並量測門附近的照度。"
+    }
+  },
+  {
+    "svg": "black-rock-city-radial-arts",
+    "kind": "地方藝術祭",
+    "t": "火人祭黑石城｜放射街網與開放展地",
+    "sub": "內華達州，美國",
+    "data": "黑石城將環形與放射街道組成半環狀營地，內側開放沙地配置互動藝術。照片是 2010 年的實景空拍。",
+    "move": "以街網支撐定向，再透過跨越營地邊緣進入開放藝術場。",
+    "take": "在臨時節慶平面指定主要出入口與帶編號的回程地標，分別以日間和夜間視距驗證。",
+    "beats": [
+      "循街道前行",
+      "抵達營地邊界",
+      "走入開放展地",
+      "在作品節點停留",
+      "循地標返回"
+    ],
+    "link": "https://survival.burningman.org/city-infrastructure/2026-city-plan/",
+    "src": "Burning Man Project",
+    "date": "2026-12-06",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Burning_Man_aerial_view_2010.jpg/960px-Burning_Man_aerial_view_2010.jpg",
+    "alt": "2010 火人祭黑石城的環狀營地與開放展地空拍",
+    "credit": "Matt（華盛頓特區）｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Burning_Man_aerial_view_2010.jpg",
+    "system": {
+      "form": [
+        "環形營地",
+        "放射街道",
+        "開放展地"
+      ],
+      "route": [
+        "營地辨向",
+        "跨入展地",
+        "停看後循地標返程"
+      ],
+      "perception": [
+        "街道近景",
+        "開放地平線",
+        "遠距地標"
+      ],
+      "reading": "街網讓觀眾能從多個方向進入開放展區，出營後相似的地平線也容易讓回程失去線索。可在營地邊界設可雙向辨認的編號地標，夜間另測辨識距離。"
+    }
   }
 ]
