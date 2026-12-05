@@ -1,250 +1,5 @@
 [
   {
-    "id": "daily-2026-10-05-curator",
-    "daily": true,
-    "date": "2026-10-05",
-    "category": "專業策展人提問思考課題",
-    "lens": "合成影像與證據倫理",
-    "source": "The Museum of Modern Art官方資料（查證截至2026-10-05）",
-    "title": "當檔案、網路影像與AI深偽出現在同一件作品裡，策展人要如何標示證據層級？",
-    "summary": "以MoMA「An Evening with Christopher Kulendran Thomas」為案例，練習把檔案、網路找到的影像、AI生成影像、藝術家主張與策展推論分層標示，避免形式上的連續性被誤讀為歷史證據的連續性。",
-    "questions": [
-      "觀眾能否在不讀長篇說明的情況下，辨認哪些影像來自檔案、網路或生成模型？",
-      "作品中的AI深偽是在揭露影像政治，還是可能再次製造來源混淆？",
-      "我引用的歷史敘事哪些有第一手來源，哪些只出自藝術家陳述或機構摘要？",
-      "不同素材被剪接在一起時，我是否暗示它們具有相同的可信度？",
-      "標示生成影像會不會破壞作品經驗；若會，何時與如何標示最恰當？",
-      "涉及戰爭、族群壓迫與離散經驗時，哪些資訊必須由受影響社群複核？",
-      "我如何區分作品提出的政治問題、策展人的解讀與已被證實的歷史事實？",
-      "若某段影像無法追溯來源，我要刪除、保留但警示，還是把不確定性變成展覽的一部分？",
-      "觀眾離場後最可能把哪個模擬片段記成真實事件？",
-      "展覽若被截圖與二次傳播，證據標示是否仍能跟著影像走？"
-    ],
-    "strategy": "建立「來源—處理—主張—風險」四層證據標籤：逐段記錄素材出處、是否經生成或剪接、它能支持的最小主張，以及被誤讀的可能；展場標示、網站與教育材料共用同一編碼。",
-    "task": "選一段含三種以上來源的展覽影像，做一張20格證據分鏡；每格填入來源、授權、處理方式、可證實內容與不可推論內容，最後請一位未參與專案的人指出最可能誤讀的三格。",
-    "training": "進行45分鐘「證據降階」：先寫最強版本的策展主張，再逐句追問所需證據；凡無法由來源直接支持者，改標為推論、藝術家觀點或待驗證，直到每句都能找到責任歸屬。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-05",
-      "country": "美國",
-      "location": "紐約",
-      "latestUpdate": "MoMA於2026年10月5日晚上7時舉辦「An Evening with Christopher Kulendran Thomas」，放映《Being Human》（2019）、《The Finesse》（2022）節選與進行中作品片段，並由藝術家與MoMA媒體及表演藝術首席策展人Stuart Comer對談。",
-      "references": [
-        {
-          "title": "Modern Mondays: An Evening with Christopher Kulendran Thomas",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/events/11751",
-          "accessedAt": "2026-10-05"
-        },
-        {
-          "title": "Christopher Kulendran Thomas’s Being Human",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/galleries/5755",
-          "accessedAt": "2026-10-05"
-        }
-      ],
-      "title": "Christopher Kulendran Thomas的混合影像實踐",
-      "context": "MoMA指出，藝術家把檔案影像、網路找到的影片與仿若名人的AI生成深偽影像並置，討論人權、自治、民族國家與泰米爾獨立運動。Curator OS據此提出證據分層方法；官方資料並未聲稱該作品採用本方法。"
-    },
-    "rawText": "【來源事實】MoMA於2026年10月5日舉辦「An Evening with Christopher Kulendran Thomas」。官方資料指出，藝術家的錄像結合檔案影像、網路找到的影片與AI生成的深偽影像，並討論人權、自治、民族國家及泰米爾獨立運動；放映內容包含《Being Human》（2019）、《The Finesse》（2022）節選與進行中作品片段。\n\n【推論】當不同來源被剪接成連續影像，觀眾可能把形式連續性誤認為證據連續性；涉及戰爭與族群政治時，這項風險尤其需要被策展語言明確處理。\n\n【原創模擬】「來源—處理—主張—風險」四層證據標籤與20格證據分鏡為Curator OS設計，並非藝術家或MoMA既有方法。\n\n來源：https://www.moma.org/calendar/events/11751\n來源：https://www.moma.org/calendar/galleries/5755\n資料id：daily-2026-10-05-curator"
-  },
-  {
-    "id": "daily-2026-10-05-family",
-    "daily": true,
-    "date": "2026-10-05",
-    "category": "親子觀展教育訓練",
-    "lens": "可選擇的學習",
-    "source": "The Museum of Modern Art官方資料（查證截至2026-10-05）",
-    "title": "一場標示為無障礙的親子活動，如何讓孩子不用先證明自己能配合標準流程？",
-    "summary": "借鏡MoMA「Create Ability: Color Splash」面向智能與發展障礙者及家友的分齡活動，將無障礙從事後申請的補充服務，推進為每個孩子都能選擇進入、回應、休息與離開方式的學習設計。",
-    "questions": [
-      "孩子進場前需要遵守哪些未明說的安靜、專注與表達規則？",
-      "活動是否只有口語回答與完成作品兩種被承認的參與？",
-      "孩子能否用觀看、移動、指認、顏色、聲音或沉默回應？",
-      "家長與照顧者得到的是協作角色，還是只被要求維持秩序？",
-      "休息、離場與再次加入是否被視為正常選擇而非失敗？",
-      "輔具、座椅、燈光、聲音與洗手間資訊能否在報名前清楚取得？",
-      "需要提前提出的服務會不會把負擔轉移給家庭？",
-      "分齡安排是在支持需求，還是可能遮蔽個別差異？",
-      "帶領者如何辨認過度刺激，而不替孩子假設感受？",
-      "活動後應詢問孩子什麼，才能知道是內容、節奏還是環境需要改變？"
-    ],
-    "strategy": "把親子觀展改成「選擇菜單」：至少提供三種進入方式、三種回應媒介、兩種休息位置與可隨時退出再加入的路徑；事前資訊以圖像、文字與清楚環境描述同步公開。",
-    "task": "選一段20分鐘導覽，製作一張孩子看得懂的選擇卡：看、走、做三種入口；說、指、畫三種回應；安靜角與短暫離場兩種休息。請兩組家庭實測，記錄哪個選項從未被使用以及原因。",
-    "training": "做45分鐘「標準流程拆解」：列出活動從報名到離場的12個步驟，逐步問『不能說、不能久站、需要移動、容易受刺激的孩子怎麼做』；每個卡點至少增加一項不需證明資格的替代路徑。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-05",
-      "country": "美國",
-      "location": "紐約",
-      "latestUpdate": "MoMA「Create Ability: Color Splash」於2026年10月5日上午10時開放報名，活動排定11月8日舉行；上午場為5至17歲，下午場為18歲以上，免費但名額有限並須預先登記。",
-      "references": [
-        {
-          "title": "Create Ability: Color Splash",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/events/11683",
-          "accessedAt": "2026-10-05"
-        },
-        {
-          "title": "Access Programs",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/groups/39",
-          "accessedAt": "2026-10-05"
-        }
-      ],
-      "title": "MoMA「Create Ability: Color Splash」",
-      "context": "MoMA將Create Ability描述為每月邀請智能與發展障礙者與家友看作品並共同創作的計畫；頁面列出無障礙出入口、座椅、輪椅與助行器、無障礙洗手間、服務動物，以及可申請的助聽、ASL與CART。Curator OS的選擇菜單是基於此資訊的原創教學設計。"
-    },
-    "rawText": "【來源事實】MoMA「Create Ability: Color Splash」面向智能與發展障礙者及其家人朋友，安排觀看館內作品與共同創作；2026年10月5日上午10時開放報名，11月8日分為5至17歲與18歲以上兩場。官方頁面列出多項場館與溝通支援，部分服務建議提前兩週提出需求。\n\n【推論】有無障礙設備與可申請服務不必然代表學習流程本身具有選擇；若參與仍只承認長時間安坐、口語回答與完成成品，家庭可能先承擔證明與適應標準流程的負擔。\n\n【原創模擬】三種入口、三種回應、兩種休息的「選擇菜單」與標準流程拆解為Curator OS設計，不代表MoMA既有活動流程。\n\n來源：https://www.moma.org/calendar/events/11683\n來源：https://www.moma.org/calendar/groups/39\n資料id：daily-2026-10-05-family"
-  },
-  {
-    "id": "daily-2026-10-05-life",
-    "daily": true,
-    "date": "2026-10-05",
-    "category": "人生策展課題",
-    "lens": "未完成的哀傷",
-    "source": "Solomon R. Guggenheim Museum與Works & Process官方資料（查證截至2026-10-05）",
-    "title": "當一段失去無法被解決，你能否先為它安排一個可以停留的中間狀態？",
-    "summary": "從歌劇《Lincoln in the Bardo》以「中陰」承載喪子、記憶與未竟告別的創作背景出發，練習不把哀傷催成結論，而是為仍在變化的感受安排有限時間、可回返且不主宰全部生活的位置。",
-    "questions": [
-      "我正在承受的失去，是需要解決、見證，還是暫時被容納？",
-      "我是否把恢復正常設定成唯一正確的時間表？",
-      "哪一個感受因沒有正式位置，只能在最不合適的時刻出現？",
-      "我需要的是答案、儀式、陪伴、沉默，還是可以反覆修改的敘述？",
-      "若不要求自己立刻放下，我能設定什麼邊界避免哀傷吞沒全部生活？",
-      "哪些物件、場所或聲音能成為安全的返回入口？",
-      "誰能陪我見證而不急著解釋或給建議？",
-      "我是否把忠於逝去的人誤解成不能重新投入生活？",
-      "哪些未說完的話可以被寫下，而不必假裝對方真的回答？",
-      "一個月後，我想觀察的是痛苦消失，還是我與它相處的能力改變？"
-    ],
-    "strategy": "建立「可停留的中間室」：指定固定時間、場所與媒介接近失去，設定開始與結束儀式；記錄當日出現的感受而不要求結論，並保留生活中不處理此事的區域。",
-    "task": "選一段仍無法收束的失去，準備一只信封或數位資料夾；今天放入一件物、三句未說完的話與一個仍未知的問題，設定下次打開日期，結束後做一件能把身體帶回當下的小事。",
-    "training": "進行30分鐘「中間狀態三欄」：左欄寫已不可改變，右欄寫仍能選擇，中欄只容納尚無答案；本週不把中欄內容移到任何一側，只觀察它如何改變。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-05",
-      "country": "美國",
-      "location": "紐約",
-      "latestUpdate": "Works & Process於2026年10月5日晚上7時在Guggenheim New York呈現大都會歌劇院新作《Lincoln in the Bardo》的節選，並由Met總經理Peter Gelb主持與創作團隊的討論。",
-      "references": [
-        {
-          "title": "Works & Process: The Metropolitan Opera: Lincoln in the Bardo",
-          "publisher": "Solomon R. Guggenheim Museum",
-          "url": "https://www.guggenheim.org/calendar",
-          "accessedAt": "2026-10-05"
-        },
-        {
-          "title": "Works & Process Calendar: Lincoln in the Bardo",
-          "publisher": "Works & Process",
-          "url": "https://www.worksandprocess.org/calendar",
-          "accessedAt": "2026-10-05"
-        }
-      ],
-      "title": "《Lincoln in the Bardo》創作過程分享",
-      "context": "官方行事曆指出，作曲家Missy Mazzoli與劇作家Royce Vavrek的新歌劇將於世界首演前公開節選與創作討論。作品取材自George Saunders以林肯11歲兒子Willie之死與「bardo」中間狀態為核心的小說。Curator OS把中間狀態轉為個人反思方法，不是醫療或心理治療建議。"
-    },
-    "rawText": "【來源事實】Guggenheim與Works & Process官方行事曆列出：2026年10月5日晚上7時呈現大都會歌劇院《Lincoln in the Bardo》節選，並討論作曲家Missy Mazzoli與劇作家Royce Vavrek的新歌劇，由Peter Gelb主持。作品改編自George Saunders同名小說，核心涉及林肯之子Willie的死亡與「bardo」中間狀態。\n\n【推論】藝術中的中間狀態可以作為容納未完成哀傷的比喻，但不能由作品推論出適用所有人的療癒步驟；嚴重或持續影響生活的困擾仍需要合格專業支持。\n\n【原創模擬】「可停留的中間室」、信封任務與三欄練習由Curator OS設計，並非歌劇創作者、Guggenheim或Works & Process提出的治療法。\n\n來源：https://www.guggenheim.org/calendar\n來源：https://www.worksandprocess.org/calendar\n資料id：daily-2026-10-05-life"
-  },
-  {
-    "id": "daily-2026-10-05-participation",
-    "daily": true,
-    "date": "2026-10-05",
-    "category": "國際民眾參與策展實作",
-    "lens": "開放工作現場",
-    "source": "The Museum of Modern Art官方資料（查證截至2026-10-05）",
-    "title": "把展演場變成每日工作現場，觀眾何時才真正能影響正在生成的作品？",
-    "summary": "以Sarah Michelson《nowhere》把MoMA中庭作為每日工作空間、並於週五向舞蹈工作者與所有人開放為起點，區分旁觀、共處、回應與共同決策，避免把可進入直接宣稱為共同創作。",
-    "questions": [
-      "參與者目前能做的是觀看、停留、回應、加入，還是改變決策？",
-      "開放工作現場後，誰仍因時間、身體、語言或文化門檻無法進入？",
-      "藝術家每天工作所需的專注，與公眾提問的權利如何並存？",
-      "參與者的反應是否被記錄，誰決定哪些回應值得採納？",
-      "若觀眾只能影響氣氛而不能影響作品，我是否仍稱之為共同創作？",
-      "什麼改變能證明公眾輸入真的進入下一次排練或呈現？",
-      "不想表演、不想發言的人，是否仍有低暴露的參與方式？",
-      "場館與藝術家應如何公開拒絕某項建議的理由？",
-      "作品完成後，參與者能否看見自己留下的痕跡與決策路徑？",
-      "若開放性造成作品方向改變，藝術責任最後由誰承擔？"
-    ],
-    "strategy": "採用「觀看—共處—回應—協作—共同決策」五級參與標尺；每場活動只承諾實際能做到的級別，並用公開變更紀錄連結參與輸入、採納決定與下一次可觀察改動。",
-    "task": "為一個進行中計畫設計兩小時開放工作現場：提供安靜觀察、匿名回應與短時共作三條路徑；活動後24小時內發布一張「採納／暫緩／不採納」回應表，下一次呈現至少測試一項可追溯改動。",
-    "training": "進行90分鐘「參與後果測試」：把所有活動動詞依五級標尺分類，刪除超出真實權力的宣稱；再邀請三位未參與專案者以不同方式進場，觀察誰能改變什麼。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-05",
-      "country": "美國",
-      "location": "紐約",
-      "latestUpdate": "Sarah Michelson《nowhere》於MoMA展至2026年10月11日；2026年10月5日上午10時30分至下午5時30分在中庭進行每日舞蹈。官方並安排週五將中庭開放給舞蹈創作者、藝術工作者與所有人，無須預先登記。",
-      "references": [
-        {
-          "title": "Sarah Michelson: nowhere",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/exhibitions/5928",
-          "accessedAt": "2026-10-05"
-        },
-        {
-          "title": "Sarah Michelson: nowhere press page",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://press.moma.org/film-media/sarah-michelson-nowhere/",
-          "accessedAt": "2026-10-05"
-        }
-      ],
-      "title": "Sarah Michelson《nowhere》",
-      "context": "官方指出，Michelson把MoMA中庭視為每日工作空間，與輪替舞者共同演出，將舞蹈、思考與存在納入博物館日常；週五則成為由她與來賓主持的開放空間。官方沒有宣稱觀眾能共同決定編舞，故Curator OS明確把共同決策設為待測試機制。"
-    },
-    "rawText": "【來源事實】Sarah Michelson《nowhere》於2026年9月15日至10月11日在MoMA呈現。官方資料說明，她把中庭作為每日工作空間，與輪替舞者共同演出；週五中庭開放給舞蹈創作者、藝術工作者與所有人，無須預先登記。10月5日的每日舞蹈時段為10時30分至17時30分。\n\n【推論】讓公眾看見工作過程可以增加接近性，但開放進入、提供回應與共同決策不是同一種權力；若沒有可追溯的改動，不能直接把共處稱為共同創作。\n\n【原創模擬】五級參與標尺、三路徑開放現場與「採納／暫緩／不採納」回應表為Curator OS提出，並非Michelson或MoMA既有機制。\n\n來源：https://www.moma.org/calendar/exhibitions/5928\n來源：https://press.moma.org/film-media/sarah-michelson-nowhere/\n資料id：daily-2026-10-05-participation"
-  },
-  {
-    "id": "daily-2026-10-05-thinking",
-    "daily": true,
-    "date": "2026-10-05",
-    "category": "策展思考訓練",
-    "lens": "流通基礎設施",
-    "source": "The Museum of Modern Art官方資料（查證截至2026-10-05）",
-    "title": "如果作品沒有入口，再好的選件還算完成策展嗎？",
-    "summary": "借鏡MoMA「Long Live Underground」呈現Film-Makers’ Cooperative與Millennium Film Workshop如何回應主流拒絕，將策展從內容選擇擴展為投稿、設備、保存、放映與回流的基礎設施設計。",
-    "questions": [
-      "目前有哪些作品不是品質不足，而是根本進不了我的徵件與觀看入口？",
-      "作品從創作者到觀眾之間要經過哪些人、設備、格式與費用？",
-      "哪一個環節最容易把低預算、非商業或非標準格式排除？",
-      "我是否只設計展覽終點，卻沒有設計創作者抵達終點的路徑？",
-      "開放投稿的承諾若沒有保存、技術與放映能力，會在哪裡失效？",
-      "我的評選標準是在判斷作品，還是在獎勵熟悉制度語言的人？",
-      "能否把一部分資源從宣傳移到設備共享、格式轉換或權利諮詢？",
-      "誰負責讓作品在展後仍可被借閱、研究或再次放映？",
-      "成功應以單場觀眾數衡量，還是以新作品獲得後續入口衡量？",
-      "若只能修補一個流通斷點，哪一個最能改變整體系統？"
-    ],
-    "strategy": "使用「創作—接收—保存—流通—放映—回流」六站圖，為每站標記門檻、負責人、失敗率與最低可行支援；策展預算至少保留一項能在展後持續運作的基礎設施。",
-    "task": "為手上一個計畫畫出六站流通路徑，訪談一位曾未能進入系統的創作者，找出一個非美學斷點，七天內做出可測試的入口，例如簡化投稿、格式轉換時段或公開借閱清單。",
-    "training": "做60分鐘「消失作品追蹤」：列十件你可能永遠看不到的作品，逐件判斷它消失在資訊、費用、設備、格式、評選或保存哪一站；最後把出現最多的斷點改寫成一項策展職責。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-05",
-      "country": "美國",
-      "location": "紐約",
-      "latestUpdate": "MoMA電影系列「Long Live Underground」展至2026年10月8日；10月5日下午4時放映「Diaries, Notes, and Sketches」，由15部作品組成，片長約88分鐘。",
-      "references": [
-        {
-          "title": "Long Live Underground: The 60th Anniversary of the Millennium Film Workshop",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/film/5931",
-          "accessedAt": "2026-10-05"
-        },
-        {
-          "title": "Diaries, Notes, and Sketches",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/events/11638",
-          "accessedAt": "2026-10-05"
-        }
-      ],
-      "title": "Film-Makers’ Cooperative與Millennium Film Workshop",
-      "context": "MoMA指出，Film-Makers’ Cooperative（1961）與Millennium Film Workshop（1966）因實驗、非商業及低預算電影遭主流發行與放映體系拒絕而成立；前者接受藝術家寄存影片並協助流通，後者提供器材、後製空間與每週放映。Curator OS將其轉為六站流通訓練。"
-    },
-    "rawText": "【來源事實】MoMA「Long Live Underground」說明，Film-Makers’ Cooperative與Millennium Film Workshop分別成立於1961與1966年，回應實驗、非商業及低預算電影遭主流發行與放映體系拒絕的處境；兩個組織至今仍持續扶植、流通與放映相關作品。2026年10月5日的「Diaries, Notes, and Sketches」包含15部作品，約88分鐘。\n\n【推論】策展若只選內容卻不處理投稿、設備、保存與後續流通，可能反覆展示已能穿越制度門檻的人，而錯把可見性當成品質分布。\n\n【原創模擬】「創作—接收—保存—流通—放映—回流」六站圖與消失作品追蹤為Curator OS訓練，不是MoMA或兩個組織的官方評估模型。\n\n來源：https://www.moma.org/calendar/film/5931\n來源：https://www.moma.org/calendar/events/11638\n資料id：daily-2026-10-05-thinking"
-  },
-  {
     "id": "daily-2026-10-06-curator",
     "daily": true,
     "date": "2026-10-06",
@@ -15182,5 +14937,239 @@
       }
     ],
     "rawText": "【來源事實】NGA 於 2026-12-04 以 Pieter de Hooch《The Bedroom》舉辦公開線上對話，重點為深度觀看、視覺素養與觀點採取。\n【策展推論】先把可見觀察、元素關係、推論與外部查證分層，能降低把個人熟悉敘事誤當作品事實的風險。\n【原創模擬】完成十個細節、三個關係、兩個推論與一項查證的證據四階表。\n【查證日期】2026-12-04"
+  },
+  {
+    "id": "daily-2026-12-05-curator-sign-language-authority",
+    "daily": true,
+    "date": "2026-12-05",
+    "category": "專業策展人課題",
+    "lens": "語言權力、無障礙策展與知識主體",
+    "source": "Whitney Museum of American Art 官方活動頁｜Whitney Signs: Roy Lichtenstein",
+    "title": "當無障礙導覽以聾人優先且不提供口語翻譯時，策展人如何把手語視為完整的知識生產方式，而不是替主流觀眾附加的一層服務？",
+    "summary": "以 Whitney Signs 的聾人優先手語導覽為案例，從語言主體、觀眾優先序、詮釋權與配套需求四層檢查無障礙是否真正進入策展決策。",
+    "questions": [
+      "活動的主要語言與知識主體是誰，而不是由誰被翻譯成主流語言？",
+      "聾人優先的名額與空間安排改變了誰能先取得文化資源？",
+      "不提供口語翻譯會排除哪些人，又會為哪些人建立更完整的交流環境？",
+      "導覽者能否自行決定作品切入點、節奏與討論方式，而非照讀既有口語腳本？",
+      "活動宣傳是否在報名之前清楚說明語言、口譯、名額與額外協助方式？",
+      "作品標籤、網站與現場指引是否支持手語導覽，而不是把所有負擔交給導覽者？",
+      "觸覺手語、Protactile、國際手語、點字等需求如何在活動設計初期被納入？",
+      "機構如何付費、培訓並長期合作，而不是只在特定紀念日邀請聾人專業者？",
+      "活動後的回饋由誰解讀，是否會實際改變下一次策展與資源配置？",
+      "若同一展覽另辦口語導覽，兩種導覽能否被視為同等有效但知識路徑不同的版本？"
+    ],
+    "strategy": "建立「語言權力四層表」：明確標示主要語言與主體、優先觀眾與名額、導覽者的詮釋自主權，以及其他需求的可預約配套；每層都配置責任人與預算。",
+    "task": "拿一場既有導覽，重寫活動簡介與流程：指定主要語言、優先觀眾、導覽者可自主決定的三件事，以及至少兩項可提前申請的額外協助。",
+    "training": "60 分鐘權力換位演練：先以主流語言版本畫出所有決策者，再設計一個由目標社群主導的版本；比較名額、腳本、預算、回饋與機構責任有何改變。",
+    "caseStudy": "【真實案例】Whitney Museum 於 2026-12-05 舉辦《Whitney Signs: Roy Lichtenstein》，由聾人教育者 Emmanuel von Schack 帶領，活動以美國手語進行、不提供口語翻譯，採聾人優先且須事先報名；其他手語、觸覺或點字需求可於兩週前申請。",
+    "sourceFact": "Whitney 官方頁列明活動時間為 2026-12-05 15:30–18:00、免費、聾人優先、不開放 ASL 學生，導覽以 ASL 進行且沒有 voice interpretation。",
+    "coreHypothesis": "若無障礙活動把目標社群的語言、專業者與優先權放在策展核心，而非事後加譯，機構才能產生不同於主流腳本的完整知識。",
+    "underlyingNeed": "讓身心差異社群不只是被服務的觀眾，而是能定義觀看方式與詮釋框架的文化主體。",
+    "realConstraints": "名額有限；多種手語與觸覺需求無法由單一場次同時滿足；需提前安排專業人員、場地與預算。",
+    "leverage": "語言權力四層表可複用於多語導覽、視障觸摸活動、神經多樣性時段與社群共同策展。",
+    "statusAsOf": "2026-12-05",
+    "latestUpdate": "Whitney 官方頁顯示活動於 2026-12-05 15:30–18:00 舉行，相關《Roy Lichtenstein: Like New》展覽持續至 2027-05-10。",
+    "references": [
+      "https://whitney.org/events/whitney-signs-lichtenstein-dec5",
+      "https://whitney.org/exhibitions/roy-lichtenstein-like-new"
+    ],
+    "photos": [
+      {
+        "url": "https://whitneymedia.org/assets/artwork/60950/2019_98_cropped.jpg",
+        "caption": "Roy Lichtenstein《Brushstroke》，1965；Whitney Signs 活動官方主圖。",
+        "credit": "Whitney Museum of American Art；The Roy Lichtenstein Study Collection；© Estate of Roy Lichtenstein, all rights reserved",
+        "source": "https://whitney.org/events/whitney-signs-lichtenstein-dec5",
+        "verified": "2026-12-05"
+      }
+    ],
+    "rawText": "【來源事實】Whitney 於 2026-12-05 舉辦聾人優先的 ASL 導覽，由聾人教育者帶領，不提供口語翻譯，其他手語、觸覺與點字需求可事先申請。\n【策展推論】把目標社群的語言與詮釋者放在核心，比事後為主流腳本加譯更可能產生真正不同的知識。\n【原創模擬】重寫一場導覽的語言、名額、詮釋自主權與配套需求。\n【查證日期】2026-12-05"
+  },
+  {
+    "id": "daily-2026-12-05-family-tool-trace-experiment",
+    "daily": true,
+    "date": "2026-12-05",
+    "category": "親子觀展訓練",
+    "lens": "工具觀察、痕跡推理與共同實驗",
+    "source": "Museum of Modern Art（MoMA）官方活動頁｜Family Gallery Talks: Tools and Techniques",
+    "title": "孩子看見藝術家的工具與材料時，親子如何從「這是什麼」前進到「它留下什麼痕跡、還能怎麼用」，讓技法觀察變成共同實驗？",
+    "summary": "以 MoMA「Tools and Techniques」家庭導覽為案例，用找痕跡、猜工具、身體模擬、材料驗證四步驟，把作品知識轉成孩子可測試的問題。",
+    "questions": [
+      "作品表面有哪些刮、壓、疊、滴、磨或接合的痕跡？",
+      "孩子能否先猜工具，再由成人補充名稱，而不是一開始公布答案？",
+      "同一痕跡可能由幾種不同工具或身體動作造成？",
+      "材料的硬度、重量、透明度與彈性如何限制藝術家的動作？",
+      "孩子可以用手勢模擬工具運動，而不觸碰原作嗎？",
+      "成人是否允許孩子提出不符合標準技法但可測試的猜想？",
+      "觀看三件作品時，能否比較同一工具在不同材料上留下的差異？",
+      "材料實驗如何避免變成照著範例做出相同成品？",
+      "空間是否提供坐下、移動與感官休息，讓不同孩子能持續參與？",
+      "離館後家中哪一種安全材料可以重做一個小型痕跡實驗？"
+    ],
+    "strategy": "使用「痕跡四步法」：先找可見痕跡，再猜工具，第三步用身體模擬動作，最後以安全材料驗證；成人只在驗證後補充術語。",
+    "task": "找一件作品，和孩子各選一個痕跡、各猜一種工具，先用手勢模擬，再回家用鋁箔、紙板或黏土做兩次小實驗並比較結果。",
+    "training": "20 分鐘雙版本實驗：同一材料分別使用手、日常工具與自製工具，拍下三種痕跡；讓孩子決定哪一種最接近作品並說出證據。",
+    "caseStudy": "【真實案例】MoMA 於 2026-12-05 為 4–10 歲家庭舉辦兩場「Tools and Techniques」導覽。教育者帶領家庭細看三件作品，分享觀察、認識藝術家技法，並透過動作、材料探索與繪畫共同參與；官方活動照由 Alycia Kravitz 拍攝。",
+    "sourceFact": "MoMA 官方頁列出 2026-12-05 10:15–11:15 與 12:00–13:00 兩場，兒童與成人共同參加，16 歲以下免門票。",
+    "coreHypothesis": "若孩子先從痕跡提出可測試猜想，再學工具名稱，技法知識會從記憶答案轉成觀察與因果推理。",
+    "underlyingNeed": "讓親子在美術館建立平等提問、共同驗證的觀看習慣。",
+    "realConstraints": "不可觸摸原作；家庭停留時間短；材料安全與清潔有限；成人容易過早給答案。",
+    "leverage": "痕跡四步法可複用於雕塑、建築材料、公共藝術與日常物件觀察。",
+    "statusAsOf": "2026-12-05",
+    "latestUpdate": "MoMA 官方頁顯示 2026-12-05 兩場活動，12-12 另有相同主題場次。",
+    "references": [
+      "https://www.moma.org/calendar/events/11930",
+      "https://www.moma.org/calendar/programs/223"
+    ],
+    "photos": [
+      {
+        "url": "https://production-gcp.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMDYvNzZtM2MwbnZobF9GR1RfNF8xMF9ERUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgNzc1eDUyNV4gLWdyYXZpdHkgQ2VudGVyIC1jcm9wIDc3NXg1MjUrMCswIl1d/FGT%204-10%20DEC.jpg?sha=3ddece909fd8a2fc",
+        "caption": "家庭圍繞彩色金屬雕塑進行材料活動；MoMA「Tools and Techniques」官方活動照。",
+        "credit": "The Museum of Modern Art, New York；Photo: Alycia Kravitz",
+        "source": "https://www.moma.org/calendar/events/11930",
+        "verified": "2026-12-05"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 於 2026-12-05 為 4–10 歲家庭舉辦「Tools and Techniques」，以三件作品、觀察、動作、材料探索與繪畫進行。\n【策展推論】先從痕跡猜工具並實驗，比先背技法名稱更能建立孩子的因果推理。\n【原創模擬】以身體、日常工具與自製工具做同一材料的三種痕跡。\n【查證日期】2026-12-05"
+  },
+  {
+    "id": "daily-2026-12-05-life-low-stimulation-window",
+    "daily": true,
+    "date": "2026-12-05",
+    "category": "人生策展課題",
+    "lens": "感官負荷、選擇權與生活節奏",
+    "source": "Serpentine 官方活動與展覽頁｜Relaxed Hours / Justin Caguiat: Change Ringing",
+    "title": "當生活中的聲音、光線與人流讓你過度耗損，如何策展一段低刺激時段，在降低負荷的同時仍保留選擇、關係與重新進入世界的入口？",
+    "summary": "以 Serpentine Relaxed Hours 為案例，把生活環境拆成光、聲、密度、時間與支援五個旋鈕，設計可進可退的低刺激時段。",
+    "questions": [
+      "真正使你耗損的是聲音、閃光、人流、等待、社交要求，還是不可預測？",
+      "哪些刺激可以降低，哪些資訊或關係仍希望保留？",
+      "你需要完全安靜，還是需要可預期且能自行調整的環境？",
+      "低刺激時段的開始、結束與重新進入工作應有什麼清楚訊號？",
+      "你是否擁有暫停、離開、戴耳機、換座位或晚點加入的選擇？",
+      "哪些協助能讓你少耗力求救，例如預先說明、固定座位或可見聯絡人？",
+      "降低刺激是否意外要求所有人保持安靜與不移動，反而排除另一群人？",
+      "每天的恢復時段如何避免被工作與手機通知逐步侵占？",
+      "你用什麼身體訊號判斷恢復已足夠，而不是只靠時間到點？",
+      "如何把這段時段變成重新選擇生活節奏的入口，而不是逃離所有關係？"
+    ],
+    "strategy": "建立「五旋鈕低刺激協議」：分別設定光線、聲音、人流密度、可自由進出的時間，以及求助與休息支援；每項保留至少兩個可選強度。",
+    "task": "今天選 30 分鐘，關閉非必要通知、降低一項聲音與一項光線刺激，保留一個可自由進出的關係入口；前後各以 1–5 分記錄緊繃、專注與恢復感。",
+    "training": "連續三天各測試一個不同旋鈕，只改一項條件；第四天比較身體紀錄，組成自己的最低有效低刺激方案。",
+    "caseStudy": "【真實案例】Serpentine 於 2026-12-01 為《Justin Caguiat: Change Ringing》安排 Relaxed Hours：降低入場人數，關閉閃爍燈光與大聲音訊，展覽中的鐘聲暫停至中午，同時允許訪客說話與發出聲音，並提供耳罩、座位與可自由抵達的時段。展覽持續至 2027-01-10。",
+    "sourceFact": "Serpentine 官方頁說明 Relaxed Hours 歡迎身心障礙者、神經多樣性與感官敏感者及親友；10:00–12:00 之間可隨時抵達，免費但須以票券維持低容量。",
+    "coreHypothesis": "有效的低刺激設計不是把所有刺激歸零，而是增加可預期性、選擇權與支援，使人能調節後重新參與。",
+    "underlyingNeed": "在不切斷關係與行動力的前提下恢復感官與心理容量。",
+    "realConstraints": "工作與家庭環境未必能完全控制；不同人的刺激需求可能相反；低刺激時段需要清楚溝通與邊界。",
+    "leverage": "五旋鈕協議可複用於工作桌、通勤、展覽、家庭聚會與創作閉關。",
+    "statusAsOf": "2026-12-05",
+    "latestUpdate": "Serpentine 官方頁顯示 Relaxed Hours 已於 2026-12-01 舉行；《Change Ringing》免費展出至 2027-01-10。",
+    "references": [
+      "https://www.serpentinegalleries.org/whats-on/relaxed-hours/",
+      "https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ringing/"
+    ],
+    "photos": [
+      {
+        "url": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/09/JUSTINCAGUIAT_LogoBlock_11.09-1.0.png",
+        "caption": "Justin Caguiat《Change Ringing》官方展覽視覺；Relaxed Hours 所屬展覽。",
+        "credit": "Serpentine；設計與攝影者未於該圖像頁標示",
+        "source": "https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ringing/",
+        "verified": "2026-12-05"
+      }
+    ],
+    "rawText": "【來源事實】Serpentine 的 Relaxed Hours 以降低人數、調整光聲、暫停鐘聲、提供耳罩與座位來支持感官需求，同時允許訪客說話與發聲。\n【策展推論】低刺激的核心不是全面安靜，而是可預期、可選擇、可求助並能重新加入。\n【原創模擬】以五旋鈕協議測試 30 分鐘最低有效恢復時段。\n【查證日期】2026-12-05"
+  },
+  {
+    "id": "daily-2026-12-05-participation-memory-consent-loop",
+    "daily": true,
+    "date": "2026-12-05",
+    "category": "國際民眾參與實作",
+    "lens": "記憶倫理、材料參與與回饋機制",
+    "source": "Walker Art Center 官方活動頁｜Free First Saturday: Materials and Memories",
+    "title": "當博物館邀請家庭以物件、材料與記憶參與免費活動，如何讓個人回憶成為可選擇、可撤回且有回饋的公共知識，而不是被機構抽取的故事素材？",
+    "summary": "以 Walker「Materials and Memories」為案例，設計選擇、同意、轉譯、回饋四段參與迴路，保護個人記憶並讓貢獻能回到參與者。",
+    "questions": [
+      "參與者可以只做材料活動而不分享私人故事嗎？",
+      "機構是否清楚說明文字、照片、錄音會被保存多久與用在哪裡？",
+      "兒童分享的記憶由誰同意，孩子本人能否在過程中改變主意？",
+      "活動是否允許匿名、化名、只留下物件或完全不留紀錄？",
+      "藝術家與機構如何避免把文化傳統簡化成裝飾風格？",
+      "科學實驗、手作與故事活動之間是否形成可理解的主題關係？",
+      "不同語言、年齡與感官能力的參與者有哪些等價的表達方式？",
+      "參與內容若進入展覽或網站，參與者能否預覽、修正或撤回？",
+      "活動結束後，參與者會收到什麼成果、紀錄或下一次使用情況？",
+      "機構用什麼證據判斷活動建立了關係，而不是只累積人次與素材？"
+    ],
+    "strategy": "建立「記憶同意迴路」：先提供不分享也能參與的選項，再分級取得保存同意，公開轉譯方式，最後把成果與使用紀錄回送參與者。",
+    "task": "為一場記憶工作坊製作一張單頁同意卡，至少包含匿名參與、只供現場、可公開、可撤回四種選項，以及成果回傳方式。",
+    "training": "90 分鐘原型測試：讓三位不同年齡者走完同意卡與材料活動，記錄他們在哪一步猶豫；刪除一項不必要的資料蒐集，補上一項成果回饋。",
+    "caseStudy": "【真實案例】Walker Art Center 於 2026-12-05 舉辦免費 First Saturday「Materials and Memories」，以家庭記憶為主題，包含波斯地毯賀卡、黏著劑科學實驗、拓印、短片、故事時間與英語、西班牙語導覽；官方主圖為 2022 年活動現場，攝影 Awa Mally。",
+    "sourceFact": "Walker 官方頁列明活動 10:00–15:00、展廳免費至 17:00，需報名；短片提供 open captions，活動結合藝術、科學、故事與多語導覽。",
+    "coreHypothesis": "若參與者能選擇分享程度、理解用途並收到成果回饋，記憶參與較能形成互惠關係，而非一次性素材抽取。",
+    "underlyingNeed": "讓私人經驗進入公共文化空間時仍保有控制權、尊嚴與後續關係。",
+    "realConstraints": "家庭成員同意可能不一致；兒童資料需額外保護；大型免費活動時間短且人流高；多語與無障礙支援需要人力。",
+    "leverage": "記憶同意迴路可複用於社區訪談、地方史、公共藝術工作坊與數位故事徵集。",
+    "statusAsOf": "2026-12-05",
+    "latestUpdate": "Walker 官方頁顯示活動於 2026-12-05 10:00–15:00 舉行，展廳免費開放至 17:00。",
+    "references": [
+      "https://www.walkerart.org/whats-on/free-first-saturday-materials-and-memories/"
+    ],
+    "photos": [
+      {
+        "url": "https://assets.walkerart.org/uploads/2026/11/peli2022ffs1105_041-scaled.jpeg",
+        "caption": "Walker Art Center「Free First Saturday」活動現場，家庭共同懸掛彩色紙作。",
+        "credit": "Courtesy Walker Art Center；Photo: Awa Mally",
+        "source": "https://www.walkerart.org/whats-on/free-first-saturday-materials-and-memories/",
+        "verified": "2026-12-05"
+      }
+    ],
+    "rawText": "【來源事實】Walker 於 2026-12-05 舉辦「Materials and Memories」，結合手作、科學實驗、短片、共讀及英語與西班牙語導覽。\n【策展推論】私人記憶只有在分享程度可選、用途透明且成果會回到參與者時，才較可能形成互惠的公共知識。\n【原創模擬】製作四級同意卡並以三位不同年齡者測試。\n【查證日期】2026-12-05"
+  },
+  {
+    "id": "daily-2026-12-05-training-internet-art-four-layers",
+    "daily": true,
+    "date": "2026-12-05",
+    "category": "策展思考訓練",
+    "lens": "網路藝術、系統閱讀與時間性",
+    "source": "Whitney Museum of American Art 官方活動與展覽頁｜artport: A History of Internet Art",
+    "title": "面對會更新、連線與互動的網路藝術，策展人如何從單張畫面退後一步，辨認介面、協議、時間與觀眾行為共同構成的作品？",
+    "summary": "以 Whitney《artport》導覽為案例，用介面、協議、時間、行為四層閱讀網路藝術，避免只以螢幕截圖或視覺風格判斷作品。",
+    "questions": [
+      "觀眾首先看見的介面，隱藏了哪些伺服器、資料庫與連線條件？",
+      "作品依賴哪些瀏覽器、外掛、裝置、帳號或外部平台才能運作？",
+      "作品的時間是循環、即時、累積、隨機，還是由觀眾啟動？",
+      "不點擊、不登入或中途離開，是否也是作品預期的觀看行為？",
+      "單張截圖保留了什麼，又刪除了哪些聲音、動作、延遲與回饋？",
+      "網路中斷或外部 API 停止時，作品是故障、變體，還是完成了另一種狀態？",
+      "作品收集哪些觀眾資料，觀眾是否知道並能拒絕？",
+      "導覽應示範一條標準路徑，還是允許不同參與者產生不一致的結果？",
+      "保存時應保留程式碼、執行環境、互動錄像、藝術家指示或全部關係？",
+      "當作品持續更新，策展文字要描述一個版本、版本範圍，還是變動規則？"
+    ],
+    "strategy": "使用「網路作品四層拆解」：介面寫可見元素，協議寫技術依賴，時間寫狀態變化，行為寫觀眾選擇；每層另註一項失效風險與保存證據。",
+    "task": "選一件網路作品，錄製兩分鐘操作，截取三個狀態，並完成介面、協議、時間、行為四格；最後寫出截圖無法證明的三件事。",
+    "training": "45 分鐘斷線測試：正常使用十分鐘，再模擬關閉聲音、拒絕權限、網路延遲與行動裝置四種條件，記錄作品意義如何改變。",
+    "caseStudy": "【真實案例】Whitney 於 2026-12-05 14:00 舉辦《artport》展覽導覽，透過共同討論介紹精選作品；活動主圖為 Memo Akten 與 Katie Hofstadter 2026 年《The Thinking Ocean》影像。展覽《artport: A History of Internet Art》持續至 2027-03-28。",
+    "sourceFact": "Whitney 官方頁列出導覽於六樓進行、隨門票免費、無須預約但名額有限；展覽聚焦網路藝術史。",
+    "coreHypothesis": "若把網路藝術拆成介面、協議、時間與行為，策展人能從靜態圖像評論轉向理解作品的系統條件。",
+    "underlyingNeed": "建立能描述動態、互動與技術依賴作品的共同分析語言。",
+    "realConstraints": "平台與瀏覽器快速更新；外部服務可能停止；程式碼與觀眾資料涉及權利與隱私；導覽時間有限。",
+    "leverage": "四層拆解可複用於 AI 藝術、互動裝置、AR、遊戲與社群媒體作品。",
+    "statusAsOf": "2026-12-05",
+    "latestUpdate": "Whitney 官方活動頁列出 2026-12-05 14:00 導覽，展覽頁顯示《artport: A History of Internet Art》持續至 2027-03-28。",
+    "references": [
+      "https://whitney.org/events/64870",
+      "https://whitney.org/exhibitions/artport-history-internet-art"
+    ],
+    "photos": [
+      {
+        "url": "https://whitneymedia.org/assets/image/833232/large_Lead_Image.jpg",
+        "caption": "Memo Akten、Katie Hofstadter《The Thinking Ocean》，2026，錄像靜幀；Whitney《artport》導覽官方主圖。",
+        "credit": "Courtesy the artists；Whitney Museum of American Art",
+        "source": "https://whitney.org/events/64870",
+        "verified": "2026-12-05"
+      }
+    ],
+    "rawText": "【來源事實】Whitney 於 2026-12-05 舉辦《artport》導覽，展覽持續至 2027-03-28，主圖為《The Thinking Ocean》2026 年影像。\n【策展推論】網路作品若只看截圖，會漏掉協議、時間與觀眾行為；四層拆解能補回系統證據。\n【原創模擬】以斷線、拒絕權限、延遲與換裝置測試同一作品。\n【查證日期】2026-12-05"
   }
 ]
