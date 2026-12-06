@@ -3531,5 +3531,251 @@
       ],
       "reading": "街網讓觀眾能從多個方向進入開放展區，出營後相似的地平線也容易讓回程失去線索。可在營地邊界設可雙向辨認的編號地標，夜間另測辨識距離。"
     }
+  },
+  {
+    "svg": "tabakalera-tobacco-factory",
+    "kind": "工業再生",
+    "t": "聖塞巴斯提安 Tabakalera｜菸廠轉為文化中心",
+    "sub": "聖塞巴斯提安，西班牙",
+    "data": "Tabakalera 進駐市中心的舊菸廠，改造後於 2015 年以當代文化中心重新開放。",
+    "move": "利用可辨認的工業外殼建立城市入口，再由公共區分流至不同文化活動。",
+    "take": "在舊廠平面標出自由通行區及活動入口，實測訪客在第一個岔路能否辨認目的地。",
+    "beats": [
+      "沿街看見舊廠",
+      "移向前方入口",
+      "進入公共區",
+      "依活動分流",
+      "回到街道"
+    ],
+    "link": "https://www.tabakalera.eus/en/about-us/the-building/",
+    "src": "Tabakalera",
+    "date": "2026-12-07",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tabakalera_entrance_in_Donostia-San_Sebastian_(01).jpg/960px-Tabakalera_entrance_in_Donostia-San_Sebastian_(01).jpg",
+    "alt": "Tabakalera 舊菸廠改建後的入口",
+    "credit": "Unuaiga｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Tabakalera_entrance_in_Donostia-San_Sebastian_(01).jpg",
+    "system": {
+      "form": [
+        "街道",
+        "舊廠外殼",
+        "文化活動空間"
+      ],
+      "route": [
+        "抵達入口",
+        "公共區辨向",
+        "依活動轉入"
+      ],
+      "perception": [
+        "廠房立面",
+        "入口開口",
+        "室內指引"
+      ],
+      "reading": "舊廠外觀能清楚標示目的地，但多個節目共用建築時，入內後仍容易迷失方向。可保留外部地標，並在首個分流口提供同一套樓層與節目標示。"
+    }
+  },
+  {
+    "svg": "stockholm-vasa-multilevel-display",
+    "kind": "展示設計",
+    "t": "斯德哥爾摩瓦薩博物館｜多層視點讀一艘船",
+    "sub": "斯德哥爾摩，瑞典",
+    "data": "瓦薩博物館展示瓦薩號原船，館方平面圖配置多層參觀區及語音導覽節點。",
+    "move": "以同一展品串起多層觀看，讓船體比例與局部構造分別在適合的高度被理解。",
+    "take": "在剖面上替每層指定一個互補的觀察部位，再測試不同視高是否看得見。",
+    "beats": [
+      "入廳辨認船體",
+      "沿低處看船腹",
+      "上行調整視角",
+      "比對高處構造",
+      "回到全船視點"
+    ],
+    "link": "https://www.vasamuseet.se/globalassets/vasamuseet/bilder/besok/audioguide/t_orienteringskarta-vasamuseet-240319.pdf#page=1",
+    "src": "Vasa Museum",
+    "date": "2026-12-07",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Inside-vasa-museum.jpg/960px-Inside-vasa-museum.jpg",
+    "alt": "瓦薩博物館內的瓦薩號船體實景",
+    "credit": "Oscarthecat｜公眾領域｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Inside-vasa-museum.jpg",
+    "system": {
+      "form": [
+        "原船",
+        "多層參觀區",
+        "解說節點"
+      ],
+      "route": [
+        "入廳遠望",
+        "跨層比較",
+        "回看全船"
+      ],
+      "perception": [
+        "船體輪廓",
+        "側視尺度",
+        "局部細節"
+      ],
+      "reading": "跨層換位讓巨大物件逐段可讀，但觀眾也容易忘記局部在整體上的位置。每層可用同一張船體輪廓標出當層視點，並從坐姿測試欄杆是否遮擋。"
+    }
+  },
+  {
+    "svg": "barcelona-sagrada-familia-nave",
+    "kind": "歷史建築",
+    "t": "巴塞隆納聖家堂｜分枝柱與彩色天光",
+    "sub": "巴塞隆納，西班牙",
+    "data": "聖家堂室內以森林般的分枝柱組構中殿，日光由彩色玻璃窗進入。",
+    "move": "以柱列引導水平行走，再用分枝節點和彩光拉高視線。",
+    "take": "沿軸線取三個位置，比較由低處朝高處看時，哪一組構件最易辨識。",
+    "beats": [
+      "進入中殿",
+      "沿柱列行進",
+      "抬頭看柱頂",
+      "側移比較彩光",
+      "回看室內整體"
+    ],
+    "link": "https://sagradafamilia.org/documents/20142/1693659/SF_Booklet_09_20260227_digital_AF.pdf/96d648e4-1172-58bd-fa7b-886ebb516b36#page=5",
+    "src": "Basílica de la Sagrada Família",
+    "date": "2026-12-07",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Bas%C3%ADlica_de_la_Sagrada_Familia_interior_de_columnas.jpg/960px-Bas%C3%ADlica_de_la_Sagrada_Familia_interior_de_columnas.jpg",
+    "alt": "聖家堂中殿分枝柱實景",
+    "credit": "Mafer Arenas｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_la_Sagrada_Familia_interior_de_columnas.jpg",
+    "system": {
+      "form": [
+        "中殿",
+        "分枝柱",
+        "高處拱頂"
+      ],
+      "route": [
+        "入殿",
+        "循柱列",
+        "側移回看"
+      ],
+      "perception": [
+        "側窗彩光",
+        "柱身",
+        "高處分枝"
+      ],
+      "reading": "分枝柱讓柱身與高處構造可沿視線連續閱讀，彩光則使焦點隨時段改變。可採兩個時段比對照片，將固定導覽停點設在兩種光況都易辨認的位置。"
+    }
+  },
+  {
+    "svg": "aarhus-moesgaard-slope-threshold",
+    "kind": "地下光庭",
+    "t": "奧胡斯 Moesgaard｜坡地採光入口與下層展廳",
+    "sub": "奧胡斯，丹麥",
+    "data": "Moesgaard 博物館嵌入坡地，屋頂可步行。入口大廳連接不同展區，往下可經演化階梯進入史前展覽。",
+    "move": "把坡地入口與大廳當成由戶外光線轉向下層展示的定向節點。",
+    "take": "畫出坡面、入口與下層展區的剖面，在開始下降前指出展區入口與回程方向。",
+    "beats": [
+      "沿坡地接近",
+      "辨認入口",
+      "進大廳選向",
+      "往下進入展區",
+      "返回大廳辨向"
+    ],
+    "link": "https://moesgaardmuseum.dk/en/visit-us/building-and-landscape",
+    "src": "Moesgaard Museum",
+    "date": "2026-12-07",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/MoMu_(hovedindgang)_01.jpg/960px-MoMu_(hovedindgang)_01.jpg",
+    "alt": "Moesgaard 博物館坡地下的主入口實景",
+    "credit": "RhinoMind｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:MoMu_(hovedindgang)_01.jpg",
+    "system": {
+      "form": [
+        "坡地屋頂",
+        "採光入口",
+        "下層展區"
+      ],
+      "route": [
+        "由坡面接近",
+        "大廳分流",
+        "向下進展"
+      ],
+      "perception": [
+        "戶外天光",
+        "入口光差",
+        "展區視線收束"
+      ],
+      "reading": "坡地上的入口先提供戶外方向，觀眾下樓後則可能失去原本的地景參照。可讓分流標示從大廳延續到下層，並實測回程時是否仍看得見。"
+    }
+  },
+  {
+    "svg": "glenstone-pavilions-water-court",
+    "kind": "光線與典藏",
+    "t": "格倫斯通美術館｜水庭與典藏展間的光線轉場",
+    "sub": "波托馬克，美國",
+    "data": "Glenstone 的 Pavilions 以面向水庭的玻璃通道連接展間。館方指出，自然採光是建築設計重點。",
+    "move": "讓水庭提供可反覆辨認的共同視點，再以展間入口切換觀看尺度。",
+    "take": "在連通廊與展牆各設量測點，分時記錄照度及水面反光，再安排光敏感作品。",
+    "beats": [
+      "進入展館",
+      "沿水庭定向",
+      "由廊道轉入展間",
+      "近看作品",
+      "回到水庭視線"
+    ],
+    "link": "https://www.glenstone.org/wp-content/uploads/2021/11/Glenstone-Architectural-Fact-Sheet.pdf#page=3",
+    "src": "Glenstone",
+    "date": "2026-12-07",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Glenstone_23.jpg/1280px-Glenstone_23.jpg",
+    "alt": "格倫斯通 Pavilions 水庭與周邊建築",
+    "credit": "Sdkb｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Glenstone_23.jpg",
+    "system": {
+      "form": [
+        "獨立展間",
+        "玻璃連通廊",
+        "水庭"
+      ],
+      "route": [
+        "入館定向",
+        "沿庭轉場",
+        "進展間"
+      ],
+      "perception": [
+        "水面天光",
+        "廊道視景",
+        "展間光線"
+      ],
+      "reading": "共用水庭讓分散的展間維持方向感，也造成亮廊與展室間的亮度差。可先在入口設緩衝，再以分時照度決定首件展品與閱讀點。"
+    }
+  },
+  {
+    "svg": "bruges-triennial-skyscraper-whale",
+    "kind": "地方藝術祭",
+    "t": "布魯日三年展｜運河上的《Skyscraper》",
+    "sub": "布魯日，比利時",
+    "data": "2018 年布魯日三年展中，StudioKCA 以回收塑膠製作鯨形裝置，設在揚・范艾克廣場旁的運河。",
+    "move": "利用水面與廣場構成遠近兩讀，先認出鯨形，再解讀材料來源。",
+    "take": "把全景觀看區退離狹窄岸線，在較寬的廣場配置材料解說與停留點。",
+    "beats": [
+      "沿街到達運河",
+      "辨認鯨形剪影",
+      "移至不同岸線視點",
+      "停看材料解說",
+      "回到廣場主路"
+    ],
+    "link": "https://triennalebrugge.be/en/installations/skyscraper-the-bruges-whale",
+    "src": "Triënnale Brugge",
+    "date": "2026-12-07",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Skyscraper_(the_Bruges_Whale)_-_Studio_KCA.jpg/500px-Skyscraper_(the_Bruges_Whale)_-_Studio_KCA.jpg",
+    "alt": "布魯日運河中的《Skyscraper》鯨形裝置實景",
+    "credit": "StudioKCA；攝影 Matthias Desmedt｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Skyscraper_(the_Bruges_Whale)_-_Studio_KCA.jpg",
+    "system": {
+      "form": [
+        "運河",
+        "鯨形裝置",
+        "鄰接廣場"
+      ],
+      "route": [
+        "沿街接近",
+        "沿岸選位",
+        "退回廣場"
+      ],
+      "perception": [
+        "跨水面剪影",
+        "近距材料",
+        "城市背景"
+      ],
+      "reading": "運河讓觀眾自然保持距離，能先讀到完整題材，但同一岸線集中停看會壓縮通行。可把材料故事設在較寬的廣場，並用另一個視角分散遠觀人潮。"
+    }
   }
 ]
