@@ -3777,5 +3777,251 @@
       ],
       "reading": "運河讓觀眾自然保持距離，能先讀到完整題材，但同一岸線集中停看會壓縮通行。可把材料故事設在較寬的廣場，並用另一個視角分散遠觀人潮。"
     }
+  },
+  {
+    "svg": "milan-prada-distillery",
+    "kind": "工業再生",
+    "t": "米蘭普拉達基金會｜蒸餾廠與新展館",
+    "sub": "米蘭，義大利",
+    "data": "OMA 將舊蒸餾廠改為基金會米蘭館，七棟既有建物與 Podium、Cinema、Torre 三棟新建物共同構成園區。",
+    "move": "以院落銜接不同尺度的展間，讓跨棟步行本身成為展覽的停頓。",
+    "take": "以院落為定位點，從每個門口測試能否找到下一棟與原路出口。",
+    "beats": [
+      "抵達街道入口",
+      "進院落辨向",
+      "訪一棟舊館",
+      "穿院轉入新館",
+      "回院確認出口"
+    ],
+    "link": "https://www.fondazioneprada.org/visit/visit-milan/?lang=en",
+    "src": "Fondazione Prada",
+    "date": "2026-12-08",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Torre_and_Dposito_of_Fondazione_Prada_in_Milan.jpg/960px-Torre_and_Dposito_of_Fondazione_Prada_in_Milan.jpg",
+    "alt": "米蘭普拉達基金會的 Torre 與 Deposito",
+    "credit": "Su.formenti｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Torre_and_Dposito_of_Fondazione_Prada_in_Milan.jpg",
+    "system": {
+      "form": [
+        "既有廠房",
+        "共用院落",
+        "新建展館"
+      ],
+      "route": [
+        "街道入口",
+        "院落分流",
+        "跨棟回遊"
+      ],
+      "perception": [
+        "舊屋輪廓",
+        "院落開景",
+        "新館高度"
+      ],
+      "reading": "新舊建物的尺度差讓觀眾較容易辨認不同節點。展覽若跨棟，天候和關閉的館門都可能打斷路徑，可把當日開放資訊放在院落入口並標示有遮蔽的替代路線。"
+    }
+  },
+  {
+    "svg": "cleveland-armor-court",
+    "kind": "展示設計",
+    "t": "克里夫蘭藝術博物館｜盔甲展廳的中央群像",
+    "sub": "克里夫蘭，美國",
+    "data": "克里夫蘭藝術博物館 210A 為 Jack、Joseph 與 Morton Mandel 盔甲展廳。實景照可見中央騎乘盔甲與周邊展陳。",
+    "move": "用中央立體群像建立遠距焦點，再把材料與工藝的細讀留給周邊。",
+    "take": "以平面同時測試三個進入角度，保留可環看中央展件的空間及繞行路徑。",
+    "beats": [
+      "入廳先看中央",
+      "選一側靠近",
+      "改角度比較輪廓",
+      "移至周邊細讀",
+      "回看中央群像"
+    ],
+    "link": "https://www.clevelandart.org/about/press/july-exhibitions-and-event-listings-cleveland-museum-art-1",
+    "src": "Cleveland Museum of Art",
+    "date": "2026-12-08",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cleveland_Armor_Court.jpg/960px-Cleveland_Armor_Court.jpg",
+    "alt": "克里夫蘭藝術博物館盔甲展廳實景",
+    "credit": "Erik Drost｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cleveland_Armor_Court.jpg",
+    "system": {
+      "form": [
+        "中央群像",
+        "周邊展櫃",
+        "環看通道"
+      ],
+      "route": [
+        "入口遠望",
+        "側向靠近",
+        "周邊細讀"
+      ],
+      "perception": [
+        "群像剪影",
+        "金屬高光",
+        "局部工藝"
+      ],
+      "reading": "中央群像讓觀眾先建立盔甲與身體尺度的關係，但停留會擠壓周邊展示的通行空間。可把說明放在側向退縮點，並從不同高度檢查金屬反光。"
+    }
+  },
+  {
+    "svg": "florence-pazzi-chapel",
+    "kind": "歷史建築",
+    "t": "佛羅倫斯帕齊禮拜堂｜灰石輪廓與穹頂",
+    "sub": "佛羅倫斯，義大利",
+    "data": "帕齊禮拜堂位於聖十字聖殿建築群，兼作家族禮拜堂與方濟會會議空間。室內灰色石材勾勒牆面、拱與穹頂的關係。",
+    "move": "以灰石線條為視覺索引，先讀平面對稱，再循拱線上看穹頂。",
+    "take": "用兩種明度的線條在模型上標記主要支撐與次要構件，從入口檢查層次是否清楚。",
+    "beats": [
+      "沿修道院庭院接近",
+      "過門廊",
+      "辨認室內主軸",
+      "抬頭追拱線",
+      "回望入口"
+    ],
+    "link": "https://www.santacroceopera.it/en/places/pazzi-chapel/",
+    "src": "Opera di Santa Croce",
+    "date": "2026-12-08",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Firenze_Basilica_di_Santa_Croce_Chiostro_Cappella_dei_Pazzi_Interno.jpg/960px-Firenze_Basilica_di_Santa_Croce_Chiostro_Cappella_dei_Pazzi_Interno.jpg",
+    "alt": "帕齊禮拜堂室內灰石構件與穹頂",
+    "credit": "Zairon｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Firenze_Basilica_di_Santa_Croce_Chiostro_Cappella_dei_Pazzi_Interno.jpg",
+    "system": {
+      "form": [
+        "庭院門廊",
+        "中央室",
+        "拱與穹頂"
+      ],
+      "route": [
+        "從庭院接近",
+        "進室定向",
+        "停看回望"
+      ],
+      "perception": [
+        "灰石對比",
+        "拱線延伸",
+        "穹頂高處"
+      ],
+      "reading": "灰石與淺牆的對比讓構造層級一眼可讀，正面觀看卻容易略過側向空間。可安排一次側移停看，用斜視補足平面與剖面的關係。"
+    }
+  },
+  {
+    "svg": "nyc-911-museum-pavilion-atrium",
+    "kind": "地下光庭",
+    "t": "紐約 911 紀念博物館｜玻璃中庭與地下展層",
+    "sub": "紐約，美國",
+    "data": "紀念博物館的地面入口館設玻璃中庭，置入兩件原雙塔立面的鋼製三叉柱。主要參觀路線往地下展層延伸。",
+    "move": "以地面天光照見原構件，讓下行前先建立原址與展件的關係。",
+    "take": "把入口採光區和地下第一個分流點畫在同一剖面，檢查入暗前能否找到方向並預留停看位置。",
+    "beats": [
+      "自紀念廣場接近",
+      "進玻璃中庭",
+      "停望鋼構",
+      "循路下行",
+      "在地下展區重新定向"
+    ],
+    "link": "https://www.911memorial.org/sites/default/files/inline-files/911%20Memorial%20%26%20Museum%20Institutional%20Backgrounder.pdf#page=10",
+    "src": "National September 11 Memorial & Museum",
+    "date": "2026-12-08",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2016_9-11_Museum_tridents_closeup_of_top.jpg/960px-2016_9-11_Museum_tridents_closeup_of_top.jpg",
+    "alt": "911 紀念博物館玻璃中庭內三叉鋼柱上端",
+    "credit": "Beyond My Ken｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2016_9-11_Museum_tridents_closeup_of_top.jpg",
+    "system": {
+      "form": [
+        "紀念廣場",
+        "玻璃中庭",
+        "地下展層"
+      ],
+      "route": [
+        "由廣場入館",
+        "望鋼構",
+        "下行再定向"
+      ],
+      "perception": [
+        "天光",
+        "原鋼柱",
+        "下層視線收束"
+      ],
+      "reading": "玻璃中庭讓原構件在下行前可見，日光也標出地面和地下的分界。轉暗時導向可能不易辨認，可把停看移離主通道，並在下降前後重複方向提示。"
+    }
+  },
+  {
+    "svg": "los-angeles-broad-veil-vault",
+    "kind": "光線與典藏",
+    "t": "洛杉磯 The Broad｜採光外殼與典藏庫",
+    "sub": "洛杉磯，美國",
+    "data": "The Broad 以多孔外殼與中央典藏庫構成兩個主要部分，三樓展廳以天窗過濾北向漫射光。",
+    "move": "讓自然光集中在公眾觀看場域，並讓典藏保存有可獨立管理的空間。",
+    "take": "將展牆、庫房、過渡區畫在同一剖面，為光敏感展件建立分時照度記錄。",
+    "beats": [
+      "由街道辨認外殼",
+      "進入基座",
+      "上行經典藏庫體",
+      "進入採光展廊",
+      "循回程離館"
+    ],
+    "link": "https://www.thebroad.org/about/building",
+    "src": "The Broad",
+    "date": "2026-12-08",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Exterior_of_the_Broad_Museum_in_Downtown_LA.jpg/960px-Exterior_of_the_Broad_Museum_in_Downtown_LA.jpg",
+    "alt": "The Broad 美術館多孔外殼的街道實景",
+    "credit": "Leviclancy｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Broad_Museum_in_Downtown_LA.jpg",
+    "system": {
+      "form": [
+        "多孔外殼",
+        "中央典藏庫",
+        "上部展廊"
+      ],
+      "route": [
+        "街道入口",
+        "上行入展",
+        "展廊回遊"
+      ],
+      "perception": [
+        "外殼孔洞",
+        "頂部漫射",
+        "展牆光曝"
+      ],
+      "reading": "頂部漫射使大展廳保有均勻感，但照度仍會隨天候與牆面位置改變。可先測各展牆與作品表面的照度，再依媒材調整遮光和展期。"
+    }
+  },
+  {
+    "svg": "nantes-voyage-pink-line",
+    "kind": "地方藝術祭",
+    "t": "南特藝術之旅｜2012 年街道粉線",
+    "sub": "南特，法國",
+    "data": "2012 年的 Le Voyage à Nantes 以地面粉紅線串連散布市區的節點。主辦方現行常設步行路徑採用綠線。 2012 年路線資料：https://cahiers-nantais.fr/index.php?id=1221",
+    "move": "把路標放在步行地面，使不同展點共享一套連續導引。",
+    "take": "在複雜路口實測地面線條的辨認距離，並在易被人群遮蔽處加入直立指引。",
+    "beats": [
+      "找到起點",
+      "沿粉線進街區",
+      "離線停看",
+      "重新找到線",
+      "移向下一站"
+    ],
+    "link": "https://www.levoyageanantes.fr/en/to-see/the-endless-journey/",
+    "src": "Le Voyage à Nantes；Les Cahiers nantais（2012 路線）",
+    "date": "2026-12-08",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Le_fil_rose_(Le_Voyage_%C3%A0_Nantes)_(7727588330).jpg/500px-Le_fil_rose_(Le_Voyage_%C3%A0_Nantes)_(7727588330).jpg",
+    "alt": "2012 年南特藝術之旅街道上的粉紅導引線",
+    "credit": "Jean-Pierre Dalbéra｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Le_fil_rose_(Le_Voyage_%C3%A0_Nantes)_(7727588330).jpg",
+    "system": {
+      "form": [
+        "城市街巷",
+        "連續地面線",
+        "沿線展點"
+      ],
+      "route": [
+        "找到路線",
+        "離線停留",
+        "回線續行"
+      ],
+      "perception": [
+        "地面色帶",
+        "路口辨向",
+        "展點視線"
+      ],
+      "reading": "一條連續色帶可降低逐站查地圖的負擔，但在線條中斷、積水或人多時容易失讀。可在路口補上同色直立標記，並實測暫離主線的觀眾能否找回路徑。"
+    }
   }
 ]
