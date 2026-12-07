@@ -33653,5 +33653,240 @@
       }
     ],
     "rawText": "【來源事實】Met 的 Winter Joy! 將圖畫書閱讀連結館藏，服務十八個月至六歲兒童及照顧者。【策展推論】先從作品證據生成故事可避免書本文字壟斷解讀。【原創模擬】使用先物後書四步比較孩子故事與繪本文本。【查證日期】2026-12-07"
+  },
+  {
+    "id": "daily-2026-12-08-curator-worldview-without-label-cage",
+    "daily": true,
+    "date": "2026-12-08",
+    "category": "專業策展人課題",
+    "lens": "分類權力、作品內部證據與世界觀建構",
+    "source": "Whitney Museum of American Art 官方展覽頁｜The Lost World: The Art of Minnie Evans",
+    "title": "當藝術家的夢境、宗教、家族與自然意象彼此纏繞時，策展人如何避免以「局外藝術」快速收編，改用作品內部證據呈現一套自成體系的世界觀？",
+    "summary": "以 Whitney 的 Minnie Evans 回顧展為案例，建立「圖像反覆、材料轉換、生命脈絡、藝術家自述」四層證據表，讓分類服務觀看，而不取代作品。",
+    "questions": [
+      "展覽標題與分類詞是由藝術家、策展人、收藏史還是市場制度提出？",
+      "哪些眼睛、臉孔、天使、植物與對稱結構在不同年代反覆出現？",
+      "這些反覆圖像的變化能否支持一套內在世界觀，而非只被稱為風格？",
+      "作品的紙張、鉛筆、蠟筆、油彩與拼貼如何改變觀看節奏與意義？",
+      "藝術家的 Afro-Caribbean heritage、宗教、神話與地方自然環境，哪些有文件證據，哪些仍是策展推論？",
+      "「自學」「民間」「局外」等詞會替觀眾打開什麼，又會遮住什麼？",
+      "策展人是否把神祕性浪漫化，卻忽略藝術家長期、有紀律的形式研究？",
+      "藝術家曾使用的「lost world」概念如何被保留，而不是被策展語言完全改寫？",
+      "展線能否讓觀眾先辨認作品內部規律，再閱讀傳記與分類史？",
+      "若移除所有類型標籤，觀眾仍能從作品證據描述這套世界如何運作嗎？"
+    ],
+    "strategy": "使用「四層世界觀證據表」：先記錄圖像反覆，再追材料與尺度變化，接著補入可查證的生命脈絡，最後才檢視分類詞的歷史與代價。",
+    "task": "選三件 Minnie Evans 不同年代作品，逐件只寫可見的反覆圖像、空間規則與材料變化；完成後才加入兩條可查證生平資料，並刪除一個沒有證據支撐的分類形容詞。",
+    "training": "四十五分鐘「標籤撤除」訓練：十五分鐘遮住展標看圖，十五分鐘建立圖像規則，十五分鐘讀官方資料並標色區分新增事實、合理推論與仍待驗證之處。",
+    "caseStudy": "【真實案例】Whitney Museum 的 The Lost World: The Art of Minnie Evans 於 2026-08-22 至 2027-01-10 展出。官方資料指出 Evans 將 Afro-Caribbean heritage、神話、宗教、流行文化、裝飾藝術與北卡羅來納州 Wilmington 的自然環境結合於數百件繪畫與拼貼；展覽由 High Museum 組織，Whitney 版本由 Barbara Haskell 與 Caroline Webb 負責。",
+    "sourceFact": "Whitney 官方頁確認展期、展出樓層、藝術家圖像來源、1975 年 Whitney 個展歷史、策展團隊與多張 2026 年現場照片。",
+    "coreHypothesis": "先讓觀眾辨認作品內部反覆規則，再揭示分類史，可降低類型標籤對作品的先行封閉。",
+    "underlyingNeed": "讓不依循主流學院路徑的藝術家保有複雜性、方法與知識權，而不是只以身分或神祕傳記被觀看。",
+    "realConstraints": "藝術家已逝；自述檔案有限；分類詞有既存學術史；觀眾需要入口但入口可能迅速變成定論。",
+    "leverage": "四層世界觀證據表可複用於民間藝術、自學藝術、靈性藝術、原住民族藝術與被市場類型化的創作者。",
+    "statusAsOf": "2026-12-08",
+    "latestUpdate": "Whitney 官方頁於查證日顯示展覽仍在 Floor 8 展出至 2027-01-10，並提供 2026 年完整現場攝影。",
+    "references": [
+      "https://whitney.org/exhibitions/the-lost-world",
+      "https://whitney.org/artists/2117"
+    ],
+    "photos": [
+      {
+        "url": "https://whitneymedia.org/assets/image/833949/large_WMAA188952_MINNIE-EVANS_15_PS_FULL.jpg",
+        "caption": "The Lost World: The Art of Minnie Evans 展覽現場，白色弧形展牆依序陳列多件小尺幅作品。",
+        "credit": "Photograph by Ron Amstutz；Courtesy Whitney Museum of American Art",
+        "source": "https://whitney.org/exhibitions/the-lost-world",
+        "verified": "2026-12-08"
+      }
+    ],
+    "rawText": "【來源事實】Whitney 官方頁確認 Minnie Evans 回顧展展期、作品脈絡、策展團隊與現場照片。【策展推論】先從作品內部反覆建立世界觀，可降低「局外藝術」標籤的封閉效果。【原創模擬】四層世界觀證據表與標籤撤除訓練為 Curator OS 原創方法。【查證日期】2026-12-08"
+  },
+  {
+    "id": "daily-2026-12-08-training-beyond-materialism-evidence-matrix",
+    "daily": true,
+    "date": "2026-12-08",
+    "category": "策展思考訓練",
+    "lens": "主張拆解、關係證據與價值驗證",
+    "source": "Walker Art Center 官方展覽頁｜Walker Design Triennial: Beyond Materialism",
+    "title": "當設計展宣稱從消費與功能轉向精神、社群與能動性時，策展人如何建立可檢驗的分析矩陣，分辨物件真的改變關係，還是只換了一套療癒語彙？",
+    "summary": "以 Walker 首屆設計三年展為案例，把宏大策展主張拆成物件機制、參與者選擇、關係改變與時間證據四欄，練習讓價值判斷可被檢驗。",
+    "questions": [
+      "「超越物質主義」在展覽中被定義成反消費、靈性培養、社群能動性，還是三者並存？",
+      "每件作品具體要求觀眾做什麼，而不只是觀看一個具有道德語彙的物件？",
+      "作品提供的選擇會改變誰的行為、資源分配或合作關係？",
+      "所謂社群是既有群體、臨時觀眾，還是被策展文本想像出的集合？",
+      "傳統工藝被使用時，製作者、知識來源與利益回饋是否清楚？",
+      "政治與環境評論由材料生命週期支持，還是主要存在於文字標籤？",
+      "互動作品產生的聲音、縫製、交換或討論，是否留下可觀察的後續？",
+      "靈性或療癒語彙是否掩蓋階級、勞動、可及性與文化挪用問題？",
+      "若移除展覽總論，每件作品仍能證明它與社群或能動性的關係嗎？",
+      "哪一項主張可在展期中被追蹤、修正或反駁？"
+    ],
+    "strategy": "建立「四欄主張驗證矩陣」：策展主張、作品機制、可觀察關係改變、時間證據；任何只填得出前兩欄的作品，先標為待驗證。",
+    "task": "從展覽選三件作品，各填一列四欄矩陣；每列至少寫一個能在展場觀察或於展後回訪的指標，並把沒有證據的價值詞圈起來。",
+    "training": "六十分鐘：二十分鐘拆解一段策展總論，二十分鐘把三件作品對應到可觀察行為，二十分鐘互換矩陣，請同伴只用證據挑戰一次推論。",
+    "caseStudy": "【真實案例】Walker Design Triennial: Beyond Materialism 於 2026-10-17 至 2027-02-14 展出，首屆匯集 13 國、26 組設計者與超過 95 件作品。官方主張當代設計正從利潤與消費轉向精神培養、社群與能動性，並列舉 VESSEL 互動被毯及 Lucas Muñoz Muñoz 的聲音混合作為參與機制。",
+    "sourceFact": "Walker 官方頁確認展期、參展規模、策展團隊、展覽主張、互動作品例子與感官提醒。",
+    "coreHypothesis": "把抽象價值詞轉成作品機制與可觀察關係改變，可提升策展論述的可反駁性。",
+    "underlyingNeed": "讓社群、療癒、永續與能動性不只是正向修辭，而能對應實際設計決策。",
+    "realConstraints": "精神經驗難量化；展期有限；不同文化對療癒與社群的定義不同；互動行為不必然形成長期改變。",
+    "leverage": "四欄矩陣可複用於設計展、社會實踐、永續展覽、公共藝術與企業文化專案。",
+    "statusAsOf": "2026-12-08",
+    "latestUpdate": "Walker 官方頁於查證日確認展覽持續至 2027-02-14，並列出完整參展者、策展團隊與現場照片。",
+    "references": [
+      "https://www.walkerart.org/whats-on/walker-design-triennial-beyond-materialism/",
+      "https://www.walkerart.org/press-releases/walker-art-center-announces-title-dates-and-complete-participant-list-for-its-new-design-triennial/"
+    ],
+    "photos": [
+      {
+        "url": "https://assets.walkerart.org/uploads/2026/04/des2026_web_image_1.6_1_DT_updated.jpg",
+        "caption": "Walker Design Triennial: Beyond Materialism 展覽現場，中央木構與布料裝置把材料、身體與共同製作帶入同一空間。",
+        "credit": "Photo: Eric Mueller for Walker Art Center",
+        "source": "https://www.walkerart.org/whats-on/walker-design-triennial-beyond-materialism/",
+        "verified": "2026-12-08"
+      }
+    ],
+    "rawText": "【來源事實】Walker 官方頁確認首屆設計三年展的展期、規模、主張、策展團隊與作品機制。【策展推論】價值主張若無法對應可觀察的關係改變，就仍是待驗證假設。【原創模擬】四欄主張驗證矩陣與同伴挑戰訓練為 Curator OS 原創方法。【查證日期】2026-12-08"
+  },
+  {
+    "id": "daily-2026-12-08-participation-sewing-impact-trace",
+    "daily": true,
+    "date": "2026-12-08",
+    "category": "國際民眾參與實作",
+    "lens": "共同製作、環境影響與參與回饋",
+    "source": "Walker Art Center 官方活動頁｜Learning to Build, Building to Learn: Sewing Studio",
+    "title": "當觀眾把展覽中的共同布料縫成自己的物件時，策展人如何讓每件成品同時留下個人選擇與集體環境影響的可追蹤證據，而不把參與降成免費手作？",
+    "summary": "以 Walker 與 VESSEL、Curiosity Studio 的縫紉工作室為案例，為每次共同製作加入材料來源卡、決策卡、用途回訪與集體影響牆。",
+    "questions": [
+      "參與者是在既定圖樣內加工，還是能改變材料用途、形式與展示方式？",
+      "客製布料與回收紡織品的來源、剩料與去向是否透明？",
+      "無廢版型如何被解釋，參與者能否看見它減少了多少邊角料？",
+      "誰決定哪些成品進入展覽、被拍攝或成為館方傳播素材？",
+      "個人帶走物件後，集體成果如何仍被看見與回饋？",
+      "參與者能否選擇匿名、不被拍攝或撤回自己的故事？",
+      "手縫速度、身體能力與語言差異會讓誰較難完成？",
+      "專家指導是提供選項，還是把所有成品導向相似形式？",
+      "如何區分一次性的創作快樂與可持續的紡織減廢行為？",
+      "展後三十天能以哪一個問題回訪，確認物件仍被使用、修改或分享？"
+    ],
+    "strategy": "採用「四件套參與紀錄」：材料來源卡、參與者決策卡、剩料重量或件數、三十天用途回訪；館方只聚合集體數據，個人故事由參與者決定是否公開。",
+    "task": "為一場十人縫紉活動做一張雙面卡：正面勾選材料來源與三個自主決策，背面留下三十天後的用途回訪方式；另設一個可見的剩料收集盒。",
+    "training": "九十分鐘小型試作：三人用同一塊布自由製作，三人依版型製作；比較剩料、完成感與決策數，最後共同決定哪些數據值得公開。",
+    "caseStudy": "【真實案例】Walker 的 Learning to Build, Building to Learn: Sewing Studio 於 2026-11-19、12-10 與 2027-01-14舉行。活動邀請觀眾使用 VESSEL 為設計三年展發展的客製布料及 Curiosity Studio 回收紡織品，製作 cloth bricks 或自選物件；館方提供無廢版型、手縫工具與專家諮詢，活動免費但需依項目登記。",
+    "sourceFact": "Walker 官方活動頁確認合作組織、活動日期、回收材料、cloth bricks、無廢版型、材料先到先得與無障礙申請方式。",
+    "coreHypothesis": "當共同製作同時記錄材料流與參與者決策，手作活動才可能成為可學習、可回饋的公共實驗。",
+    "underlyingNeed": "讓民眾參與保有創作自主，也讓環境與集體影響不被愉快的活動照片取代。",
+    "realConstraints": "材料有限；不同技能造成完成差異；回訪率不穩；個資與影像同意需要清楚管理。",
+    "leverage": "四件套紀錄可複用於修繕咖啡、社區編織、公共藝術共作、循環設計課程與館舍工作坊。",
+    "statusAsOf": "2026-12-08",
+    "latestUpdate": "Walker 官方頁於查證日列出下一場 2026-12-10，並明確說明回收紡織品、cloth bricks、無廢版型與免費參與條件。",
+    "references": [
+      "https://www.walkerart.org/whats-on/learning-to-build-building-to-learn-sewing-studio/",
+      "https://www.walkerart.org/whats-on/walker-design-triennial-beyond-materialism/"
+    ],
+    "photos": [
+      {
+        "url": "https://assets.walkerart.org/uploads/2026/10/LAUREN_CURIOSITY_26-7-scaled-e1793826704333.jpg",
+        "caption": "Curiosity Studio 的共同縫紉工作現場，參與者在工作桌旁使用布料與工具。",
+        "credit": "Lauren Callis, Curiosity Studio；Courtesy the artist",
+        "source": "https://www.walkerart.org/whats-on/learning-to-build-building-to-learn-sewing-studio/",
+        "verified": "2026-12-08"
+      }
+    ],
+    "rawText": "【來源事實】Walker 官方頁確認 VESSEL、Curiosity Studio、回收材料、無廢版型、cloth bricks 與場次安排。【策展推論】共同製作若同時追蹤材料流與決策權，較可能超越一次性手作。【原創模擬】材料卡、決策卡、剩料紀錄與三十天回訪為 Curator OS 原創實作。【查證日期】2026-12-08"
+  },
+  {
+    "id": "daily-2026-12-08-family-mother-tongue-observation-tool",
+    "daily": true,
+    "date": "2026-12-08",
+    "category": "親子觀展訓練",
+    "lens": "母語觀察、跨語比較與家庭詮釋權",
+    "source": "The Museum of Modern Art 官方活動頁｜親子藝術探索 / Family Art Adventures in Mandarin",
+    "title": "當美術館為華語家庭設計導覽時，親子如何把母語變成觀察與比較的工具，而不是只把英文知識翻譯成中文？",
+    "summary": "以 MoMA 2026 年 12 月華語親子藝術探索為案例，用「孩子先命名、雙語比一比、動作驗證、家庭新造詞」四步，把語言差異轉化為觀看資源。",
+    "questions": [
+      "孩子第一眼會用哪個家庭常用詞描述材料、動作或感覺？",
+      "成人能否先保留孩子的詞，再補充館方用語，而不是立即糾正？",
+      "同一個工具或技法在中文、英文與家庭方言中有何不同聯想？",
+      "孩子可以用動作、觸覺替代物或聲音來驗證一個詞嗎？",
+      "導覽是否假設所有華語家庭共享同一種中文與文化背景？",
+      "三件作品之間，哪個詞可以比較，哪個詞只能描述其中一件？",
+      "家長是否因翻譯責任太重而失去與孩子共同探索的角色？",
+      "當孩子用英文回答時，成人能否接受語碼轉換而不要求單一語言？",
+      "無法觸摸作品時，可以用哪些安全材料模擬工具留下的痕跡？",
+      "離館後，家庭能否保留一個新造詞，並在家中找到第二個例子？"
+    ],
+    "strategy": "使用「母語看四步」：孩子先用熟悉語言命名一個痕跡；家庭比較兩種語言的差異；用動作或材料模擬驗證；最後共同創造一個最貼近觀察的新詞。",
+    "task": "選一件作品，讓孩子先說三個家庭用語；成人只補一個館方詞，接著一起用手勢模擬工具動作，最後保留一個家庭新造詞寫進觀展筆記。",
+    "training": "二十五分鐘：五分鐘孩子命名、五分鐘雙語比較、十分鐘動作或材料模擬、五分鐘互換角色，由孩子問成人「你為什麼這樣說」。",
+    "caseStudy": "【真實案例】MoMA 的親子藝術探索 / Family Art Adventures in Mandarin 於 2026-12-19 10:15–11:15 為 4–6 歲華語家庭舉行。官方說明全家將細看三件作品，分享觀察，認識藝術家與技法，並透過肢體、材料與繪畫活動探索本月「工具和技術」主題。",
+    "sourceFact": "MoMA 官方中英雙語活動頁確認日期、年齡、地點、三件作品、活動形式、門票與無障礙安排；官方圖由 Martin Seck 拍攝。",
+    "coreHypothesis": "先保留孩子的母語命名，再引入館方詞彙，可讓翻譯成為比較與詮釋，而不是單向知識輸送。",
+    "underlyingNeed": "讓多語家庭在美術館中保有語言自信、親子共同發現與文化差異的表達空間。",
+    "realConstraints": "家庭語言差異大；活動時間有限；作品不可觸摸；部分報名與場館資訊仍以英文為主。",
+    "leverage": "母語看四步可複用於新住民教育、雙語課堂、跨代觀展、家庭共讀與社區導覽。",
+    "statusAsOf": "2026-12-08",
+    "latestUpdate": "MoMA 官方頁於查證日顯示 2026-12-19 場次、線上報名、年齡與中英雙語說明仍有效。",
+    "references": [
+      "https://www.moma.org/calendar/events/11931",
+      "https://www.moma.org/m/family-programs"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMDYvMnc3NGRmcm5mYV9GQUFNX0RlY180XzYuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgNzc1eDUyNV4gLWdyYXZpdHkgQ2VudGVyIC1jcm9wIDc3NXg1MjUrMCswIl1d/FAAM%20Dec%204-6.jpg?sha=54307f4493a4cbab",
+        "caption": "孩子與成人在 MoMA 展廳地面共同進行藝術活動，呈現親子一起觀察與動手的學習情境。",
+        "credit": "Photo: Martin Seck；Courtesy The Museum of Modern Art",
+        "source": "https://www.moma.org/calendar/events/11931",
+        "verified": "2026-12-08"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方雙語頁確認華語親子藝術探索的日期、年齡、三件作品、工具與技術主題及活動方式。【策展推論】母語先行可把翻譯從答案傳遞轉成觀察比較。【原創模擬】母語看四步與家庭新造詞為 Curator OS 原創練習。【查證日期】2026-12-08"
+  },
+  {
+    "id": "daily-2026-12-08-life-reset-with-reentry-cue",
+    "daily": true,
+    "date": "2026-12-08",
+    "category": "人生策展課題",
+    "lens": "節奏設計、感官重置與日常再進入",
+    "source": "Walker Art Center 官方活動頁｜Sound Baths at the Walker: Winter 2026",
+    "title": "當生活被工作節奏推得只剩反應時，如何策展一個包含聲音、手作與離場轉換的六十分鐘重置儀式，使平靜不只停留在活動現場？",
+    "summary": "以 Walker 冬季 Sound Baths 為案例，設計「進場降速、單一感官錨點、手作外化、離場微行動」四段式重置，並以隔日回訪檢查是否真正回到生活。",
+    "questions": [
+      "你進場前最明顯的身體訊號是呼吸、肩頸、心跳、胃部還是思緒速度？",
+      "六十分鐘內要減少哪一種刺激，而不是再加入更多自我改善任務？",
+      "聲音、光線或坐臥姿勢中，哪一項最能成為穩定的感官錨點？",
+      "若某種聲音讓你不舒服，你是否保有移動、離場或改用耳塞的選擇？",
+      "手作活動是在產生成品壓力，還是協助把模糊感受外化？",
+      "你能否用一個幾何形、三個字或一種顏色記錄當下狀態？",
+      "活動結束到重新看手機之間，需要多長的過渡空白？",
+      "哪一個小物、聲音或動作可以成為隔日重返此狀態的線索？",
+      "如何避免把一次平靜誤認為已解決造成耗損的工作或關係結構？",
+      "隔天要觀察哪個具體行為，判斷重置是否改變了你的選擇？"
+    ],
+    "strategy": "設計「四段重置」：十分鐘降低輸入、二十分鐘固定單一感官錨點、二十分鐘以簡單手作外化狀態、十分鐘寫下一個離場後可完成的微行動。",
+    "task": "今晚設定六十分鐘：關閉通知，播放單一連續聲音或保持安靜，畫一個重複幾何圖樣，最後只寫明天第一個可減少耗損的五分鐘行動。",
+    "training": "連續三天記錄進場前後的思緒速度（1–5）、身體緊繃（1–5）與隔日是否完成微行動；只把有行為轉移的元素留下。",
+    "caseStudy": "【真實案例】Walker 的 Sound Baths at the Walker 冬季場次為 2026-12-10、12-17 與 2027-01-14。每場包含兩次 60 分鐘聲音浴，以及手作與健康工作坊；12-10 Winter Reset 包含刺繡曼陀羅與創意星盤活動，活動屬 Free Thursday Nights，免費但需登記。",
+    "sourceFact": "Walker 官方頁確認日期、時段、60 分鐘聲音浴、crystal bowls、gongs、chimes、手作活動、免費入場、容量限制與無障礙聯絡方式。",
+    "coreHypothesis": "把平靜經驗接上一個可攜帶的感官線索與隔日微行動，比只追求現場放鬆更可能改變日常節奏。",
+    "underlyingNeed": "在高反應生活中重新取得注意力、身體選擇與行動節奏的主導權。",
+    "realConstraints": "聲音浴效果因人而異；某些感官刺激可能不適；活動容量有限；結構性壓力不能只靠個人儀式解決。",
+    "leverage": "四段重置可複用於下班轉場、創作卡住、長途移動、會議後降速與睡前儀式。",
+    "statusAsOf": "2026-12-08",
+    "latestUpdate": "Walker 官方頁於查證日顯示 2026-12-10 Winter Reset 即將舉行，列出完整活動時程、帶領者與無障礙資訊。",
+    "references": [
+      "https://www.walkerart.org/whats-on/sound-baths-at-the-walker-winter-2026/",
+      "https://www.walkerart.org/calendar/?date=2026-12-07"
+    ],
+    "photos": [
+      {
+        "url": "https://assets.walkerart.org/uploads/2026/11/peli2024ftn1219_006-scaled.jpeg",
+        "caption": "Walker Winter Solstice Sound Bath 現場，參與者在藍光空間中坐臥，帶領者使用頌缽進行聲音體驗。",
+        "credit": "Photo: Kameron Herndon for Walker Art Center",
+        "source": "https://www.walkerart.org/whats-on/sound-baths-at-the-walker-winter-2026/",
+        "verified": "2026-12-08"
+      }
+    ],
+    "rawText": "【來源事實】Walker 官方頁確認冬季聲音浴的日期、60 分鐘場次、聲音媒材、手作活動與參與限制。【策展推論】離場線索與隔日微行動可把現場平靜連回日常。【原創模擬】四段重置與三日追蹤為 Curator OS 原創練習，不構成醫療建議。【查證日期】2026-12-08"
   }
 ]
