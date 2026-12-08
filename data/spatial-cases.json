@@ -4023,5 +4023,251 @@
       ],
       "reading": "一條連續色帶可降低逐站查地圖的負擔，但在線條中斷、積水或人多時容易失讀。可在路口補上同色直立標記，並實測暫離主線的觀眾能否找回路徑。"
     }
+  },
+  {
+    "svg": "lodz-manufaktura-square",
+    "kind": "工業再生",
+    "t": "羅茲 Manufaktura｜紡織廠與中央廣場",
+    "sub": "羅茲，波蘭",
+    "data": "昔日 Izrael Poznański 紡織工廠園區改為商業、休閒與文化場域，舊紅磚廠房圍繞公共廣場。",
+    "move": "以廣場作為跨棟分流點，使不同營運時段的活動仍共用抵達路徑。",
+    "take": "在廣場疊畫通勤、等候和活動三種動線，預留可直達館舍的通道。",
+    "beats": [
+      "辨認紅磚立面",
+      "進入廣場",
+      "選定目的館舍",
+      "穿越或側停",
+      "回廣場轉場"
+    ],
+    "link": "https://www.manufaktura.com/site/520/history/",
+    "src": "Manufaktura",
+    "date": "2026-12-09",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%C5%81%C3%B3d%C5%BA_Manufaktura_plac_(01).jpg/960px-%C5%81%C3%B3d%C5%BA_Manufaktura_plac_(01).jpg",
+    "alt": "羅茲 Manufaktura 舊紡織廠園區廣場",
+    "credit": "Аимаина хикари｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:%C5%81%C3%B3d%C5%BA_Manufaktura_plac_(01).jpg",
+    "system": {
+      "form": [
+        "舊廠房",
+        "公共廣場",
+        "新用途"
+      ],
+      "route": [
+        "街道抵達",
+        "廣場分流",
+        "跨棟回遊"
+      ],
+      "perception": [
+        "紅磚輪廓",
+        "廣場開景",
+        "館舍入口"
+      ],
+      "reading": "廣場把分散用途接成可辨識的園區，但臨時活動可能蓋住館門或擠占穿越路徑。可在活動配置圖先保留兩條可直視入口的路線，再安排攤位與停留。"
+    }
+  },
+  {
+    "svg": "met-dendur-reflecting-pool",
+    "kind": "展示設計",
+    "t": "紐約大都會博物館｜丹鐸神廟與映水池",
+    "sub": "紐約，美國",
+    "data": "大都會博物館以光線和映水池喚起丹鐸神廟原址努比亞的環境，水面借指尼羅河。",
+    "move": "把水池當成觀眾與石構之間的距離，而讓動線從側邊逐步揭露神廟輪廓。",
+    "take": "畫出水池與側向路徑，標記哪裡讀整體、哪裡可以停下讀雕刻。",
+    "beats": [
+      "進廳辨認神廟",
+      "隔水遠望",
+      "沿側向靠近",
+      "停看石構細節",
+      "回望整體"
+    ],
+    "link": "https://www.metmuseum.org/pt/perspectives/met-360-dendur",
+    "src": "The Metropolitan Museum of Art",
+    "date": "2026-12-09",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Temple_of_Dendur-Metropolitan_Museum_of_Art.jpg/960px-Temple_of_Dendur-Metropolitan_Museum_of_Art.jpg",
+    "alt": "大都會博物館展廳中的丹鐸神廟",
+    "credit": "Yair Haklai｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Dendur-Metropolitan_Museum_of_Art.jpg",
+    "system": {
+      "form": [
+        "大展廳",
+        "映水池",
+        "神廟石構"
+      ],
+      "route": [
+        "入廳",
+        "隔水觀看",
+        "側向近讀"
+      ],
+      "perception": [
+        "明亮展廳",
+        "水面反射",
+        "石雕細節"
+      ],
+      "reading": "水面維持觀看距離，使神廟先以整體輪廓被讀到，也可能使觀眾把展場情境當成原址。可在近看節點以圖解說清原址與館內重構，並實測水面反光。"
+    }
+  },
+  {
+    "svg": "dresden-frauenkirche-galleries",
+    "kind": "歷史建築",
+    "t": "德勒斯登聖母教堂｜環形樓座與內穹頂",
+    "sub": "德勒斯登，德國",
+    "data": "教堂主空間由弧形樓座與內穹頂包圍。館方說明上層樓座窗邊留有開口，以改善入光。",
+    "move": "利用各層樓座的高差，對照正面焦點、包圍感與視聽位置。",
+    "take": "在剖面標出下層、中層與高層視線，核對欄杆遮擋與坐姿觀看。",
+    "beats": [
+      "跨入主空間",
+      "辨認祭壇",
+      "回看樓座",
+      "抬頭讀穹頂",
+      "從側邊回望"
+    ],
+    "link": "https://erfahrungswege.frauenkirche-dresden.de/en/raeume/main-room?o=galleries",
+    "src": "Stiftung Frauenkirche Dresden",
+    "date": "2026-12-09",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Dresden_-_Frauenkirche_interior.jpg/960px-Dresden_-_Frauenkirche_interior.jpg",
+    "alt": "德勒斯登聖母教堂主空間與弧形樓座",
+    "credit": "Benjamin Smith｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dresden_-_Frauenkirche_interior.jpg",
+    "system": {
+      "form": [
+        "中央座席",
+        "弧形樓座",
+        "內穹頂"
+      ],
+      "route": [
+        "入堂辨向",
+        "側移觀察",
+        "回望中央"
+      ],
+      "perception": [
+        "窗光",
+        "樓座層次",
+        "上方穹頂"
+      ],
+      "reading": "弧形樓座提供朝向中心的空間感，但高度、欄杆和座席位置會改變可見範圍。可從三個不同高程畫視線包絡，並以坐姿實測重要焦點。"
+    }
+  },
+  {
+    "svg": "lyon-lugdunum-hillside-windows",
+    "kind": "地下光庭",
+    "t": "里昂 Lugdunum｜坡地下的光窗與遺址",
+    "sub": "里昂，法國",
+    "data": "博物館嵌入富維耶山坡。混凝土室內以螺旋坡道串接開放展區，兩扇大窗導光並把古羅馬劇場納入視線。",
+    "move": "以坡地光窗讓地下展陳再次接觸真實遺址，建立室內文物與地景的對照。",
+    "take": "在地下坡道轉折放一個能望見遺址的停留點，從站姿和坐姿檢查框景。",
+    "beats": [
+      "進入坡地館舍",
+      "循螺旋坡道",
+      "經過展件",
+      "轉向遺址光窗",
+      "繼續下行"
+    ],
+    "link": "https://lugdunum.grandlyon.com/en/a-museum-of-sites/museum",
+    "src": "Lugdunum Museum and Roman Theatres",
+    "date": "2026-12-09",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Lyon_-_Lugdunum_Mus%C3%A9e_et_th%C3%A9%C3%A2tres_romains_6846.jpg/500px-Lyon_-_Lugdunum_Mus%C3%A9e_et_th%C3%A9%C3%A2tres_romains_6846.jpg",
+    "alt": "里昂 Lugdunum 博物館實景",
+    "credit": "Phyrexian｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Lyon_-_Lugdunum_Mus%C3%A9e_et_th%C3%A9%C3%A2tres_romains_6846.jpg",
+    "system": {
+      "form": [
+        "覆土坡地",
+        "螺旋坡道",
+        "遺址側光窗"
+      ],
+      "route": [
+        "入館",
+        "沿坡轉場",
+        "窗前停看"
+      ],
+      "perception": [
+        "室內暗部",
+        "窗緣天光",
+        "古劇場遠景"
+      ],
+      "reading": "光窗把地下參觀與考古現地重新接起來，強烈明暗差也可能壓低附近標示的可讀性。可讓窗前專責觀看，將細讀標示退到亮度平穩的牆面。"
+    }
+  },
+  {
+    "svg": "dallas-nasher-controlled-daylight",
+    "kind": "光線與典藏",
+    "t": "達拉斯 Nasher 雕塑中心｜屋頂濾光與地下展間",
+    "sub": "達拉斯，美國",
+    "data": "Nasher 上層展廳以鑄鋁遮陽層控制自然光，下層另設展示光敏感作品的小展廳。",
+    "move": "以不同光環境安排展品，讓雕塑的表面細節與敏感媒材各有適合的光照。",
+    "take": "在晴天和陰天量測作品面照度與背景亮度，按媒材調整展位。",
+    "beats": [
+      "抵達館舍",
+      "進入自然光展廳",
+      "換位看雕塑表面",
+      "下行看敏感作品",
+      "回到主展層"
+    ],
+    "link": "https://www.nashersculpturecenter.org/visit/about-the-nasher/galleries",
+    "src": "Nasher Sculpture Center",
+    "date": "2026-12-09",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Nasher_Sculpture_Center_August_2017_1.jpg/960px-Nasher_Sculpture_Center_August_2017_1.jpg",
+    "alt": "達拉斯 Nasher 雕塑中心外觀",
+    "credit": "Michael Barera｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nasher_Sculpture_Center_August_2017_1.jpg",
+    "system": {
+      "form": [
+        "鑄鋁遮陽層",
+        "主展廳",
+        "下層展間"
+      ],
+      "route": [
+        "主展廳觀看",
+        "下行轉換",
+        "回到主層"
+      ],
+      "perception": [
+        "屋頂濾光",
+        "雕塑表面",
+        "下層控光"
+      ],
+      "reading": "遮陽層讓自然光以較可控的方式照到雕塑，光敏感作品則可移至下層。展品位置的光曝仍會變動，可建立展位照度紀錄，再調整遮光或展期。"
+    }
+  },
+  {
+    "svg": "edinburgh-fringe-high-street",
+    "kind": "地方藝術祭",
+    "t": "愛丁堡藝穗節｜皇家一英里的街頭表演",
+    "sub": "愛丁堡，蘇格蘭",
+    "data": "愛丁堡藝穗節街頭活動在皇家一英里 High Street、Hunter Square 等節點進行。照片記錄藝術節期間 High Street 的街頭人群。",
+    "move": "利用街道可穿越性吸引路過觀眾，並讓表演周圍有多方向的進出。",
+    "take": "在試演時記錄停看人群的外圈，據此安排表演點與步行淨空。",
+    "beats": [
+      "從路口入街",
+      "辨認表演方向",
+      "沿外圈選位",
+      "短暫停看",
+      "回穿越線"
+    ],
+    "link": "https://www.edfringe.com/plan-your-fringe/fringe-street-events/",
+    "src": "Edinburgh Festival Fringe Society",
+    "date": "2026-12-09",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Royal_Mile_during_Edinburgh_Festival_-_geograph.org.uk_-_950413.jpg",
+    "alt": "愛丁堡藝術節期間皇家一英里 High Street 現場",
+    "credit": "Derek Harper｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Royal_Mile_during_Edinburgh_Festival_-_geograph.org.uk_-_950413.jpg",
+    "system": {
+      "form": [
+        "街道界面",
+        "表演節點",
+        "觀眾外圈"
+      ],
+      "route": [
+        "路口接近",
+        "沿圈停看",
+        "回穿越線"
+      ],
+      "perception": [
+        "街道縱深",
+        "人群遮擋",
+        "表演焦點"
+      ],
+      "reading": "街道視線能把路過的人帶到演出，但聚集後矮視點容易被遮蔽，路口也容易堵住。可把主要停看區退離交叉口，從外圈檢查是否仍看得到表演。"
+    }
   }
 ]
