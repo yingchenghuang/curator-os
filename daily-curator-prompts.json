@@ -33888,5 +33888,239 @@
       }
     ],
     "rawText": "【來源事實】Walker 官方頁確認冬季聲音浴的日期、60 分鐘場次、聲音媒材、手作活動與參與限制。【策展推論】離場線索與隔日微行動可把現場平靜連回日常。【原創模擬】四段重置與三日追蹤為 Curator OS 原創練習，不構成醫療建議。【查證日期】2026-12-08"
+  },
+  {
+    "id": "daily-2026-12-09-curator-nontraditional-archive-proof",
+    "daily": true,
+    "date": "2026-12-09",
+    "category": "專業策展人課題",
+    "lens": "非傳統檔案、正典重寫與證據透明",
+    "source": "Whitney Museum of American Art 官方活動頁｜New Perspectives on Latinx Art",
+    "title": "當藝術史要擴充 Latinx 藝術正典時，策展人如何讓非傳統檔案成為可定位、可質疑的證據，而不是只用「被忽略的聲音」替代方法說明？",
+    "summary": "以 Whitney 與 The Latinx Project 的新研究論壇為案例，建立來源位置、產生者、缺漏、反證與詮釋責任五欄，讓擴充正典同時保有研究透明度。",
+    "questions": [
+      "這份非傳統檔案是由誰、在什麼權力條件下產生與保存？",
+      "口述、服飾、表演、私人照片與社群記憶，各能回答什麼問題？",
+      "資料的日期、地點與流傳路徑能被定位到什麼程度？",
+      "缺席、沉默與矛盾應被視為錯誤，還是檔案形成史的一部分？",
+      "策展人是否把一位研究者的發現泛化成整個 Latinx 經驗？",
+      "作品、藝術家自述與制度檔案互相衝突時，展覽如何並置而不裁決？",
+      "「邊緣聲音」這個詞是否再次把主流設定為唯一中心？",
+      "社群提供資料後，能否看見、修正或撤回其呈現方式？",
+      "觀眾能否辨認哪些是原始資料、學者判讀與策展敘事？",
+      "哪一項結論最需要一份可能推翻它的反證？"
+    ],
+    "strategy": "建立「五欄檔案責任表」：來源位置、產生者、可證明內容、缺漏與反證、呈現同意；展標只寫資料能支持的程度。",
+    "task": "挑一件準備納入展覽的作品，找出一份非傳統檔案，填完五欄責任表，並把原本一個過度確定的展標句改寫成可查證的版本。",
+    "training": "六十分鐘：二十分鐘辨識資料來源，二十分鐘找一條反證或沉默，二十分鐘寫兩版展標，分別標出事實、推論與仍待驗證處。",
+    "caseStudy": "【真實案例】Whitney 於 2026-12-09 舉行 New Perspectives on Latinx Art，邀請四位學者討論以跨領域方法、非傳統檔案與被邊緣化的聲音擴充 Latinx 藝術史。活動由 The Latinx Project 與 Whitney 共同主辦，於館內劇場及線上同步，免費但需登記。",
+    "sourceFact": "Whitney 官方頁確認活動日期、講者、共同主辦單位、研究方法主題、實體與線上形式，以及 Guadalupe Maravilla 作品圖。",
+    "coreHypothesis": "把檔案的產生條件、缺漏與反證公開，可讓正典擴充不以新的單一權威取代舊權威。",
+    "underlyingNeed": "讓長期被忽略的藝術實踐獲得研究位置，同時保有社群對自身資料的詮釋與修正權。",
+    "realConstraints": "私人檔案可能無完整年代；口述會變動；權利與隱私限制公開；Latinx 內部差異巨大。",
+    "leverage": "五欄檔案責任表可複用於地方史、移民史、酷兒檔案、原住民族研究與社區記憶展。",
+    "statusAsOf": "2026-12-09",
+    "latestUpdate": "Whitney 官方頁於查證日列出 2026-12-09 18:30–20:30 實體與線上場次及完整講者資訊。",
+    "references": [
+      "https://whitney.org/events/new-perspectives-latinx-art",
+      "https://www.latinxproject.nyu.edu/"
+    ],
+    "photos": [
+      {
+        "url": "https://whitneymedia.org/assets/image/834053/large_2019_13_cropped.jpg",
+        "caption": "Guadalupe Maravilla《Requiem for my border crossing and my undocumented father’s #6》（2016–18），作為論壇官方活動圖。",
+        "credit": "© Guadalupe Maravilla；Whitney Museum of American Art",
+        "source": "https://whitney.org/events/new-perspectives-latinx-art",
+        "verified": "2026-12-09"
+      }
+    ],
+    "rawText": "【來源事實】Whitney 官方頁確認 Latinx 藝術史論壇以非傳統檔案與跨領域方法擴充正典。【策展推論】揭露檔案形成條件與反證可降低新敘事再次權威化的風險。【原創模擬】五欄檔案責任表為 Curator OS 原創工具。【查證日期】2026-12-09"
+  },
+  {
+    "id": "daily-2026-12-09-training-observation-inference-verification",
+    "daily": true,
+    "date": "2026-12-09",
+    "category": "策展思考訓練",
+    "lens": "慢觀看、推論標記與群體討論公平",
+    "source": "The Metropolitan Museum of Art 官方活動頁｜The Observant Eye",
+    "title": "當一場導覽只聚焦一件作品時，策展人如何用「看見—推論—驗證」三欄紀錄，避免討論在最有自信的聲音出現後過早收斂？",
+    "summary": "以 The Met 的 The Observant Eye 為案例，把每句發言分成可見證據、暫時推論與下一個驗證問題，並用先寫後說與輪流補證據降低話語壟斷。",
+    "questions": [
+      "第一分鐘每個人能否只記錄可見細節，不急著命名主題？",
+      "哪一句發言其實是推論，卻被說成作品事實？",
+      "同一個細節可以支持兩種相反解讀嗎？",
+      "最先說話的人是否無意間設定了後續討論方向？",
+      "沉默的參與者能否先書寫或指向細節再發言？",
+      "策展人追問的是「為什麼」還是「作品哪裡支持你」？",
+      "新資訊加入後，誰願意修改原先推論？",
+      "作品標籤應在何時出現，才不會過早封閉觀察？",
+      "討論結束時要保留哪一個未解問題，而不是強求共識？",
+      "如何記錄少數意見，避免總結只留下多數版本？"
+    ],
+    "strategy": "使用三欄板：看見、推論、驗證；每次發言先指向作品證據，其他人只能補新證據或提出可驗證問題，最後才閱讀標籤。",
+    "task": "選一件作品計時十二分鐘：前三分鐘每人各寫三個可見細節，接著各寫一個推論與一個驗證問題，最後才互相回應。",
+    "training": "三回合各十五分鐘：第一回合只描述，第二回合容許推論但必須附證據，第三回合加入作品資料並標記哪些想法被修正。",
+    "caseStudy": "【真實案例】The Met 的 The Observant Eye 於 2026-12-11 18:30 舉行，官方說明以慢觀看與討論深入一件作品，活動免費；後續亦列出 2027 年多個場次。",
+    "sourceFact": "Met 官方活動日曆確認 2026-12-11 場次、時間、免費參與方式與「透過 close looking and discussion 發現一件作品」的活動定位。",
+    "coreHypothesis": "將觀察與推論分欄，並延後標籤資訊，可增加多重解讀並讓參與者看見自己如何形成判斷。",
+    "underlyingNeed": "讓觀看成為可修正的共同研究，而不是知識最多或聲音最大者的答案競賽。",
+    "realConstraints": "活動時間有限；參與者語言與視覺能力不同；主持人仍掌握節奏；部分作品細節可能難以接近。",
+    "leverage": "三欄板可複用於作品評圖、設計審查、會議決策、新聞判讀與日常衝突釐清。",
+    "statusAsOf": "2026-12-09",
+    "latestUpdate": "Met 官方日曆於查證日顯示 2026-12-11 18:30 場次與 2027 年後續場次。",
+    "references": [
+      "https://www.metmuseum.org/events/calendar?program=Date+Night+at+The+Met%2CThe+Observant+Eye%2CDrop-in+Drawing"
+    ],
+    "photos": [
+      {
+        "url": "https://www.metmuseum.org/_next/image?q=75&url=https%3A%2F%2Fengage.metmuseum.org%2Fmedia%2F3k2ga1e5%2Fthe-observant-eye.jpg&w=3840",
+        "caption": "The Observant Eye 官方活動圖：參與者在展廳共同觀察與討論作品。",
+        "credit": "The Metropolitan Museum of Art；攝影者未於活動頁標示",
+        "source": "https://www.metmuseum.org/events/calendar?program=Date+Night+at+The+Met%2CThe+Observant+Eye%2CDrop-in+Drawing",
+        "verified": "2026-12-09"
+      }
+    ],
+    "rawText": "【來源事實】Met 官方日曆確認 The Observant Eye 以一件作品的慢觀看與討論為核心。【策展推論】分開觀察與推論可降低討論過早收斂。【原創模擬】三欄板、先寫後說與三回合訓練為 Curator OS 原創方法。【查證日期】2026-12-09"
+  },
+  {
+    "id": "daily-2026-12-09-participation-open-studio-choice-trace",
+    "daily": true,
+    "date": "2026-12-09",
+    "category": "國際民眾參與實作",
+    "lens": "開放工作站、選擇權與過程資料",
+    "source": "National Gallery of Art 官方日曆與假日活動公告｜Open Studio",
+    "title": "當美術館把開放工作站交給所有年齡與能力的觀眾時，策展人如何記錄材料選擇、停留與改變，而不把參與成效只等同完成作品數？",
+    "summary": "以 National Gallery of Art 冬季 Open Studio 為案例，設計無需個資的選擇標記、停留區間與離場回饋，評估參與過程而非只計算成品。",
+    "questions": [
+      "觀眾可否不做成品，只觀看、觸摸材料或與他人交談？",
+      "工作站提供了幾種材料、難度與身體操作方式？",
+      "文字說明之外，是否有圖像、示範與無語言入口？",
+      "桌面高度、座位、通道與工具是否支持不同能力？",
+      "最熱門材料是因為好用、顯眼，還是工作人員主動推薦？",
+      "觀眾在哪一步停留最久或選擇離開？",
+      "沒有完成的嘗試是否被視為有效參與？",
+      "工作人員何時協助，何時保留觀眾自主決定？",
+      "如何在不蒐集個資下看見年齡與能力差異的需求？",
+      "活動資料會如何回到下一次桌面、材料與說明設計？"
+    ],
+    "strategy": "建立「三點無名紀錄」：入口由觀眾選一個想嘗試的材料符號，中段工作人員記停留區間，出口以一枚貼紙回答「繼續、改變、停止」；不拍臉、不收姓名。",
+    "task": "為一張開放工作桌畫出三種難度入口與一個「只看也可以」位置，準備三色貼紙記錄繼續、改變、停止，試做一小時。",
+    "training": "九十分鐘模擬：三位參與者分別採只觀察、快速完成、反覆修改路徑；工作人員練習不催促，結束後只用過程資料調整桌面。",
+    "caseStudy": "【真實案例】National Gallery of Art 的 Open Studio 於 2026-11-14 至 2027-01-03 在 East Building Atrium 持續設置，2026-12-09 開放 10:00–17:00。官方公告指出藝術製作站服務所有年齡與能力，博物館及活動免費。",
+    "sourceFact": "NGA 官方日曆與 2026-11-16 公告確認 12-09 場次、長期開放區間、地點、所有年齡與能力及免費條件。",
+    "coreHypothesis": "記錄材料選擇、停留與改變，比完成件數更能支持下一輪包容性工作站設計。",
+    "underlyingNeed": "讓不同節奏與能力的參與者都能留下有效痕跡，而不被完整成品標準排除。",
+    "realConstraints": "高人流使細緻觀察困難；無名資料不能代表完整人口差異；貼紙選項仍可能過度簡化經驗。",
+    "leverage": "三點無名紀錄可複用於親子工作坊、公共藝術共作、圖書館創客空間、地方節慶與開放教室。",
+    "statusAsOf": "2026-12-09",
+    "latestUpdate": "NGA 官方日曆於查證日列出 2026-12-09 10:00–17:00 Open Studio，官方公告顯示活動持續至 2027-01-03。",
+    "references": [
+      "https://www.nga.gov/calendar",
+      "https://www.nga.gov/press/media-advisory-holiday-offerings"
+    ],
+    "photos": [
+      {
+        "url": "https://www.nga.gov/sites/default/files/contextual/styles/3x2__focal_point_scale_and_crop__md/public/2026-10/plep-24573-030__jpg/5442591.jpg?h=9855f42d&itok=-ITtl3iJ",
+        "caption": "National Gallery of Art 官方 Open Studio 活動圖：教育者與觀眾在作品前進行共同觀看與學習。",
+        "credit": "National Gallery of Art；攝影者未於日曆頁標示",
+        "source": "https://www.nga.gov/calendar",
+        "verified": "2026-12-09"
+      }
+    ],
+    "rawText": "【來源事實】NGA 官方資料確認 Open Studio 的日期、地點、免費及所有年齡與能力皆可參與。【策展推論】過程資料比成品數更能支持包容性調整。【原創模擬】三點無名紀錄為 Curator OS 原創方法。【查證日期】2026-12-09"
+  },
+  {
+    "id": "daily-2026-12-09-family-process-without-perfect-product",
+    "daily": true,
+    "date": "2026-12-09",
+    "category": "親子觀展訓練",
+    "lens": "藝術家過程、材料試驗與不完整權",
+    "source": "The Museum of Modern Art 官方活動頁｜Family Story Time",
+    "title": "當親子活動以「藝術家的過程」為主題時，成人如何讓幼兒經歷選材、改變、停下與重做，而不把故事後的創作再次變成漂亮成品任務？",
+    "summary": "以 MoMA Family Story Time 為案例，用一材三變、過程動詞與未完成展示，讓兩歲以上孩子理解創作不是照範例完成，而是持續決定。",
+    "questions": [
+      "故事中的藝術家做了哪些選擇，而不只是完成了什麼？",
+      "孩子可否先觸摸與試驗材料，再決定要不要創作？",
+      "成人提供的是動作詞，還是預先畫好的範例？",
+      "同一材料可以被壓、擦、折、疊或撕成幾種結果？",
+      "孩子改變主意時，成人是否把它視為過程而非失敗？",
+      "什麼時候可以停下，不必填滿紙面或完成一個物件？",
+      "活動單如何連結展廳作品，而不變成尋寶答案單？",
+      "孩子能否用指、動作或聲音描述自己的過程？",
+      "成人如何說出「我不知道，試試看」而不搶走探索？",
+      "回家後能否保留一件未完成試驗，隔天再做新決定？"
+    ],
+    "strategy": "採用「一材三變」：只給一種材料與三個動作詞，孩子自由排序、重複或拒絕；最後展示過程痕跡，不要求命名成品。",
+    "task": "準備一張紙與一種安全材料，請孩子選壓、擦、折三個動作中的任意兩個；成人只問「接下來要繼續、改變還是停下？」",
+    "training": "二十分鐘角色限制：成人不得說漂亮、像什麼或應該怎麼做，只能描述孩子正在做的動作；記錄孩子主動改變的三個時刻。",
+    "caseStudy": "【真實案例】MoMA 的 Family Story Time 於 2026-12-09 10:30–11:00 舉行，適合兩歲以上兒童與成人。活動以故事引發思考、談話、動作與創作，再探索材料、色彩或形狀，並提供活動單連結展廳作品；12 月主題為 Artist’s Process。",
+    "sourceFact": "MoMA 官方頁確認日期、年齡、流程、Artist’s Process 主題、後續展廳活動單、門票與無障礙資訊。",
+    "coreHypothesis": "把重點放在動詞、改變與停下權，可降低成人以成品美感控制幼兒創作的傾向。",
+    "underlyingNeed": "讓孩子在尚未掌握精細技巧前，也能以選擇與試驗建立創作主體性。",
+    "realConstraints": "活動僅三十分鐘；幼兒注意時間不同；材料安全與展廳規範限制；成人可能急於協助。",
+    "leverage": "一材三變可複用於家庭共創、幼兒園、美術館工作坊、睡前故事延伸與情緒表達。",
+    "statusAsOf": "2026-12-09",
+    "latestUpdate": "MoMA 官方頁於查證日顯示 2026-12-09 場次與 12-16 後續場次，主題為 Artist’s Process。",
+    "references": [
+      "https://www.moma.org/calendar/events/11892",
+      "https://www.moma.org/calendar/programs/241"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMDYvNWR2Zjhxc2RkZF9TdG9yeV9UaW1lX0RlYy5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSA3NzV4NTI1XiAtZ3Jhdml0eSBDZW50ZXIgLWNyb3AgNzc1eDUyNSswKzAiXV0/Story%20Time%20Dec.jpg?sha=0810b368a1b5f3b8",
+        "caption": "MoMA Family Story Time 官方圖：孩子在桌面以顏料棒與銀箔進行材料試驗。",
+        "credit": "Photo: Alycia Kravitz；Courtesy The Museum of Modern Art",
+        "source": "https://www.moma.org/calendar/events/11892",
+        "verified": "2026-12-09"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方頁確認 Family Story Time 的日期、年齡、流程與 Artist’s Process 主題。【策展推論】讓幼兒擁有改變與停止權，可把焦點從成品移回創作過程。【原創模擬】一材三變為 Curator OS 原創練習。【查證日期】2026-12-09"
+  },
+  {
+    "id": "daily-2026-12-09-life-night-out-attention-budget",
+    "daily": true,
+    "date": "2026-12-09",
+    "category": "人生策展課題",
+    "lens": "夜間出走、注意力預算與陪伴節奏",
+    "source": "The Metropolitan Museum of Art 官方專頁｜Date Night at The Met",
+    "title": "當下班後只想滑手機或回家休息時，如何策展一個不追求看完的夜間出走，用一件作品、一段音樂與一次對話重新分配注意力？",
+    "summary": "以 Date Night at The Met 為案例，設計「一件作品、二十分鐘音樂、一次不談工作對話」的低負擔夜間路徑，讓文化活動成為節奏轉換而非新的完成清單。",
+    "questions": [
+      "今晚真正需要的是新鮮感、安靜、陪伴，還是暫離工作角色？",
+      "若只能看一件作品，你願意把時間留給哪一種感受？",
+      "如何設定離場時間，避免文化活動變成另一場耐力賽？",
+      "手機何時可以使用，何時需要留在口袋？",
+      "音樂、作品與飲食中，哪一項是主體，哪兩項只是轉場？",
+      "與朋友同行時，能否先各自觀看再交換一句發現？",
+      "獨自前往時，如何讓孤單不被誤解為失敗的社交？",
+      "兩人對作品意見不同時，是否能保留差異而不辯勝負？",
+      "哪一段最讓身體從工作速度降下來？",
+      "離館後要留下什麼，而不是立刻用照片證明來過？"
+    ],
+    "strategy": "使用「1–20–1 夜間路徑」：只選一件作品，聽二十分鐘現場音樂或安靜停留，完成一次不談工作與效率的對話；總時長上限兩小時。",
+    "task": "本週選一晚，設定九十分鐘出走：進場前關通知，挑一件作品停留十分鐘，再寫一句「我現在注意到什麼」；不安排第二個景點。",
+    "training": "連續三次夜間出走後，比較進場前後能量 1–5、手機解鎖次數與是否出現一個非工作話題，只保留真正降低負擔的環節。",
+    "caseStudy": "【真實案例】The Met 每週五、六 17:00–21:00 舉行 Date Night at The Met，邀請觀眾與伴侶、朋友或獨自前往，漫遊展廳、聽現場音樂、參與活動與使用館內餐飲；活動隨門票免費。2026-12-11 與 12-12 皆列有場次。",
+    "sourceFact": "Met 官方專頁確認每週五六時段、獨自或結伴皆可、展廳漫遊、現場音樂、活動、餐飲與入場條件。",
+    "coreHypothesis": "限制觀看數量並預留轉場，可讓文化夜生活恢復注意力，而不是增加另一份行程壓力。",
+    "underlyingNeed": "在工作與休息之間建立有質感、可選擇且不以效率評價的第三種時間。",
+    "realConstraints": "晚間交通與體力；門票與餐飲成本；人潮與噪音；文化活動不能取代真正睡眠與結構性休息。",
+    "leverage": "1–20–1 路徑可複用於下班散步、音樂會、圖書館、城市夜間旅行與單人約會。",
+    "statusAsOf": "2026-12-09",
+    "latestUpdate": "Met 官方專頁於查證日確認冬季每週五、六 17:00–21:00 持續，日曆列出 2026-12-11 與 12-12 場次。",
+    "references": [
+      "https://www.metmuseum.org/hubs/date-night-at-the-met",
+      "https://www.metmuseum.org/events/calendar?program=Date+Night+at+The+Met%2CThe+Observant+Eye%2CDrop-in+Drawing"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.sanity.io/images/cctd4ker/production/54780b5cbea4d4bef0c1f70f6631643ba9921bec-5120x2880.jpg?auto=format&fit=clip&q=75&w=3840",
+        "caption": "Date Night at The Met 官方圖：現場音樂演出作為夜間展廳體驗的一部分。",
+        "credit": "The Metropolitan Museum of Art；攝影者未於專頁標示",
+        "source": "https://www.metmuseum.org/hubs/date-night-at-the-met",
+        "verified": "2026-12-09"
+      }
+    ],
+    "rawText": "【來源事實】Met 官方專頁確認每週五六的 Date Night 時段、內容與獨自或同行皆可參與。【策展推論】限制觀看數量並設計轉場可降低夜間活動負擔。【原創模擬】1–20–1 夜間路徑為 Curator OS 原創方法。【查證日期】2026-12-09"
   }
 ]
