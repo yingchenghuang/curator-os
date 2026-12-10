@@ -4269,5 +4269,251 @@
       ],
       "reading": "街道視線能把路過的人帶到演出，但聚集後矮視點容易被遮蔽，路口也容易堵住。可把主要停看區退離交叉口，從外圈檢查是否仍看得到表演。"
     }
+  },
+  {
+    "svg": "gateshead-baltic-silo",
+    "kind": "工業再生",
+    "t": "蓋茲黑德 Baltic｜麵粉廠穀倉與垂直展層",
+    "sub": "蓋茲黑德，英國",
+    "data": "Baltic 將泰恩河畔原麵粉廠的廢棄穀倉改造為當代藝術中心，於 2002 年開放。",
+    "move": "保留沿河可辨認的工業外殼，再以垂直交通把多層展區接起來。",
+    "take": "在入口與每個出梯點對照樓層圖，實走一條完整路線和一條短路線。",
+    "beats": [
+      "沿河接近",
+      "辨認磚造量體",
+      "入館選層",
+      "抵達展區",
+      "回到河岸"
+    ],
+    "link": "https://baltic.art/experience-your-baltic/baltic-archive/",
+    "src": "Baltic Centre for Contemporary Art",
+    "date": "2026-12-11",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Centre_Baltique_Gateshead_5.jpg/960px-Centre_Baltique_Gateshead_5.jpg",
+    "alt": "泰恩河畔的 Baltic 當代藝術中心外觀",
+    "credit": "Chabe01｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Centre_Baltique_Gateshead_5.jpg",
+    "system": {
+      "form": [
+        "河岸",
+        "穀倉外殼",
+        "垂直展層"
+      ],
+      "route": [
+        "沿河抵達",
+        "入館選層",
+        "回到基座"
+      ],
+      "perception": [
+        "工業輪廓",
+        "入口視線",
+        "層間辨向"
+      ],
+      "reading": "巨大的舊穀倉遠處容易辨認，但單靠外部輪廓無法提示室內樓層用途。可在上行以前提供整體樓層概覽，並在出梯後以相同顏色和名稱銜接現場。"
+    }
+  },
+  {
+    "svg": "kensington-designer-maker-user",
+    "kind": "展示設計",
+    "t": "倫敦設計博物館｜Designer Maker User",
+    "sub": "倫敦，英國",
+    "data": "常設展以設計者、製造者與使用者三種觀點組織近千件設計物件，另設群眾提名物件牆。",
+    "move": "用三個可切換的問題組織展示，讓觀眾以日常經驗進入設計議題。",
+    "take": "選一件展品試寫三張短標，邀請觀眾在離場前說出三種觀點的差異。",
+    "beats": [
+      "入展辨認主題",
+      "看熟悉物件",
+      "選一個觀點",
+      "比較另一區",
+      "回想日常設計"
+    ],
+    "link": "https://designmuseum.org/exhibitions-and-free-displays/designer-maker-user",
+    "src": "Design Museum",
+    "date": "2026-12-11",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Design_Museum_permanent_exhibition,_view_of_roof_-_geograph.org.uk_-_5266299.jpg/960px-Design_Museum_permanent_exhibition,_view_of_roof_-_geograph.org.uk_-_5266299.jpg",
+    "alt": "倫敦設計博物館常設展區與屋頂實景",
+    "credit": "David Hawgood｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Design_Museum_permanent_exhibition,_view_of_roof_-_geograph.org.uk_-_5266299.jpg",
+    "system": {
+      "form": [
+        "群眾物件牆",
+        "常設展區",
+        "三種觀點"
+      ],
+      "route": [
+        "入口瀏覽",
+        "分區細讀",
+        "跨區比較"
+      ],
+      "perception": [
+        "整牆總覽",
+        "局部物件",
+        "解說焦點"
+      ],
+      "reading": "大量熟悉物件能讓觀眾快速入題，也可能耗盡注意力。可把每區第一件展品和一個核心問題配對，並在出口測試觀眾是否能把同一物件放回三種觀點。"
+    }
+  },
+  {
+    "svg": "nuremberg-st-lorenz-nave",
+    "kind": "歷史建築",
+    "t": "紐倫堡聖羅倫佐教堂｜中殿與懸吊《天使報喜》",
+    "sub": "紐倫堡，德國",
+    "data": "聖羅倫佐教堂保存 Veit Stoß 的《天使報喜》，作品懸置於唱詩席一帶。",
+    "move": "從走向唱詩席的路線，拆解懸吊位置如何改變觀看高度與背景。",
+    "take": "用三個站位記錄作品首次可見點、與背景重疊處及可側看的位置。",
+    "beats": [
+      "由廣場入堂",
+      "沿中殿行走",
+      "望見懸吊作品",
+      "側移讀輪廓",
+      "回望中殿"
+    ],
+    "link": "https://www.nuremberg.museum/projects/show/304-angelic-salutation",
+    "src": "Virtual Museum of Nuremberg Art",
+    "date": "2026-12-11",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2024_%E2%80%93_Interior_of_St._Lorenz_Church_in_Nuremberg.jpg/960px-2024_%E2%80%93_Interior_of_St._Lorenz_Church_in_Nuremberg.jpg",
+    "alt": "紐倫堡聖羅倫佐教堂室內實景",
+    "credit": "Ludmila Zellner Rotbauerová｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2024_%E2%80%93_Interior_of_St._Lorenz_Church_in_Nuremberg.jpg",
+    "system": {
+      "form": [
+        "廣場入口",
+        "中殿",
+        "唱詩席上方"
+      ],
+      "route": [
+        "入堂",
+        "沿中殿前行",
+        "側向停看"
+      ],
+      "perception": [
+        "中殿縱深",
+        "上方懸吊焦點",
+        "側視輪廓"
+      ],
+      "reading": "作品懸置使地面軸線與抬頭視線相遇，但逆光或背景紋理可能吞沒部分輪廓。可把講解設在偏離中軸、輪廓較清楚的位置，讓通行保有餘裕。"
+    }
+  },
+  {
+    "svg": "warsaw-polin-ravine-descent",
+    "kind": "地下光庭",
+    "t": "華沙 POLIN 博物館｜採光大廳與地下展層",
+    "sub": "華沙，波蘭",
+    "data": "POLIN 以曲面大廳分開館舍兩側，玻璃入口與透光界面引入日光，核心展覽由大廳向下進入。",
+    "move": "以採光大廳作地面定向節點，再把路徑轉向地下核心展覽。",
+    "take": "在剖面同步標示樓梯、無階動線和首個展覽入口，檢查兩條路線能否在同一位置會合。",
+    "beats": [
+      "穿過玻璃入口",
+      "望見曲面",
+      "辨認下行方向",
+      "進地下展層",
+      "重新確認展線"
+    ],
+    "link": "https://polin.pl/en/audio-descriptive-guide-through-the-building-of-polin-museum",
+    "src": "POLIN Museum",
+    "date": "2026-12-11",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/POLIN_Museum_of_the_History_of_Polish_Jews_(Warsaw).jpg/960px-POLIN_Museum_of_the_History_of_Polish_Jews_(Warsaw).jpg",
+    "alt": "華沙 POLIN 博物館主廳的曲面與高處採光空間",
+    "credit": "Bex-Lemon｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:POLIN_Museum_of_the_History_of_Polish_Jews_(Warsaw).jpg",
+    "system": {
+      "form": [
+        "玻璃入口",
+        "曲面大廳",
+        "地下核心展"
+      ],
+      "route": [
+        "進大廳",
+        "選下行路徑",
+        "在地下定向"
+      ],
+      "perception": [
+        "日光界面",
+        "曲面陰影",
+        "下層視線"
+      ],
+      "reading": "地面大廳的光與曲面可建立鮮明的空間記憶，轉入地下後仍需靠清楚標示找回方向。可在樓梯與電梯的抵達點使用同一組展區識別和回程提示。"
+    }
+  },
+  {
+    "svg": "st-louis-pulitzer-water-court",
+    "kind": "光線與典藏",
+    "t": "聖路易 Pulitzer 藝術基金會｜水庭反光與展廳",
+    "sub": "聖路易，美國",
+    "data": "安藤忠雄設計的館舍以水庭作為中央空間，水面與自然光相互作用。",
+    "move": "把水庭視為可回看的時間參照，利用展間入口控制視覺轉換。",
+    "take": "在朝向水庭的玻璃旁與展件面同步記錄光況，依實測設定光敏感作品退縮距離。",
+    "beats": [
+      "進入館舍",
+      "辨認水庭",
+      "沿邊接近",
+      "轉入展廳",
+      "回望水面"
+    ],
+    "link": "https://pulitzerarts.org/art/water/",
+    "src": "Pulitzer Arts Foundation",
+    "date": "2026-12-11",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Pulitzer_Arts_Foundation_reflecting_pool_2007.jpg/960px-Pulitzer_Arts_Foundation_reflecting_pool_2007.jpg",
+    "alt": "Pulitzer 藝術基金會中央水庭實景",
+    "credit": "Matthew Black｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Pulitzer_Arts_Foundation_reflecting_pool_2007.jpg",
+    "system": {
+      "form": [
+        "混凝土館舍",
+        "中央水庭",
+        "鄰接展間"
+      ],
+      "route": [
+        "入館",
+        "沿庭定位",
+        "轉入展間"
+      ],
+      "perception": [
+        "天空",
+        "水面反射",
+        "展間背景"
+      ],
+      "reading": "水面反光隨時間變化，能提示觀眾時間與方位，也可能增加玻璃眩光。可按時段量測鄰近展牆照度，將需要穩定光線的展品安排到更易控制的位置。"
+    }
+  },
+  {
+    "svg": "ostend-beaufort-rock-strangers",
+    "kind": "地方藝術祭",
+    "t": "奧斯坦德 Beaufort｜《Rock Strangers》與海堤廣場",
+    "sub": "奧斯坦德，比利時",
+    "data": "Arne Quinze 的《Rock Strangers》是 Beaufort 海岸藝術計畫的作品，設於奧斯坦德 Zeeheldenplein。",
+    "move": "讓高彩度雕塑從海堤上先被辨認，再借多面構造引導觀眾側移。",
+    "take": "在海岸場地畫出兩個遠望點與一個近看區，實測停留人群是否擠占步道。",
+    "beats": [
+      "沿海堤接近",
+      "辨認紅色體量",
+      "步入廣場",
+      "側移觀察折面",
+      "回到濱海步道"
+    ],
+    "link": "https://www.visitoostende.be/en/beaufort-rock-strangers",
+    "src": "Visit Ostend",
+    "date": "2026-12-11",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Rock_Stranger.jpg/960px-Rock_Stranger.jpg",
+    "alt": "奧斯坦德濱海廣場上的《Rock Strangers》實景",
+    "credit": "Anne Jea.｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Rock_Stranger.jpg",
+    "system": {
+      "form": [
+        "海堤步道",
+        "廣場",
+        "雕塑群"
+      ],
+      "route": [
+        "沿岸接近",
+        "入廣場停留",
+        "回海堤"
+      ],
+      "perception": [
+        "海岸遠景",
+        "紅色輪廓",
+        "近處折面"
+      ],
+      "reading": "鮮明輪廓使雕塑能從步道遠端被辨認，觀眾靠近換位時也可能和穿越人流相撞。可把主要停看範圍設於廣場內側，並用兩個不同來向測試作品可見性。"
+    }
   }
 ]
