@@ -1,250 +1,5 @@
 [
   {
-    "id": "daily-2026-10-11-curator",
-    "daily": true,
-    "date": "2026-10-11",
-    "category": "專業策展人提問思考課題",
-    "lens": "展覽商業與價值透明",
-    "source": "Aspen Art Museum官方專案資料（查證截至2026-10-11）",
-    "title": "當展覽同時是商店、檔案與會面場所，策展如何不讓價格悄悄取代作品價值？",
-    "summary": "把策展選擇、商品流通、價格形成與不可出售項目拆開說明，讓觀眾看見金錢如何進入展覽，而不把可購買性誤認為藝術判斷。",
-    "questions": [
-      "一件物件被選入現場，是因藝術命題、使用價值、社群關係還是銷售潛力？",
-      "藝術、設計、工藝與日用品被並置時，分類被取消了，還是只被隱藏？",
-      "從免費到高價的標價如何影響觀眾停留、觸摸、提問與記憶？",
-      "不可出售的物件在現場得到較高象徵地位，還是反而失去解說？",
-      "價格由藝術家、製作者、經銷者或機構決定，分潤與權利是否透明？",
-      "獨一件、量產品、舊物與新製品各自的稀缺性如何被策展語言處理？",
-      "購買行為能否成為研究資料，又如何避免追蹤個人消費造成隱私問題？",
-      "贊助、品牌與供應關係是否改變選件，觀眾在哪裡可以查到？",
-      "沒有消費能力的人能否完整參與會面、檔案與討論，而不被降為旁觀者？",
-      "展覽結束後，哪些知識留在公共檔案，哪些價值只在交易完成時被看見？"
-    ],
-    "strategy": "建立「四本帳」：策展帳記錄入選理由，流通帳記錄來源與去向，價格帳記錄定價與分潤，公共帳記錄不消費者仍可取得的知識與活動；四本帳不得互相替代。",
-    "task": "挑選現有展覽中的12件可售或類商品物件，逐件填寫入選理由、來源、價格形成、分潤與公共知識；找出三件目前由價格主導解讀的物件，重寫不出現金額仍能成立的展牆。",
-    "training": "做90分鐘「價格去魅」：20分鐘只看形式與用途，20分鐘加入價格，20分鐘追查製作與分潤，20分鐘比較不可售物件，最後10分鐘寫一條機構應公開的利益揭露原則。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-11",
-      "country": "美國",
-      "location": "阿斯彭",
-      "title": "THE STORE",
-      "latestUpdate": "Aspen Art Museum的THE STORE官方專案頁將其定義為展覽、會面點、檔案與商業場所，集合超過350件物件，並置找到與製作、舊與新、獨一件與量產、原始與短暫材料，以及被承認或不被承認為藝術／設計的項目；部分不出售，其他價格從免費到50,000美元。2026年10月11日回查時頁面設有「secret entrance」密語介面。",
-      "references": [
-        {
-          "title": "THE STORE",
-          "publisher": "Aspen Art Museum",
-          "url": "https://thestore.aspenartmuseum.org/",
-          "accessedAt": "2026-10-11"
-        },
-        {
-          "title": "Aspen Art Museum",
-          "publisher": "Aspen Art Museum",
-          "url": "https://aspenartmuseum.org/",
-          "accessedAt": "2026-10-11"
-        }
-      ],
-      "context": "官方可證實專案的多重功能、物件規模、混合分類與價格範圍；未公開逐件入選理由、完整分潤或購買者資料。Curator OS據此提出四本帳，屬原創利益透明工具，不是對專案商業倫理的既定判決。"
-    },
-    "rawText": "日期：2026-10-11\n分類：專業策展人提問思考課題\n題目：當展覽同時是商店、檔案與會面場所，策展如何不讓價格悄悄取代作品價值？\n摘要：把策展選擇、商品流通、價格形成與不可出售項目拆開說明，讓觀眾看見金錢如何進入展覽，而不把可購買性誤認為藝術判斷。\n\n【來源事實】\nAspen Art Museum的THE STORE官方專案頁將其定義為展覽、會面點、檔案與商業場所，集合超過350件物件，並置找到與製作、舊與新、獨一件與量產、原始與短暫材料，以及被承認或不被承認為藝術／設計的項目；部分不出售，其他價格從免費到50,000美元。2026年10月11日回查時頁面設有「secret entrance」密語介面。\n【策展推論】\n官方可證實專案的多重功能、物件規模、混合分類與價格範圍；未公開逐件入選理由、完整分潤或購買者資料。Curator OS據此提出四本帳，屬原創利益透明工具，不是對專案商業倫理的既定判決。\n【原創方法／模擬】\n建立「四本帳」：策展帳記錄入選理由，流通帳記錄來源與去向，價格帳記錄定價與分潤，公共帳記錄不消費者仍可取得的知識與活動；四本帳不得互相替代。\n\n【10個問題】\n1. 一件物件被選入現場，是因藝術命題、使用價值、社群關係還是銷售潛力？\n2. 藝術、設計、工藝與日用品被並置時，分類被取消了，還是只被隱藏？\n3. 從免費到高價的標價如何影響觀眾停留、觸摸、提問與記憶？\n4. 不可出售的物件在現場得到較高象徵地位，還是反而失去解說？\n5. 價格由藝術家、製作者、經銷者或機構決定，分潤與權利是否透明？\n6. 獨一件、量產品、舊物與新製品各自的稀缺性如何被策展語言處理？\n7. 購買行為能否成為研究資料，又如何避免追蹤個人消費造成隱私問題？\n8. 贊助、品牌與供應關係是否改變選件，觀眾在哪裡可以查到？\n9. 沒有消費能力的人能否完整參與會面、檔案與討論，而不被降為旁觀者？\n10. 展覽結束後，哪些知識留在公共檔案，哪些價值只在交易完成時被看見？\n\n【策略】\n建立「四本帳」：策展帳記錄入選理由，流通帳記錄來源與去向，價格帳記錄定價與分潤，公共帳記錄不消費者仍可取得的知識與活動；四本帳不得互相替代。\n【任務】\n挑選現有展覽中的12件可售或類商品物件，逐件填寫入選理由、來源、價格形成、分潤與公共知識；找出三件目前由價格主導解讀的物件，重寫不出現金額仍能成立的展牆。\n【訓練】\n做90分鐘「價格去魅」：20分鐘只看形式與用途，20分鐘加入價格，20分鐘追查製作與分潤，20分鐘比較不可售物件，最後10分鐘寫一條機構應公開的利益揭露原則。\n【案例】\nTHE STORE（阿斯彭，查證截至2026-10-11）\nAspen Art Museum的THE STORE官方專案頁將其定義為展覽、會面點、檔案與商業場所，集合超過350件物件，並置找到與製作、舊與新、獨一件與量產、原始與短暫材料，以及被承認或不被承認為藝術／設計的項目；部分不出售，其他價格從免費到50,000美元。2026年10月11日回查時頁面設有「secret entrance」密語介面。\n官方可證實專案的多重功能、物件規模、混合分類與價格範圍；未公開逐件入選理由、完整分潤或購買者資料。Curator OS據此提出四本帳，屬原創利益透明工具，不是對專案商業倫理的既定判決。\n【來源】\nAspen Art Museum｜THE STORE｜https://thestore.aspenartmuseum.org/\nAspen Art Museum｜Aspen Art Museum｜https://aspenartmuseum.org/"
-  },
-  {
-    "id": "daily-2026-10-11-family",
-    "daily": true,
-    "date": "2026-10-11",
-    "category": "親子觀展教育訓練",
-    "lens": "跨媒材主題與動詞觀察",
-    "source": "The Metropolitan Museum of Art官方資料（查證截至2026-10-11）",
-    "title": "以「水」為親子活動主題時，成人如何帶孩子看見動作與材料，而不是只找畫面裡有沒有水？",
-    "summary": "把水從名詞題目改成流、滴、濺、反射、浸泡與蒸發等動詞，讓孩子跨繪畫、雕塑與材料活動比較作品如何製造感覺。",
-    "questions": [
-      "孩子說作品裡有水時，他指出的是圖像、顏色、光線、聲音還是材料？",
-      "滴、流、濺、漾、反射與蒸發中，哪個動詞最接近作品正在發生的事？",
-      "沒有畫出水的作品，能否透過透明、重量、節奏或表面讓人想到水？",
-      "成人能否先請孩子用身體演出一個動詞，再補充作品資訊？",
-      "同一個藍色在顏料、玻璃、織品與螢幕中為何看起來不同？",
-      "親手操作材料時，哪些意外變化可以回頭幫助理解館藏作品？",
-      "水的愉快遊戲是否也需要談到危險、稀缺、污染或照護，何時才適合？",
-      "3至11歲的年齡跨度中，如何讓年幼者感官探索、年長者提出因果問題？",
-      "自由加入的家庭如何在任何時刻開始，又能知道自己完成了一次比較？",
-      "離場時，孩子能否帶走一個動詞、一個材料發現與一個尚未解答的問題？"
-    ],
-    "strategy": "採用「一水三動詞」：每件作品先選一個水的動詞，用身體演一次、在作品中找兩個證據，再用材料做一個30秒小實驗；三件作品後比較哪個動詞改變最大。",
-    "task": "與孩子選三件跨媒材作品，各完成一張動詞卡；不問「哪裡有水」，改問「水在做什麼」。最後用紙、透明片或顏料做一個能表現其中一個動詞的小樣。",
-    "training": "做60分鐘「名詞變動詞」：10分鐘列水的六個動詞，三件作品各10分鐘觀察與身體模擬，10分鐘材料實驗，最後10分鐘由孩子說明哪個證據讓他改變原本判斷。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-11",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Family Afternoon—Drip! Drop! Splash!",
-      "latestUpdate": "The Met官方行事曆列《Family Afternoon—Drip! Drop! Splash!》於2026年10月11日13:00至16:00在The Met Fifth Avenue舉行，為自由加入的親子動手活動，建議3至11歲兒童參與，活動隨博物館門票免費。官方邀請家庭一起觀看、想像與創作。",
-      "references": [
-        {
-          "title": "Family Afternoon—Drip! Drop! Splash!",
-          "publisher": "The Metropolitan Museum of Art",
-          "url": "https://engage.metmuseum.org/events/education/workshops-and-classes/family-programs/fy27/family-afternoon-drip-drop-splash",
-          "accessedAt": "2026-10-11"
-        },
-        {
-          "title": "Family Events Calendar",
-          "publisher": "The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/events/calendar?audience=families%2Cteens",
-          "accessedAt": "2026-10-11"
-        }
-      ],
-      "context": "官方可證實日期、時段、地點、自由加入、動手創作與建議年齡；頁面未公開完整館藏清單或逐步教案。Curator OS的一水三動詞是原創親子練習，不代表The Met現場流程。"
-    },
-    "rawText": "日期：2026-10-11\n分類：親子觀展教育訓練\n題目：以「水」為親子活動主題時，成人如何帶孩子看見動作與材料，而不是只找畫面裡有沒有水？\n摘要：把水從名詞題目改成流、滴、濺、反射、浸泡與蒸發等動詞，讓孩子跨繪畫、雕塑與材料活動比較作品如何製造感覺。\n\n【來源事實】\nThe Met官方行事曆列《Family Afternoon—Drip! Drop! Splash!》於2026年10月11日13:00至16:00在The Met Fifth Avenue舉行，為自由加入的親子動手活動，建議3至11歲兒童參與，活動隨博物館門票免費。官方邀請家庭一起觀看、想像與創作。\n【策展推論】\n官方可證實日期、時段、地點、自由加入、動手創作與建議年齡；頁面未公開完整館藏清單或逐步教案。Curator OS的一水三動詞是原創親子練習，不代表The Met現場流程。\n【原創方法／模擬】\n採用「一水三動詞」：每件作品先選一個水的動詞，用身體演一次、在作品中找兩個證據，再用材料做一個30秒小實驗；三件作品後比較哪個動詞改變最大。\n\n【10個問題】\n1. 孩子說作品裡有水時，他指出的是圖像、顏色、光線、聲音還是材料？\n2. 滴、流、濺、漾、反射與蒸發中，哪個動詞最接近作品正在發生的事？\n3. 沒有畫出水的作品，能否透過透明、重量、節奏或表面讓人想到水？\n4. 成人能否先請孩子用身體演出一個動詞，再補充作品資訊？\n5. 同一個藍色在顏料、玻璃、織品與螢幕中為何看起來不同？\n6. 親手操作材料時，哪些意外變化可以回頭幫助理解館藏作品？\n7. 水的愉快遊戲是否也需要談到危險、稀缺、污染或照護，何時才適合？\n8. 3至11歲的年齡跨度中，如何讓年幼者感官探索、年長者提出因果問題？\n9. 自由加入的家庭如何在任何時刻開始，又能知道自己完成了一次比較？\n10. 離場時，孩子能否帶走一個動詞、一個材料發現與一個尚未解答的問題？\n\n【策略】\n採用「一水三動詞」：每件作品先選一個水的動詞，用身體演一次、在作品中找兩個證據，再用材料做一個30秒小實驗；三件作品後比較哪個動詞改變最大。\n【任務】\n與孩子選三件跨媒材作品，各完成一張動詞卡；不問「哪裡有水」，改問「水在做什麼」。最後用紙、透明片或顏料做一個能表現其中一個動詞的小樣。\n【訓練】\n做60分鐘「名詞變動詞」：10分鐘列水的六個動詞，三件作品各10分鐘觀察與身體模擬，10分鐘材料實驗，最後10分鐘由孩子說明哪個證據讓他改變原本判斷。\n【案例】\nFamily Afternoon—Drip! Drop! Splash!（紐約，查證截至2026-10-11）\nThe Met官方行事曆列《Family Afternoon—Drip! Drop! Splash!》於2026年10月11日13:00至16:00在The Met Fifth Avenue舉行，為自由加入的親子動手活動，建議3至11歲兒童參與，活動隨博物館門票免費。官方邀請家庭一起觀看、想像與創作。\n官方可證實日期、時段、地點、自由加入、動手創作與建議年齡；頁面未公開完整館藏清單或逐步教案。Curator OS的一水三動詞是原創親子練習，不代表The Met現場流程。\n【來源】\nThe Metropolitan Museum of Art｜Family Afternoon—Drip! Drop! Splash!｜https://engage.metmuseum.org/events/education/workshops-and-classes/family-programs/fy27/family-afternoon-drip-drop-splash\nThe Metropolitan Museum of Art｜Family Events Calendar｜https://www.metmuseum.org/events/calendar?audience=families%2Cteens"
-  },
-  {
-    "id": "daily-2026-10-11-life",
-    "daily": true,
-    "date": "2026-10-11",
-    "category": "人生策展課題",
-    "lens": "臨時換角與責任接手",
-    "source": "Carnegie Hall官方資料及同期節目公告（查證截至2026-10-11）",
-    "title": "當重要角色臨時更換，你如何接住責任而不把自己活成原本那個人的替代品？",
-    "summary": "先分清不可改的承諾、需要重新協商的合作與自己能帶來的聲音；接手不是複製缺席者，而是在有限時間內建立新的可信關係。",
-    "questions": [
-      "這次交接中真正不能改的是日期、成果、品質、安全，還是他人的期待？",
-      "我被邀請接手，是因技術匹配、信任、可用時間，還是只因沒有人選？",
-      "哪些既有決策需要尊重，哪些若不重新確認反而會造成更大風險？",
-      "我最想證明自己時，是否容易過度承諾或模仿前任的做法？",
-      "合作團隊需要我先問的三個問題是什麼，而不是先展示能力？",
-      "短時間排練或交接中，哪一段最需要共同節奏，哪一段可以保留個人聲音？",
-      "如何讓觀眾或客戶知道變動，又不把全部注意力變成危機敘事？",
-      "若成果成功，功勞如何分配；若出錯，責任邊界是否事先說清楚？",
-      "完成這次接手後，哪些方法應留下給團隊，而不是只留下英雄故事？",
-      "我接受這個角色的判準，是害怕失去機會，還是它確實符合目前方向與容量？"
-    ],
-    "strategy": "使用「接手四欄」：不可改承諾、必須重談條件、我的獨特貢獻、退出與求援門檻。開始前與合作方確認四欄，結束後留下可供下一位使用的交接紀錄。",
-    "task": "選一項正在接手或可能臨時承擔的工作，寫出四欄各三項；安排20分鐘確認會，只談節點、權限、風險與求援方式，刪掉一項為了證明自己而新增的非必要承諾。",
-    "training": "做45分鐘「不當替身」：10分鐘盤點既有承諾，10分鐘標出需要重談處，10分鐘寫自己的三項貢獻，10分鐘設失敗與求援門檻，最後5分鐘用一句話說明新的合作版本。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-11",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Berliner Philharmoniker with Víkingur Ólafsson at Carnegie Hall",
-      "latestUpdate": "Carnegie Hall官方頁面列Berliner Philharmoniker與鋼琴家Víkingur Ólafsson於2026年10月11日14:00演出。同期節目公告指出Ólafsson接替原定鋼琴家Daniil Trifonov，與首席指揮Kirill Petrenko及樂團演出Brahms《第一號鋼琴協奏曲》，另有Richard Strauss《查拉圖斯特拉如是說》。",
-      "references": [
-        {
-          "title": "Berliner Philharmoniker",
-          "publisher": "Carnegie Hall",
-          "url": "https://www.carnegiehall.org/Calendar/2026/10/11/Berliner-Philharmoniker-0200PM",
-          "accessedAt": "2026-10-11"
-        },
-        {
-          "title": "Víkingur Ólafsson to Replace Daniil Trifonov with Berliner Philharmoniker",
-          "publisher": "BroadwayWorld",
-          "url": "https://www.broadwayworld.com/bwwtv/article/Vkingur-lafsson-to-Replace-Daniil-Trifonov-with-Berliner-Philharmoniker-20260914",
-          "accessedAt": "2026-10-11"
-        }
-      ],
-      "context": "官方可證實當日時間、樂團與鋼琴家；接替消息及節目細節由同期公告交叉核對。Curator OS把臨時換角轉成接手四欄，屬原創人生與工作方法，不推論實際排練壓力或藝術家心境。"
-    },
-    "rawText": "日期：2026-10-11\n分類：人生策展課題\n題目：當重要角色臨時更換，你如何接住責任而不把自己活成原本那個人的替代品？\n摘要：先分清不可改的承諾、需要重新協商的合作與自己能帶來的聲音；接手不是複製缺席者，而是在有限時間內建立新的可信關係。\n\n【來源事實】\nCarnegie Hall官方頁面列Berliner Philharmoniker與鋼琴家Víkingur Ólafsson於2026年10月11日14:00演出。同期節目公告指出Ólafsson接替原定鋼琴家Daniil Trifonov，與首席指揮Kirill Petrenko及樂團演出Brahms《第一號鋼琴協奏曲》，另有Richard Strauss《查拉圖斯特拉如是說》。\n【策展推論】\n官方可證實當日時間、樂團與鋼琴家；接替消息及節目細節由同期公告交叉核對。Curator OS把臨時換角轉成接手四欄，屬原創人生與工作方法，不推論實際排練壓力或藝術家心境。\n【原創方法／模擬】\n使用「接手四欄」：不可改承諾、必須重談條件、我的獨特貢獻、退出與求援門檻。開始前與合作方確認四欄，結束後留下可供下一位使用的交接紀錄。\n\n【10個問題】\n1. 這次交接中真正不能改的是日期、成果、品質、安全，還是他人的期待？\n2. 我被邀請接手，是因技術匹配、信任、可用時間，還是只因沒有人選？\n3. 哪些既有決策需要尊重，哪些若不重新確認反而會造成更大風險？\n4. 我最想證明自己時，是否容易過度承諾或模仿前任的做法？\n5. 合作團隊需要我先問的三個問題是什麼，而不是先展示能力？\n6. 短時間排練或交接中，哪一段最需要共同節奏，哪一段可以保留個人聲音？\n7. 如何讓觀眾或客戶知道變動，又不把全部注意力變成危機敘事？\n8. 若成果成功，功勞如何分配；若出錯，責任邊界是否事先說清楚？\n9. 完成這次接手後，哪些方法應留下給團隊，而不是只留下英雄故事？\n10. 我接受這個角色的判準，是害怕失去機會，還是它確實符合目前方向與容量？\n\n【策略】\n使用「接手四欄」：不可改承諾、必須重談條件、我的獨特貢獻、退出與求援門檻。開始前與合作方確認四欄，結束後留下可供下一位使用的交接紀錄。\n【任務】\n選一項正在接手或可能臨時承擔的工作，寫出四欄各三項；安排20分鐘確認會，只談節點、權限、風險與求援方式，刪掉一項為了證明自己而新增的非必要承諾。\n【訓練】\n做45分鐘「不當替身」：10分鐘盤點既有承諾，10分鐘標出需要重談處，10分鐘寫自己的三項貢獻，10分鐘設失敗與求援門檻，最後5分鐘用一句話說明新的合作版本。\n【案例】\nBerliner Philharmoniker with Víkingur Ólafsson at Carnegie Hall（紐約，查證截至2026-10-11）\nCarnegie Hall官方頁面列Berliner Philharmoniker與鋼琴家Víkingur Ólafsson於2026年10月11日14:00演出。同期節目公告指出Ólafsson接替原定鋼琴家Daniil Trifonov，與首席指揮Kirill Petrenko及樂團演出Brahms《第一號鋼琴協奏曲》，另有Richard Strauss《查拉圖斯特拉如是說》。\n官方可證實當日時間、樂團與鋼琴家；接替消息及節目細節由同期公告交叉核對。Curator OS把臨時換角轉成接手四欄，屬原創人生與工作方法，不推論實際排練壓力或藝術家心境。\n【來源】\nCarnegie Hall｜Berliner Philharmoniker｜https://www.carnegiehall.org/Calendar/2026/10/11/Berliner-Philharmoniker-0200PM\nBroadwayWorld｜Víkingur Ólafsson to Replace Daniil Trifonov with Berliner Philharmoniker｜https://www.broadwayworld.com/bwwtv/article/Vkingur-lafsson-to-Replace-Daniil-Trifonov-with-Berliner-Philharmoniker-20260914"
-  },
-  {
-    "id": "daily-2026-10-11-participation",
-    "daily": true,
-    "date": "2026-10-11",
-    "category": "國際民眾參與策展實作",
-    "lens": "感官選擇權與專屬時段",
-    "source": "Walker Art Center官方資料（查證截至2026-10-11）",
-    "title": "感官友善時段把一般公眾暫時留在門外時，策展如何證明這是重分配使用權而不是新的隔離？",
-    "summary": "以環境調整、自由退出與使用者回饋檢驗專屬時段，讓安靜、輔具與不必完成活動成為可選權利，同時追蹤這些改變能否影響日常開館。",
-    "questions": [
-      "專屬時段優先服務誰，資格如何說明才不要求訪客公開診斷？",
-      "關閉一般入場究竟降低了哪些聲音、人流、目光或社交壓力？",
-      "安靜空間、fidget與太陽眼鏡是主動提供，還是要訪客公開求助才能取得？",
-      "參與者可以只看展、做藝術或單純待著，三種選擇是否得到同等尊重？",
-      "社會敘事在到訪前能否清楚說明入口、工作人員、聲音、光線與退出路徑？",
-      "照顧者、青少年與成人的需求是否被分開理解，而不是全部家庭化？",
-      "現場如何收集不說話、提早離開或不做活動者的經驗？",
-      "專屬時段發現的有效調整，哪些能延伸到一般開館而不必永久隔離？",
-      "若名額、交通或時間造成新門檻，機構如何提供替代場次與線上準備？",
-      "下一次活動會因哪一則使用者回饋改變光線、聲音、動線或溝通方式？"
-    ],
-    "strategy": "執行「專屬時段回流表」：逐項記錄今天降低的刺激、提供的選擇、參與者實際使用情況與可移植到一般時段的調整；活動後公布採納、試行與不能採納的理由。",
-    "task": "觀察一場感官友善活動，畫出進入、停留、安靜、退出與重新加入的路徑；訪談或匿名收集五則回饋，選兩項低成本調整在下一個一般開館時段試行。",
-    "training": "做90分鐘「感官權利走查」：20分鐘記錄聲光人流，20分鐘測試輔具取得，20分鐘走退出與重返路徑，20分鐘比較專屬與一般時段，最後10分鐘寫一項可回流日常的改動。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-11",
-      "country": "美國",
-      "location": "明尼阿波利斯",
-      "title": "Walker Sensory Friendly Sunday",
-      "latestUpdate": "Walker於2026年10月11日列有Sensory Friendly Sunday。館方每月提供免費感官友善活動，服務有感官處理差異、自閉症或發展障礙的兒童、青少年與成人；活動期間展廳不對一般公眾開放，並提供安靜空間、fidget與太陽眼鏡。訪客可看展、創作，或只享受不同環境，亦可事前下載Social Narrative。",
-      "references": [
-        {
-          "title": "Sensory Friendly Events",
-          "publisher": "Walker Art Center",
-          "url": "https://www.walkerart.org/visit/accessibility/sensory-friendly-events/",
-          "accessedAt": "2026-10-11"
-        },
-        {
-          "title": "Walker Accessibility",
-          "publisher": "Walker Art Center",
-          "url": "https://www.walkerart.org/visit/accessibility/",
-          "accessedAt": "2026-10-11"
-        }
-      ],
-      "context": "官方可證實日期、對象、免費、專屬開放、輔具與自由選擇；未公布當日個別回饋、環境量測或哪些調整已回流一般時段。Curator OS的回流表是原創評估機制，不代表Walker現行報告。"
-    },
-    "rawText": "日期：2026-10-11\n分類：國際民眾參與策展實作\n題目：感官友善時段把一般公眾暫時留在門外時，策展如何證明這是重分配使用權而不是新的隔離？\n摘要：以環境調整、自由退出與使用者回饋檢驗專屬時段，讓安靜、輔具與不必完成活動成為可選權利，同時追蹤這些改變能否影響日常開館。\n\n【來源事實】\nWalker於2026年10月11日列有Sensory Friendly Sunday。館方每月提供免費感官友善活動，服務有感官處理差異、自閉症或發展障礙的兒童、青少年與成人；活動期間展廳不對一般公眾開放，並提供安靜空間、fidget與太陽眼鏡。訪客可看展、創作，或只享受不同環境，亦可事前下載Social Narrative。\n【策展推論】\n官方可證實日期、對象、免費、專屬開放、輔具與自由選擇；未公布當日個別回饋、環境量測或哪些調整已回流一般時段。Curator OS的回流表是原創評估機制，不代表Walker現行報告。\n【原創方法／模擬】\n執行「專屬時段回流表」：逐項記錄今天降低的刺激、提供的選擇、參與者實際使用情況與可移植到一般時段的調整；活動後公布採納、試行與不能採納的理由。\n\n【10個問題】\n1. 專屬時段優先服務誰，資格如何說明才不要求訪客公開診斷？\n2. 關閉一般入場究竟降低了哪些聲音、人流、目光或社交壓力？\n3. 安靜空間、fidget與太陽眼鏡是主動提供，還是要訪客公開求助才能取得？\n4. 參與者可以只看展、做藝術或單純待著，三種選擇是否得到同等尊重？\n5. 社會敘事在到訪前能否清楚說明入口、工作人員、聲音、光線與退出路徑？\n6. 照顧者、青少年與成人的需求是否被分開理解，而不是全部家庭化？\n7. 現場如何收集不說話、提早離開或不做活動者的經驗？\n8. 專屬時段發現的有效調整，哪些能延伸到一般開館而不必永久隔離？\n9. 若名額、交通或時間造成新門檻，機構如何提供替代場次與線上準備？\n10. 下一次活動會因哪一則使用者回饋改變光線、聲音、動線或溝通方式？\n\n【策略】\n執行「專屬時段回流表」：逐項記錄今天降低的刺激、提供的選擇、參與者實際使用情況與可移植到一般時段的調整；活動後公布採納、試行與不能採納的理由。\n【任務】\n觀察一場感官友善活動，畫出進入、停留、安靜、退出與重新加入的路徑；訪談或匿名收集五則回饋，選兩項低成本調整在下一個一般開館時段試行。\n【訓練】\n做90分鐘「感官權利走查」：20分鐘記錄聲光人流，20分鐘測試輔具取得，20分鐘走退出與重返路徑，20分鐘比較專屬與一般時段，最後10分鐘寫一項可回流日常的改動。\n【案例】\nWalker Sensory Friendly Sunday（明尼阿波利斯，查證截至2026-10-11）\nWalker於2026年10月11日列有Sensory Friendly Sunday。館方每月提供免費感官友善活動，服務有感官處理差異、自閉症或發展障礙的兒童、青少年與成人；活動期間展廳不對一般公眾開放，並提供安靜空間、fidget與太陽眼鏡。訪客可看展、創作，或只享受不同環境，亦可事前下載Social Narrative。\n官方可證實日期、對象、免費、專屬開放、輔具與自由選擇；未公布當日個別回饋、環境量測或哪些調整已回流一般時段。Curator OS的回流表是原創評估機制，不代表Walker現行報告。\n【來源】\nWalker Art Center｜Sensory Friendly Events｜https://www.walkerart.org/visit/accessibility/sensory-friendly-events/\nWalker Art Center｜Walker Accessibility｜https://www.walkerart.org/visit/accessibility/"
-  },
-  {
-    "id": "daily-2026-10-11-thinking",
-    "daily": true,
-    "date": "2026-10-11",
-    "category": "策展思考訓練",
-    "lens": "裝飾判讀與形式證據",
-    "source": "Aspen Art Museum官方資料（查證截至2026-10-11）",
-    "title": "面對亮片、珍珠、裝飾與華麗表面，策展訓練如何不把「好看」或「俗氣」當成分析結論？",
-    "summary": "把材料技法、形式組織、藝術史對話、社群脈絡與觀看效果分層，讓裝飾成為可以提出證據的結構，而不是快速品味判決。",
-    "questions": [
-      "亮片、珍珠、蛋殼或反光材料是附著表面，還是決定作品結構與時間感？",
-      "重複、堆積、對稱、閃爍與遮蔽各自產生什麼可觀察效果？",
-      "我說「華麗」「俗氣」或「camp」時，究竟指出了哪一項形式證據？",
-      "作品如何改寫Minimalism與Pop的語彙，而不是只替既有形式加裝飾？",
-      "工藝技法在作品中是被尊重、挪用，還是被藝術制度重新命名？",
-      "性別流動、劇場與酷兒社群脈絡如何幫助理解，又如何避免壓過作品細節？",
-      "AIDS時代的脆弱與黑暗如何與幽默、喜悅及美並存，而不被互相抵銷？",
-      "展示光線與背景是否讓閃亮材料變成景觀，反而看不見縫製與黏著勞動？",
-      "同一件作品在靠近、移動與拍照時，哪些形式效果才會出現？",
-      "最後的判斷能否包含一項材料事實、一項構圖關係與一項歷史脈絡？"
-    ],
-    "strategy": "使用「裝飾五層讀法」：材料與技法、形式組織、身體觀看、藝術史對話、社群歷史各寫兩條證據；任何品味形容詞後面都必須接一個可見細節與一個可查來源。",
-    "task": "選三件華麗或裝飾性強的作品，各完成十格證據表；把第一印象中的五個形容詞全部改寫為材料、動作與關係句，再寫一段150字比較。",
-    "training": "做75分鐘「不說好看」：15分鐘記錄表面材料，15分鐘畫重複與堆積，15分鐘改變觀看距離，15分鐘查一項藝術史與社群脈絡，最後15分鐘刪除所有無證據品味詞。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-11",
-      "country": "美國",
-      "location": "阿斯彭",
-      "title": "Arch Connelly: Straighten Your Wig and Pray",
-      "latestUpdate": "Aspen Art Museum的《Arch Connelly: Straighten Your Wig and Pray》於2026年6月12日至10月11日展出，是首個Arch Connelly美術館回顧展，涵蓋1970年代末至1993年並包含逾35年未公開的作品。官方指出其拼貼、雕塑與繪畫以camp、工藝及超現實感重寫Minimalism與Pop，也挑戰純藝術與裝飾的區分；展覽於2026年10月11日進入最後一天。",
-      "references": [
-        {
-          "title": "Arch Connelly: Straighten Your Wig and Pray",
-          "publisher": "Aspen Art Museum",
-          "url": "https://aspenartmuseum.org/exhibition/arch-connelly/",
-          "accessedAt": "2026-10-11"
-        },
-        {
-          "title": "Arch Connelly and the Glittery Alternative History of Postminimalism",
-          "publisher": "Aspen Art Museum",
-          "url": "https://aspenartmuseum.org/program/art-historian-david-j-getsy-on-arch-connelly/",
-          "accessedAt": "2026-10-11"
-        }
-      ],
-      "context": "官方可證實展期、研究規模、作品未公開時間、媒材與藝術史定位；Curator OS把這些線索轉成五層讀法。方法不是展方教案，也不把camp或酷兒脈絡縮成單一視覺風格。"
-    },
-    "rawText": "日期：2026-10-11\n分類：策展思考訓練\n題目：面對亮片、珍珠、裝飾與華麗表面，策展訓練如何不把「好看」或「俗氣」當成分析結論？\n摘要：把材料技法、形式組織、藝術史對話、社群脈絡與觀看效果分層，讓裝飾成為可以提出證據的結構，而不是快速品味判決。\n\n【來源事實】\nAspen Art Museum的《Arch Connelly: Straighten Your Wig and Pray》於2026年6月12日至10月11日展出，是首個Arch Connelly美術館回顧展，涵蓋1970年代末至1993年並包含逾35年未公開的作品。官方指出其拼貼、雕塑與繪畫以camp、工藝及超現實感重寫Minimalism與Pop，也挑戰純藝術與裝飾的區分；展覽於2026年10月11日進入最後一天。\n【策展推論】\n官方可證實展期、研究規模、作品未公開時間、媒材與藝術史定位；Curator OS把這些線索轉成五層讀法。方法不是展方教案，也不把camp或酷兒脈絡縮成單一視覺風格。\n【原創方法／模擬】\n使用「裝飾五層讀法」：材料與技法、形式組織、身體觀看、藝術史對話、社群歷史各寫兩條證據；任何品味形容詞後面都必須接一個可見細節與一個可查來源。\n\n【10個問題】\n1. 亮片、珍珠、蛋殼或反光材料是附著表面，還是決定作品結構與時間感？\n2. 重複、堆積、對稱、閃爍與遮蔽各自產生什麼可觀察效果？\n3. 我說「華麗」「俗氣」或「camp」時，究竟指出了哪一項形式證據？\n4. 作品如何改寫Minimalism與Pop的語彙，而不是只替既有形式加裝飾？\n5. 工藝技法在作品中是被尊重、挪用，還是被藝術制度重新命名？\n6. 性別流動、劇場與酷兒社群脈絡如何幫助理解，又如何避免壓過作品細節？\n7. AIDS時代的脆弱與黑暗如何與幽默、喜悅及美並存，而不被互相抵銷？\n8. 展示光線與背景是否讓閃亮材料變成景觀，反而看不見縫製與黏著勞動？\n9. 同一件作品在靠近、移動與拍照時，哪些形式效果才會出現？\n10. 最後的判斷能否包含一項材料事實、一項構圖關係與一項歷史脈絡？\n\n【策略】\n使用「裝飾五層讀法」：材料與技法、形式組織、身體觀看、藝術史對話、社群歷史各寫兩條證據；任何品味形容詞後面都必須接一個可見細節與一個可查來源。\n【任務】\n選三件華麗或裝飾性強的作品，各完成十格證據表；把第一印象中的五個形容詞全部改寫為材料、動作與關係句，再寫一段150字比較。\n【訓練】\n做75分鐘「不說好看」：15分鐘記錄表面材料，15分鐘畫重複與堆積，15分鐘改變觀看距離，15分鐘查一項藝術史與社群脈絡，最後15分鐘刪除所有無證據品味詞。\n【案例】\nArch Connelly: Straighten Your Wig and Pray（阿斯彭，查證截至2026-10-11）\nAspen Art Museum的《Arch Connelly: Straighten Your Wig and Pray》於2026年6月12日至10月11日展出，是首個Arch Connelly美術館回顧展，涵蓋1970年代末至1993年並包含逾35年未公開的作品。官方指出其拼貼、雕塑與繪畫以camp、工藝及超現實感重寫Minimalism與Pop，也挑戰純藝術與裝飾的區分；展覽於2026年10月11日進入最後一天。\n官方可證實展期、研究規模、作品未公開時間、媒材與藝術史定位；Curator OS把這些線索轉成五層讀法。方法不是展方教案，也不把camp或酷兒脈絡縮成單一視覺風格。\n【來源】\nAspen Art Museum｜Arch Connelly: Straighten Your Wig and Pray｜https://aspenartmuseum.org/exhibition/arch-connelly/\nAspen Art Museum｜Arch Connelly and the Glittery Alternative History of Postminimalism｜https://aspenartmuseum.org/program/art-historian-david-j-getsy-on-arch-connelly/"
-  },
-  {
     "id": "daily-2026-10-12-curator",
     "daily": true,
     "date": "2026-10-12",
@@ -14874,5 +14629,468 @@
       }
     ],
     "rawText": "【來源事實】Met 官方日曆確認 The Observant Eye 以一件作品的慢觀看與討論為核心。【策展推論】分開觀察與推論可降低討論過早收斂。【原創模擬】三欄板、先寫後說與三回合訓練為 Curator OS 原創方法。【查證日期】2026-12-09"
+  },
+  {
+    "id": "daily-2026-12-10-curator-provenance-visible-uncertainty",
+    "date": "2026-12-10",
+    "category": "專業策展人課題",
+    "lens": "來源鏈、缺口揭露與可修正權",
+    "source": "Tate 官方借展豁免清冊｜Immunity from Seizure",
+    "title": "當展覽借入的作品來源鏈不完整時，策展人如何把「已知、缺口、推定」公開成觀眾可讀的證據，而不是用權威語氣掩蓋不確定性？",
+    "summary": "以 Tate 公開的借展來源、持有人、製作地與缺漏欄位為案例，建立三層來源標籤，讓作品史的確定與不確定同時可被檢視。",
+    "questions": [
+      "目前可由文件確認的持有人與年代是什麼？",
+      "哪一段來源鏈只有口述、推定或空白？",
+      "缺口可能與戰爭、殖民、移民或私人交易有何關係？",
+      "誰有資格補充或反駁來源敘述？",
+      "展標如何區分事實、推論與尚待查證？",
+      "公開缺口是否會暴露個資或安全風險？",
+      "作品合法持有與倫理正當是否被混為一談？",
+      "觀眾能否看見資料更新日期與修訂紀錄？",
+      "若出現新證據，館方由誰負責回應？",
+      "哪些用詞會把推定誤寫成確定歷史？"
+    ],
+    "strategy": "使用「已知／缺口／推定」三色來源標籤；每一句來源敘述附文件類型、年代與可反駁入口，修訂時保留變更紀錄。",
+    "task": "挑一件擬展作品，將來源史拆成三欄：可證明、尚缺資料、目前推定；把原展標中最確定的一句改寫成可查證版本。",
+    "training": "六十分鐘來源稽核：二十分鐘列證據，二十分鐘找缺口與反證，二十分鐘寫兩版標籤並交叉檢查語氣。",
+    "caseStudy": "【真實案例】Tate 的借展豁免清冊逐件列出作品名稱、年代、材質、尺寸、持有人、來源、製作地與來源鏈完整度，部分欄位也明確標示資訊不足。",
+    "sourceFact": "Tate 官方清冊公開呈現借展作品的來源與識別資料，並對完整或不完整的時間區段作說明。",
+    "coreHypothesis": "公開不確定性會提升策展可信度，而非削弱權威。",
+    "underlyingNeed": "讓觀眾與受影響社群能辨識一個歷史敘述的證據邊界與修正空間。",
+    "realConstraints": "私人交易與個資限制；檔案遺失；跨國法律不同；研究時間有限。",
+    "leverage": "三色來源標籤可複用於地方文物、公共藝術委託、家族檔案與口述史展。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 Tate 官方清冊仍可逐件檢視借展作品的 provenance 與識別欄位。",
+    "references": [
+      "https://media.tate.org.uk/art/immunity-from-seizure/list.html"
+    ],
+    "photos": [
+      {
+        "url": "https://media.tate.org.uk/art/immunity-from-seizure/x103344.bmp",
+        "caption": "Frida Kahlo 臥床照片（1940），Tate 借展豁免清冊列示作品與來源資料的案例。",
+        "credit": "Museo Frida Kahlo Banco de México Diego Rivera & Frida Kahlo Museums Trust；影像依 Tate 官方清冊顯示",
+        "source": "https://media.tate.org.uk/art/immunity-from-seizure/list.html",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】Tate 官方清冊逐件揭露來源鏈與識別欄位。【策展推論】把缺口可視化可降低推定被當成事實的風險。【原創模擬】三色來源標籤為 Curator OS 原創工具。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-10-family-storytime-question-ownership",
+    "date": "2026-12-10",
+    "category": "親子觀展訓練",
+    "lens": "故事共讀、提問主導權與幼兒節奏",
+    "source": "The Metropolitan Museum of Art 官方家庭活動頁｜Storytime at The Met",
+    "title": "當館內故事時間把繪本、作品與幼兒回應放在一起時，成人如何讓孩子主導「停在哪裡、問什麼、怎麼回答」，而不是把共讀變成知識測驗？",
+    "summary": "以 The Met 2026-12-10 Storytime 場次為案例，用三次選擇權讓幼兒決定停留、指認與連結作品的方式。",
+    "questions": [
+      "孩子可否選擇坐、站或短暫離開？",
+      "成人的問題有沒有唯一正確答案？",
+      "故事哪一頁值得因孩子反應而停久一點？",
+      "孩子能否用指向、動作或聲音回答？",
+      "作品連結是成人指定還是孩子自己找到？",
+      "重複同一句話是否被視為學習而非拖延？",
+      "成人是否替孩子過早補完語句？",
+      "活動節奏是否容許不同語言與發展速度？",
+      "何時應停止追問，保留安靜觀看？",
+      "離場後能留下哪一個孩子自己的問題？"
+    ],
+    "strategy": "採「三次選擇權」：孩子選一頁停下、選一個細節指認、選一種回答方式；成人只描述回應，不判對錯。",
+    "task": "共讀一本圖畫書時，只問三題：你想停在哪頁？你看到什麼？要用說、指或動作回答？把孩子最後一題記下來。",
+    "training": "二十分鐘禁止測驗：成人不得問顏色或名稱答案題，只能追問「你從哪裡看到的」與「還想停嗎」。",
+    "caseStudy": "【真實案例】The Met 家庭資源頁列出 2026-12-10 10:15 與 11:00 的 Storytime at The Met—Winter Joy!，並將家庭活動定位為一起觀看、學習與創作。",
+    "sourceFact": "The Met 官方家庭頁確認 Storytime 日期、時段、地點及適用幼兒年齡群，並說明家庭活動為互動式共同學習。",
+    "coreHypothesis": "把停留與回答方式交給孩子，可提高幼兒的觀看主體性與參與安全感。",
+    "underlyingNeed": "讓尚未能完整口語表達的孩子仍能決定自己的學習節奏。",
+    "realConstraints": "團體人數；場地聲量；幼兒差異；活動時段固定；作品安全規範。",
+    "leverage": "三次選擇權可複用於睡前共讀、親子散步、動物園與日常對話。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 The Met 官方家庭頁仍顯示 2026-12-10 Winter Joy! 兩個 Storytime 時段。",
+    "references": [
+      "https://www.metmuseum.org/visit-guides/families/programs-and-resources",
+      "https://www.metmuseum.org/visit-guides/families"
+    ],
+    "photos": [
+      {
+        "url": "https://www.metmuseum.org/_next/image?q=75&url=https%3A%2F%2Fengage.metmuseum.org%2Fmedia%2Fx5fjojrz%2Fstorytime-81st-st.jpg&w=3840",
+        "caption": "Storytime at The Met 官方活動圖：幼兒與照顧者圍坐聆聽繪本。",
+        "credit": "The Metropolitan Museum of Art；攝影者未於頁面標示",
+        "source": "https://www.metmuseum.org/visit-guides/families/programs-and-resources",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】The Met 官方頁列出 12 月 10 日兩場 Storytime。【策展推論】孩子選擇停留與回答方式可降低共讀被考試化。【原創模擬】三次選擇權為 Curator OS 原創方法。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-10-life-slow-looking-energy-budget",
+    "date": "2026-12-10",
+    "category": "人生策展課題",
+    "lens": "慢觀看、能量預算與無產出休息",
+    "source": "The Museum of Modern Art 官方活動頁｜Slow Looking 與 Quiet Mornings",
+    "title": "當你已經很累卻仍想保留與藝術的關係時，如何策展一次「不求懂、不求看完」的慢觀看，讓注意力恢復而不是再完成一項任務？",
+    "summary": "以 MoMA Quiet Mornings 與 Slow Looking 為案例，將一次參觀縮小為一件作品、一次身體掃描與一句未完成感受。",
+    "questions": [
+      "今天的能量只夠停留多久？",
+      "你是需要安靜、陪伴還是刺激？",
+      "哪一件作品讓呼吸自然變慢？",
+      "手機要在哪個時刻保持沉默？",
+      "看不懂時能否不立刻搜尋答案？",
+      "身體哪裡先出現緊張或放鬆？",
+      "是否需要離開人群而非堅持路線？",
+      "一段安靜可否沒有照片與文字產出？",
+      "離場前要留下感受還是問題？",
+      "怎麼判斷這次參觀真的減少負擔？"
+    ],
+    "strategy": "採「1–3–1」：只看一件作品，做三次三十秒身體掃描，離場只留一句尚未完成的感受；總時長上限四十五分鐘。",
+    "task": "今天選一張圖片或一件作品靜看七分鐘；關閉通知，不查資料，只記錄呼吸、肩頸與目光停留的變化。",
+    "training": "連續三次記錄進場前後能量 1–5 與手機解鎖次數，刪除不能恢復能量的環節。",
+    "caseStudy": "【真實案例】MoMA 的 Quiet Mornings 鼓勵觀眾慢慢觀看、清空思緒、將手機靜音，並設置冥想空間；Slow Looking 則以平靜的共同觀看支持連結與療癒。",
+    "sourceFact": "MoMA 官方頁明確說明慢觀看、安靜、手機靜音、冥想，以及以作品為核心的共同回應與無障礙安排。",
+    "coreHypothesis": "限制觀看量並允許無產出，可讓文化活動成為恢復注意力的休息而非績效。",
+    "underlyingNeed": "在工作與睡眠之間保留低負擔、非消費性的精神空間。",
+    "realConstraints": "展場人流與聲音；交通成本；疲勞可能需要直接休息；慢觀看不替代醫療。",
+    "leverage": "1–3–1 可複用於下班散步、閱讀、漆藝練習與午休。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 MoMA 官方頁保留 Quiet Mornings 歷史資料與 Slow Looking／Artful Practices for Well-Being 方法。",
+    "references": [
+      "https://www.moma.org/calendar/programs/77?locale=en",
+      "https://www.moma.org/calendar/events/7848"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjIvMDQvMTgvaHBmaHA0Zm9uXzI1NS4yMDIxLmFfYl9KYWNrc29uX1ByZXNzX1NpdGUuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgNzc1eDUyNV4gLWdyYXZpdHkgQ2VudGVyIC1jcm9wIDc3NXg1MjUrMCswIl1d/255.2021.a-b_Jackson-Press%20Site.jpg?sha=b139dbd6ee96c201",
+        "caption": "Suzanne Jackson《Wind and Water》（1975），MoMA Slow Looking 活動聚焦作品。",
+        "credit": "© Suzanne Jackson；The Museum of Modern Art；作品圖依 MoMA 官方頁",
+        "source": "https://www.moma.org/calendar/events/7848",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 官方頁說明 Quiet Mornings 與 Slow Looking 的慢看、安靜及共同回應。【策展推論】限制觀看量可降低文化活動的績效壓力。【原創模擬】1–3–1 路徑為 Curator OS 原創方法。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-10-participation-park-connectivity-evidence",
+    "date": "2026-12-10",
+    "category": "國際民眾參與實作",
+    "lens": "社區顧問、通行障礙與共同提案",
+    "source": "Queens Museum 官方專案頁｜The World’s Park",
+    "title": "當公共空間參與要處理「連得上卻到不了」的問題時，策展人如何讓居民以路徑證據、障礙紀錄與優先排序共同改寫公園連結？",
+    "summary": "以 Queens Museum、NYC Parks 與 Design Trust 的 The World’s Park 為案例，把居民經驗轉成可比較的路徑圖與可追蹤提案。",
+    "questions": [
+      "誰每天使用公園卻未被納入規劃？",
+      "地圖上的入口與實際可達性是否一致？",
+      "哪一段路讓長者、兒童或輪椅使用者放棄？",
+      "居民能否記錄時間、危險與繞路成本？",
+      "不同社區的優先問題如何並列而非互相抵消？",
+      "顧問角色是否有決策權或只是提供故事？",
+      "提案如何回到現地做步行測試？",
+      "館方如何公開採用與未採用的建議？",
+      "短期指標與長期治理責任如何分開？",
+      "展覽結束後誰維護路徑資料？"
+    ],
+    "strategy": "建立「一人一路徑」證據包：實走軌跡、三個障礙、一次放棄點、一個改善優先序；工作坊只比較證據與影響，不以發言音量排序。",
+    "task": "邀三位不同身體或使用需求者走同一路線，各自拍下三個阻礙並標記繞行時間，合併成一張衝突地圖。",
+    "training": "九十分鐘：三十分鐘實走、三十分鐘疊圖、三十分鐘用影響與可行性二軸排序一項原型。",
+    "caseStudy": "【真實案例】The World’s Park 是 Queens Museum、NYC Parks 與 Design Trust 的社區參與合作；社區顧問透過學習與設計協作研究 Flushing Meadows Corona Park 的連結、導向、歷史與各年齡能力的活動需求。",
+    "sourceFact": "Queens Museum 官方頁記錄社區顧問、參與式設計與 Community Design School，並列出第一階段成果展。",
+    "coreHypothesis": "居民實走產生的路徑證據，比抽象滿意度更能支持可驗證的公共空間修改。",
+    "underlyingNeed": "讓日常使用者能把身體經驗轉成規劃者可回應的公共證據。",
+    "realConstraints": "季節與時段差異；道路權責分散；改善經費與工程期長；顧問代表性有限。",
+    "leverage": "一人一路徑可複用於校園、車站、醫院、夜間安全與無障礙審查。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 Queens Museum 官方專案頁仍保存顧問名單、合作架構、過程與影像。",
+    "references": [
+      "https://queensmuseum.org/program/the-worlds-park/"
+    ],
+    "photos": [
+      {
+        "url": "https://queensmuseum.org/wp-content/uploads/2022/09/worlds-park-exhibition-opening-3-1.png",
+        "caption": "The World’s Park 成果展現場，跨年齡觀眾閱讀社區參與與公園連結提案。",
+        "credit": "Queens Museum；攝影者未於圖片頁標示",
+        "source": "https://queensmuseum.org/program/the-worlds-park/",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】Queens Museum 官方頁記錄跨機構合作、社區顧問與 Community Design School。【策展推論】實走證據可提高公共提案的可回應性。【原創模擬】一人一路徑證據包為 Curator OS 原創工具。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-10-training-critique-before-solution",
+    "date": "2026-12-10",
+    "category": "策展思考訓練",
+    "lens": "設計過程、原型批評與使用者視角",
+    "source": "Cooper Hewitt, Smithsonian Design Museum 官方頁｜Process Lab",
+    "title": "當策展團隊急著選定展場解法時，如何用「想法—原型—批評—評估」四回合，讓反對意見在製作前真正改變設計？",
+    "summary": "以 Cooper Hewitt Process Lab 的四類設計活動為基礎，把策展會議從方案辯護改成可被測試與修正的原型循環。",
+    "questions": [
+      "目前討論的是問題還是已預設的解法？",
+      "第一個原型能否在三十分鐘內完成？",
+      "誰代表實際使用者進行測試？",
+      "批評是否指向行為證據而非個人喜好？",
+      "最小修改能測試哪一個核心假設？",
+      "反對者是否有權提出替代原型？",
+      "材料選擇是否限制了可能答案？",
+      "評估標準在測試前是否先寫下？",
+      "哪一個失敗訊號會迫使團隊放棄方案？",
+      "修正版如何記錄原型前後差異？"
+    ],
+    "strategy": "四回合每回十五分鐘：發散想法、做低成本原型、只談可觀察問題、依預設標準評估；未通過便回到前一回合。",
+    "task": "把一個展場想法做成紙上或桌上原型，找一位未參與設計的人完成一項任務，只記錄他停頓、誤解與繞路的位置。",
+    "training": "禁止解釋五分鐘：測試者操作，設計者只能記錄；結束後將一個最大摩擦點改成第二版。",
+    "caseStudy": "【真實案例】Cooper Hewitt 的 Process Lab 以獲取想法、材料原型、批評及評估日常設計解法四類活動，讓訪客親身經歷設計思考。",
+    "sourceFact": "Cooper Hewitt 官方頁說明 Process Lab 同時使用實體與數位活動，並包含光線原型、多點觸控改造日常用品及 Pocket Brainstorm。",
+    "coreHypothesis": "讓批評介入原型，而非只介入文字提案，可更早發現空間與使用行為的落差。",
+    "underlyingNeed": "在昂貴製作前保留修改權，並讓非設計者的經驗成為決策證據。",
+    "realConstraints": "時間短；測試樣本少；原型與實際尺度有差距；團隊可能防衛。",
+    "leverage": "四回合可複用於展場、公共藝術提案、網站、導覽與教育活動。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 Cooper Hewitt 官方 Process Lab 頁仍列出四類設計過程與具體互動活動。",
+    "references": [
+      "https://www.cooperhewitt.org/exhibitions/process-lab/"
+    ],
+    "photos": [
+      {
+        "url": "https://www.cooperhewitt.org/wp-content/uploads/2014/10/PD-Header-1.jpg",
+        "caption": "Cooper Hewitt 教育者專業發展工作坊，參與者以材料測試與討論共同學習。",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum；攝影者未於頁面標示",
+        "source": "https://www.cooperhewitt.org/professional-development/",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】Process Lab 明列想法、原型、批評、評估四類活動。【策展推論】低成本原型可把反對意見轉成具體修改。【原創模擬】四回合十五分鐘測試為 Curator OS 原創方法。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-11-curator-rapid-response-time-threshold",
+    "date": "2026-12-11",
+    "category": "專業策展人課題",
+    "lens": "即時收藏、時間閾值與事件倫理",
+    "source": "Victoria and Albert Museum 官方專頁｜Rapid Response Collecting",
+    "title": "當博物館要回應正在發生的政治與科技事件時，策展人如何設定「何時值得收藏」的時間閾值，避免搶快變成缺乏脈絡的獵奇？",
+    "summary": "以 V&A 自 2014 年推動的 Rapid Response Collecting 為案例，建立事件影響、設計轉折、證據成熟度與可修正性的四項收藏門檻。",
+    "questions": [
+      "物件反映的是短暫熱度還是設計結構改變？",
+      "誰因事件受到直接影響？",
+      "收藏是否會把抗議或創傷轉成消費物？",
+      "目前證據足以說明物件角色嗎？",
+      "來源與取得同意是否清楚？",
+      "是否有相反立場的物件需要並置？",
+      "現在收藏與半年後收藏各有何風險？",
+      "館方如何標示仍在變動的解釋？",
+      "物件保存會不會抹除其使用痕跡？",
+      "未來出現新證據時如何修訂分類？"
+    ],
+    "strategy": "四門檻評分：公共影響、設計轉折、證據成熟、倫理可取得；任兩項不足即先建立觀察檔而非正式收藏。",
+    "task": "選一件近期事件物件，用四門檻各評 0–2 分；若未滿 6 分，只建立資料夾並寫下下一次查證日期。",
+    "training": "分兩組辯論「今天收藏／六個月後收藏」，各自提出一項不可逆風險與一項可補救措施。",
+    "caseStudy": "【真實案例】V&A 於 2014 年建立 Rapid Response Collecting，以回應影響設計與製造的近期事件，收藏例包括 Pussyhat、難民旗幟、3D 列印物件與數位產品。",
+    "sourceFact": "V&A 官方頁說明此收藏機制的起點、判準與多件館藏，並把物件連結到政治、經濟、社會、全球化、科技與法律問題。",
+    "coreHypothesis": "以門檻而非速度決定是否收藏，可兼顧事件敏感度與研究責任。",
+    "underlyingNeed": "保存當代轉折的物質證據，同時不把尚未穩定的敘事過早封閉。",
+    "realConstraints": "事件仍變動；權利與同意；數位物件保存；媒體熱度影響判斷。",
+    "leverage": "四門檻可複用於地方災害、公共藝術爭議、社運物件與科技產品。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 V&A 官方頁仍列出 Rapid Response Collecting 定義與多件館藏展示狀態。",
+    "references": [
+      "https://www.vam.ac.uk/collections/rapid-response-collecting"
+    ],
+    "photos": [
+      {
+        "url": "https://vanda-production-assets.s3.amazonaws.com/2019/08/30/13/30/19/cc473903-0e8e-4b9a-998d-456a6d3ef586/rr_promo1.jpg",
+        "caption": "V&A Rapid Response Collecting 相關官方影像：館方以手套操作與檢視近期取得的物件。",
+        "credit": "© Victoria and Albert Museum, London；攝影者未於頁面標示",
+        "source": "https://www.vam.ac.uk/collections/rapid-response-collecting",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】V&A 官方頁說明快速回應收藏及其館藏範圍。【策展推論】時間閾值可避免把速度等同研究價值。【原創模擬】四門檻評分為 Curator OS 原創工具。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-11-family-calm-space-child-agency",
+    "date": "2026-12-11",
+    "category": "親子觀展訓練",
+    "lens": "安定空間、自由進出與自我表達",
+    "source": "Hirshhorn Museum and Sculpture Garden 官方頁｜Hirshhorn Kids",
+    "title": "當親子藝術空間同時要容納遊戲、共讀與創作時，成人如何用「進入—選擇—收尾」三段節奏，讓孩子保有好奇與自我表達又不被混亂耗盡？",
+    "summary": "以 Hirshhorn Kids 免費免報名的 Storytime Studio 與 Art School 為案例，讓孩子選擇參與方式、使用時間與離開訊號。",
+    "questions": [
+      "孩子進場時能否先觀察不參與？",
+      "有哪些坐、站、移動與安靜的選項？",
+      "材料是否在孩子可自主取用的高度？",
+      "成人何時協助，何時等待？",
+      "共讀與創作之間是否有清楚轉場？",
+      "孩子能否在活動中途退出再回來？",
+      "空間如何避免聲音與物件過度刺激？",
+      "收拾是否也是孩子可選擇的共同工作？",
+      "成人如何描述行為而非評價成品？",
+      "離場時孩子能否決定帶走問題或作品？"
+    ],
+    "strategy": "三段節奏各給一個選擇：進入可看或加入；中段選材料或故事；收尾選帶走、留下或只說再見。",
+    "task": "在家或工作室設三個位置：只看、動手、休息；讓孩子自己換位，成人只記錄換位原因，不催回主活動。",
+    "training": "二十分鐘練習少說一半：成人每次想指導時先等十秒，只描述孩子的動作與選擇。",
+    "caseStudy": "【真實案例】Hirshhorn Kids 為出生至 12 歲兒童與照顧者設計，強調好奇、自信與自我表達；Storytime Studio 結合遊戲、共讀與藝術探索，活動免費且可直接參加。",
+    "sourceFact": "Hirshhorn 官方頁說明年齡範圍、免費免報名、Storytime Studio 的時間與活動結構，以及保持空間平靜有序的提醒。",
+    "coreHypothesis": "把進入與退出權寫入活動節奏，可減少幼兒被迫配合單一路徑的壓力。",
+    "underlyingNeed": "讓不同注意力、感官與語言狀態的孩子都能被視為有效參與者。",
+    "realConstraints": "先到先入；團體容量；材料與安全；照顧者期待；感官需求差異。",
+    "leverage": "三段節奏可複用於家庭共創、課後活動、親子旅行與睡前儀式。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 Hirshhorn 官方頁仍列出 Kids 年齡範圍、Storytime Studio 方法與免費 drop-in 原則。",
+    "references": [
+      "https://hirshhorn.si.edu/explore/hirshhorn-kids/",
+      "https://hirshhorn.si.edu/explore/hirshhorn-art-school/"
+    ],
+    "photos": [
+      {
+        "url": "https://hirshhorn.si.edu/wp-content/uploads/2025/10/HMSG_EDU_STORYTIME_202506_019-scaled.jpg",
+        "caption": "Hirshhorn Storytime Studio 官方照片：幼兒、照顧者與教育者在展廳地面共同閱讀與探索。",
+        "credit": "Hirshhorn Museum and Sculpture Garden；攝影者未於頁面標示",
+        "source": "https://hirshhorn.si.edu/explore/hirshhorn-kids/",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】Hirshhorn Kids 明確說明免費、免報名及遊戲共讀藝術探索。【策展推論】自由進出與三段節奏可支持幼兒自主調節。【原創模擬】進入—選擇—收尾方法為 Curator OS 原創工具。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-11-life-date-night-conversation-boundary",
+    "date": "2026-12-11",
+    "category": "人生策展課題",
+    "lens": "下班轉場、作品對話與關係邊界",
+    "source": "The Metropolitan Museum of Art 官方專頁｜Date Night at The Met",
+    "title": "當下班後的兩個人都帶著疲憊與未完工作時，如何用一件作品設計一次不解決問題的對話，讓陪伴先於建議？",
+    "summary": "以 The Met 週五、週六夜間活動為案例，設計「描述—感受—邀請」三句對話，暫停效率與解題模式。",
+    "questions": [
+      "今晚彼此需要被聽見還是被建議？",
+      "哪件作品能承接今天的情緒？",
+      "第一句能否只描述作品而不分析對方？",
+      "感受用我來說而不是替對方命名嗎？",
+      "何時應停止追問？",
+      "不同解讀能否並存而不辯勝負？",
+      "手機何時需要留在口袋？",
+      "疲憊到什麼程度應直接回家休息？",
+      "離場前能否說清楚今晚不處理什麼？",
+      "這次相處後身體是否更鬆或更緊？"
+    ],
+    "strategy": "三句對話：我看到……、它讓我感到……、你願意說你的版本嗎？禁止立即給建議；每人可選擇暫停。",
+    "task": "今晚找一張作品圖片，兩人各說三句：看見、感受、邀請；五分鐘內不談解法，只確認彼此聽到什麼。",
+    "training": "連續三次記錄對話前後緊張度 1–5；若升高，縮短到只描述作品並允許停止。",
+    "caseStudy": "【真實案例】The Met 的 Date Night 每週五、六 17:00–21:00 開放觀眾獨自或結伴漫遊展廳、聽現場音樂、參與活動與使用館內餐飲，活動隨門票免費。",
+    "sourceFact": "The Met 官方專頁確認週五與週六夜間時段、獨自或同行形式、展廳漫遊、音樂、活動與餐飲。",
+    "coreHypothesis": "借作品作為第三個對話對象，可降低疲憊時彼此直接分析與修理對方的壓力。",
+    "underlyingNeed": "在工作與休息之間建立可承受、尊重邊界且不以解題為目的的陪伴。",
+    "realConstraints": "交通、門票與餐飲成本；體力；人潮與聲音；關係衝突可能需要更正式支持。",
+    "leverage": "三句對話可複用於伴侶、朋友、家人、同事與單人書寫。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 The Met 官方專頁仍列出每週五、六 17:00–21:00 的 Date Night 形式與內容。",
+    "references": [
+      "https://www.metmuseum.org/hubs/date-night-at-the-met"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.sanity.io/images/cctd4ker/production/54780b5cbea4d4bef0c1f70f6631643ba9921bec-5120x2880.jpg?auto=format&fit=clip&q=75&w=3840",
+        "caption": "Date Night at The Met 官方圖：現場音樂與夜間展廳共同構成低壓相處場景。",
+        "credit": "The Metropolitan Museum of Art；攝影者未於專頁標示",
+        "source": "https://www.metmuseum.org/hubs/date-night-at-the-met",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】The Met 官方專頁說明 Date Night 的夜間展廳、音樂與活動。【策展推論】作品可成為疲憊關係中的第三個對話對象。【原創模擬】描述—感受—邀請三句法為 Curator OS 原創方法。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-11-participation-open-studio-nomination-accountability",
+    "date": "2026-12-11",
+    "category": "國際民眾參與實作",
+    "lens": "社區策展、提名責任與館方回饋",
+    "source": "Brooklyn Museum Technology 官方部落格｜GO: a community-curated open studio project",
+    "title": "當居民能提名藝術家進入美術館展覽時，策展人如何讓「去過、看過、交談過」成為提名責任，而不是把參與縮成網路人氣投票？",
+    "summary": "以 Brooklyn Museum GO 開放工作室計畫為案例，把現地拜訪、藝術家交流與提名理由設為參與門檻，並公開館方如何使用提名。",
+    "questions": [
+      "提名者是否真正到過工作室？",
+      "藝術家是否有機會說明作品與空間？",
+      "誰因交通、語言或數位門檻無法參與？",
+      "提名理由能否被藝術家看見與回應？",
+      "人氣與策展判斷如何分工？",
+      "同一社區內資源較多者是否更容易被看見？",
+      "館方如何處理惡意或空洞提名？",
+      "未入選藝術家能得到什麼回饋？",
+      "參與資料是否被用於其他目的？",
+      "展覽如何保留社區探索過程而非只展示勝者？"
+    ],
+    "strategy": "提名前完成三項責任：現地簽到、寫一項具體觀察、記錄一段與藝術家的對話；館方公布提名如何進入策展決策。",
+    "task": "設計一張提名卡，只准寫三欄：我看見、藝術家說、我為何提名；禁止只填喜歡或人氣。",
+    "training": "找三人試填同一案例，檢查哪些欄位產生證據，哪些仍只是個人好惡，據此修改卡片。",
+    "caseStudy": "【真實案例】Brooklyn Museum GO 邀請布魯克林藝術家開放工作室，公眾建立帳號、到場簽到並提名；館方策展人再使用相同資料結構發展群展。",
+    "sourceFact": "Brooklyn Museum 官方技術部落格強調 GO 以人與現地交流為核心，科技只用來連結，而非取代工作室拜訪。",
+    "coreHypothesis": "將提名綁定現地觀察與對話，可降低參與被簡化成流量競賽。",
+    "underlyingNeed": "讓居民真正接觸在地創作，並看見自己的判斷如何進入機構決策。",
+    "realConstraints": "數位帳號與交通門檻；工作室安全；藝術家接待負擔；提名仍有偏差。",
+    "leverage": "責任提名卡可複用於公共藝術票選、社區微提案、藝術節與地方導覽。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 Brooklyn Museum 官方技術部落格仍保存 GO 的參與流程、策展角色與方法說明。",
+    "references": [
+      "https://techblog.brooklynmuseum.org/index.html@p=5666.html"
+    ],
+    "photos": [
+      {
+        "url": "https://techblog.brooklynmuseum.org/d18xwelq3wp3pf.cloudfront.net/community/blogosphere/wp-content/uploads/2012/05/signature_image_go.jpg",
+        "caption": "GO: a community-curated open studio project 官方識別圖，代表以社區拜訪與提名形成展覽。",
+        "credit": "Brooklyn Museum Technology；設計者未於文章標示",
+        "source": "https://techblog.brooklynmuseum.org/index.html@p=5666.html",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】GO 要求公眾到工作室、簽到並提名藝術家。【策展推論】把提名連結到現地證據可降低人氣偏誤。【原創模擬】三欄責任提名卡為 Curator OS 原創工具。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-11-training-end-to-end-visitor-test",
+    "date": "2026-12-11",
+    "category": "策展思考訓練",
+    "lens": "端到端測試、訪客行為與修正證據",
+    "source": "Brooklyn Museum Technology 官方部落格｜Preparing for User Testing",
+    "title": "當數位導覽在桌面測試都正常時，策展人如何用一次端到端角色扮演，找出展廳網路、定位、等待與回答流程裡真正會讓觀眾放棄的斷點？",
+    "summary": "以 Brooklyn Museum ASK 的內部角色扮演與真實訪客測試為案例，從入口到回覆完整走一次並記錄所有等待、誤判與失敗。",
+    "questions": [
+      "訪客從哪裡知道服務存在？",
+      "下載或啟動前要跨過幾步？",
+      "定位錯誤會導致什麼錯誤回覆？",
+      "訊息失敗時有沒有可見提示？",
+      "等待期間觀眾會站著、離開或轉看其他作品？",
+      "沒有智慧手機的人能否使用替代入口？",
+      "回答者能否主動補充而非只能被動回覆？",
+      "內部測試是否涵蓋不同科技熟悉度？",
+      "哪一個斷點桌面測試完全看不見？",
+      "修正後用什麼行為證據驗證改善？"
+    ],
+    "strategy": "五人角色扮演：訪客、前台、回答者、技術支援、觀察者；從進館到結束完整走一輪，觀察者只記時間與行為。",
+    "task": "挑一個現有數位導覽，關閉所有口頭協助，請一位第一次使用者完成「找到一件作品並送出一題」；記錄每個停頓超過五秒的位置。",
+    "training": "三輪各十五分鐘，每輪只修改一個斷點；比較完成時間、求助次數與放棄點。",
+    "caseStudy": "【真實案例】Brooklyn Museum 在 ASK app 上線前，以團隊角色扮演測試訪客與回答者全流程，發現定位、Wi‑Fi、訊息規則、延遲與介面轉場等桌面測試漏掉的問題。",
+    "sourceFact": "Brooklyn Museum 官方技術部落格具體記錄內部與訪客測試、系統構成、失敗情境以及測試族群多樣性考量。",
+    "coreHypothesis": "端到端角色扮演能揭露單一介面檢查看不到的跨系統斷點。",
+    "underlyingNeed": "讓數位工具在真實展廳條件下可用，而非只在設計團隊設備上可運作。",
+    "realConstraints": "舊系統案例；設備差異；測試樣本有限；人員成本；網路不可控。",
+    "leverage": "五人角色扮演可複用於網站、QR 導覽、報名、投票與互動裝置。",
+    "statusAsOf": "2026-12-11",
+    "latestUpdate": "2026-12-11 查證 Brooklyn Museum 官方技術部落格仍完整保留 ASK 端到端測試紀錄。",
+    "references": [
+      "https://techblog.brooklynmuseum.org/index.html@p=7189.html"
+    ],
+    "photos": [
+      {
+        "url": "https://techblog.brooklynmuseum.org/d18xwelq3wp3pf.cloudfront.net/community/blogosphere/wp-content/uploads/2014/11/IMG_8086.jpg",
+        "caption": "Brooklyn Museum ASK 團隊在實際展廳情境進行訪客端測試。",
+        "credit": "Brooklyn Museum Technology；攝影者未於文章標示",
+        "source": "https://techblog.brooklynmuseum.org/index.html@p=7189.html",
+        "verified": "2026-12-11"
+      }
+    ],
+    "rawText": "【來源事實】Brooklyn Museum 官方部落格記錄 ASK 的角色扮演與訪客測試。【策展推論】端到端測試比個別元件檢查更能揭露放棄點。【原創模擬】五人角色扮演腳本為 Curator OS 原創方法。【查證日期】2026-12-11",
+    "daily": true
   }
 ]
