@@ -4515,5 +4515,251 @@
       ],
       "reading": "鮮明輪廓使雕塑能從步道遠端被辨認，觀眾靠近換位時也可能和穿越人流相撞。可把主要停看範圍設於廣場內側，並用兩個不同來向測試作品可見性。"
     }
+  },
+  {
+    "svg": "helsinki-cable-factory",
+    "kind": "工業再生",
+    "t": "赫爾辛基電纜工廠｜大型廠房與文化分流",
+    "sub": "赫爾辛基，芬蘭",
+    "data": "位於 Ruoholahti 的原電纜工廠已成為大型文化中心，工業空間再利用於藝術與文化活動。",
+    "move": "用舊廠房的大尺度建立抵達辨識，再在室內把不同時段的活動清楚分流。",
+    "take": "在入口測試訪客能否一步找到目的館室，並標出活動排隊與穿越路徑的交會點。",
+    "beats": [
+      "沿街辨認磚造廠房",
+      "抵達入口",
+      "查閱活動方向",
+      "轉入目的空間",
+      "回到共用通道"
+    ],
+    "link": "https://www.kaapelitehdas.fi/en/information-in-plain-language/",
+    "src": "Kaapelitehdas",
+    "date": "2026-12-12",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Kaapelitehdas.jpg/960px-Kaapelitehdas.jpg",
+    "alt": "赫爾辛基電纜工廠的磚造館體外觀",
+    "credit": "JIP｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kaapelitehdas.jpg",
+    "system": {
+      "form": [
+        "舊廠房",
+        "共用通道",
+        "文化場室"
+      ],
+      "route": [
+        "街道抵達",
+        "入口選向",
+        "進入活動"
+      ],
+      "perception": [
+        "磚造輪廓",
+        "入口標示",
+        "館內視線"
+      ],
+      "reading": "工業量體能成為城市地標，但大型園區的不同節目若共用入口，訪客仍可能折返。可用同一套館室名稱串接入口、轉角與門口，並在活動入場時測試辨識。"
+    }
+  },
+  {
+    "svg": "chantilly-udvar-hazy-discovery",
+    "kind": "展示設計",
+    "t": "尚蒂伊 Udvar-Hazy 中心｜發現號與機庫尺度",
+    "sub": "尚蒂伊，美國",
+    "data": "史密森尼的 Udvar-Hazy 中心以機庫式空間展示飛行器與航太文物，其中包括太空梭發現號。",
+    "move": "用大型原件建立距離感，再沿側邊安排能逐步辨認細節的視點。",
+    "take": "在同一剖面標出遠觀輪廓與局部細讀的位置，讓說明牌避開完整剪影。",
+    "beats": [
+      "入庫辨認尺度",
+      "遠望發現號",
+      "沿側接近",
+      "停看表面細節",
+      "退回看全貌"
+    ],
+    "link": "https://www.si.edu/museums/air-and-space-museum-udvar-hazy-center",
+    "src": "Smithsonian Institution",
+    "date": "2026-12-12",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Space_Shuttle_Discovery_at_Steven_F._Udvar-Hazy_Center.jpg/960px-Space_Shuttle_Discovery_at_Steven_F._Udvar-Hazy_Center.jpg",
+    "alt": "Udvar-Hazy 中心機庫內展出的太空梭發現號",
+    "credit": "Isaghoul｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_at_Steven_F._Udvar-Hazy_Center.jpg",
+    "system": {
+      "form": [
+        "機庫跨度",
+        "大型展件",
+        "周邊步道"
+      ],
+      "route": [
+        "入庫遠望",
+        "側向近看",
+        "回到全景"
+      ],
+      "perception": [
+        "大輪廓",
+        "機身表面",
+        "細節焦點"
+      ],
+      "reading": "機庫能容納真實尺度的飛行器，但大型原件會遮蔽身後展品。可依輪廓、表皮、構件三個觀看尺度安排停點，將較長的解說移出主要穿行線。"
+    }
+  },
+  {
+    "svg": "aachen-palatine-octagon",
+    "kind": "歷史建築",
+    "t": "亞琛主教座堂｜宮廷禮拜堂八角核心",
+    "sub": "亞琛，德國",
+    "data": "查理曼的宮廷禮拜堂構成亞琛主教座堂核心，八角形空間後來在中世紀獲得擴建。",
+    "move": "利用中央與周緣的站位差，閱讀八角柱拱、上層開口與穹頂。",
+    "take": "在平面標出中央及兩處周緣站位，從各處記錄被遮住的拱跨。",
+    "beats": [
+      "入堂尋找核心",
+      "進入八角視域",
+      "抬頭讀拱層",
+      "移向周緣",
+      "回望核心"
+    ],
+    "link": "https://whc.unesco.org/en/list/3/",
+    "src": "UNESCO World Heritage Centre",
+    "date": "2026-12-12",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Aachen,_Dom,_Pfalzkapelle,_Innenraum.jpg/500px-Aachen,_Dom,_Pfalzkapelle,_Innenraum.jpg",
+    "alt": "亞琛主教座堂八角禮拜堂室內",
+    "credit": "KMH1975｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aachen,_Dom,_Pfalzkapelle,_Innenraum.jpg",
+    "system": {
+      "form": [
+        "八角核心",
+        "周緣柱拱",
+        "上部穹頂"
+      ],
+      "route": [
+        "進入核心",
+        "側移觀察",
+        "回望中心"
+      ],
+      "perception": [
+        "下層拱口",
+        "上層開口",
+        "穹頂焦點"
+      ],
+      "reading": "八角核心讓方向感來自環繞的柱拱，從周緣斜視時則會有重疊。可用中央一點與周緣兩點配對，讓觀眾從不同站位辨識構造層次。"
+    }
+  },
+  {
+    "svg": "helsinki-temppeliaukio-skylight-ring",
+    "kind": "地下光庭",
+    "t": "赫爾辛基岩石教堂｜下挖岩室與環形天窗",
+    "sub": "赫爾辛基，芬蘭",
+    "data": "Temppeliaukio 教堂置入開挖岩體，銅屋頂與岩壁之間由一圈天窗引入日光。",
+    "move": "以環形天光揭示天然岩面與新屋頂的接縫，保留進入下挖空間後的方向感。",
+    "take": "在剖面標記屋頂、岩壁與眼高，分別測試晴天和陰天的周界可讀性。",
+    "beats": [
+      "沿街接近岩地",
+      "穿越入口",
+      "看到岩室",
+      "沿周界辨讀天光",
+      "轉向中央"
+    ],
+    "link": "https://www.temppeliaukiochurch.fi/en/",
+    "src": "Temppeliaukio Church",
+    "date": "2026-12-12",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Temppeliaukio_church_interior.jpg/960px-Temppeliaukio_church_interior.jpg",
+    "alt": "岩石教堂內的岩壁、銅屋頂與環形天窗",
+    "credit": "Ypsilon from Finland｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Temppeliaukio_church_interior.jpg",
+    "system": {
+      "form": [
+        "岩體開挖",
+        "下挖室內",
+        "屋頂環窗"
+      ],
+      "route": [
+        "街道接近",
+        "入口轉場",
+        "岩室定向"
+      ],
+      "perception": [
+        "環形天光",
+        "岩壁紋理",
+        "中央聚焦"
+      ],
+      "reading": "周界進光讓下挖空間仍能讀到外部日光，光線過強時也可能使入口標示相對變暗。轉用到下沉空間時，可用分時觀察選擇指引位置，再用截面比對岩面或牆面的受光。"
+    }
+  },
+  {
+    "svg": "los-angeles-getty-center-skylit-paintings",
+    "kind": "光線與典藏",
+    "t": "洛杉磯 Getty Center｜繪畫展廳的可控天光",
+    "sub": "洛杉磯，美國",
+    "data": "Getty 的繪畫收藏主要展示在四座展館二樓的天窗展廳。館方資料記載，展廳採用電腦控制的遮光百葉，並輔以人工照明。",
+    "move": "把天光當成需要調節的展覽條件，在作品面層級核對照度。",
+    "take": "用同一展位量測早、中、晚照度與玻璃反射，再依媒材調整百葉及展品位置。",
+    "beats": [
+      "由公共區入館",
+      "上行至繪畫樓層",
+      "適應展廳亮度",
+      "換角度看畫",
+      "轉往下一展館"
+    ],
+    "link": "https://www.getty.edu/museum/paintings/",
+    "src": "Getty Museum",
+    "date": "2026-12-12",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Getty_Center_01.jpg/960px-Getty_Center_01.jpg",
+    "alt": "洛杉磯 Getty Center 館區實景",
+    "credit": "Codera23｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Getty_Center_01.jpg",
+    "system": {
+      "form": [
+        "展館",
+        "二樓繪畫展廳",
+        "天窗百葉"
+      ],
+      "route": [
+        "入館上行",
+        "進入展廳",
+        "跨館轉場"
+      ],
+      "perception": [
+        "天光",
+        "百葉調節",
+        "展牆照度"
+      ],
+      "reading": "天窗讓畫廊取得自然光，但光線會隨時段和天候改變。可把自動百葉與作品面照度紀錄相互校對，並從觀眾視高檢查眩光。"
+    }
+  },
+  {
+    "svg": "gwangju-biennale-exhibition-hall",
+    "kind": "地方藝術祭",
+    "t": "光州雙年展｜主展館與城市展點",
+    "sub": "光州，韓國",
+    "data": "光州雙年展以專用展館承載主展覽，亦透過展館之外的展點或館際合作延伸城市參與。照片記錄主展館場址。",
+    "move": "以主展館建立參觀起點，再讓分散展點提供可獨立完成的支線。",
+    "take": "為主館和一處外部展點設計雙向導引，實測兩個起點能否找到回程與替代路線。",
+    "beats": [
+      "抵達主展館",
+      "辨認當日展線",
+      "完成一段館內展區",
+      "移往外部展點",
+      "從城市節點離場"
+    ],
+    "link": "https://gwangjubiennale.org/en/exhibition/biennale/mainexhibition.do?subPage=overview",
+    "src": "Gwangju Biennale",
+    "date": "2026-12-12",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Gwangju_Biennale_Exhibition.jpg/960px-Gwangju_Biennale_Exhibition.jpg",
+    "alt": "光州雙年展主展館場址實景",
+    "credit": "Kgw1226｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Gwangju_Biennale_Exhibition.jpg",
+    "system": {
+      "form": [
+        "主展館",
+        "接待入口",
+        "城市展點"
+      ],
+      "route": [
+        "到館定向",
+        "選支線",
+        "由城市節點離場"
+      ],
+      "perception": [
+        "館舍標誌",
+        "場內識別",
+        "戶外方向"
+      ],
+      "reading": "集中展館提供清楚的抵達地標，跨場址移動卻增加找路與交通時間。可把城市展點設計成可獨立閱讀的路線，在主館與各支線起點共用同一版地圖。"
+    }
   }
 ]
