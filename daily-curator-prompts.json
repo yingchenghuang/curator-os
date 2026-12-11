@@ -34585,5 +34585,238 @@
     ],
     "rawText": "【來源事實】Brooklyn Museum 官方部落格記錄 ASK 的角色扮演與訪客測試。【策展推論】端到端測試比個別元件檢查更能揭露放棄點。【原創模擬】五人角色扮演腳本為 Curator OS 原創方法。【查證日期】2026-12-11",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-curator-accessibility-interpretation-core",
+    "date": "2026-12-12",
+    "category": "專業策展人課題",
+    "lens": "可及性、詮釋治理與迭代評估",
+    "source": "Getty Foundation 官方專頁｜New Interpretations 2026 funded projects",
+    "title": "當多語言、觸覺、聲音與 AI 導覽同時進入展場時，策展人如何把可及性從附加服務改成可被評估、可持續迭代的核心詮釋策略？",
+    "summary": "以 Getty Foundation 2026 年 New Interpretations 計畫為案例，從 Walker、Queens Museum、ACMI 等機構的多語、觸覺、聲音與訪客研究，建立「需求—原型—行為證據—公開修訂」四段詮釋循環。",
+    "questions": [
+      "目前哪一群觀眾必須額外求助才能理解展覽？",
+      "語言、聽覺、視覺、行動與感官需求中，哪一項最常被延後處理？",
+      "同一件作品是否能提供文字、聲音、觸覺或手語等多種入口？",
+      "翻譯者與社群成員何時進入策展流程？",
+      "AI 生成或同步字幕出錯時由誰負責修訂？",
+      "可及性測試是否在設計定案前進行？",
+      "哪一項觀眾行為能證明入口真的比較容易使用？",
+      "多語內容是否只是直譯，還是反映不同社群的命名與脈絡？",
+      "維護、更新與設備故障的成本是否已列入年度預算？",
+      "測試失敗與未解限制能否公開，供其他機構重用？"
+    ],
+    "strategy": "四段循環：先由使用者說明真實需求，再做一個低成本多模態原型；以完成時間、求助次數與理解回述蒐集行為證據，最後公開採用、未採用與下一版修訂。",
+    "task": "挑一張現有展標，做成「一般文字、易讀版、60 秒口述」三個入口；請一位未看過展覽的人自由選擇並回述重點，記錄他在哪裡停下或求助。",
+    "training": "三輪各十五分鐘，每輪只修改一種障礙；用相同任務比較完成時間、求助次數與回述差異，禁止只問喜不喜歡。",
+    "caseStudy": "【真實案例】Getty Foundation 於 2026 年資助全球多所機構發展訪客中心的詮釋方法。Walker 規劃英語、苗語、索馬利語、西班牙語及原住民族語與手語；Queens Museum 進行可及性稽核並測試口述、觸覺地圖與手語；ACMI 測試同步多語字幕工具。",
+    "sourceFact": "Getty 官方頁逐案列出 2026 年受資助機構、工作方法、合作對象、評估方式與資助金額。",
+    "coreHypothesis": "把可及性納入策展假設、原型與評估，而非展後附加，可讓詮釋品質成為機構可持續學習的能力。",
+    "underlyingNeed": "讓不同語言、身體與感官條件的觀眾，不必先證明困難就能自主進入作品。",
+    "realConstraints": "翻譯與顧問預算；技術維護；AI 錯誤；社群合作時間；不同需求無法由單一介面完全涵蓋。",
+    "leverage": "四段循環可複用於展標、網站、QR 導覽、公共藝術說明牌與教育活動。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 查證 Getty 官方頁仍列出 2026 New Interpretations 受資助計畫、方法與金額。",
+    "references": [
+      "https://www.getty.edu/projects/new-interpretations/grants-awarded/",
+      "https://www.getty.edu/projects/new-interpretations/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.getty.edu/iiif/image/0525f72c-4a35-4973-b6f6-d45cfa6f81cb/608,260,3200,1675/1500,785/0/default.jpg",
+        "caption": "ACMI 與 Rising《Reverb: This is a journey into sound》展場：觀眾以手機使用多語與可及性導覽，為 Getty New Interpretations 官方專頁所列案例影像。",
+        "credit": "Courtesy ACMI, 2026；攝影 Becky Blechynden",
+        "source": "https://www.getty.edu/projects/new-interpretations/grants-awarded/",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】Getty 官方頁列出 2026 年多所機構以多語、聲音、觸覺、手語與訪客研究發展詮釋。【策展推論】可及性需成為可測試、可維護的核心策略。【原創模擬】需求—原型—行為證據—公開修訂四段循環為 Curator OS 原創工具。【查證日期】2026-12-12",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-training-bodystorming-low-fi-prototype",
+    "date": "2026-12-12",
+    "category": "策展思考訓練",
+    "lens": "身體風暴、低擬真原型與跨角色協作",
+    "source": "Cooper Hewitt, Smithsonian Design Museum 官方專頁｜The Interaction Lab",
+    "title": "當一個博物館創新概念看起來很完整時，團隊如何用「身體風暴」與低擬真原型，讓不同身體真正改寫介面，而不是等完成後才補救？",
+    "summary": "以 Cooper Hewitt Interaction Lab 的觀眾共創、紙板原型與 Bodystorming Access 工作坊為案例，練習讓身體移動、伸手、等待與無法完成的動作直接改寫設計。",
+    "questions": [
+      "原型要求觀眾站立、伸手、聽見或精準觸控嗎？",
+      "誰的身體被默認成標準使用者？",
+      "入口、轉身、停留與離開各需要多少空間？",
+      "看不見、聽不見或不能使用雙手時，任務如何改變？",
+      "使用者是否能在不知道設計概念的情況下完成操作？",
+      "哪個失敗動作最能揭露設計盲點？",
+      "前台、教育、維修與策展人是否一起測試？",
+      "紙板與膠帶原型已足以回答什麼問題？",
+      "每輪修改是否只針對一個可觀察斷點？",
+      "何時應停止修補，重新定義整個互動目的？"
+    ],
+    "strategy": "先用紙板建立一比一關鍵介面，邀請至少三種不同身體條件或角色走完整流程；觀察者只記動作、停頓與求助，不替使用者解釋。",
+    "task": "用紙板與膠帶做一個展場互動介面的關鍵區塊；請三人分別以坐姿、單手與不看文字完成同一任務，圈出第一個無法繼續的動作。",
+    "training": "進行三輪十分鐘測試：第一輪不說明，第二輪只修改高度或位置，第三輪只修改提示方式；比較每輪最先發生的停頓。",
+    "caseStudy": "【真實案例】Cooper Hewitt Interaction Lab 將博物館體驗視為數位、實體與人際互動累積的系統，與觀眾在展廳共同發展原型；其 Bodystorming Access 工作坊邀請不同能力的舞者，以身體移動測試博物館空間。",
+    "sourceFact": "Cooper Hewitt 官方頁記錄 Interaction Lab 的開放共創方法、15 位跨職能館員工作坊、紙板原型及 Bodystorming Access 公共活動。",
+    "coreHypothesis": "不同身體在低擬真階段直接改寫原型，比完成後加入無障礙選項更能改變設計前提。",
+    "underlyingNeed": "讓設計決策由真實動作與限制共同形成，而非由會議室裡的想像代替使用經驗。",
+    "realConstraints": "測試者代表性；身體差異不能被角色扮演完全模擬；場地安全；時間與材料；參與者酬勞。",
+    "leverage": "身體風暴可複用於展場動線、互動裝置、公共藝術、網站流程與工作室設備配置。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 查證 Cooper Hewitt 官方頁仍完整保存 Interaction Lab 的方法、工作坊與照片。",
+    "references": [
+      "https://www.cooperhewitt.org/interaction-lab/"
+    ],
+    "photos": [
+      {
+        "url": "https://www.cooperhewitt.org/wp-content/uploads/2019/09/IMG_8255-1.jpg",
+        "caption": "Cooper Hewitt Interaction Lab 低擬真原型：參與者在貼滿圖稿與便條的工作牆前檢視紙板介面。",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum；攝影者未於頁面標示",
+        "source": "https://www.cooperhewitt.org/interaction-lab/",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】Interaction Lab 以開放共創、展廳原型與 Bodystorming Access 重新設計博物館經驗。【策展推論】身體動作能提早揭露抽象介面規格看不到的排除。【原創模擬】坐姿、單手、不看文字三輪測試為 Curator OS 原創練習。【查證日期】2026-12-12",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-participation-community-archive-rights",
+    "date": "2026-12-12",
+    "category": "國際民眾參與實作",
+    "lens": "社區典藏、數位化同意與命名權",
+    "source": "Smithsonian National Museum of African American History and Culture 官方專頁｜Community Curation Program",
+    "title": "當社區把家族照片、口述史與私人文件交給博物館數位化時，策展人如何讓所有權、命名權與公開範圍仍留在提供者手上？",
+    "summary": "以 NMAAHC Community Curation Program 將數位化服務帶進地方社群的案例，設計「物件歸屬—名稱描述—公開層級—撤回方式」四欄同意卡。",
+    "questions": [
+      "原件與數位副本分別屬於誰？",
+      "提供者能否自己決定人物、地點與事件名稱？",
+      "家族內不同成員對公開是否有不同意見？",
+      "哪些資訊只能研究使用、不能公開搜尋？",
+      "口述史中的第三人是否需要額外同意？",
+      "博物館會保存多久，使用於哪些平台？",
+      "提供者如何取得高品質副本與完整欄位資料？",
+      "日後發現錯誤時誰能提出修訂？",
+      "撤回或限制公開的流程是否清楚可行？",
+      "社區能否看見資料被如何使用與產生什麼影響？"
+    ],
+    "strategy": "每件材料建立四欄同意：原件與副本歸屬、提供者採用的名稱、公開層級、修訂或撤回方式；未確認的欄位不得預設公開。",
+    "task": "找一張家庭舊照片，和持有人共同填寫四欄同意卡；刻意留下至少一個「尚待家人確認」欄位，不替對方猜答案。",
+    "training": "請另一位家人閱讀同意卡，指出一項不同意或不清楚之處；只修改規則，不爭論誰的記憶才正確。",
+    "caseStudy": "【真實案例】NMAAHC Community Curation Program 將博物館的數位化、口述史與保存知識帶到美國各地社群，建立共享記憶的線上空間；2026 年計畫包含 Mississippi Delta 與 Buffalo 的地方合作。",
+    "sourceFact": "NMAAHC 官方頁說明計畫目的、2026 地方合作、家族史故事以及媒體實驗室的數位化與口述史服務。",
+    "coreHypothesis": "把命名、公開與撤回決策寫進每件材料的工作流程，可避免社區參與在數位化後變成機構單向取得。",
+    "underlyingNeed": "保存容易消失的家庭與社區記憶，同時維持提供者對脈絡、隱私與使用方式的控制。",
+    "realConstraints": "家族意見衝突；著作權與肖像權；舊媒材保存；詮釋不確定；長期平台維護。",
+    "leverage": "四欄同意卡可複用於地方文史、公共藝術訪談、學校口述史、社區地圖與私人照片徵集。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 查證 NMAAHC 官方頁仍列出 2026 Mississippi 與 Buffalo Community Curation 計畫及服務內容。",
+    "references": [
+      "https://nmaahc.si.edu/explore/initiatives/family-history-center/community-curation-program"
+    ],
+    "photos": [
+      {
+        "url": "https://nmaahc.si.edu/sites/default/files/styles/max_1300x1300/public/2023-03/Bmore_12.png?itok=3V-3CEtT",
+        "caption": "NMAAHC Community Curation 工作坊：帶領者以 Interview Guidelines 說明安全空間、提問與聆聽方法。",
+        "credit": "Smithsonian National Museum of African American History and Culture；攝影者未於頁面標示",
+        "source": "https://nmaahc.si.edu/explore/initiatives/family-history-center/community-curation-program",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】NMAAHC 將數位化、保存與口述史服務帶進地方社群，2026 年包含 Mississippi Delta 與 Buffalo。【策展推論】社區資料的參與品質取決於提供者能否保留命名與公開控制。【原創模擬】四欄同意卡為 Curator OS 原創工具。【查證日期】2026-12-12",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-family-material-hypothesis-gallery-check",
+    "date": "2026-12-12",
+    "category": "親子觀展訓練",
+    "lens": "材料探索、故事連結與假設驗證",
+    "source": "The Metropolitan Museum of Art 官方文章｜Sights, Sounds, and Signs: Family Afternoon at The Met",
+    "title": "當親子活動把材料操作、故事與展廳觀察串在一起時，成人如何讓「摸材料—做猜想—回作品驗證」取代先教答案的流程？",
+    "summary": "以 The Met Family Afternoon 結合黏土、工具、故事、占星符號與展廳作品的案例，讓孩子先從手感提出假設，再回作品尋找支持或修正的證據。",
+    "questions": [
+      "孩子在聽介紹前能先摸到哪些安全材料？",
+      "材料的重量、溫度與阻力引發什麼猜想？",
+      "成人是否把孩子的猜想立刻判成對錯？",
+      "故事提供的是答案，還是新的觀察線索？",
+      "展廳中哪個細節可以支持或推翻原本猜想？",
+      "孩子能否選擇只觀察、不製作成品？",
+      "工具使用是否讓不同年齡都能參與？",
+      "作品與活動材料之間的連結是否被說清楚？",
+      "成人如何用追問取代示範標準做法？",
+      "離場時孩子能否說出自己改變了哪個想法？"
+    ],
+    "strategy": "三步循環：先摸材料並說一個猜想；再聽一段故事取得新線索；最後回作品找一個支持與一個反例，允許孩子改寫原本答案。",
+    "task": "準備一小塊黏土或紙材，請孩子先閉眼摸三十秒並說一個猜想；再看一件作品圖片，找出一個支持與一個不支持猜想的細節。",
+    "training": "成人整段只能問「你看見什麼讓你這樣想？」與「還有什麼可能？」兩句，不示範成品；最後記錄孩子改變想法的那一刻。",
+    "caseStudy": "【真實案例】The Met 2016 Family Afternoon 讓家庭以黏土製作、材料操作、故事與展廳探索進入 Seljuq 展覽，孩子可從占星符號與製作技法連結工作室經驗與館藏。",
+    "sourceFact": "The Met 官方文章記錄活動日期、免費方式、黏土製作、材料操作、故事、占星交流與展廳作品觀察，照片由 Filip Wolak 拍攝。",
+    "coreHypothesis": "先讓孩子建立可修正的材料假設，再回作品找證據，可把親子活動從答案傳授轉成觀察推理。",
+    "underlyingNeed": "讓孩子的觸覺、想像與語言都成為理解藝術的有效入口。",
+    "realConstraints": "材料安全；展廳不可觸摸原作；年齡差異；時間有限；成人容易代答。",
+    "leverage": "三步循環可複用於博物館、家庭共創、漆藝材料、建築模型與自然觀察。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 回讀 The Met 官方文章，活動方法、照片與攝影署名仍可查證。",
+    "references": [
+      "https://www.metmuseum.org/perspectives/family-afternoon-at-the-met",
+      "https://www.metmuseum.org/visit-guides/families/programs-and-resources"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.sanity.io/images/cctd4ker/production/6bc6d8c27b04ac4d8755fcdfdfa0f925e7b4f6aa-720x479.jpg?auto=format&fit=clip&q=75&w=3840",
+        "caption": "The Met Family Afternoon：孩子以木製工具在黏土上刻畫，將材料操作與展覽故事連結。",
+        "credit": "The Metropolitan Museum of Art；攝影 Filip Wolak",
+        "source": "https://www.metmuseum.org/perspectives/family-afternoon-at-the-met",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】The Met Family Afternoon 將黏土、材料、故事、占星與展廳觀察放在同一活動流程。【策展推論】材料假設與作品驗證能支持幼兒推理而非背答案。【原創模擬】摸材料—做猜想—回作品驗證三步循環為 Curator OS 原創工具。【查證日期】2026-12-12",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-life-mindful-drawing-attention-reset",
+    "date": "2026-12-12",
+    "category": "人生策展課題",
+    "lens": "注意力復原、身體覺察與不評分創作",
+    "source": "National Gallery of Art 官方文章｜Mindful Drawing: Activities that Embrace Experimentation",
+    "title": "當腦中仍塞滿工作與待辦時，如何用十分鐘呼吸與盲輪廓練習，暫時關掉自我評分，重新感覺注意力正在身體裡移動？",
+    "summary": "以 National Gallery of Art 的 mindful drawing 提示為案例，把坐姿、呼吸、握筆、盲輪廓與情緒線條組成一段不求畫得像的注意力轉場。",
+    "questions": [
+      "開始前肩膀、下顎與手的緊張各是多少？",
+      "你能否先呼吸而不急著拿筆？",
+      "握筆太緊時身體在保護什麼？",
+      "不看紙面會引發焦慮、好奇還是想控制？",
+      "眼睛與筆尖能否保持同一個速度？",
+      "哪一段線最像今天的情緒？",
+      "你何時開始評價畫得好不好？",
+      "能否把錯線當成注意力曾經到過的證據？",
+      "十分鐘後身體哪裡變鬆或仍然緊？",
+      "今天最需要帶回工作的是速度、呼吸還是允許不完整？"
+    ],
+    "strategy": "十分鐘不評分流程：兩分鐘調姿勢與五秒吸吐；三分鐘盲輪廓；三分鐘以線條畫情緒；兩分鐘只描述身體變化，不評論作品品質。",
+    "task": "坐直、放鬆肩膀，做五次五秒吸吐；選一個身邊物件進行三分鐘盲輪廓，最後用一句話記錄手、肩或呼吸的變化。",
+    "training": "連續三天在同一時段練習，前後各以 1–5 記錄腦內噪音與身體緊張；只比較狀態，不比較畫面好壞。",
+    "caseStudy": "【真實案例】National Gallery of Art 的館員與教學藝術家發展 mindful drawing 提示，包含呼吸、放鬆握筆、音樂線條、情緒線條、盲輪廓與簡化形狀，強調實驗過程而非成果。",
+    "sourceFact": "NGA 官方文章提供明確的呼吸、姿勢與繪畫步驟，並說明十分鐘練習可創造休息、放慢與新觀點。",
+    "coreHypothesis": "取消成果評分並把注意力放回呼吸與手部動作，可為下班後的大腦建立短而可重複的轉場。",
+    "underlyingNeed": "在不增加另一項績效任務的前提下，恢復身體感、注意力與創造餘裕。",
+    "realConstraints": "不是醫療或心理治療；疼痛時應停止；工作環境可能缺乏安靜；完美主義會重新進入。",
+    "leverage": "十分鐘流程可複用於下班、會議前、漆藝工作開始前、旅途中與睡前書寫。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 查證 NGA 官方文章仍提供完整 mindful drawing 步驟、館藏例子與免費 Sketchbook Club 資訊。",
+    "references": [
+      "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
+      "https://www.nga.gov/stories/videos/guided-meditation-warmth-frederic-edwin-churchs-river-light"
+    ],
+    "photos": [
+      {
+        "url": "https://www.nga.gov/sites/default/files/styles/opengraph__focal_point_scale_and_crop/public/migrate_images/content/dam/ngaweb/blog/mindful-drawing/banner-girls-hand-mindful-drawing-activities-that-embrace-experimentation.jpg?h=96735ef1&itok=NHjwm2QP",
+        "caption": "National Gallery of Art mindful drawing 官方文章主圖：手與筆在紙上緩慢移動，強調觀察與實驗而非成果評分。",
+        "credit": "National Gallery of Art；攝影者未於頁面標示",
+        "source": "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】NGA 提供姿勢、五秒呼吸、握筆、情緒線條與盲輪廓等 mindful drawing 步驟。【策展推論】不評分的短練習可作為工作與生活之間的注意力轉場。【原創模擬】兩—三—三—二分鐘流程為 Curator OS 原創編排。【查證日期】2026-12-12",
+    "daily": true
   }
 ]
