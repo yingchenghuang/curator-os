@@ -34818,5 +34818,241 @@
     ],
     "rawText": "【來源事實】NGA 提供姿勢、五秒呼吸、握筆、情緒線條與盲輪廓等 mindful drawing 步驟。【策展推論】不評分的短練習可作為工作與生活之間的注意力轉場。【原創模擬】兩—三—三—二分鐘流程為 Curator OS 原創編排。【查證日期】2026-12-12",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-13-pro-advisory-power-traceability",
+    "date": "2026-12-13",
+    "category": "專業策展人課題",
+    "lens": "共同決策、身障文化與可追蹤策展治理",
+    "source": "Victoria and Albert Museum 官方專案紀錄｜Design and Disability advisory group process",
+    "title": "當「無障礙諮詢」容易在展覽定案前才被邀請時，策展人如何讓身障、聾人與神經多樣性顧問在內容、語氣、展示與建築限制被鎖定前就擁有可追蹤的決策權？",
+    "summary": "以 V&A《Design and Disability》顧問小組流程為案例，把諮詢拆成內容、詮釋與展示設計三輪，並用「意見—回應—證據—未採用理由」留下可查核的決策軌跡。",
+    "questions": [
+      "顧問是在命題形成前、設計中，還是只在完稿後被邀請？",
+      "顧問是否因其專業、時間與情緒勞動獲得合理報酬？",
+      "內容、語氣、平面設計與空間動線各由誰做最後決定？",
+      "哪些決定能被顧問直接改寫，哪些只能提出建議？",
+      "線上、線下、字幕、休息與不同處理速度是否被納入會議設計？",
+      "每一項意見是否都有負責人、期限與回應狀態？",
+      "未採用的建議是否留下限制與理由，而不是消失？",
+      "場館無法立即改動的建築障礙，是否有短期緩解與長期計畫？",
+      "顧問是否能在行動前再次確認團隊理解正確？",
+      "展覽結束後，哪些流程會成為下一檔展覽的制度，而不是一次性善意？"
+    ],
+    "strategy": "四欄決策帳本：每項顧問意見依序記錄原始需求、策展回應、可見證據與未完成限制；每輪會議由內容、詮釋、設計決策者共同在場，避免二次轉譯稀釋。",
+    "task": "挑一個尚未定案的展場決定，建立「意見—回應—證據—未採用理由」四欄卡；先列出真正需要付費諮詢的使用者與決策時點，不替他們模擬答案。",
+    "training": "用三種角色審讀同一張決策卡：策展人檢查命題、製作人檢查限制、受影響使用者檢查是否真的有改動權；缺一方即不標記完成。",
+    "caseStudy": "【真實案例】V&A 為《Design and Disability》安排策展內容、詮釋語氣與展示設計三輪顧問工作，提供線上與線下參與、字幕、休息與多種記錄方式，並讓展覽、詮釋與設計部門直接在場。",
+    "sourceFact": "V&A 官方紀錄說明三輪主題工作與最後回報會議；顧問意見影響歡迎區、離場休息區、語氣、展示物件與設計簡報，館方亦公開自動字幕精確度不足等未解限制。",
+    "coreHypothesis": "當受影響者能在設計鎖定前參與，且每項意見都有可追蹤回應，無障礙會從驗收清單轉為共同策展權力。",
+    "underlyingNeed": "讓被展覽描述與直接受空間影響的人，能看見自己的知識如何真正改變內容與製作。",
+    "realConstraints": "顧問群無法代表所有身障經驗；舊建築、借展條件、預算與工期仍限制改動；參與不等於機構卸除最終責任。",
+    "leverage": "四欄決策帳本可重用於社區共創、原住民族內容、性別議題、親子與高齡者展示。",
+    "statusAsOf": "2026-12-13",
+    "latestUpdate": "2026-12-13 查證 V&A 官方專案紀錄仍公開完整顧問流程、採用結果、未解限制與展覽影像；案例展期已於 2026-02-15 結束，方法紀錄仍可查閱。",
+    "references": [
+      "https://www.vam.ac.uk/blog/projects/design-and-disability-advisory-group-process",
+      "https://www.vam.ac.uk/articles/design-and-disability-exhibition-guide"
+    ],
+    "photos": [
+      {
+        "url": "https://vanda-production-assets.s3.amazonaws.com/2025/06/06/12/36/36/a7071a3c-c3d6-492c-ae27-ae6cacfab1ad/b.jpg",
+        "caption": "V&A《Design and Disability》展場中的「Visibility」展示，以抗議圖像、服裝與刊物呈現身障文化自我表述。",
+        "credit": "© Victoria and Albert Museum, London；攝影者未於官方頁面標示",
+        "source": "https://www.vam.ac.uk/articles/design-and-disability-exhibition-guide",
+        "verified": "2026-12-13"
+      }
+    ],
+    "rawText": "【來源事實】V&A 公開三輪顧問流程、跨部門在場、彈性參與、字幕與休息安排，以及意見進入展示設計的具體結果。【策展推論】可追蹤回應能把諮詢轉成實際決策權。【原創模擬】四欄決策帳本為 Curator OS 原創工具；不得用模擬取代付費顧問。【查證日期】2026-12-13",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-13-thinking-audio-guide-service-blueprint",
+    "date": "2026-12-13",
+    "category": "策展思考訓練",
+    "lens": "服務設計、觀眾旅程與證據導向簡化",
+    "source": "The Metropolitan Museum of Art 官方研究｜Improving the Audio Guide: A Look at Our Visitors",
+    "title": "當數位導覽內容很多、功能也完整時，策展團隊如何用一張端到端服務藍圖，找出觀眾真正卡住的不是內容，而是看不懂入口、選項與空間提示？",
+    "summary": "以 The Met 對語音導覽進行問卷、訪談與可用性測試的案例，從看到服務、理解用途、取得裝置、選擇內容、對應展標到離場回想，逐段找出斷點。",
+    "questions": [
+      "觀眾第一次在哪裡看見導覽服務？",
+      "入口文字能否在十秒內說清楚它能做什麼？",
+      "第一次使用者與在地回訪者需要的是同一套導覽嗎？",
+      "語言選項是否在觀眾付費或下載前就可見？",
+      "展標號碼、裝置號碼與內容分類是否互相一致？",
+      "功能很多是否反而延長學習時間？",
+      "觀眾說『容易使用』時，實際用了多少功能？",
+      "哪一個空間轉折最容易讓人失去導覽線索？",
+      "問卷、訪談與現場觀察若互相矛盾，應相信哪一種證據？",
+      "簡化選項後，如何確認沒有刪掉特定觀眾真正需要的內容？"
+    ],
+    "strategy": "八站服務藍圖：被看見、被理解、取得、啟動、找作品、聽內容、求助、離場；每站只記一個觀眾動作、一個前台接點、一個後台責任與一項失敗證據。",
+    "task": "請一位沒用過你導覽的人，從入口開始完成一次「找到一件作品並播放內容」任務；你只能觀察，逐站記錄停頓、回頭、誤按與求助。",
+    "training": "連做三輪：第一輪不解釋、第二輪只改入口文字、第三輪只改展標或號碼；比較完成時間與求助次數，禁止一次改完所有問題。",
+    "caseStudy": "【真實案例】The Met 在 2014 年以 492 份隨機訪客問卷、20 位預招訪談與引導式可用性測試評估語音導覽，並把裝置視為結合數位、工作人員、標示與空間的完整服務。",
+    "sourceFact": "The Met 官方文章指出非英語使用者滿意度較低、觀眾雖自稱容易使用卻只接觸少部分功能；後續採取擴充語言、減少選項、簡化號碼與調整發放位置等措施。",
+    "coreHypothesis": "把導覽當服務旅程而非內容產品，能把『觀眾不使用』拆成可定位、可測試的空間與介面斷點。",
+    "underlyingNeed": "讓第一次到館、非母語與回訪觀眾都能快速理解導覽價值，而不必先學會機構的分類方式。",
+    "realConstraints": "2014 年資料不能直接代表今日手機使用情境；服務藍圖仍須重新測試；簡化可能犧牲深度或特定族群需求。",
+    "leverage": "八站藍圖可重用於售票、借用設備、互動裝置、線上預約、AI 導覽與展後回饋。",
+    "statusAsOf": "2026-12-13",
+    "latestUpdate": "2026-12-13 查證 The Met 官方研究文章仍公開研究方法、主要數據、服務設計判斷與改版行動，影像與圖說可正常讀取。",
+    "references": [
+      "https://www.metmuseum.org/perspectives/improving-the-audio-guide-a-look-at-our-visitors",
+      "https://www.metmuseum.org/plan-your-visit/met-fifth-avenue"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.sanity.io/images/cctd4ker/production/e31030dc279f0d5a6a7953914c78f119a4bd892f-600x399.jpg?auto=format&fit=max&q=75&w=3840",
+        "caption": "兩位年輕訪客在 The Met 展廳使用語音導覽；案例研究將裝置、展標、工作人員與空間視為同一段服務旅程。",
+        "credit": "Photograph by Jackie Neale；The Metropolitan Museum of Art",
+        "source": "https://www.metmuseum.org/perspectives/improving-the-audio-guide-a-look-at-our-visitors",
+        "verified": "2026-12-13"
+      }
+    ],
+    "rawText": "【來源事實】The Met 公開 492 份問卷、20 位訪談與可用性測試，並據此調整語言、選項、號碼與發放位置。【策展推論】多數失敗可能發生在內容播放前的入口與空間接點。【原創模擬】八站服務藍圖與三輪單變項測試為 Curator OS 原創訓練。【查證日期】2026-12-13",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-13-participation-transcription-review-governance",
+    "date": "2026-12-13",
+    "category": "國際民眾參與實作",
+    "lens": "群眾轉錄、品質複核與微貢獻治理",
+    "source": "Smithsonian Transcription Center 官方指南｜Hosting a Transcribe-a-thon",
+    "title": "當大量志工共同轉錄館藏時，策展人如何把「任何小貢獻都有效」與「品質必須經過複核」同時寫進參與流程，避免速度壓過史料準確性？",
+    "summary": "以 Smithsonian Transcription Center 的轉錄、複核、核准與公開流程為案例，將不確定標記、版本接力、角色分工與公開前門檻做成可見規則。",
+    "questions": [
+      "參與者在開始前是否知道轉錄與複核是不同任務？",
+      "哪些原始拼字與文法必須保留而不能代為修正？",
+      "看不清楚的字應如何標記，才能讓下一位接手？",
+      "未完成頁面與可送審頁面的判準是否清楚？",
+      "誰能重新開啟編輯，誰能最終公開？",
+      "專案特殊規則是否優先於通用說明？",
+      "志工能否看到前人的備註與未解問題？",
+      "速度、頁數與準確性應如何分開計量？",
+      "敏感姓名、族群稱呼或歷史偏見要如何忠實記錄並加脈絡？",
+      "活動結束後，參與者能否知道自己的文字何時進入公共搜尋？"
+    ],
+    "strategy": "雙軌參與協議：貢獻軌允許任何人保存部分進度；品質軌規定送審門檻、第二人複核、特殊指引與最終公開責任。所有不確定處保留標記，不由主持人猜補。",
+    "task": "選一頁家族舊信或公共領域手稿，兩人分別擔任轉錄者與複核者；保留原始拼字，把不確定字標成「[[?]]」，完成後列出仍需第三人確認的地方。",
+    "training": "第一輪各自轉錄五分鐘，第二輪交換複核，第三輪只討論差異；記錄被修正的字、仍不確定的字與決策依據，不以完成頁數評勝負。",
+    "caseStudy": "【真實案例】Smithsonian Transcription Center 邀請數位志工轉錄館藏，流程包含 Transcribe、Review、Approve、Discover；官方 Transcribe-a-thon 指南建議先定目標、提供專案脈絡與指引、兩至三人協作並追蹤轉錄與複核進度。",
+    "sourceFact": "Smithsonian 官方指南允許任何小貢獻先保存，但完整頁面且不確定標記不超過門檻才送審；公開後文字可被 Smithsonian 系統全文搜尋。",
+    "coreHypothesis": "把未完成保存與公開前複核分開，能降低新手參與門檻，同時避免把群眾速度誤當成史料可信度。",
+    "underlyingNeed": "讓公眾有真實、可累積的館藏參與權，也讓研究者知道文字經過何種品質流程。",
+    "realConstraints": "志工語言與古字能力不一；敏感史料需額外倫理規則；網路與設備會排除部分參與者；機構仍負最終出版責任。",
+    "leverage": "雙軌協議可重用於照片辨識、地名校對、口述史索引、社區資料庫與群眾標註。",
+    "statusAsOf": "2026-12-13",
+    "latestUpdate": "2026-12-13 查證 Smithsonian Transcription Center 的 Hosting a Transcribe-a-thon、How to Transcribe 與 FAQ 仍公開；官方頁面表示累計已超過 150 萬頁轉錄。",
+    "references": [
+      "https://transcription.si.edu/community/transcribe-a-thon",
+      "https://transcription.si.edu/instructions/transcribe",
+      "https://transcription.si.edu/faqs"
+    ],
+    "photos": [
+      {
+        "url": "https://transcription.si.edu/sites/default/files/uploads/eqh2cntuwaguztq.jpeg",
+        "caption": "Smithsonian Transcribe-a-thon 現場協作：參與者以筆電分組轉錄與複核館藏文件。",
+        "credit": "Smithsonian Transcription Center；攝影者未於官方頁面標示",
+        "source": "https://transcription.si.edu/community/transcribe-a-thon",
+        "verified": "2026-12-13"
+      }
+    ],
+    "rawText": "【來源事實】Smithsonian 公開轉錄、複核、核准與搜尋流程，並允許部分進度保存、要求送審前處理不確定處。【策展推論】把微貢獻與公開門檻分軌，可兼顧參與與品質。【原創模擬】家族舊信雙人演練為 Curator OS 原創，不把私人材料上傳或公開。【查證日期】2026-12-13",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-13-family-three-artwork-rhythm",
+    "date": "2026-12-13",
+    "category": "親子觀展訓練",
+    "lens": "少量作品、兒童節奏與多模態觀察",
+    "source": "The Museum of Modern Art 官方活動｜Family Gallery Talks: Tools and Techniques",
+    "title": "當親子導覽同時包含觀察、動作、材料與繪畫時，帶領者如何只圍繞三件作品建立節奏，讓孩子有時間提出自己的線索，而不是被活動塞滿？",
+    "summary": "以 MoMA Family Gallery Talks 聚焦三件作品並結合分享觀察、動作、材料探索與繪畫為案例，設計「看—動—做—說」的小循環。",
+    "questions": [
+      "今天是否真的需要看超過三件作品？",
+      "孩子進場後最先注意到的是顏色、材料、尺度還是人物？",
+      "成人能否先等十秒再提出問題？",
+      "一個動作如何幫孩子理解作品的線條或重量？",
+      "材料探索是為了複製作品，還是提出新猜想？",
+      "畫畫前是否先讓孩子用身體回應？",
+      "孩子不想坐地板時有沒有替代姿勢與座椅？",
+      "聽覺、語言或感官需求如何在活動前被說明？",
+      "何時應停止加活動，讓孩子留在同一件作品前？",
+      "離開前能否由孩子選一個最想帶走的發現？"
+    ],
+    "strategy": "三件作品、四步循環：每件作品只做六分鐘——九十秒安靜看、九十秒身體動作、兩分鐘材料或畫線、一分鐘孩子說發現；成人只追問證據，不公布標準答案。",
+    "task": "選一張作品圖片，和孩子完成一次三分鐘縮短版：看六十秒、模仿姿勢三十秒、畫一條最重要的線九十秒；成人只問「你在哪裡看到的？」",
+    "training": "連續測試三張不同作品，每次只記孩子主動指出的細節數、成人說話秒數與孩子是否要求延長；若成人說話超過一半，下次刪去一段解說。",
+    "caseStudy": "【真實案例】MoMA 的 Family Gallery Talks: Tools and Techniques 由館員帶領四至十歲兒童與成人共同觀察三件作品，分享觀察並進行動作、材料探索與繪畫；活動亦公開座椅、助聽與手語口譯安排。",
+    "sourceFact": "MoMA 官方活動頁明列聚焦三件作品、成人與兒童共同參與、主題為工具與技法；2026-12-05 與 12-12 場次已結束，頁面仍保留活動與可及性資訊。",
+    "coreHypothesis": "減少作品數並讓身體、材料與語言輪替，可降低成人灌輸，增加孩子自主觀察的時間。",
+    "underlyingNeed": "讓孩子保有觀看主導權，也讓成人有簡單節奏可依循，不必靠大量知識維持活動。",
+    "realConstraints": "縮短版不是 MoMA 官方教案；不同年齡與感官需求需調整；材料不可在展廳直接接觸作品；成人仍須負安全責任。",
+    "leverage": "看—動—做—說循環可重用於博物館、家庭共讀、公共藝術散步與教室圖像討論。",
+    "statusAsOf": "2026-12-13",
+    "latestUpdate": "2026-12-13 查證 MoMA 官方活動頁：2026 年 12 月四場 Tools and Techniques 已於 12 月 5、12 日舉行完畢；活動內容、影像與無障礙安排仍可讀取。",
+    "references": [
+      "https://www.moma.org/frog/calendar/events/11930",
+      "https://www.moma.org/visit/families/kids-guides"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMDYvNzZtM2MwbnZobF9GR1RfNF8xMF9ERUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgNzc1eDUyNV4gLWdyYXZpdHkgQ2VudGVyIC1jcm9wIDc3NXg1MjUrMCswIl1d/FGT%204-10%20DEC.jpg?sha=3ddece909fd8a2fc",
+        "caption": "MoMA Family Gallery Talks: Tools and Techniques：親子在展場圍繞作品，以材料、觀察與對話共同探索。",
+        "credit": "Photo: Alycia Kravitz；The Museum of Modern Art",
+        "source": "https://www.moma.org/frog/calendar/events/11930",
+        "verified": "2026-12-13"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 活動聚焦三件作品，結合觀察、動作、材料探索與繪畫，並列出助聽、座椅與手語口譯資訊。【策展推論】少量作品與多模態輪替可保留兒童主動發現。【原創模擬】六分鐘與三分鐘循環為 Curator OS 原創縮短版。【查證日期】2026-12-13",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-13-life-everyday-awe-slow-looking",
+    "date": "2026-12-13",
+    "category": "人生策展課題",
+    "lens": "日常敬畏、慢看與尺度感重建",
+    "source": "National Gallery of Art 官方系列｜Finding Awe",
+    "title": "當每天的注意力被工作與手機切碎時，如何用一件作品、一個身體訊號與一段慢看，重新練習感到「比自己更大」，而不是把藝術也變成另一項效率任務？",
+    "summary": "以 National Gallery of Art《Finding Awe》九十分鐘呼吸、單件作品慢看、分享與日常敬畏練習為案例，轉譯成可在下班後完成的十二分鐘版本。",
+    "questions": [
+      "今天有哪一刻讓你短暫停止計算時間？",
+      "面對作品時，身體先出現放鬆、顫動、屏息還是抗拒？",
+      "你能否六分鐘只看一件作品而不滑手機？",
+      "作品中哪個尺度、光線或動作超出你的日常預期？",
+      "你何時開始急著理解或查資料？",
+      "不解釋意義時，眼睛會停在哪裡？",
+      "敬畏與喜歡是否可以是不同感受？",
+      "分享感受時能否先描述身體證據，而不是抽象評價？",
+      "十二分鐘版本保留了什麼，又犧牲了什麼？",
+      "明天在工作、散步或漆藝裡，哪一個小地方值得再次慢看？"
+    ],
+    "strategy": "十二分鐘敬畏循環：三分鐘呼吸與掃描身體，六分鐘只看一件作品，三分鐘寫下「我看見—我身體—我還不知道」三句；不查資料、不拍照、不評分。",
+    "task": "選一件可長看的作品圖，開飛航模式十二分鐘；呼吸三分鐘、慢看六分鐘，最後寫下作品中一個超出預期的細節與一個身體訊號。",
+    "training": "連續七天各選一件作品或街景，以同一張三句卡記錄；第七天只比較你更容易停下來的條件，不比較哪一天最有成效。",
+    "caseStudy": "【真實案例】National Gallery of Art《Finding Awe》以九十分鐘暫停日常、深呼吸、專注單件作品、提問分享與回到個人生活為流程，系列援引 Dacher Keltner 對敬畏的研究。",
+    "sourceFact": "NGA 官方頁顯示系列期間為 2025-10-03 至 2026-12-12，最後場次以 Giovanni Battista Tiepolo《Queen Zenobia Addressing Her Soldiers》進行單件作品慢看與討論。",
+    "coreHypothesis": "當注意力暫時離開效率與自我評分，單件作品的尺度與細節可能恢復謙遜、連結與好奇感。",
+    "underlyingNeed": "在工作壓力之外重新獲得尺度感、身體感與不必立即產出的精神空間。",
+    "realConstraints": "敬畏不是保證發生的情緒；十二分鐘不等同九十分鐘團體工作坊；此練習不能替代醫療或心理支持。",
+    "leverage": "三句卡可重用於通勤、建築參訪、公共藝術現場、漆藝前的觀察與睡前回顧。",
+    "statusAsOf": "2026-12-13",
+    "latestUpdate": "2026-12-13 查證 NGA 官方頁：Finding Awe 系列已於 2026-12-12 結束，活動說明、最後作品與相關日常敬畏資源仍公開可讀。",
+    "references": [
+      "https://www.nga.gov/calendar/finding-awe",
+      "https://www.nga.gov/stories/articles/10-ways-cultivate-everyday-awe"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/b43cb1f3-cf38-4a59-ac3c-b8e8db2acb9b/0%2C134%2C5980%2C3990/%21950%2C634/0/default.jpg",
+        "caption": "Giovanni Battista Tiepolo《Queen Zenobia Addressing Her Soldiers》；NGA《Finding Awe》2026 年 12 月最後場次的慢看作品。",
+        "credit": "National Gallery of Art, Washington；官方 IIIF 館藏影像",
+        "source": "https://www.nga.gov/calendar/finding-awe",
+        "verified": "2026-12-13"
+      }
+    ],
+    "rawText": "【來源事實】NGA《Finding Awe》以呼吸、單件作品慢看、分享與日常敬畏為流程，系列於 2026-12-12 結束。【策展推論】暫停解釋與效率可重建尺度感與好奇。【原創模擬】十二分鐘與三句卡為 Curator OS 原創縮短版，不宣稱等同官方九十分鐘工作坊。【查證日期】2026-12-13",
+    "daily": true
   }
 ]
