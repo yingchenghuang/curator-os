@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "items": [
     {
-      "id": "daily-2026-12-11-curator-rapid-response-time-threshold",
-      "case": "V&A Rapid Response Collecting 相關官方影像：館方以手套操作與檢視近期取得的物件。",
+      "id": "daily-2026-12-12-curator-accessibility-interpretation-core",
+      "case": "ACMI 與 Rising《Reverb: This is a journey into sound》展場：觀眾以手機使用多語與可及性導覽，為 Getty New Interpretations 官方專頁所列案例影像。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://vanda-production-assets.s3.amazonaws.com/2019/08/30/13/30/19/cc473903-0e8e-4b9a-998d-456a6d3ef586/rr_promo1.jpg",
-      "source": "https://www.vam.ac.uk/collections/rapid-response-collecting",
-      "credit": "© Victoria and Albert Museum, London；攝影者未於頁面標示",
-      "caption": "V&A Rapid Response Collecting 相關官方影像：館方以手套操作與檢視近期取得的物件。",
-      "checkedAt": "2026-12-11"
+      "image": "https://media.getty.edu/iiif/image/0525f72c-4a35-4973-b6f6-d45cfa6f81cb/608,260,3200,1675/1500,785/0/default.jpg",
+      "source": "https://www.getty.edu/projects/new-interpretations/grants-awarded/",
+      "credit": "Courtesy ACMI, 2026；攝影 Becky Blechynden",
+      "caption": "ACMI 與 Rising《Reverb: This is a journey into sound》展場：觀眾以手機使用多語與可及性導覽，為 Getty New Interpretations 官方專頁所列案例影像。",
+      "checkedAt": "2026-12-12"
     },
     {
-      "id": "daily-2026-12-11-family-calm-space-child-agency",
-      "case": "Hirshhorn Storytime Studio 官方照片：幼兒、照顧者與教育者在展廳地面共同閱讀與探索。",
+      "id": "daily-2026-12-12-family-material-hypothesis-gallery-check",
+      "case": "The Met Family Afternoon：孩子以木製工具在黏土上刻畫，將材料操作與展覽故事連結。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://hirshhorn.si.edu/wp-content/uploads/2025/10/HMSG_EDU_STORYTIME_202506_019-scaled.jpg",
-      "source": "https://hirshhorn.si.edu/explore/hirshhorn-kids/",
-      "credit": "Hirshhorn Museum and Sculpture Garden；攝影者未於頁面標示",
-      "caption": "Hirshhorn Storytime Studio 官方照片：幼兒、照顧者與教育者在展廳地面共同閱讀與探索。",
-      "checkedAt": "2026-12-11"
+      "image": "https://cdn.sanity.io/images/cctd4ker/production/6bc6d8c27b04ac4d8755fcdfdfa0f925e7b4f6aa-720x479.jpg?auto=format&fit=clip&q=75&w=3840",
+      "source": "https://www.metmuseum.org/perspectives/family-afternoon-at-the-met",
+      "credit": "The Metropolitan Museum of Art；攝影 Filip Wolak",
+      "caption": "The Met Family Afternoon：孩子以木製工具在黏土上刻畫，將材料操作與展覽故事連結。",
+      "checkedAt": "2026-12-12"
     },
     {
-      "id": "daily-2026-12-11-life-date-night-conversation-boundary",
-      "case": "Date Night at The Met 官方圖：現場音樂與夜間展廳共同構成低壓相處場景。",
+      "id": "daily-2026-12-12-life-mindful-drawing-attention-reset",
+      "case": "National Gallery of Art mindful drawing 官方文章主圖：手與筆在紙上緩慢移動，強調觀察與實驗而非成果評分。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://cdn.sanity.io/images/cctd4ker/production/54780b5cbea4d4bef0c1f70f6631643ba9921bec-5120x2880.jpg?auto=format&fit=clip&q=75&w=3840",
-      "source": "https://www.metmuseum.org/hubs/date-night-at-the-met",
-      "credit": "The Metropolitan Museum of Art；攝影者未於專頁標示",
-      "caption": "Date Night at The Met 官方圖：現場音樂與夜間展廳共同構成低壓相處場景。",
-      "checkedAt": "2026-12-11"
+      "image": "https://www.nga.gov/sites/default/files/styles/opengraph__focal_point_scale_and_crop/public/migrate_images/content/dam/ngaweb/blog/mindful-drawing/banner-girls-hand-mindful-drawing-activities-that-embrace-experimentation.jpg?h=96735ef1&itok=NHjwm2QP",
+      "source": "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
+      "credit": "National Gallery of Art；攝影者未於頁面標示",
+      "caption": "National Gallery of Art mindful drawing 官方文章主圖：手與筆在紙上緩慢移動，強調觀察與實驗而非成果評分。",
+      "checkedAt": "2026-12-12"
     },
     {
-      "id": "daily-2026-12-11-participation-open-studio-nomination-accountability",
-      "case": "GO: a community-curated open studio project 官方識別圖，代表以社區拜訪與提名形成展覽。",
+      "id": "daily-2026-12-12-participation-community-archive-rights",
+      "case": "NMAAHC Community Curation 工作坊：帶領者以 Interview Guidelines 說明安全空間、提問與聆聽方法。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://techblog.brooklynmuseum.org/d18xwelq3wp3pf.cloudfront.net/community/blogosphere/wp-content/uploads/2012/05/signature_image_go.jpg",
-      "source": "https://techblog.brooklynmuseum.org/index.html@p=5666.html",
-      "credit": "Brooklyn Museum Technology；設計者未於文章標示",
-      "caption": "GO: a community-curated open studio project 官方識別圖，代表以社區拜訪與提名形成展覽。",
-      "checkedAt": "2026-12-11"
+      "image": "https://nmaahc.si.edu/sites/default/files/styles/max_1300x1300/public/2023-03/Bmore_12.png?itok=3V-3CEtT",
+      "source": "https://nmaahc.si.edu/explore/initiatives/family-history-center/community-curation-program",
+      "credit": "Smithsonian National Museum of African American History and Culture；攝影者未於頁面標示",
+      "caption": "NMAAHC Community Curation 工作坊：帶領者以 Interview Guidelines 說明安全空間、提問與聆聽方法。",
+      "checkedAt": "2026-12-12"
     },
     {
-      "id": "daily-2026-12-11-training-end-to-end-visitor-test",
-      "case": "Brooklyn Museum ASK 團隊在實際展廳情境進行訪客端測試。",
+      "id": "daily-2026-12-12-training-bodystorming-low-fi-prototype",
+      "case": "Cooper Hewitt Interaction Lab 低擬真原型：參與者在貼滿圖稿與便條的工作牆前檢視紙板介面。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://techblog.brooklynmuseum.org/d18xwelq3wp3pf.cloudfront.net/community/blogosphere/wp-content/uploads/2014/11/IMG_8086.jpg",
-      "source": "https://techblog.brooklynmuseum.org/index.html@p=7189.html",
-      "credit": "Brooklyn Museum Technology；攝影者未於文章標示",
-      "caption": "Brooklyn Museum ASK 團隊在實際展廳情境進行訪客端測試。",
-      "checkedAt": "2026-12-11"
+      "image": "https://www.cooperhewitt.org/wp-content/uploads/2019/09/IMG_8255-1.jpg",
+      "source": "https://www.cooperhewitt.org/interaction-lab/",
+      "credit": "Cooper Hewitt, Smithsonian Design Museum；攝影者未於頁面標示",
+      "caption": "Cooper Hewitt Interaction Lab 低擬真原型：參與者在貼滿圖稿與便條的工作牆前檢視紙板介面。",
+      "checkedAt": "2026-12-12"
     }
   ]
 }

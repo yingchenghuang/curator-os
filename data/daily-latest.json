@@ -1,250 +1,5 @@
 [
   {
-    "id": "daily-2026-10-12-curator",
-    "daily": true,
-    "date": "2026-10-12",
-    "category": "專業策展人提問思考課題",
-    "lens": "分段撤展與展覽完整性",
-    "source": "Whitney Museum of American Art官方資料（查證截至2026-10-12）",
-    "title": "大型雙年展分樓層退場時，策展如何讓「部分展出」成為可理解的狀態，而不是讓缺席像技術故障？",
-    "summary": "把完整展期、分段撤展與展後檔案視為三個不同版本，明確說明哪些作品仍在、哪些關係已消失，以及觀眾此刻實際能判斷什麼。",
-    "questions": [
-      "展覽最初的完整結構由哪些樓層、作品與相互關係組成？",
-      "當不同樓層依序關閉，哪些策展論點仍成立，哪些已失去必要證據？",
-      "入口、售票頁與館內標示是否在觀眾進場前清楚說明「部分展出」？",
-      "已撤作品只留下名稱、照片或完全消失時，三種做法各自造成什麼理解差異？",
-      "分段撤展是作品保存、借展期限、空間調度或其他條件造成，哪些原因可以公開？",
-      "較早撤出的藝術家是否因此獲得較短觀看期，機構如何記錄這種時間差？",
-      "後期才到訪的觀眾是否被要求以殘餘展品想像整體，策展應提供哪一種重建工具？",
-      "展覽網站的作品清單如何標示「曾展出」與「目前可見」，避免把檔案誤作現況？",
-      "最後一天應蒐集哪些觀眾問題，才能看出部分狀態最容易造成的誤解？",
-      "撤展後，哪些研究、聲音、授權與公共討論仍應持續，而不隨實體關閉一起終止？"
-    ],
-    "strategy": "建立「三版展覽說明」：完整版列出原始關係，部分版逐日標示在場與缺席，展後版保存變更紀錄與延續資源；每次撤件都寫明時間、原因、受影響論點與替代閱讀方式。",
-    "task": "挑一個多區域展覽，畫出完整、部分、展後三張平面與作品關係圖；選三件已撤或可能先撤的作品，為每件寫一則80字變更說明，並測試陌生讀者能否回答「現在還看得到什麼」。",
-    "training": "做90分鐘「撤展不等於刪除」：20分鐘重建完整版本，20分鐘標記分段變化，20分鐘列出失效的策展論點，20分鐘設計替代檔案入口，最後10分鐘寫一條不誤導遲到觀眾的公開標示。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-12",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Whitney Biennial 2026: On Partial",
-      "latestUpdate": "Whitney官方將第82屆Whitney Biennial標示為「On Partial」，並列出五樓展至2026年8月23日、一樓展至9月7日、六樓展至10月12日。展覽由Marcela Guerrero與Drew Sawyer策展，共納入56位藝術家、雙人組與團體，並以「何謂American」及美國權力廣泛影響的地區為問題框架；2026年10月12日是最後仍展出的六樓截止日。",
-      "references": [
-        {
-          "title": "Whitney Biennial 2026",
-          "publisher": "Whitney Museum of American Art",
-          "url": "https://whitney.org/exhibitions/2026-biennial",
-          "accessedAt": "2026-10-12"
-        },
-        {
-          "title": "The Whitney Biennial",
-          "publisher": "Whitney Museum of American Art",
-          "url": "https://whitney.org/exhibitions/the-biennial",
-          "accessedAt": "2026-10-12"
-        }
-      ],
-      "context": "官方可證實各樓層截止日、部分展出狀態、藝術家數量與策展框架；官方頁面未完整說明每次撤展的個別原因或遲到觀眾的理解結果。Curator OS的三版說明屬原創撤展溝通工具，不是對館方決策的既定評價。"
-    },
-    "rawText": "日期：2026-10-12\n分類：專業策展人提問思考課題\n題目：大型雙年展分樓層退場時，策展如何讓「部分展出」成為可理解的狀態，而不是讓缺席像技術故障？\n摘要：把完整展期、分段撤展與展後檔案視為三個不同版本，明確說明哪些作品仍在、哪些關係已消失，以及觀眾此刻實際能判斷什麼。\n\n【來源事實】\nWhitney官方將第82屆Whitney Biennial標示為「On Partial」，並列出五樓展至2026年8月23日、一樓展至9月7日、六樓展至10月12日。展覽由Marcela Guerrero與Drew Sawyer策展，共納入56位藝術家、雙人組與團體，並以「何謂American」及美國權力廣泛影響的地區為問題框架；2026年10月12日是最後仍展出的六樓截止日。\n【策展推論】\n官方可證實各樓層截止日、部分展出狀態、藝術家數量與策展框架；官方頁面未完整說明每次撤展的個別原因或遲到觀眾的理解結果。Curator OS的三版說明屬原創撤展溝通工具，不是對館方決策的既定評價。\n【原創方法／模擬】\n建立「三版展覽說明」：完整版列出原始關係，部分版逐日標示在場與缺席，展後版保存變更紀錄與延續資源；每次撤件都寫明時間、原因、受影響論點與替代閱讀方式。\n\n【10個問題】\n1. 展覽最初的完整結構由哪些樓層、作品與相互關係組成？\n2. 當不同樓層依序關閉，哪些策展論點仍成立，哪些已失去必要證據？\n3. 入口、售票頁與館內標示是否在觀眾進場前清楚說明「部分展出」？\n4. 已撤作品只留下名稱、照片或完全消失時，三種做法各自造成什麼理解差異？\n5. 分段撤展是作品保存、借展期限、空間調度或其他條件造成，哪些原因可以公開？\n6. 較早撤出的藝術家是否因此獲得較短觀看期，機構如何記錄這種時間差？\n7. 後期才到訪的觀眾是否被要求以殘餘展品想像整體，策展應提供哪一種重建工具？\n8. 展覽網站的作品清單如何標示「曾展出」與「目前可見」，避免把檔案誤作現況？\n9. 最後一天應蒐集哪些觀眾問題，才能看出部分狀態最容易造成的誤解？\n10. 撤展後，哪些研究、聲音、授權與公共討論仍應持續，而不隨實體關閉一起終止？\n\n【策略】\n建立「三版展覽說明」：完整版列出原始關係，部分版逐日標示在場與缺席，展後版保存變更紀錄與延續資源；每次撤件都寫明時間、原因、受影響論點與替代閱讀方式。\n【任務】\n挑一個多區域展覽，畫出完整、部分、展後三張平面與作品關係圖；選三件已撤或可能先撤的作品，為每件寫一則80字變更說明，並測試陌生讀者能否回答「現在還看得到什麼」。\n【訓練】\n做90分鐘「撤展不等於刪除」：20分鐘重建完整版本，20分鐘標記分段變化，20分鐘列出失效的策展論點，20分鐘設計替代檔案入口，最後10分鐘寫一條不誤導遲到觀眾的公開標示。\n【案例】\nWhitney Biennial 2026: On Partial（紐約，查證截至2026-10-12）\nWhitney官方將第82屆Whitney Biennial標示為「On Partial」，並列出五樓展至2026年8月23日、一樓展至9月7日、六樓展至10月12日。展覽由Marcela Guerrero與Drew Sawyer策展，共納入56位藝術家、雙人組與團體，並以「何謂American」及美國權力廣泛影響的地區為問題框架；2026年10月12日是最後仍展出的六樓截止日。\n官方可證實各樓層截止日、部分展出狀態、藝術家數量與策展框架；官方頁面未完整說明每次撤展的個別原因或遲到觀眾的理解結果。Curator OS的三版說明屬原創撤展溝通工具，不是對館方決策的既定評價。\n【來源】\nWhitney Museum of American Art｜Whitney Biennial 2026｜https://whitney.org/exhibitions/2026-biennial\nWhitney Museum of American Art｜The Whitney Biennial｜https://whitney.org/exhibitions/the-biennial"
-  },
-  {
-    "id": "daily-2026-10-12-family",
-    "daily": true,
-    "date": "2026-10-12",
-    "category": "親子觀展教育訓練",
-    "lens": "身體圖像與證據邊界",
-    "source": "The Grace Museum官方活動資料（查證截至2026-10-12）",
-    "title": "親子一起畫「身體內部」時，成人如何區分科學觀察、藝術想像與孩子對自己的感受？",
-    "summary": "把解剖參考、看得見的身體線索與個人想像分成三層，讓孩子自由建構內部圖像，同時知道哪些是可查證知識、哪些是感受與創作。",
-    "questions": [
-      "孩子畫的內部是來自X光、解剖圖、生活經驗，還是純粹想像？",
-      "成人提供參考圖時，能否先問孩子看見什麼，而不是立刻說出器官名稱？",
-      "Leonardo da Vinci與Max Brödel的醫學圖像各自服務什麼知識與時代條件？",
-      "藝術家為了讓結構可見而簡化、剖開或誇張時，哪些地方不等於真實身體原樣？",
-      "孩子把情緒畫進胸口、胃或骨骼時，成人如何尊重表達又不做醫療診斷？",
-      "畫自己的X光是否牽涉身體隱私，孩子能否改畫虛構角色或局部？",
-      "幼兒到高中生同場時，任務如何保留共同核心又允許不同複雜度？",
-      "家長必須陪同時，如何協助材料與提問，而不替孩子完成線條？",
-      "作品完成後，孩子能否替三種線條分別標記「查到的」「看到的」「想像的」？",
-      "離場前還有哪些身體問題應被帶回可靠資料或專業人士，而不是由活動現場猜答案？"
-    ],
-    "strategy": "採用「身體三層透明片」：第一層畫可查證的解剖參考，第二層畫外部可觀察線索，第三層畫感受與想像；用不同顏色標明來源，重疊後由孩子說明哪些層可以改、哪些需要再查。",
-    "task": "與孩子選一個身體局部，使用三張描圖紙完成三層圖；成人只能提問與協助找來源，不能先改線。最後由孩子指出一項確定知識、一項觀察與一項想像，再列一個要查證的問題。",
-    "training": "做60分鐘「身體不是答案紙」：10分鐘看參考圖，三層各10分鐘繪製，10分鐘重疊比較，最後10分鐘由親子互換角色——孩子解說來源，成人只問證據在哪裡。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-12",
-      "country": "美國",
-      "location": "阿比林",
-      "title": "Homeschool Art Day: X-ray Art",
-      "latestUpdate": "The Grace Museum於2026年10月12日9:30至11:00舉辦Homeschool Art Day家庭課程，以Leonardo da Vinci與醫學插畫家Max Brödel為靈感，讓學生創作自己的X-ray Art。活動適用幼兒園至十二年級並可依年齡與能力調整，家長或監護人必須留在課堂；需預先報名，一般費用每位兒童7美元。",
-      "references": [
-        {
-          "title": "Homeschool Art Day",
-          "publisher": "The Grace Museum",
-          "url": "https://thegracemuseum.org/event/had-10-12-26/",
-          "accessedAt": "2026-10-12"
-        },
-        {
-          "title": "October 2026 Events",
-          "publisher": "The Grace Museum",
-          "url": "https://thegracemuseum.org/events/month/2026-10/",
-          "accessedAt": "2026-10-12"
-        }
-      ],
-      "context": "官方可證實日期、時間、X-ray Art主題、兩位圖像靈感來源、年齡範圍、陪同及費用；未公開課堂完整示範、孩子作品或學習成效。Curator OS的三層透明片是原創親子方法，不代表館方教案。"
-    },
-    "rawText": "日期：2026-10-12\n分類：親子觀展教育訓練\n題目：親子一起畫「身體內部」時，成人如何區分科學觀察、藝術想像與孩子對自己的感受？\n摘要：把解剖參考、看得見的身體線索與個人想像分成三層，讓孩子自由建構內部圖像，同時知道哪些是可查證知識、哪些是感受與創作。\n\n【來源事實】\nThe Grace Museum於2026年10月12日9:30至11:00舉辦Homeschool Art Day家庭課程，以Leonardo da Vinci與醫學插畫家Max Brödel為靈感，讓學生創作自己的X-ray Art。活動適用幼兒園至十二年級並可依年齡與能力調整，家長或監護人必須留在課堂；需預先報名，一般費用每位兒童7美元。\n【策展推論】\n官方可證實日期、時間、X-ray Art主題、兩位圖像靈感來源、年齡範圍、陪同及費用；未公開課堂完整示範、孩子作品或學習成效。Curator OS的三層透明片是原創親子方法，不代表館方教案。\n【原創方法／模擬】\n採用「身體三層透明片」：第一層畫可查證的解剖參考，第二層畫外部可觀察線索，第三層畫感受與想像；用不同顏色標明來源，重疊後由孩子說明哪些層可以改、哪些需要再查。\n\n【10個問題】\n1. 孩子畫的內部是來自X光、解剖圖、生活經驗，還是純粹想像？\n2. 成人提供參考圖時，能否先問孩子看見什麼，而不是立刻說出器官名稱？\n3. Leonardo da Vinci與Max Brödel的醫學圖像各自服務什麼知識與時代條件？\n4. 藝術家為了讓結構可見而簡化、剖開或誇張時，哪些地方不等於真實身體原樣？\n5. 孩子把情緒畫進胸口、胃或骨骼時，成人如何尊重表達又不做醫療診斷？\n6. 畫自己的X光是否牽涉身體隱私，孩子能否改畫虛構角色或局部？\n7. 幼兒到高中生同場時，任務如何保留共同核心又允許不同複雜度？\n8. 家長必須陪同時，如何協助材料與提問，而不替孩子完成線條？\n9. 作品完成後，孩子能否替三種線條分別標記「查到的」「看到的」「想像的」？\n10. 離場前還有哪些身體問題應被帶回可靠資料或專業人士，而不是由活動現場猜答案？\n\n【策略】\n採用「身體三層透明片」：第一層畫可查證的解剖參考，第二層畫外部可觀察線索，第三層畫感受與想像；用不同顏色標明來源，重疊後由孩子說明哪些層可以改、哪些需要再查。\n【任務】\n與孩子選一個身體局部，使用三張描圖紙完成三層圖；成人只能提問與協助找來源，不能先改線。最後由孩子指出一項確定知識、一項觀察與一項想像，再列一個要查證的問題。\n【訓練】\n做60分鐘「身體不是答案紙」：10分鐘看參考圖，三層各10分鐘繪製，10分鐘重疊比較，最後10分鐘由親子互換角色——孩子解說來源，成人只問證據在哪裡。\n【案例】\nHomeschool Art Day: X-ray Art（阿比林，查證截至2026-10-12）\nThe Grace Museum於2026年10月12日9:30至11:00舉辦Homeschool Art Day家庭課程，以Leonardo da Vinci與醫學插畫家Max Brödel為靈感，讓學生創作自己的X-ray Art。活動適用幼兒園至十二年級並可依年齡與能力調整，家長或監護人必須留在課堂；需預先報名，一般費用每位兒童7美元。\n官方可證實日期、時間、X-ray Art主題、兩位圖像靈感來源、年齡範圍、陪同及費用；未公開課堂完整示範、孩子作品或學習成效。Curator OS的三層透明片是原創親子方法，不代表館方教案。\n【來源】\nThe Grace Museum｜Homeschool Art Day｜https://thegracemuseum.org/event/had-10-12-26/\nThe Grace Museum｜October 2026 Events｜https://thegracemuseum.org/events/month/2026-10/"
-  },
-  {
-    "id": "daily-2026-10-12-life",
-    "daily": true,
-    "date": "2026-10-12",
-    "category": "人生策展課題",
-    "lens": "跨媒介轉譯與核心保留",
-    "source": "Guggenheim與Minnesota Opera官方資料（查證截至2026-10-12）",
-    "title": "當一個故事從漫畫改成歌劇，你如何在改變形式時保住核心，而不把舊版本當成不可碰的聖物？",
-    "summary": "先辨認不能失去的關係與問題，再區分哪些內容必須轉換、哪些能由新媒介新增、哪些應主動放棄；忠於核心不等於複製表面。",
-    "questions": [
-      "原版本真正不可失去的是情節、角色關係、世界觀，還是它提出的核心問題？",
-      "哪些效果依賴漫畫的分格、留白與讀者翻頁，到了舞台必須重新發明？",
-      "聲音、身體與現場時間能新增什麼，而不是只替原畫面配樂？",
-      "我把舊版本視為證據、起點還是權威，三種態度會造成什麼不同？",
-      "改編團隊需要向原作者、觀眾與新表演者各自承擔哪些責任？",
-      "刪除一段喜愛內容時，判準是時長、節奏、倫理還是核心已由別處承接？",
-      "公開片段與討論能否讓他人看見尚未定案的選擇，而不急著替作品評分？",
-      "觀眾不熟悉原作時，新版本是否仍能獨立建立情感與問題？",
-      "若原作讀者不同意改編，哪些批評應回到核心檢驗，哪些只是媒介偏好？",
-      "我目前哪項工作其實需要換一種載體，才能讓真正重要的內容被重新看見？"
-    ],
-    "strategy": "使用「核心—轉換—新增—放棄四欄」：先寫不可失去的核心，再列出媒介必須轉換的機制、新媒介獨有的貢獻與有意識放棄的內容；每次修改都說明它保護了哪一項核心。",
-    "task": "選一個現有提案、文章或作品，把它改成三分鐘聲音作品或六格圖像；完成四欄表，至少主動放棄一個熟悉形式，並請一位未看原作的人說出他接收到的核心。",
-    "training": "做75分鐘「忠實不等於複製」：15分鐘抽出核心，20分鐘盤點原媒介機制，20分鐘製作新媒介草稿，10分鐘刪除一個只因習慣保留的元素，最後10分鐘比較兩版本各自能做而對方不能做的事。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-12",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Works & Process: Minnesota Opera—The Many Deaths of Laila Starr",
-      "latestUpdate": "Guggenheim於2026年10月12日19:00呈現Minnesota Opera《The Many Deaths of Laila Starr》的Works & Process活動，以演出片段及主持討論說明漫畫如何被改編為歌劇。作品由Kamala Sankaram作曲、Minita Gandhi編劇，改編自Ram V與Filipe Andrade的BOOM! Studios圖像小說；Minnesota Opera資料指出此製作是跨數年、涉及公司多個部門的世界首演計畫。",
-      "references": [
-        {
-          "title": "Works & Process: Minnesota Opera—The Many Deaths of Laila Starr",
-          "publisher": "Solomon R. Guggenheim Museum",
-          "url": "https://www.guggenheim.org/event/works-process-minnesota-opera-the-many-deaths-of-laila-starr-by-kamala-sankaram-minita-gandhi",
-          "accessedAt": "2026-10-12"
-        },
-        {
-          "title": "The Many Deaths of Laila Starr",
-          "publisher": "Minnesota Opera",
-          "url": "https://mnopera.org/season/2026-2027/the-many-deaths-of-laila-starr/",
-          "accessedAt": "2026-10-12"
-        }
-      ],
-      "context": "官方可證實10月12日活動、演出片段與討論形式、創作者、原作及多年製作脈絡；未公開觀眾反應或所有改編取捨。Curator OS的四欄法是原創人生與創作練習，不推論原作者或製作團隊的私人判斷。"
-    },
-    "rawText": "日期：2026-10-12\n分類：人生策展課題\n題目：當一個故事從漫畫改成歌劇，你如何在改變形式時保住核心，而不把舊版本當成不可碰的聖物？\n摘要：先辨認不能失去的關係與問題，再區分哪些內容必須轉換、哪些能由新媒介新增、哪些應主動放棄；忠於核心不等於複製表面。\n\n【來源事實】\nGuggenheim於2026年10月12日19:00呈現Minnesota Opera《The Many Deaths of Laila Starr》的Works & Process活動，以演出片段及主持討論說明漫畫如何被改編為歌劇。作品由Kamala Sankaram作曲、Minita Gandhi編劇，改編自Ram V與Filipe Andrade的BOOM! Studios圖像小說；Minnesota Opera資料指出此製作是跨數年、涉及公司多個部門的世界首演計畫。\n【策展推論】\n官方可證實10月12日活動、演出片段與討論形式、創作者、原作及多年製作脈絡；未公開觀眾反應或所有改編取捨。Curator OS的四欄法是原創人生與創作練習，不推論原作者或製作團隊的私人判斷。\n【原創方法／模擬】\n使用「核心—轉換—新增—放棄四欄」：先寫不可失去的核心，再列出媒介必須轉換的機制、新媒介獨有的貢獻與有意識放棄的內容；每次修改都說明它保護了哪一項核心。\n\n【10個問題】\n1. 原版本真正不可失去的是情節、角色關係、世界觀，還是它提出的核心問題？\n2. 哪些效果依賴漫畫的分格、留白與讀者翻頁，到了舞台必須重新發明？\n3. 聲音、身體與現場時間能新增什麼，而不是只替原畫面配樂？\n4. 我把舊版本視為證據、起點還是權威，三種態度會造成什麼不同？\n5. 改編團隊需要向原作者、觀眾與新表演者各自承擔哪些責任？\n6. 刪除一段喜愛內容時，判準是時長、節奏、倫理還是核心已由別處承接？\n7. 公開片段與討論能否讓他人看見尚未定案的選擇，而不急著替作品評分？\n8. 觀眾不熟悉原作時，新版本是否仍能獨立建立情感與問題？\n9. 若原作讀者不同意改編，哪些批評應回到核心檢驗，哪些只是媒介偏好？\n10. 我目前哪項工作其實需要換一種載體，才能讓真正重要的內容被重新看見？\n\n【策略】\n使用「核心—轉換—新增—放棄四欄」：先寫不可失去的核心，再列出媒介必須轉換的機制、新媒介獨有的貢獻與有意識放棄的內容；每次修改都說明它保護了哪一項核心。\n【任務】\n選一個現有提案、文章或作品，把它改成三分鐘聲音作品或六格圖像；完成四欄表，至少主動放棄一個熟悉形式，並請一位未看原作的人說出他接收到的核心。\n【訓練】\n做75分鐘「忠實不等於複製」：15分鐘抽出核心，20分鐘盤點原媒介機制，20分鐘製作新媒介草稿，10分鐘刪除一個只因習慣保留的元素，最後10分鐘比較兩版本各自能做而對方不能做的事。\n【案例】\nWorks & Process: Minnesota Opera—The Many Deaths of Laila Starr（紐約，查證截至2026-10-12）\nGuggenheim於2026年10月12日19:00呈現Minnesota Opera《The Many Deaths of Laila Starr》的Works & Process活動，以演出片段及主持討論說明漫畫如何被改編為歌劇。作品由Kamala Sankaram作曲、Minita Gandhi編劇，改編自Ram V與Filipe Andrade的BOOM! Studios圖像小說；Minnesota Opera資料指出此製作是跨數年、涉及公司多個部門的世界首演計畫。\n官方可證實10月12日活動、演出片段與討論形式、創作者、原作及多年製作脈絡；未公開觀眾反應或所有改編取捨。Curator OS的四欄法是原創人生與創作練習，不推論原作者或製作團隊的私人判斷。\n【來源】\nSolomon R. Guggenheim Museum｜Works & Process: Minnesota Opera—The Many Deaths of Laila Starr｜https://www.guggenheim.org/event/works-process-minnesota-opera-the-many-deaths-of-laila-starr-by-kamala-sankaram-minita-gandhi\nMinnesota Opera｜The Many Deaths of Laila Starr｜https://mnopera.org/season/2026-2027/the-many-deaths-of-laila-starr/"
-  },
-  {
-    "id": "daily-2026-10-12-participation",
-    "daily": true,
-    "date": "2026-10-12",
-    "category": "國際民眾參與策展實作",
-    "lens": "小組對話與觀看轉變證據",
-    "source": "Whitney Museum of American Art官方活動資料（查證截至2026-10-12）",
-    "title": "對話式慢看只有二十個名額時，策展如何判斷共同討論真的改變了每個人的觀看？",
-    "summary": "不要只記發言次數；比較參與者在討論前後選取的作品細節、證據與未解分歧，確認對話是否讓觀看變得更精確，而不是讓導覽者的答案取代個人判斷。",
-    "questions": [
-      "先到先得的二十個名額會排除哪些無法提早排隊或不熟悉規則的人？",
-      "導覽開始前，參與者能否先留下自己的第一個觀察，避免全程跟隨權威語言？",
-      "四十五分鐘只看一件或連結兩件作品時，何時應深入、何時不該急著比較？",
-      "導覽者提出的問題是在打開細節，還是在暗示預設答案？",
-      "不發言、晚發言或使用不同語言的人，如何讓他的觀看改變也被記錄？",
-      "一位參與者引用另一人的細節時，如何辨認這是共同學習而不是附和？",
-      "出現互相矛盾的解讀時，團體能否回到作品證據而不以投票結束？",
-      "討論結束後，哪一句話能顯示參與者修正了判斷，而不只是學會新的藝術術語？",
-      "容量限制下，是否能以觀察卡、線上版本或重複場次讓被排除者仍可參與方法？",
-      "下一場導覽將因哪一項參與者回饋改變提問順序、時間分配或作品選擇？"
-    ],
-    "strategy": "使用「觀察改寫卡」：進場先寫一個細節與暫時判斷，對話中記一項借自他人的證據，離場時改寫原句並保留一個分歧；只統計改寫的理由，不以意見一致或滿意度代替觀看轉變。",
-    "task": "進行一場45分鐘、至多20人的慢看；每人完成前後兩版觀察卡。活動後匿名整理「新增細節、改變判斷、保留分歧」三類證據，選一個導覽問題在下一場修改。",
-    "training": "做60分鐘「討論不是搶答」：10分鐘沉默看，15分鐘兩人交換證據，20分鐘全組對話，10分鐘個別改寫，最後5分鐘由帶領者列出自己沒有採納的一項異議及原因。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-12",
-      "country": "美國",
-      "location": "紐約",
-      "title": "A Closer Look: Guided Close-Looking Through Dialogue",
-      "latestUpdate": "Whitney官方列此系列於2026年5月4日至10月18日舉行，週一12:00及週末15:00進行；10月12日為週一場次。活動在七樓，由館方導覽員帶領，四十五分鐘聚焦一件作品或兩件作品的關聯，鼓勵參與者共同思考與討論。活動隨門票免費、不需預約，但採先到先得且上限20人。",
-      "references": [
-        {
-          "title": "A Closer Look: Guided Close-Looking Through Dialogue",
-          "publisher": "Whitney Museum of American Art",
-          "url": "https://whitney.org/events/closer-look-untitled-america",
-          "accessedAt": "2026-10-12"
-        },
-        {
-          "title": "Events Calendar",
-          "publisher": "Whitney Museum of American Art",
-          "url": "https://whitney.org/events",
-          "accessedAt": "2026-10-12"
-        }
-      ],
-      "context": "官方可證實期間、時段、容量、參與方式、導覽形式與作品聚焦範圍；未公布10月12日實際出席、逐字討論或觀看改變。Curator OS的觀察改寫卡是原創評估方法，不代表Whitney既有調查。"
-    },
-    "rawText": "日期：2026-10-12\n分類：國際民眾參與策展實作\n題目：對話式慢看只有二十個名額時，策展如何判斷共同討論真的改變了每個人的觀看？\n摘要：不要只記發言次數；比較參與者在討論前後選取的作品細節、證據與未解分歧，確認對話是否讓觀看變得更精確，而不是讓導覽者的答案取代個人判斷。\n\n【來源事實】\nWhitney官方列此系列於2026年5月4日至10月18日舉行，週一12:00及週末15:00進行；10月12日為週一場次。活動在七樓，由館方導覽員帶領，四十五分鐘聚焦一件作品或兩件作品的關聯，鼓勵參與者共同思考與討論。活動隨門票免費、不需預約，但採先到先得且上限20人。\n【策展推論】\n官方可證實期間、時段、容量、參與方式、導覽形式與作品聚焦範圍；未公布10月12日實際出席、逐字討論或觀看改變。Curator OS的觀察改寫卡是原創評估方法，不代表Whitney既有調查。\n【原創方法／模擬】\n使用「觀察改寫卡」：進場先寫一個細節與暫時判斷，對話中記一項借自他人的證據，離場時改寫原句並保留一個分歧；只統計改寫的理由，不以意見一致或滿意度代替觀看轉變。\n\n【10個問題】\n1. 先到先得的二十個名額會排除哪些無法提早排隊或不熟悉規則的人？\n2. 導覽開始前，參與者能否先留下自己的第一個觀察，避免全程跟隨權威語言？\n3. 四十五分鐘只看一件或連結兩件作品時，何時應深入、何時不該急著比較？\n4. 導覽者提出的問題是在打開細節，還是在暗示預設答案？\n5. 不發言、晚發言或使用不同語言的人，如何讓他的觀看改變也被記錄？\n6. 一位參與者引用另一人的細節時，如何辨認這是共同學習而不是附和？\n7. 出現互相矛盾的解讀時，團體能否回到作品證據而不以投票結束？\n8. 討論結束後，哪一句話能顯示參與者修正了判斷，而不只是學會新的藝術術語？\n9. 容量限制下，是否能以觀察卡、線上版本或重複場次讓被排除者仍可參與方法？\n10. 下一場導覽將因哪一項參與者回饋改變提問順序、時間分配或作品選擇？\n\n【策略】\n使用「觀察改寫卡」：進場先寫一個細節與暫時判斷，對話中記一項借自他人的證據，離場時改寫原句並保留一個分歧；只統計改寫的理由，不以意見一致或滿意度代替觀看轉變。\n【任務】\n進行一場45分鐘、至多20人的慢看；每人完成前後兩版觀察卡。活動後匿名整理「新增細節、改變判斷、保留分歧」三類證據，選一個導覽問題在下一場修改。\n【訓練】\n做60分鐘「討論不是搶答」：10分鐘沉默看，15分鐘兩人交換證據，20分鐘全組對話，10分鐘個別改寫，最後5分鐘由帶領者列出自己沒有採納的一項異議及原因。\n【案例】\nA Closer Look: Guided Close-Looking Through Dialogue（紐約，查證截至2026-10-12）\nWhitney官方列此系列於2026年5月4日至10月18日舉行，週一12:00及週末15:00進行；10月12日為週一場次。活動在七樓，由館方導覽員帶領，四十五分鐘聚焦一件作品或兩件作品的關聯，鼓勵參與者共同思考與討論。活動隨門票免費、不需預約，但採先到先得且上限20人。\n官方可證實期間、時段、容量、參與方式、導覽形式與作品聚焦範圍；未公布10月12日實際出席、逐字討論或觀看改變。Curator OS的觀察改寫卡是原創評估方法，不代表Whitney既有調查。\n【來源】\nWhitney Museum of American Art｜A Closer Look: Guided Close-Looking Through Dialogue｜https://whitney.org/events/closer-look-untitled-america\nWhitney Museum of American Art｜Events Calendar｜https://whitney.org/events"
-  },
-  {
-    "id": "daily-2026-10-12-thinking",
-    "daily": true,
-    "date": "2026-10-12",
-    "category": "策展思考訓練",
-    "lens": "可變作品與條件紀錄",
-    "source": "Serpentine官方資料（查證截至2026-10-12）",
-    "title": "作品會隨溫度、光線與聲音持續變化時，策展訓練如何把環境條件也記成作品證據？",
-    "summary": "觀察可變作品時，同步記錄時間、熱、光、聲音與觀看位置，先描述條件造成的可見變化，再提出意義，避免把一次狀態誤當作品固定本質。",
-    "questions": [
-      "我看見的顏色與形狀，是作品固定層、熱敏層，還是兩者暫時重疊？",
-      "觀察時間、光照方向與觀看距離若改變，哪些形式也跟著改變？",
-      "沒有精密儀器時，可以記錄哪些最低限度的環境條件而不假裝科學量測？",
-      "作品正在改變與我的眼睛逐漸適應，兩種變化要如何區分？",
-      "鈴聲的序列是隨機、機械編碼還是作曲安排，哪些能由現場證據確認？",
-      "建築牆面收集與放大聲音時，空間何時從背景變成作品的一部分？",
-      "照片凍結一瞬間會遺失哪些時間資訊，錄影又可能誇大哪些變化？",
-      "我能否把「神秘」「有機」等形容詞改寫為可比較的顏色、音量、節奏與遮露？",
-      "不同觀眾在不同時段看到不同狀態時，策展標籤應提供共同基準還是接受差異？",
-      "保存這件作品時，真正要保存的是材料、變化範圍、啟動條件還是觀眾的不確定感？"
-    ],
-    "strategy": "使用「條件—變化—解讀三聯表」：先記時間、位置、光熱與聲音條件，再寫可見或可聽變化，最後才提出暫時解讀；每個解讀必須指出一項支持證據與一項尚未控制的變量。",
-    "task": "選一件會因光、熱、風、聲音或人流變化的作品，在四個不同時段各觀察10分鐘；完成四張三聯表，再找出一項原本以為是作品特質、其實可能只是環境條件的判斷。",
-    "training": "做80分鐘「不固定的作品」：10分鐘建立基準，四個時段各10分鐘記錄，15分鐘比較影像與文字紀錄，10分鐘刪除無證據形容詞，最後5分鐘寫出下一次必須控制或補測的變量。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-12",
-      "country": "英國",
-      "location": "倫敦",
-      "title": "Justin Caguiat: Change Ringing",
-      "latestUpdate": "Serpentine South於2026年10月8日至2027年1月10日免費展出《Change Ringing》。展覽結合繪畫、雕塑、版畫、聲音與電影；新作熱致變色繪畫會隨熱與光持續顯露、遮蔽不同形狀。花朵與種子造型的青銅鐘依Lily Pickett作曲的序列鳴響，館舍牆面則收集並放大鐘聲，使建築成為聆聽工具。",
-      "references": [
-        {
-          "title": "Justin Caguiat: Change Ringing",
-          "publisher": "Serpentine",
-          "url": "https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ringing/",
-          "accessedAt": "2026-10-12"
-        },
-        {
-          "title": "Exhibition | Justin Caguiat: Change Ringing",
-          "publisher": "Serpentine",
-          "url": "https://www.serpentinegalleries.org/about/press/exhibition-justin-caguiat-change-ringing/",
-          "accessedAt": "2026-10-12"
-        }
-      ],
-      "context": "官方可證實展期、媒材、熱敏顏料、鐘聲序列與建築聲學的策展描述；未提供逐時溫度、照度或每位觀眾的感知資料。Curator OS的三聯表是原創觀察訓練，不把一次觀看狀態推定為作品全部。"
-    },
-    "rawText": "日期：2026-10-12\n分類：策展思考訓練\n題目：作品會隨溫度、光線與聲音持續變化時，策展訓練如何把環境條件也記成作品證據？\n摘要：觀察可變作品時，同步記錄時間、熱、光、聲音與觀看位置，先描述條件造成的可見變化，再提出意義，避免把一次狀態誤當作品固定本質。\n\n【來源事實】\nSerpentine South於2026年10月8日至2027年1月10日免費展出《Change Ringing》。展覽結合繪畫、雕塑、版畫、聲音與電影；新作熱致變色繪畫會隨熱與光持續顯露、遮蔽不同形狀。花朵與種子造型的青銅鐘依Lily Pickett作曲的序列鳴響，館舍牆面則收集並放大鐘聲，使建築成為聆聽工具。\n【策展推論】\n官方可證實展期、媒材、熱敏顏料、鐘聲序列與建築聲學的策展描述；未提供逐時溫度、照度或每位觀眾的感知資料。Curator OS的三聯表是原創觀察訓練，不把一次觀看狀態推定為作品全部。\n【原創方法／模擬】\n使用「條件—變化—解讀三聯表」：先記時間、位置、光熱與聲音條件，再寫可見或可聽變化，最後才提出暫時解讀；每個解讀必須指出一項支持證據與一項尚未控制的變量。\n\n【10個問題】\n1. 我看見的顏色與形狀，是作品固定層、熱敏層，還是兩者暫時重疊？\n2. 觀察時間、光照方向與觀看距離若改變，哪些形式也跟著改變？\n3. 沒有精密儀器時，可以記錄哪些最低限度的環境條件而不假裝科學量測？\n4. 作品正在改變與我的眼睛逐漸適應，兩種變化要如何區分？\n5. 鈴聲的序列是隨機、機械編碼還是作曲安排，哪些能由現場證據確認？\n6. 建築牆面收集與放大聲音時，空間何時從背景變成作品的一部分？\n7. 照片凍結一瞬間會遺失哪些時間資訊，錄影又可能誇大哪些變化？\n8. 我能否把「神秘」「有機」等形容詞改寫為可比較的顏色、音量、節奏與遮露？\n9. 不同觀眾在不同時段看到不同狀態時，策展標籤應提供共同基準還是接受差異？\n10. 保存這件作品時，真正要保存的是材料、變化範圍、啟動條件還是觀眾的不確定感？\n\n【策略】\n使用「條件—變化—解讀三聯表」：先記時間、位置、光熱與聲音條件，再寫可見或可聽變化，最後才提出暫時解讀；每個解讀必須指出一項支持證據與一項尚未控制的變量。\n【任務】\n選一件會因光、熱、風、聲音或人流變化的作品，在四個不同時段各觀察10分鐘；完成四張三聯表，再找出一項原本以為是作品特質、其實可能只是環境條件的判斷。\n【訓練】\n做80分鐘「不固定的作品」：10分鐘建立基準，四個時段各10分鐘記錄，15分鐘比較影像與文字紀錄，10分鐘刪除無證據形容詞，最後5分鐘寫出下一次必須控制或補測的變量。\n【案例】\nJustin Caguiat: Change Ringing（倫敦，查證截至2026-10-12）\nSerpentine South於2026年10月8日至2027年1月10日免費展出《Change Ringing》。展覽結合繪畫、雕塑、版畫、聲音與電影；新作熱致變色繪畫會隨熱與光持續顯露、遮蔽不同形狀。花朵與種子造型的青銅鐘依Lily Pickett作曲的序列鳴響，館舍牆面則收集並放大鐘聲，使建築成為聆聽工具。\n官方可證實展期、媒材、熱敏顏料、鐘聲序列與建築聲學的策展描述；未提供逐時溫度、照度或每位觀眾的感知資料。Curator OS的三聯表是原創觀察訓練，不把一次觀看狀態推定為作品全部。\n【來源】\nSerpentine｜Justin Caguiat: Change Ringing｜https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ringing/\nSerpentine｜Exhibition | Justin Caguiat: Change Ringing｜https://www.serpentinegalleries.org/about/press/exhibition-justin-caguiat-change-ringing/"
-  },
-  {
     "id": "daily-2026-10-13-curator",
     "daily": true,
     "date": "2026-10-13",
@@ -15091,6 +14846,239 @@
       }
     ],
     "rawText": "【來源事實】Brooklyn Museum 官方部落格記錄 ASK 的角色扮演與訪客測試。【策展推論】端到端測試比個別元件檢查更能揭露放棄點。【原創模擬】五人角色扮演腳本為 Curator OS 原創方法。【查證日期】2026-12-11",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-curator-accessibility-interpretation-core",
+    "date": "2026-12-12",
+    "category": "專業策展人課題",
+    "lens": "可及性、詮釋治理與迭代評估",
+    "source": "Getty Foundation 官方專頁｜New Interpretations 2026 funded projects",
+    "title": "當多語言、觸覺、聲音與 AI 導覽同時進入展場時，策展人如何把可及性從附加服務改成可被評估、可持續迭代的核心詮釋策略？",
+    "summary": "以 Getty Foundation 2026 年 New Interpretations 計畫為案例，從 Walker、Queens Museum、ACMI 等機構的多語、觸覺、聲音與訪客研究，建立「需求—原型—行為證據—公開修訂」四段詮釋循環。",
+    "questions": [
+      "目前哪一群觀眾必須額外求助才能理解展覽？",
+      "語言、聽覺、視覺、行動與感官需求中，哪一項最常被延後處理？",
+      "同一件作品是否能提供文字、聲音、觸覺或手語等多種入口？",
+      "翻譯者與社群成員何時進入策展流程？",
+      "AI 生成或同步字幕出錯時由誰負責修訂？",
+      "可及性測試是否在設計定案前進行？",
+      "哪一項觀眾行為能證明入口真的比較容易使用？",
+      "多語內容是否只是直譯，還是反映不同社群的命名與脈絡？",
+      "維護、更新與設備故障的成本是否已列入年度預算？",
+      "測試失敗與未解限制能否公開，供其他機構重用？"
+    ],
+    "strategy": "四段循環：先由使用者說明真實需求，再做一個低成本多模態原型；以完成時間、求助次數與理解回述蒐集行為證據，最後公開採用、未採用與下一版修訂。",
+    "task": "挑一張現有展標，做成「一般文字、易讀版、60 秒口述」三個入口；請一位未看過展覽的人自由選擇並回述重點，記錄他在哪裡停下或求助。",
+    "training": "三輪各十五分鐘，每輪只修改一種障礙；用相同任務比較完成時間、求助次數與回述差異，禁止只問喜不喜歡。",
+    "caseStudy": "【真實案例】Getty Foundation 於 2026 年資助全球多所機構發展訪客中心的詮釋方法。Walker 規劃英語、苗語、索馬利語、西班牙語及原住民族語與手語；Queens Museum 進行可及性稽核並測試口述、觸覺地圖與手語；ACMI 測試同步多語字幕工具。",
+    "sourceFact": "Getty 官方頁逐案列出 2026 年受資助機構、工作方法、合作對象、評估方式與資助金額。",
+    "coreHypothesis": "把可及性納入策展假設、原型與評估，而非展後附加，可讓詮釋品質成為機構可持續學習的能力。",
+    "underlyingNeed": "讓不同語言、身體與感官條件的觀眾，不必先證明困難就能自主進入作品。",
+    "realConstraints": "翻譯與顧問預算；技術維護；AI 錯誤；社群合作時間；不同需求無法由單一介面完全涵蓋。",
+    "leverage": "四段循環可複用於展標、網站、QR 導覽、公共藝術說明牌與教育活動。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 查證 Getty 官方頁仍列出 2026 New Interpretations 受資助計畫、方法與金額。",
+    "references": [
+      "https://www.getty.edu/projects/new-interpretations/grants-awarded/",
+      "https://www.getty.edu/projects/new-interpretations/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.getty.edu/iiif/image/0525f72c-4a35-4973-b6f6-d45cfa6f81cb/608,260,3200,1675/1500,785/0/default.jpg",
+        "caption": "ACMI 與 Rising《Reverb: This is a journey into sound》展場：觀眾以手機使用多語與可及性導覽，為 Getty New Interpretations 官方專頁所列案例影像。",
+        "credit": "Courtesy ACMI, 2026；攝影 Becky Blechynden",
+        "source": "https://www.getty.edu/projects/new-interpretations/grants-awarded/",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】Getty 官方頁列出 2026 年多所機構以多語、聲音、觸覺、手語與訪客研究發展詮釋。【策展推論】可及性需成為可測試、可維護的核心策略。【原創模擬】需求—原型—行為證據—公開修訂四段循環為 Curator OS 原創工具。【查證日期】2026-12-12",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-family-material-hypothesis-gallery-check",
+    "date": "2026-12-12",
+    "category": "親子觀展訓練",
+    "lens": "材料探索、故事連結與假設驗證",
+    "source": "The Metropolitan Museum of Art 官方文章｜Sights, Sounds, and Signs: Family Afternoon at The Met",
+    "title": "當親子活動把材料操作、故事與展廳觀察串在一起時，成人如何讓「摸材料—做猜想—回作品驗證」取代先教答案的流程？",
+    "summary": "以 The Met Family Afternoon 結合黏土、工具、故事、占星符號與展廳作品的案例，讓孩子先從手感提出假設，再回作品尋找支持或修正的證據。",
+    "questions": [
+      "孩子在聽介紹前能先摸到哪些安全材料？",
+      "材料的重量、溫度與阻力引發什麼猜想？",
+      "成人是否把孩子的猜想立刻判成對錯？",
+      "故事提供的是答案，還是新的觀察線索？",
+      "展廳中哪個細節可以支持或推翻原本猜想？",
+      "孩子能否選擇只觀察、不製作成品？",
+      "工具使用是否讓不同年齡都能參與？",
+      "作品與活動材料之間的連結是否被說清楚？",
+      "成人如何用追問取代示範標準做法？",
+      "離場時孩子能否說出自己改變了哪個想法？"
+    ],
+    "strategy": "三步循環：先摸材料並說一個猜想；再聽一段故事取得新線索；最後回作品找一個支持與一個反例，允許孩子改寫原本答案。",
+    "task": "準備一小塊黏土或紙材，請孩子先閉眼摸三十秒並說一個猜想；再看一件作品圖片，找出一個支持與一個不支持猜想的細節。",
+    "training": "成人整段只能問「你看見什麼讓你這樣想？」與「還有什麼可能？」兩句，不示範成品；最後記錄孩子改變想法的那一刻。",
+    "caseStudy": "【真實案例】The Met 2016 Family Afternoon 讓家庭以黏土製作、材料操作、故事與展廳探索進入 Seljuq 展覽，孩子可從占星符號與製作技法連結工作室經驗與館藏。",
+    "sourceFact": "The Met 官方文章記錄活動日期、免費方式、黏土製作、材料操作、故事、占星交流與展廳作品觀察，照片由 Filip Wolak 拍攝。",
+    "coreHypothesis": "先讓孩子建立可修正的材料假設，再回作品找證據，可把親子活動從答案傳授轉成觀察推理。",
+    "underlyingNeed": "讓孩子的觸覺、想像與語言都成為理解藝術的有效入口。",
+    "realConstraints": "材料安全；展廳不可觸摸原作；年齡差異；時間有限；成人容易代答。",
+    "leverage": "三步循環可複用於博物館、家庭共創、漆藝材料、建築模型與自然觀察。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 回讀 The Met 官方文章，活動方法、照片與攝影署名仍可查證。",
+    "references": [
+      "https://www.metmuseum.org/perspectives/family-afternoon-at-the-met",
+      "https://www.metmuseum.org/visit-guides/families/programs-and-resources"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.sanity.io/images/cctd4ker/production/6bc6d8c27b04ac4d8755fcdfdfa0f925e7b4f6aa-720x479.jpg?auto=format&fit=clip&q=75&w=3840",
+        "caption": "The Met Family Afternoon：孩子以木製工具在黏土上刻畫，將材料操作與展覽故事連結。",
+        "credit": "The Metropolitan Museum of Art；攝影 Filip Wolak",
+        "source": "https://www.metmuseum.org/perspectives/family-afternoon-at-the-met",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】The Met Family Afternoon 將黏土、材料、故事、占星與展廳觀察放在同一活動流程。【策展推論】材料假設與作品驗證能支持幼兒推理而非背答案。【原創模擬】摸材料—做猜想—回作品驗證三步循環為 Curator OS 原創工具。【查證日期】2026-12-12",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-life-mindful-drawing-attention-reset",
+    "date": "2026-12-12",
+    "category": "人生策展課題",
+    "lens": "注意力復原、身體覺察與不評分創作",
+    "source": "National Gallery of Art 官方文章｜Mindful Drawing: Activities that Embrace Experimentation",
+    "title": "當腦中仍塞滿工作與待辦時，如何用十分鐘呼吸與盲輪廓練習，暫時關掉自我評分，重新感覺注意力正在身體裡移動？",
+    "summary": "以 National Gallery of Art 的 mindful drawing 提示為案例，把坐姿、呼吸、握筆、盲輪廓與情緒線條組成一段不求畫得像的注意力轉場。",
+    "questions": [
+      "開始前肩膀、下顎與手的緊張各是多少？",
+      "你能否先呼吸而不急著拿筆？",
+      "握筆太緊時身體在保護什麼？",
+      "不看紙面會引發焦慮、好奇還是想控制？",
+      "眼睛與筆尖能否保持同一個速度？",
+      "哪一段線最像今天的情緒？",
+      "你何時開始評價畫得好不好？",
+      "能否把錯線當成注意力曾經到過的證據？",
+      "十分鐘後身體哪裡變鬆或仍然緊？",
+      "今天最需要帶回工作的是速度、呼吸還是允許不完整？"
+    ],
+    "strategy": "十分鐘不評分流程：兩分鐘調姿勢與五秒吸吐；三分鐘盲輪廓；三分鐘以線條畫情緒；兩分鐘只描述身體變化，不評論作品品質。",
+    "task": "坐直、放鬆肩膀，做五次五秒吸吐；選一個身邊物件進行三分鐘盲輪廓，最後用一句話記錄手、肩或呼吸的變化。",
+    "training": "連續三天在同一時段練習，前後各以 1–5 記錄腦內噪音與身體緊張；只比較狀態，不比較畫面好壞。",
+    "caseStudy": "【真實案例】National Gallery of Art 的館員與教學藝術家發展 mindful drawing 提示，包含呼吸、放鬆握筆、音樂線條、情緒線條、盲輪廓與簡化形狀，強調實驗過程而非成果。",
+    "sourceFact": "NGA 官方文章提供明確的呼吸、姿勢與繪畫步驟，並說明十分鐘練習可創造休息、放慢與新觀點。",
+    "coreHypothesis": "取消成果評分並把注意力放回呼吸與手部動作，可為下班後的大腦建立短而可重複的轉場。",
+    "underlyingNeed": "在不增加另一項績效任務的前提下，恢復身體感、注意力與創造餘裕。",
+    "realConstraints": "不是醫療或心理治療；疼痛時應停止；工作環境可能缺乏安靜；完美主義會重新進入。",
+    "leverage": "十分鐘流程可複用於下班、會議前、漆藝工作開始前、旅途中與睡前書寫。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 查證 NGA 官方文章仍提供完整 mindful drawing 步驟、館藏例子與免費 Sketchbook Club 資訊。",
+    "references": [
+      "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
+      "https://www.nga.gov/stories/videos/guided-meditation-warmth-frederic-edwin-churchs-river-light"
+    ],
+    "photos": [
+      {
+        "url": "https://www.nga.gov/sites/default/files/styles/opengraph__focal_point_scale_and_crop/public/migrate_images/content/dam/ngaweb/blog/mindful-drawing/banner-girls-hand-mindful-drawing-activities-that-embrace-experimentation.jpg?h=96735ef1&itok=NHjwm2QP",
+        "caption": "National Gallery of Art mindful drawing 官方文章主圖：手與筆在紙上緩慢移動，強調觀察與實驗而非成果評分。",
+        "credit": "National Gallery of Art；攝影者未於頁面標示",
+        "source": "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】NGA 提供姿勢、五秒呼吸、握筆、情緒線條與盲輪廓等 mindful drawing 步驟。【策展推論】不評分的短練習可作為工作與生活之間的注意力轉場。【原創模擬】兩—三—三—二分鐘流程為 Curator OS 原創編排。【查證日期】2026-12-12",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-participation-community-archive-rights",
+    "date": "2026-12-12",
+    "category": "國際民眾參與實作",
+    "lens": "社區典藏、數位化同意與命名權",
+    "source": "Smithsonian National Museum of African American History and Culture 官方專頁｜Community Curation Program",
+    "title": "當社區把家族照片、口述史與私人文件交給博物館數位化時，策展人如何讓所有權、命名權與公開範圍仍留在提供者手上？",
+    "summary": "以 NMAAHC Community Curation Program 將數位化服務帶進地方社群的案例，設計「物件歸屬—名稱描述—公開層級—撤回方式」四欄同意卡。",
+    "questions": [
+      "原件與數位副本分別屬於誰？",
+      "提供者能否自己決定人物、地點與事件名稱？",
+      "家族內不同成員對公開是否有不同意見？",
+      "哪些資訊只能研究使用、不能公開搜尋？",
+      "口述史中的第三人是否需要額外同意？",
+      "博物館會保存多久，使用於哪些平台？",
+      "提供者如何取得高品質副本與完整欄位資料？",
+      "日後發現錯誤時誰能提出修訂？",
+      "撤回或限制公開的流程是否清楚可行？",
+      "社區能否看見資料被如何使用與產生什麼影響？"
+    ],
+    "strategy": "每件材料建立四欄同意：原件與副本歸屬、提供者採用的名稱、公開層級、修訂或撤回方式；未確認的欄位不得預設公開。",
+    "task": "找一張家庭舊照片，和持有人共同填寫四欄同意卡；刻意留下至少一個「尚待家人確認」欄位，不替對方猜答案。",
+    "training": "請另一位家人閱讀同意卡，指出一項不同意或不清楚之處；只修改規則，不爭論誰的記憶才正確。",
+    "caseStudy": "【真實案例】NMAAHC Community Curation Program 將博物館的數位化、口述史與保存知識帶到美國各地社群，建立共享記憶的線上空間；2026 年計畫包含 Mississippi Delta 與 Buffalo 的地方合作。",
+    "sourceFact": "NMAAHC 官方頁說明計畫目的、2026 地方合作、家族史故事以及媒體實驗室的數位化與口述史服務。",
+    "coreHypothesis": "把命名、公開與撤回決策寫進每件材料的工作流程，可避免社區參與在數位化後變成機構單向取得。",
+    "underlyingNeed": "保存容易消失的家庭與社區記憶，同時維持提供者對脈絡、隱私與使用方式的控制。",
+    "realConstraints": "家族意見衝突；著作權與肖像權；舊媒材保存；詮釋不確定；長期平台維護。",
+    "leverage": "四欄同意卡可複用於地方文史、公共藝術訪談、學校口述史、社區地圖與私人照片徵集。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 查證 NMAAHC 官方頁仍列出 2026 Mississippi 與 Buffalo Community Curation 計畫及服務內容。",
+    "references": [
+      "https://nmaahc.si.edu/explore/initiatives/family-history-center/community-curation-program"
+    ],
+    "photos": [
+      {
+        "url": "https://nmaahc.si.edu/sites/default/files/styles/max_1300x1300/public/2023-03/Bmore_12.png?itok=3V-3CEtT",
+        "caption": "NMAAHC Community Curation 工作坊：帶領者以 Interview Guidelines 說明安全空間、提問與聆聽方法。",
+        "credit": "Smithsonian National Museum of African American History and Culture；攝影者未於頁面標示",
+        "source": "https://nmaahc.si.edu/explore/initiatives/family-history-center/community-curation-program",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】NMAAHC 將數位化、保存與口述史服務帶進地方社群，2026 年包含 Mississippi Delta 與 Buffalo。【策展推論】社區資料的參與品質取決於提供者能否保留命名與公開控制。【原創模擬】四欄同意卡為 Curator OS 原創工具。【查證日期】2026-12-12",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-12-training-bodystorming-low-fi-prototype",
+    "date": "2026-12-12",
+    "category": "策展思考訓練",
+    "lens": "身體風暴、低擬真原型與跨角色協作",
+    "source": "Cooper Hewitt, Smithsonian Design Museum 官方專頁｜The Interaction Lab",
+    "title": "當一個博物館創新概念看起來很完整時，團隊如何用「身體風暴」與低擬真原型，讓不同身體真正改寫介面，而不是等完成後才補救？",
+    "summary": "以 Cooper Hewitt Interaction Lab 的觀眾共創、紙板原型與 Bodystorming Access 工作坊為案例，練習讓身體移動、伸手、等待與無法完成的動作直接改寫設計。",
+    "questions": [
+      "原型要求觀眾站立、伸手、聽見或精準觸控嗎？",
+      "誰的身體被默認成標準使用者？",
+      "入口、轉身、停留與離開各需要多少空間？",
+      "看不見、聽不見或不能使用雙手時，任務如何改變？",
+      "使用者是否能在不知道設計概念的情況下完成操作？",
+      "哪個失敗動作最能揭露設計盲點？",
+      "前台、教育、維修與策展人是否一起測試？",
+      "紙板與膠帶原型已足以回答什麼問題？",
+      "每輪修改是否只針對一個可觀察斷點？",
+      "何時應停止修補，重新定義整個互動目的？"
+    ],
+    "strategy": "先用紙板建立一比一關鍵介面，邀請至少三種不同身體條件或角色走完整流程；觀察者只記動作、停頓與求助，不替使用者解釋。",
+    "task": "用紙板與膠帶做一個展場互動介面的關鍵區塊；請三人分別以坐姿、單手與不看文字完成同一任務，圈出第一個無法繼續的動作。",
+    "training": "進行三輪十分鐘測試：第一輪不說明，第二輪只修改高度或位置，第三輪只修改提示方式；比較每輪最先發生的停頓。",
+    "caseStudy": "【真實案例】Cooper Hewitt Interaction Lab 將博物館體驗視為數位、實體與人際互動累積的系統，與觀眾在展廳共同發展原型；其 Bodystorming Access 工作坊邀請不同能力的舞者，以身體移動測試博物館空間。",
+    "sourceFact": "Cooper Hewitt 官方頁記錄 Interaction Lab 的開放共創方法、15 位跨職能館員工作坊、紙板原型及 Bodystorming Access 公共活動。",
+    "coreHypothesis": "不同身體在低擬真階段直接改寫原型，比完成後加入無障礙選項更能改變設計前提。",
+    "underlyingNeed": "讓設計決策由真實動作與限制共同形成，而非由會議室裡的想像代替使用經驗。",
+    "realConstraints": "測試者代表性；身體差異不能被角色扮演完全模擬；場地安全；時間與材料；參與者酬勞。",
+    "leverage": "身體風暴可複用於展場動線、互動裝置、公共藝術、網站流程與工作室設備配置。",
+    "statusAsOf": "2026-12-12",
+    "latestUpdate": "2026-12-12 查證 Cooper Hewitt 官方頁仍完整保存 Interaction Lab 的方法、工作坊與照片。",
+    "references": [
+      "https://www.cooperhewitt.org/interaction-lab/"
+    ],
+    "photos": [
+      {
+        "url": "https://www.cooperhewitt.org/wp-content/uploads/2019/09/IMG_8255-1.jpg",
+        "caption": "Cooper Hewitt Interaction Lab 低擬真原型：參與者在貼滿圖稿與便條的工作牆前檢視紙板介面。",
+        "credit": "Cooper Hewitt, Smithsonian Design Museum；攝影者未於頁面標示",
+        "source": "https://www.cooperhewitt.org/interaction-lab/",
+        "verified": "2026-12-12"
+      }
+    ],
+    "rawText": "【來源事實】Interaction Lab 以開放共創、展廳原型與 Bodystorming Access 重新設計博物館經驗。【策展推論】身體動作能提早揭露抽象介面規格看不到的排除。【原創模擬】坐姿、單手、不看文字三輪測試為 Curator OS 原創練習。【查證日期】2026-12-12",
     "daily": true
   }
 ]
