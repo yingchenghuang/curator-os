@@ -4761,5 +4761,251 @@
       ],
       "reading": "集中展館提供清楚的抵達地標，跨場址移動卻增加找路與交通時間。可把城市展點設計成可獨立閱讀的路線，在主館與各支線起點共用同一版地圖。"
     }
+  },
+  {
+    "svg": "vienna-gasometer-mixed-use",
+    "kind": "工業再生",
+    "t": "維也納 Gasometer｜磚造圓筒與混合用途",
+    "sub": "維也納，奧地利",
+    "data": "四座歷史儲氣槽改造後納入住宅、商業與活動空間。",
+    "move": "把工業外殼保留為遠距地標，再分開住宅與活動入口。",
+    "take": "在平面標記日常出入口與活動尖峰的排隊範圍，逐一檢查交會處。",
+    "beats": [
+      "沿街見磚筒",
+      "辨認各棟入口",
+      "穿過公共層",
+      "轉入活動空間",
+      "回到街道"
+    ],
+    "link": "https://www.wien.info/en/art-culture/architecture/shopping-gasometers-358394",
+    "src": "Vienna Tourist Board",
+    "date": "2026-12-13",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Gasometer_wien.jpg/960px-Gasometer_wien.jpg",
+    "alt": "維也納儲氣槽改建園區的磚造外觀",
+    "credit": "Arne Müseler / www.arne-mueseler.com｜CC BY-SA 3.0 DE｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Gasometer_wien.jpg",
+    "system": {
+      "form": [
+        "磚造圓筒",
+        "公共商業層",
+        "住宅與活動區"
+      ],
+      "route": [
+        "街道接近",
+        "入口分流",
+        "回到公共層"
+      ],
+      "perception": [
+        "遠距輪廓",
+        "門口標誌",
+        "內部分向"
+      ],
+      "reading": "連續磚筒形塑清楚的城市地標，但外觀相似容易讓人走錯棟。可用入口編號搭配明確的用途標示，並在活動散場時驗證住宅通道是否仍清楚。"
+    }
+  },
+  {
+    "svg": "docklands-london-sugar-slavery",
+    "kind": "展示設計",
+    "t": "倫敦碼頭區博物館｜《London, Sugar & Slavery》",
+    "sub": "倫敦，英國",
+    "data": "碼頭區博物館利用原碼頭倉庫展出倫敦港、糖貿易與奴隸制度的歷史。照片呈現展覽所在館舍。",
+    "move": "把舊倉庫視為物證，讓參觀者從貨物流通轉向勞動與人的經驗。",
+    "take": "選一處仍可辨認舊用途的構件，在入口與展廳內分別提供構件定位及史料對照。",
+    "beats": [
+      "沿碼頭接近",
+      "認出倉庫",
+      "入館尋展",
+      "停看貿易與人物史料",
+      "回望碼頭"
+    ],
+    "link": "https://www.londonmuseum.org.uk/docklands/free-galleries/london-sugar-slavery/",
+    "src": "London Museum",
+    "date": "2026-12-13",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Museum_of_London_Docklands.jpg/960px-Museum_of_London_Docklands.jpg",
+    "alt": "倫敦碼頭區博物館所在的舊倉庫館舍",
+    "credit": "British Postal Museum & Archive｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_London_Docklands.jpg",
+    "system": {
+      "form": [
+        "碼頭",
+        "舊倉庫",
+        "主題展區"
+      ],
+      "route": [
+        "沿岸抵達",
+        "進入歷史展",
+        "回看館舍"
+      ],
+      "perception": [
+        "碼頭遠景",
+        "倉庫立面",
+        "個人史料"
+      ],
+      "reading": "真實倉庫讓貿易史有具體場址，建築的尺度也可能使個人經驗被概括成貨物流向。可將物流圖與能追溯來源的個人史料放在相鄰停點，讓觀眾讀到兩者的關係。"
+    }
+  },
+  {
+    "svg": "himeji-castle-approach",
+    "kind": "歷史建築",
+    "t": "姬路城｜曲折進路與城門",
+    "sub": "姬路，日本",
+    "data": "聯合國教科文組織記載，姬路城保存早期十七世紀城郭建築及高度發展的防禦系統。",
+    "move": "沿進路拆解城門和轉折如何改變可見範圍與抵達節奏。",
+    "take": "在平面畫出每個轉角的視域，標記首次看見天守及失去視線的位置。",
+    "beats": [
+      "抵達外圍",
+      "辨認入口",
+      "隨路轉折",
+      "重新看見城體",
+      "回望進路"
+    ],
+    "link": "https://whc.unesco.org/en/list/661",
+    "src": "UNESCO World Heritage Centre",
+    "date": "2026-12-13",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Path_in_front_of_entrance_of_Himeji_Castle.jpg/960px-Path_in_front_of_entrance_of_Himeji_Castle.jpg",
+    "alt": "姬路城入城口前的路徑實景",
+    "credit": "そらみみ｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Path_in_front_of_entrance_of_Himeji_Castle.jpg",
+    "system": {
+      "form": [
+        "外圍路徑",
+        "城門與城牆",
+        "天守"
+      ],
+      "route": [
+        "入城口",
+        "依轉折前行",
+        "回望城體"
+      ],
+      "perception": [
+        "局部遮擋",
+        "轉角框景",
+        "高處輪廓"
+      ],
+      "reading": "城牆和轉折使視線無法沿直線讀完整段路。轉用於導覽時，可保留轉角揭露的節奏，但要在分岔前補足出口及回程資訊。"
+    }
+  },
+  {
+    "svg": "yad-vashem-prism-skylight",
+    "kind": "地下光庭",
+    "t": "耶路撒冷 Yad Vashem｜坡地下的稜柱光帶",
+    "sub": "耶路撒冷",
+    "data": "Safdie Architects 將歷史博物館的主要空間置入山坡，三角形稜柱穿過山體，頂部狹長採光帶引入日光。",
+    "move": "用連續天光保持主廊方向，讓側向展室承接分段敘事。",
+    "take": "在剖面同時標出採光縫、側室入口與回程標記，從轉角檢查是否都可辨認。",
+    "beats": [
+      "抵達入口",
+      "辨認長廊天光",
+      "轉入側室",
+      "回到主廊定位",
+      "走向室外"
+    ],
+    "link": "https://www.safdiearchitects.com/projects/yad-vashem-holocaust-history-museum",
+    "src": "Safdie Architects",
+    "date": "2026-12-13",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Interior_prism_corridor_of_the_Holocaust_History_Museum,_Yad_Vashem,_Jerusalem.jpg/960px-Interior_prism_corridor_of_the_Holocaust_History_Museum,_Yad_Vashem,_Jerusalem.jpg",
+    "alt": "Yad Vashem 歷史博物館的稜柱形主廊與頂部採光",
+    "credit": "Allen Lubitz｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Interior_prism_corridor_of_the_Holocaust_History_Museum,_Yad_Vashem,_Jerusalem.jpg",
+    "system": {
+      "form": [
+        "覆土坡地",
+        "稜柱主廊",
+        "側向展間"
+      ],
+      "route": [
+        "入口",
+        "主廊定向",
+        "側室折返"
+      ],
+      "perception": [
+        "頂部光帶",
+        "展間暗部",
+        "末端開景"
+      ],
+      "reading": "狹長天光將分散展室保持在同一方向系統內，亮度反差也可能讓側室門口難辨。可把方向提示放在從主廊進出均可辨識的位置，並為沉重內容安排離線停留區。"
+    }
+  },
+  {
+    "svg": "sf-de-young-courtyard-galleries",
+    "kind": "光線與典藏",
+    "t": "舊金山 de Young｜院落視景與展間分帶",
+    "sub": "舊金山，美國",
+    "data": "Herzog & de Meuron 將新館組織為三條相連的建築帶，嵌入院落。館內設有面向公園與庭院的視點及不同類型的展間。",
+    "move": "以庭院視景提供轉場方向，再在館藏展間內調節觀看亮度。",
+    "take": "從庭院窗邊至展牆設一條照度測線，檢查首件展品是否受反光干擾。",
+    "beats": [
+      "由公園抵達",
+      "進入館舍",
+      "找庭院視點",
+      "轉入館藏展間",
+      "回到公共動線"
+    ],
+    "link": "https://www.herzogdemeuron.com/projects/173-de-young-museum/",
+    "src": "Herzog & de Meuron",
+    "date": "2026-12-13",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/De_Young_Museum_-_Building_2026-11-24_1.jpg/960px-De_Young_Museum_-_Building_2026-11-24_1.jpg",
+    "alt": "舊金山 de Young 美術館館舍實景",
+    "credit": "Yelderberry｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:De_Young_Museum_-_Building_2026-11-24_1.jpg",
+    "system": {
+      "form": [
+        "三條建築帶",
+        "庭院切口",
+        "多類展間"
+      ],
+      "route": [
+        "公園入館",
+        "借庭定位",
+        "轉入展間"
+      ],
+      "perception": [
+        "庭院天光",
+        "窗景",
+        "作品照度"
+      ],
+      "reading": "開口把公園與庭院帶進參觀路線，可以減少跨館迷失。當窗景比展牆亮時，入口附近的閱讀較易受影響，可量測窗旁與展牆照度，再調整展件位置。"
+    }
+  },
+  {
+    "svg": "sapporo-siaf-moerenuma",
+    "kind": "地方藝術祭",
+    "t": "札幌國際藝術祭｜莫埃來沼公園玻璃金字塔",
+    "sub": "札幌，日本",
+    "data": "2017 年札幌國際藝術祭以莫埃來沼公園玻璃金字塔為焦點，在室內外配置計畫。照片記錄該場址。",
+    "move": "用遠處可辨認的玻璃量體做集合點，再讓景觀路徑帶觀眾移向戶外展點。",
+    "take": "從入口與遠端戶外展點各走一次，記錄能否順利回到集合點及可避雨的入口。",
+    "beats": [
+      "進公園",
+      "辨認金字塔",
+      "找到室內展點",
+      "沿地景移向戶外計畫",
+      "回到集合點"
+    ],
+    "link": "https://www.siaf.jp/2017/en/venues/moerenuma-park/",
+    "src": "Sapporo International Art Festival",
+    "date": "2026-12-13",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sapporo-MoerenumaPark_Hidamari_Pyramid.JPG/960px-Sapporo-MoerenumaPark_Hidamari_Pyramid.JPG",
+    "alt": "莫埃來沼公園玻璃金字塔 Hidamari 場址實景",
+    "credit": "Keith Blayney｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sapporo-MoerenumaPark_Hidamari_Pyramid.JPG",
+    "system": {
+      "form": [
+        "公園地景",
+        "玻璃金字塔",
+        "室內外展點"
+      ],
+      "route": [
+        "入園辨向",
+        "場址分流",
+        "回集合點"
+      ],
+      "perception": [
+        "遠距地標",
+        "玻璃界面",
+        "戶外視線"
+      ],
+      "reading": "共同地標能把分散展點串在一張心理地圖上，遇雨時戶外路段也可能中斷。可把集合與室內外選線放在同一板面，並清楚標出可縮短的回程。"
+    }
   }
 ]
