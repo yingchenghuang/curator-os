@@ -5007,5 +5007,256 @@
       ],
       "reading": "共同地標能把分散展點串在一張心理地圖上，遇雨時戶外路段也可能中斷。可把集合與室內外選線放在同一板面，並清楚標出可縮短的回程。"
     }
+  },
+  {
+    "svg": "tate-modern-west-ramp",
+    "kind": "工業再生",
+    "t": "倫敦 Tate Modern｜西側坡道與渦輪大廳",
+    "sub": "倫敦，英國",
+    "data": "Bankside 發電廠改建為美術館。西側坡道下降至渦輪大廳底層，舊鍋爐房容納展間。",
+    "move": "把坡道設為連續的進場剖面，讓觀眾移動時逐步讀懂舊廠尺度。",
+    "take": "在入口剖面標記第一眼看見主空間的位置，將排隊區移到主要視線之外。",
+    "beats": [
+      "街道辨識入口",
+      "沿西側坡道下行",
+      "抵達大廳底層",
+      "側向分流至展間",
+      "回看坡道與大廳"
+    ],
+    "link": "https://www.herzogdemeuron.com/projects/126-tate-modern/",
+    "src": "Herzog & de Meuron",
+    "date": "2026-12-14",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Tate.modern.turbine.hall.london.arp.jpg",
+    "alt": "渦輪大廳室內與坡道",
+    "credit": "Adrian Pingstone｜公有領域｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Tate.modern.turbine.hall.london.arp.jpg",
+    "system": {
+      "form": [
+        "發電廠外殼",
+        "渦輪大廳",
+        "側翼展間"
+      ],
+      "route": [
+        "街道",
+        "下行坡道",
+        "大廳",
+        "側翼"
+      ],
+      "perception": [
+        "入口近景",
+        "大廳長軸",
+        "挑高視野"
+      ],
+      "reading": "下降時可以持續看見同一個高空間，觀眾遂能用身體位移讀出尺度。大廳也會放大團體停留造成的阻塞，可把觀看點與跨廳通道畫成不同帶狀區。"
+    }
+  },
+  {
+    "svg": "vienna-nhm-dinosaur-hall",
+    "kind": "展示設計",
+    "t": "維也納自然史博物館｜恐龍廳的尺度對照",
+    "sub": "維也納，奧地利",
+    "data": "第 10 廳展示恐龍骨架、化石與可動模型。",
+    "move": "全身輪廓提供跨室辨識，近看的標本與解說把注意力轉回證據。",
+    "take": "先測試入口能否辨識整體骨架，再把小標本放在停留時可細讀的位置。",
+    "beats": [
+      "進入第十廳",
+      "辨認大型輪廓",
+      "靠近觀看骨架",
+      "轉讀化石證據",
+      "離場前對照模型"
+    ],
+    "link": "https://www.nhm.at/en/exhibitions/permanent_exhibitions/mezzanine_level/hall_10_dinosaurs",
+    "src": "Naturhistorisches Museum Wien",
+    "date": "2026-12-14",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Dinosaur_hall.jpg/960px-Dinosaur_hall.jpg",
+    "alt": "維也納館第十廳恐龍骨架與展場",
+    "credit": "Nature&space01｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dinosaur_hall.jpg",
+    "system": {
+      "form": [
+        "展廳主空間",
+        "大型骨架與模型",
+        "細部展示"
+      ],
+      "route": [
+        "入口",
+        "大件觀看區",
+        "近讀區"
+      ],
+      "perception": [
+        "遠看輪廓",
+        "側看比例",
+        "近讀骨骼細節"
+      ],
+      "reading": "大件可以快速建立尺寸感，動態模型也可能吸走所有注意。可讓模型和化石標本共享一個比較題，並把停看空間退到通行帶外。"
+    }
+  },
+  {
+    "svg": "ravenna-san-vitale-octagon",
+    "kind": "歷史建築",
+    "t": "拉文納聖維塔堂｜八角核心與側廊",
+    "sub": "拉文納，義大利",
+    "data": "六世紀聖維塔堂以八角形為核心。聖所保存拜占庭馬賽克。",
+    "move": "中央空間供觀眾讀出整體構造，聖所方向提供明確的觀看焦點。",
+    "take": "在平面標記中央全景、側廊斜視與聖所正視三個視角。",
+    "beats": [
+      "跨過入口",
+      "辨認中央八角",
+      "沿外圍移動",
+      "面向聖所細看",
+      "回望中央拱列"
+    ],
+    "link": "https://whc.unesco.org/en/list/788/",
+    "src": "UNESCO 世界遺產中心",
+    "date": "2026-12-14",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Sanvitale.jpg/960px-Sanvitale.jpg",
+    "alt": "聖維塔堂內部拱列與裝飾",
+    "credit": "Matthias Holländer｜公有領域｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sanvitale.jpg",
+    "system": {
+      "form": [
+        "外圍側廊",
+        "八角核心",
+        "聖所"
+      ],
+      "route": [
+        "入口",
+        "核心邊緣",
+        "側廊",
+        "聖所前"
+      ],
+      "perception": [
+        "拱列框景",
+        "仰看穹頂",
+        "馬賽克焦點"
+      ],
+      "reading": "環繞核心會讓同一組拱列從不同角度反覆出現，聖所則中斷對稱並明確定向。可用移動視點設計建築導覽，並將停留點放在不妨礙宗教使用的位置。"
+    }
+  },
+  {
+    "svg": "bath-great-bath-sunken-court",
+    "kind": "地下光庭",
+    "t": "巴斯羅馬浴場｜街面下的露天大浴池",
+    "sub": "巴斯，英國",
+    "data": "大浴池位於今日街面以下，羅馬時期曾有覆頂，今日可從露臺與池邊觀察。",
+    "move": "同一座水池先作為俯視定位的中心，再成為池邊近讀的尺度基準。",
+    "take": "在遺址剖面標示上層俯視點、下層停留點與無階替代路線。",
+    "beats": [
+      "由街面進館",
+      "露臺俯瞰",
+      "轉向下層",
+      "沿池邊讀遺構",
+      "抬頭比對街廓層次"
+    ],
+    "link": "https://www.romanbaths.co.uk/roman-bathing-complex-0",
+    "src": "Roman Baths",
+    "date": "2026-12-14",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/The_Great_Bath_the_Roman_Baths.jpg/960px-The_Great_Bath_the_Roman_Baths.jpg",
+    "alt": "街面下的大浴池與周圍石柱",
+    "credit": "BVBurton｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Bath_the_Roman_Baths.jpg",
+    "system": {
+      "form": [
+        "城市街面",
+        "上層露臺",
+        "下沉池面"
+      ],
+      "route": [
+        "入口",
+        "露臺",
+        "垂直轉場",
+        "池邊"
+      ],
+      "perception": [
+        "天空開口",
+        "池面反光",
+        "柱列框景"
+      ],
+      "reading": "露天光線強化池面與下沉深度，但現況容易讓人誤以為古代也露天。可並置兩張同視點剖面，分別顯示古代覆頂與今日採光，並在現場測試反光對解說可讀性的影響。"
+    }
+  },
+  {
+    "svg": "wallace-great-gallery-skylight",
+    "kind": "光線與典藏",
+    "t": "華勒斯典藏館｜大展廳頂光與畫牆",
+    "sub": "倫敦，英國",
+    "data": "大展廳位於樓上，設有天窗，陳列歐洲古典繪畫。",
+    "move": "頂光幫助建立整室明度，滿掛畫牆讓觀眾從跨牆比較切換到逐件細看。",
+    "take": "在晴天與陰天記錄同一畫面高度的照度和反光，再調整掛位及閱讀位置。",
+    "beats": [
+      "進入長廳",
+      "看兩側畫牆",
+      "靠牆近讀",
+      "退到中央對照",
+      "回望端牆"
+    ],
+    "link": "https://www.wallacecollection.org/documents/2457/Filming_and_Photography_Brochure.pdf#page=20",
+    "src": "The Wallace Collection",
+    "date": "2026-12-14",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9a/The_Great_Gallery_In_the_Wallace_Collection%2C_London_in_July_2012.jpg",
+    "alt": "大展廳歷史照片，兩側掛畫與上方天窗",
+    "credit": "Musicartgeek｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:The_Great_Gallery_In_the_Wallace_Collection%2C_London_in_July_2012.jpg",
+    "system": {
+      "form": [
+        "頂部天窗",
+        "長向展廳",
+        "兩側與端牆掛畫"
+      ],
+      "route": [
+        "入口",
+        "中央通行帶",
+        "側牆近讀",
+        "端牆回望"
+      ],
+      "perception": [
+        "頭頂天光",
+        "牆面明度",
+        "畫面反光"
+      ],
+      "reading": "頂部入光能維持跨牆觀看的連續性，天候變動仍會改變照度與反光。可先以空框和反光試片測試站位，再按作品媒材設定光曝露上限。"
+    }
+  },
+  {
+    "svg": "yokohama-triennale-daiichi-bank",
+    "kind": "地方藝術祭",
+    "t": "橫濱三年展｜舊第一銀行橫濱支店",
+    "sub": "橫濱，日本",
+    "data": "2024 年第八屆橫濱三年展以橫濱美術館為主場，舊第一銀行橫濱支店也是展點，合作活動延伸至港灣沿線。",
+    "move": "讓舊銀行成為跨展點的辨向節點，利用步行間隔連結城市場域與展覽。",
+    "take": "從兩個方向實走通往舊銀行的路，逐一標出入口可見點、轉角指引與可及路線。",
+    "beats": [
+      "主場取得地圖",
+      "步行進入街區",
+      "辨認舊銀行門廊",
+      "進入展點停留",
+      "返回街面選下一站"
+    ],
+    "link": "https://www.yokohamatriennale.jp/english/archive/2024/",
+    "src": "Yokohama Triennale 官方檔案",
+    "date": "2026-12-14",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Former_Daiichi_Bank_Yokohama_Branch_IMG_5673.jpg/960px-Former_Daiichi_Bank_Yokohama_Branch_IMG_5673.jpg",
+    "alt": "2024 年橫濱三年展展點舊第一銀行館舍外觀",
+    "credit": "Fukumoto｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Former_Daiichi_Bank_Yokohama_Branch_IMG_5673.jpg",
+    "system": {
+      "form": [
+        "美術館主場",
+        "城市街網",
+        "舊銀行展點"
+      ],
+      "route": [
+        "主場",
+        "街道轉角",
+        "舊銀行入口",
+        "後續展點"
+      ],
+      "perception": [
+        "街道遠望",
+        "柱式入口辨向",
+        "室內近看"
+      ],
+      "reading": "獨特的門廊可在街道途中提供辨識，但建築辨識度無法傳達開放時間或實際入口。可在最後一個轉角與門檻並設導引，實測觀眾抵達後是否知道下一步。"
+    }
   }
 ]
