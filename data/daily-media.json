@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-13",
   "items": [
     {
-      "id": "daily-2026-12-12-curator-accessibility-interpretation-core",
-      "case": "ACMI 與 Rising《Reverb: This is a journey into sound》展場：觀眾以手機使用多語與可及性導覽，為 Getty New Interpretations 官方專頁所列案例影像。",
+      "id": "daily-2026-12-13-family-three-artwork-rhythm",
+      "case": "MoMA Family Gallery Talks: Tools and Techniques：親子在展場圍繞作品，以材料、觀察與對話共同探索。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://media.getty.edu/iiif/image/0525f72c-4a35-4973-b6f6-d45cfa6f81cb/608,260,3200,1675/1500,785/0/default.jpg",
-      "source": "https://www.getty.edu/projects/new-interpretations/grants-awarded/",
-      "credit": "Courtesy ACMI, 2026；攝影 Becky Blechynden",
-      "caption": "ACMI 與 Rising《Reverb: This is a journey into sound》展場：觀眾以手機使用多語與可及性導覽，為 Getty New Interpretations 官方專頁所列案例影像。",
-      "checkedAt": "2026-12-12"
+      "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMDYvNzZtM2MwbnZobF9GR1RfNF8xMF9ERUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgNzc1eDUyNV4gLWdyYXZpdHkgQ2VudGVyIC1jcm9wIDc3NXg1MjUrMCswIl1d/FGT%204-10%20DEC.jpg?sha=3ddece909fd8a2fc",
+      "source": "https://www.moma.org/frog/calendar/events/11930",
+      "credit": "Photo: Alycia Kravitz；The Museum of Modern Art",
+      "caption": "MoMA Family Gallery Talks: Tools and Techniques：親子在展場圍繞作品，以材料、觀察與對話共同探索。",
+      "checkedAt": "2026-12-13"
     },
     {
-      "id": "daily-2026-12-12-family-material-hypothesis-gallery-check",
-      "case": "The Met Family Afternoon：孩子以木製工具在黏土上刻畫，將材料操作與展覽故事連結。",
+      "id": "daily-2026-12-13-life-everyday-awe-slow-looking",
+      "case": "Giovanni Battista Tiepolo《Queen Zenobia Addressing Her Soldiers》；NGA《Finding Awe》2026 年 12 月最後場次的慢看作品。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://cdn.sanity.io/images/cctd4ker/production/6bc6d8c27b04ac4d8755fcdfdfa0f925e7b4f6aa-720x479.jpg?auto=format&fit=clip&q=75&w=3840",
-      "source": "https://www.metmuseum.org/perspectives/family-afternoon-at-the-met",
-      "credit": "The Metropolitan Museum of Art；攝影 Filip Wolak",
-      "caption": "The Met Family Afternoon：孩子以木製工具在黏土上刻畫，將材料操作與展覽故事連結。",
-      "checkedAt": "2026-12-12"
+      "image": "https://api.nga.gov/iiif/b43cb1f3-cf38-4a59-ac3c-b8e8db2acb9b/0%2C134%2C5980%2C3990/%21950%2C634/0/default.jpg",
+      "source": "https://www.nga.gov/calendar/finding-awe",
+      "credit": "National Gallery of Art, Washington；官方 IIIF 館藏影像",
+      "caption": "Giovanni Battista Tiepolo《Queen Zenobia Addressing Her Soldiers》；NGA《Finding Awe》2026 年 12 月最後場次的慢看作品。",
+      "checkedAt": "2026-12-13"
     },
     {
-      "id": "daily-2026-12-12-life-mindful-drawing-attention-reset",
-      "case": "National Gallery of Art mindful drawing 官方文章主圖：手與筆在紙上緩慢移動，強調觀察與實驗而非成果評分。",
+      "id": "daily-2026-12-13-participation-transcription-review-governance",
+      "case": "Smithsonian Transcribe-a-thon 現場協作：參與者以筆電分組轉錄與複核館藏文件。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://www.nga.gov/sites/default/files/styles/opengraph__focal_point_scale_and_crop/public/migrate_images/content/dam/ngaweb/blog/mindful-drawing/banner-girls-hand-mindful-drawing-activities-that-embrace-experimentation.jpg?h=96735ef1&itok=NHjwm2QP",
-      "source": "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
-      "credit": "National Gallery of Art；攝影者未於頁面標示",
-      "caption": "National Gallery of Art mindful drawing 官方文章主圖：手與筆在紙上緩慢移動，強調觀察與實驗而非成果評分。",
-      "checkedAt": "2026-12-12"
+      "image": "https://transcription.si.edu/sites/default/files/uploads/eqh2cntuwaguztq.jpeg",
+      "source": "https://transcription.si.edu/community/transcribe-a-thon",
+      "credit": "Smithsonian Transcription Center；攝影者未於官方頁面標示",
+      "caption": "Smithsonian Transcribe-a-thon 現場協作：參與者以筆電分組轉錄與複核館藏文件。",
+      "checkedAt": "2026-12-13"
     },
     {
-      "id": "daily-2026-12-12-participation-community-archive-rights",
-      "case": "NMAAHC Community Curation 工作坊：帶領者以 Interview Guidelines 說明安全空間、提問與聆聽方法。",
+      "id": "daily-2026-12-13-pro-advisory-power-traceability",
+      "case": "V&A《Design and Disability》展場中的「Visibility」展示，以抗議圖像、服裝與刊物呈現身障文化自我表述。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://nmaahc.si.edu/sites/default/files/styles/max_1300x1300/public/2023-03/Bmore_12.png?itok=3V-3CEtT",
-      "source": "https://nmaahc.si.edu/explore/initiatives/family-history-center/community-curation-program",
-      "credit": "Smithsonian National Museum of African American History and Culture；攝影者未於頁面標示",
-      "caption": "NMAAHC Community Curation 工作坊：帶領者以 Interview Guidelines 說明安全空間、提問與聆聽方法。",
-      "checkedAt": "2026-12-12"
+      "image": "https://vanda-production-assets.s3.amazonaws.com/2025/06/06/12/36/36/a7071a3c-c3d6-492c-ae27-ae6cacfab1ad/b.jpg",
+      "source": "https://www.vam.ac.uk/articles/design-and-disability-exhibition-guide",
+      "credit": "© Victoria and Albert Museum, London；攝影者未於官方頁面標示",
+      "caption": "V&A《Design and Disability》展場中的「Visibility」展示，以抗議圖像、服裝與刊物呈現身障文化自我表述。",
+      "checkedAt": "2026-12-13"
     },
     {
-      "id": "daily-2026-12-12-training-bodystorming-low-fi-prototype",
-      "case": "Cooper Hewitt Interaction Lab 低擬真原型：參與者在貼滿圖稿與便條的工作牆前檢視紙板介面。",
+      "id": "daily-2026-12-13-thinking-audio-guide-service-blueprint",
+      "case": "兩位年輕訪客在 The Met 展廳使用語音導覽；案例研究將裝置、展標、工作人員與空間視為同一段服務旅程。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://www.cooperhewitt.org/wp-content/uploads/2019/09/IMG_8255-1.jpg",
-      "source": "https://www.cooperhewitt.org/interaction-lab/",
-      "credit": "Cooper Hewitt, Smithsonian Design Museum；攝影者未於頁面標示",
-      "caption": "Cooper Hewitt Interaction Lab 低擬真原型：參與者在貼滿圖稿與便條的工作牆前檢視紙板介面。",
-      "checkedAt": "2026-12-12"
+      "image": "https://cdn.sanity.io/images/cctd4ker/production/e31030dc279f0d5a6a7953914c78f119a4bd892f-600x399.jpg?auto=format&fit=max&q=75&w=3840",
+      "source": "https://www.metmuseum.org/perspectives/improving-the-audio-guide-a-look-at-our-visitors",
+      "credit": "Photograph by Jackie Neale；The Metropolitan Museum of Art",
+      "caption": "兩位年輕訪客在 The Met 展廳使用語音導覽；案例研究將裝置、展標、工作人員與空間視為同一段服務旅程。",
+      "checkedAt": "2026-12-13"
     }
   ]
 }
