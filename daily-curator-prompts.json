@@ -35054,5 +35054,238 @@
     ],
     "rawText": "【來源事實】NGA《Finding Awe》以呼吸、單件作品慢看、分享與日常敬畏為流程，系列於 2026-12-12 結束。【策展推論】暫停解釋與效率可重建尺度感與好奇。【原創模擬】十二分鐘與三句卡為 Curator OS 原創縮短版，不宣稱等同官方九十分鐘工作坊。【查證日期】2026-12-13",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-pro-provenance-uncertainty-public-record",
+    "date": "2026-12-14",
+    "category": "專業策展人課題",
+    "lens": "來源研究、不確定性揭露與機構責任",
+    "source": "Smithsonian National Museum of Asian Art 官方研究｜Provenance Program",
+    "title": "當館藏來源鏈出現戰時轉手、失主不明或證據缺口時，策展人如何把「已知、推定、缺口與處置」同時公開，讓研究持續更新而不是把不確定性藏進權威語氣？",
+    "summary": "以 Smithsonian 將來源研究嵌入徵集、借展與展覽並持續更新紀錄為案例，建立可公開修訂的四層來源說明。",
+    "questions": [
+      "這件物件目前可證實的持有人、地點與日期是什麼？",
+      "哪些轉手只來自單一標籤、口述或未核實的交易紀錄？",
+      "1933 至 1945 年間是否存在所有權、地點或運輸缺口？",
+      "「沒有證據顯示非法」是否被誤寫成「已證明合法」？",
+      "館方應如何標示推定、爭議與未知，而不讓讀者誤以為同等確定？",
+      "哪些檔案、語言或跨國限制阻礙下一步查證？",
+      "是否已主動邀請原持有人家族、社群或其他機構補正？",
+      "新證據出現時，誰有權更新展標、網站與館藏紀錄？",
+      "若發現非法或不合倫理的取得線索，暫停展示與處置程序如何啟動？",
+      "觀眾如何看見研究進度、變更日期與仍未解決的問題？"
+    ],
+    "strategy": "以「可證實事實／有根據推定／證據缺口／處置與下一步」四層並列；每層附來源、查證日期與負責單位，任何新增證據都留下版本紀錄。",
+    "task": "選一件館藏或借展物件，做一張四欄來源帶：已知持有人、交易或移動證據、缺口、下一步查證；不得用推論補滿空白。",
+    "training": "連續比較三件物件的公開來源紀錄，將每個敘述標成原始檔案、二手研究、機構推定或未知，最後檢查展標是否混淆證據等級。",
+    "caseStudy": "【真實案例】Smithsonian National Museum of Asian Art 的 Provenance Program 將來源研究納入徵集、借展與展覽，並持續更新館藏紀錄；若研究發現非法或不合倫理的取得證據，館方會處理其法律與倫理狀態。Smithsonian Archives 的二戰來源研究指南亦要求針對 1933–1945 年間的所有權變動與缺口公開研究資訊。",
+    "sourceFact": "Smithsonian 官方說明把來源研究視為持續演進的工作，強調透明與問責；館藏、徵集、借展和展覽紀錄會隨新證據更新，並對非法或不合倫理取得線索採取處置。",
+    "coreHypothesis": "把證據等級與未知公開，會提高機構可信度，也讓外部研究者與受影響社群更容易補充資料。",
+    "underlyingNeed": "觀眾、原持有人與館方都需要可追溯、可修訂且不掩飾未知的所有權敘事。",
+    "realConstraints": "跨國檔案可能未數位化或受隱私、語言與法律限制；缺乏證據不等於合法；公開爭議需經法務與倫理程序且不得傷害當事人。",
+    "leverage": "四層來源說明可重用於館藏網站、展標、借展審查、徵集會議與研究交接。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 Smithsonian National Museum of Asian Art Provenance Program 與 Smithsonian Archives 二戰來源研究指南；兩頁均持續公開。",
+    "references": [
+      "https://asia.si.edu/research/provenance-program/",
+      "https://www.si.edu/spotlight/a-guide-to-provenance-research-at-the-archives-of-american-art/world-war-ii-era-provenance-research"
+    ],
+    "photos": [
+      {
+        "url": "https://ids.si.edu/ids/deliveryService?id=AAA-AAA_rorijame_47907&max_w=550",
+        "caption": "二戰後「Monuments Men」人員與工作者將尋回的畫作裝箱，呈現戰時流離文物的集中與返還工作。",
+        "credit": "Smithsonian Institution Archives / Archives of American Art；原頁未另列攝影者",
+        "source": "https://www.si.edu/spotlight/monuments-men/collectingpoints",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】Smithsonian 將來源研究納入徵集、借展與展覽，紀錄會隨新證據更新；二戰指南要求辨識 1933–1945 年所有權變動與缺口。【策展推論】公開證據層級能增加外部補正與信任。【原創模擬】四欄來源帶是 Curator OS 原創工具。【查證日期】2026-12-14",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-thinking-ai-label-fact-boundaries",
+    "date": "2026-12-14",
+    "category": "策展思考訓練",
+    "lens": "生成式 AI、展標治理與多語可及性",
+    "source": "The Metropolitan Museum of Art EmTech 官方研究｜Using AI to Customize Existing Content at Scale",
+    "title": "當 AI 能把同一張展標即時改寫成多語、兒童版或不同語氣時，策展團隊如何設計「不可增添的事實邊界」與抽樣複核，避免可及性擴張同時放大未經授權的詮釋？",
+    "summary": "以 The Met EmTech 的個人化展標與展廳導言原型為案例，拆開可改寫語氣與不可改寫事實，建立可追責的抽樣複核。",
+    "questions": [
+      "原始展標中哪些句子是已核實事實，哪些是策展判斷？",
+      "AI 被允許改變的是語言、長度、語氣還是內容範圍？",
+      "哪些專有名詞、年代、媒材與歸屬絕對不可推測？",
+      "兒童版是否在簡化時新增了原文沒有的因果或情緒？",
+      "多語版本由誰抽查，抽樣比例如何依風險提高？",
+      "無法由員工逐一審核的語言要如何標示與回報？",
+      "使用者是否清楚知道文字由 AI 生成或改寫？",
+      "錯誤回報能否追溯到模型、提示、來源文字與版本？",
+      "便利性與準確性衝突時，哪一項必須優先？",
+      "什麼情況應關閉生成，改用已核准的固定版本？"
+    ],
+    "strategy": "先把原文切成不可變事實、可簡化說法、需人工判斷三區；生成後以風險抽樣複核，所有新增形容詞、因果與背景都必須回指核准來源。",
+    "task": "取一張既有展標，生成一般版、兒童版與另一語言版；用螢光色標出每個新增形容詞、因果句與背景資訊，沒有核准來源者刪除或標成待審。",
+    "training": "用三件不同風險的作品重複測試，記錄每版新增事實數、人工修正數與無法判定數，據此設定低、中、高風險的複核比例。",
+    "caseStudy": "【真實案例】The Met EmTech 在 2026 年公開兩項 AI 原型：依使用者需求改寫既有展標，以及產生多語展廳導言。使用者測試肯定可及性，但館內同仁擔心準確度與語氣；團隊也指出，逐件審核約 36,000 件作品和 150 多種語言在人力上不可行。",
+    "sourceFact": "The Met EmTech 官方文章於 2026-04-21 發布，說明兩項原型、使用者測試與內部疑慮；展廳導言測試約三分之一受試者選擇非英語，文章同時承認規模化審核與責任歸屬尚未解決。",
+    "coreHypothesis": "先把生成權限限制在可改寫區，再以風險分級抽查，能在擴大語言與閱讀可及性時降低事實漂移。",
+    "underlyingNeed": "不同語言、年齡與閱讀需求的觀眾需要可理解內容，而館方仍須維持可追溯的知識責任。",
+    "realConstraints": "大型館藏與多語需求無法逐字人工核准；模型會產生未授權描述；低資源語言缺少審稿者；任何自動化都需清楚告知使用者。",
+    "leverage": "三區內容標記與風險抽樣可重用於展標、語音導覽、網站摘要、教育教材與客服回覆。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 The Met EmTech 官方文章；文章發布日為 2026-04-21，兩項原型及其限制仍公開可讀。",
+    "references": [
+      "https://lab.metmuseum.org/ai-to-customize-existing-content-at-scale-6ab2ceabe957"
+    ],
+    "photos": [
+      {
+        "url": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*2Fj2Sga_G50TqD48l8BBig.jpeg",
+        "caption": "The Met EmTech 個人化內容原型的使用者測試現場。",
+        "credit": "Photo by Chris Juan；EmTech at The Met",
+        "source": "https://lab.metmuseum.org/ai-to-customize-existing-content-at-scale-6ab2ceabe957",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】The Met 測試個人化展標與多語展廳導言，受試者肯定可及性，員工則關切準確與語氣；全面審核在規模上不可行。【策展推論】內容分區與風險抽樣可降低事實漂移。【原創模擬】三區標記與複核比例是 Curator OS 原創方法。【查證日期】2026-12-14",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-participation-ocr-human-correction",
+    "date": "2026-12-14",
+    "category": "國際民眾參與實作",
+    "lens": "公民檔案、OCR 校正與可搜尋性",
+    "source": "U.S. National Archives 官方計畫｜Citizen Archivist",
+    "title": "當國家檔案館已能用 OCR 先產生文字時，民眾參與要如何從「重新打字」轉成標示機器錯誤、保留原貌與補上可搜尋線索，而不把自動文字誤當史料原文？",
+    "summary": "以美國國家檔案館 Citizen Archivist 的轉錄、標籤與註解任務為案例，設計可保留原貌、標記不確定字並回饋 OCR 錯誤的校正流程。",
+    "questions": [
+      "OCR 文字與掃描原件之間有哪些刪字、增字或錯字？",
+      "手寫、污損、版面分欄與舊字體各造成什麼錯誤？",
+      "轉錄者如何標示看不清的字，而不是猜測？",
+      "原始拼寫、標點與歧視性用語應保留到什麼程度？",
+      "標籤是來自文件證據，還是參與者的現代推測？",
+      "修改前後是否都能保留版本與編輯者紀錄？",
+      "第二位參與者如何複核高風險的人名、地名與日期？",
+      "哪些錯誤模式值得回饋給 OCR 系統或任務設計者？",
+      "搜尋便利與原件忠實衝突時，能否同時保存兩層文字？",
+      "社群貢獻如何被承認並回到公開檔案紀錄？"
+    ],
+    "strategy": "三層工作：第一層逐字對照原件，第二層用明確符號標記不確定與版面，第三層另加可搜尋的人名、地名與主題標籤；不在轉錄層補寫推測。",
+    "task": "選一頁公開掃描檔，將 OCR 與影像逐行比對；用三色標出刪字、增字與不確定字，並記錄一種反覆出現的機器錯誤模式。",
+    "training": "連續校正三頁不同媒材（印刷、打字、手寫），分別計算每百字錯誤、無法辨識字與需要第二人複核的專名數。",
+    "caseStudy": "【真實案例】美國國家檔案館 Citizen Archivist 邀請民眾轉錄、加標籤與註解。官方入門頁指出，OCR 可提供初始文字，但手寫內容尤其不完整，仍需要人眼校正後再發布或關閉任務。",
+    "sourceFact": "U.S. National Archives 官方頁將轉錄、標籤與註解列為 Citizen Archivist 的主要貢獻方式；轉錄指南明確提醒 OCR 特別難以準確辨識手寫文字，參與者需比對原件並修正。",
+    "coreHypothesis": "把民眾角色從重打全文改為錯誤分類、疑字標記與專名補充，能提高資料品質，也產生可改進 OCR 的結構化回饋。",
+    "underlyingNeed": "研究者需要可搜尋文字，同時必須保留史料原貌、不確定性與編輯責任。",
+    "realConstraints": "志工語言與古文字能力不一；影像可能模糊；敏感資訊需依館方規範處理；不能把現代推測寫入原始轉錄。",
+    "leverage": "三層校正可重用於地方文史、口述史字幕、家族檔案、館藏目錄與 AI 訓練資料清理。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 U.S. National Archives Citizen Archivist 與 Get Started Transcribing 官方頁；計畫與操作指南仍公開。",
+    "references": [
+      "https://www.archives.gov/citizen-archivist",
+      "https://www.archives.gov/citizen-archivist/get-started-transcribing"
+    ],
+    "photos": [
+      {
+        "url": "https://www.archives.gov/files/citizen-archivist/images/ca-slide1.png",
+        "caption": "Citizen Archivist 官方視覺：以歷史文件拼貼呈現民眾參與轉錄、標籤與檔案描述。",
+        "credit": "U.S. National Archives and Records Administration",
+        "source": "https://www.archives.gov/citizen-archivist",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】National Archives 邀請民眾轉錄、標籤與註解；官方說明 OCR 對手寫內容尤其不準，需要人眼校正。【策展推論】錯誤分類與疑字標記可同時提升檔案與 OCR 品質。【原創模擬】三色比對與三層流程是 Curator OS 原創實作。【查證日期】2026-12-14",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-family-live-drawing-without-comparison",
+    "date": "2026-12-14",
+    "category": "親子觀展訓練",
+    "lens": "真人素描、共同觀看與非比較回饋",
+    "source": "Getty Center 官方活動｜Getty Drawing Days",
+    "title": "當親子素描面對真人模特兒時，成人如何把「畫得像」改成共同選擇姿勢、線條與觀看時間，讓不同年齡與能力都能參與而不被比較？",
+    "summary": "以 Getty Drawing Days 的全年齡真人素描、客座藝術家與現場材料為案例，將親子回饋從像不像改成看見了什麼。",
+    "questions": [
+      "孩子想先看姿勢、衣褶、表情還是負空間？",
+      "成人能否與孩子畫同一姿勢但不示範標準答案？",
+      "短時間素描如何減少對成品的比較？",
+      "非慣用手能否讓成人放下熟練優勢？",
+      "回饋時能否只描述看見的線與選擇，不說好壞？",
+      "孩子若不想畫人物，能否改畫影子、鞋子或輪廓？",
+      "站、坐、躺與使用輔具的參與方式是否同樣被接受？",
+      "模特兒的身體界線與拍照規範如何事先說明？",
+      "何時應延長觀看，何時應讓孩子換姿勢或休息？",
+      "離開前每個人能否說出對方注意到而自己沒看見的一點？"
+    ],
+    "strategy": "同姿勢、不同方法：親子共同選一個姿勢，各畫九十秒，第一輪用非慣用手；交換作品時只說「我看到你注意到……」，不得排名或修正。",
+    "task": "找一張人物或雕塑照片，親子各用非慣用手畫九十秒；交換後各說一句「我看到你注意到……」，不評分也不改畫。",
+    "training": "做三輪九十秒素描，分別只看輪廓、重量與衣褶；記錄成人評價語句是否下降、孩子主動選擇是否增加。",
+    "caseStudy": "【真實案例】Getty Center 的 Drawing Days 於 2026-03-08 與 06-28 舉行，提供真人服裝模特兒、客座藝術家與繪畫材料，歡迎所有年齡與能力者自由加入並公開無障礙資訊。",
+    "sourceFact": "Getty 官方活動頁將 Drawing Days 定義為全年齡、各能力層級皆可參加的免費自由加入活動，現場提供材料、真人服裝模特兒、客座藝術家與無障礙服務。",
+    "coreHypothesis": "同步短畫與描述式回饋能降低成人技術優勢，讓親子把重點放在觀看選擇而非成品相似度。",
+    "underlyingNeed": "孩子需要在不被比較的情境中保有選擇與觀察主導權，成人也需要簡單可行的陪伴語句。",
+    "realConstraints": "活動已結束；家庭模擬須使用可合法觀看的照片或自願模特兒；不得擅自拍攝他人；不同動作能力需提供替代工具與姿勢。",
+    "leverage": "九十秒同姿勢練習可重用於展廳雕塑、家庭照片、街景人物、戲劇暖身與長者共學。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 Getty Drawing Days 官方頁；2026-03-08 與 06-28 場次已結束，活動內容、影像與無障礙資訊仍公開。",
+    "references": [
+      "https://www.getty.edu/calendar/getty-drawing-days/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.getty.edu/iiif/image/c872750d-9452-470f-9f0f-be387ca47a55/0%2C198%2C1920%2C1080/1920%2C/0/default.jpg",
+        "caption": "Getty Drawing Days：成人與孩子在 Getty Center 石材廣場趴地共同素描，呈現不限年齡的參與方式。",
+        "credit": "J. Paul Getty Trust；官方頁未另列攝影者",
+        "source": "https://www.getty.edu/calendar/getty-drawing-days/",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】Getty Drawing Days 提供真人模特兒、客座藝術家與材料，歡迎全年齡與各能力者加入。【策展推論】同步短畫與描述式回饋可降低比較。【原創模擬】非慣用手九十秒與回饋句是 Curator OS 親子練習。【查證日期】2026-12-14",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-life-weight-lift-breath-transition",
+    "date": "2026-12-14",
+    "category": "人生策展課題",
+    "lens": "身體覺察、作品慢看與下班轉場",
+    "source": "Getty 官方文章與教育計畫｜Mindfulness Programs",
+    "title": "當下班後身體仍停留在工作節奏裡，如何用一件作品的「重量—抬升—呼吸」三個身體線索，完成二十分鐘轉場，而不是要求自己立刻放鬆？",
+    "summary": "以 Getty 的二十分鐘 Breathe Tour、單件作品慢看與 Moving Mindfully 為案例，把放鬆目標改為察覺重量、抬升與呼吸的變化。",
+    "questions": [
+      "下班此刻，身體哪裡最有重量感？",
+      "面對作品時，你先注意下沉、支撐還是抬升？",
+      "三次慢呼吸後，哪個部位有最小的變化？",
+      "作品中的姿勢如何分配重量與張力？",
+      "你能否模仿一個局部動作而不追求完全放鬆？",
+      "若焦躁沒有消失，還能描述它的位置與節奏嗎？",
+      "二十分鐘中何時又開始想到工作？",
+      "手機、空間與照顧責任造成哪些現實中斷？",
+      "今天適合靜止觀看、走動觀看還是閉眼感受？",
+      "結束後要用哪個小動作標記已從工作轉向生活？"
+    ],
+    "strategy": "二十分鐘三段式：三分鐘呼吸與落地、十二分鐘觀看一件作品並追蹤重量與抬升、五分鐘模仿一個姿勢再寫下變化；不以放鬆成功與否評分。",
+    "task": "選一件作品圖片；做三次慢呼吸，六分鐘找重量與抬升，模仿一個局部姿勢，最後寫下「哪裡變了、哪裡沒變」。",
+    "training": "連續五個工作日使用不同作品，記錄開始與結束時的重量位置、呼吸長度與最可持續的段落；只找規律，不評分情緒。",
+    "caseStudy": "【真實案例】Getty 於 2026 年介紹館內正念教育：Breathe Tour 是二十分鐘、以呼吸和單件作品慢看為核心；Moving Mindfully 透過作品姿勢探索身體。Art Impact Mindfulness 亦讓青少年以觀看、感受與動作練習把正念帶回日常。",
+    "sourceFact": "Getty 官方文章於 2026-05-20 發布，說明 Breathe Tour、Moving Mindfully 與青少年正念方案；Art Impact Mindfulness 官方頁指出計畫自 2022 年開始，持續與學校合作，以館員引導的 mindful looking 連結身心感受與日常生活。",
+    "coreHypothesis": "把目標從「立刻放鬆」改成觀察重量、抬升與呼吸，可降低自我評分並建立更可持續的下班轉場。",
+    "underlyingNeed": "人在工作與生活之間需要可感知、低門檻且不要求情緒立即改變的轉場儀式。",
+    "realConstraints": "二十分鐘練習不是醫療或心理治療；疼痛、創傷與行動能力需要替代姿勢；照顧與通勤可能中斷完整流程。",
+    "leverage": "重量—抬升—呼吸可重用於通勤後、創作前、睡前、會議後與展覽參訪中的身體校準。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 Getty News 正念教育文章與 Art Impact Mindfulness 官方頁；計畫說明與影像仍公開。",
+    "references": [
+      "https://www.getty.edu/news/mindfulness-education-programs-museum/",
+      "https://www.getty.edu/education/teen-programs/art-impact-mindfulness/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.getty.edu/iiif/image/a350bca5-6305-4105-9624-2c99b7c1eb0b/full/9504%2C/0/default.jpg",
+        "caption": "Keishia Gu 帶領 Moving Mindfully 練習，動作靈感來自 Rodin《Christ and Mary Magdalene》。",
+        "credit": "J. Paul Getty Trust；活動帶領 Keishia Gu；官方頁未另列攝影者",
+        "source": "https://www.getty.edu/news/mindfulness-education-programs-museum/",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】Getty 的 Breathe Tour 是二十分鐘呼吸與單件作品慢看；Moving Mindfully 與青少年方案以作品連結身體感受與動作。【策展推論】以身體線索取代放鬆成效可減少自我評分。【原創模擬】重量—抬升—呼吸三段式是 Curator OS 原創轉場。【查證日期】2026-12-14",
+    "daily": true
   }
 ]
