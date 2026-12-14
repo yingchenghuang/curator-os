@@ -5258,5 +5258,254 @@
       ],
       "reading": "獨特的門廊可在街道途中提供辨識，但建築辨識度無法傳達開放時間或實際入口。可在最後一個轉角與門檻並設導引，實測觀眾抵達後是否知道下一步。"
     }
+  },
+  {
+    "svg": "peenemunde-power-plant",
+    "kind": "工業再生",
+    "t": "佩內明德歷史技術博物館｜發電廠原址",
+    "sub": "佩內明德，德國",
+    "data": "博物館利用舊發電廠與場區講述軍事研發和工業遺址的歷史。",
+    "move": "讓保留機房成為查讀史料的座標。",
+    "take": "在機房平面疊上設備位置、歷史照片與觀眾停點。",
+    "beats": [
+      "抵達場區",
+      "辨認廠房",
+      "走入機房",
+      "對照史料",
+      "回望廠區"
+    ],
+    "link": "https://museum-peenemuende.de/?lang=en",
+    "src": "佩內明德歷史技術博物館",
+    "date": "2026-12-15",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Peenemuende_museum.jpg",
+    "alt": "舊發電廠保留的機房",
+    "credit": "Danskebjerge｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Peenemuende_museum.jpg",
+    "system": {
+      "form": [
+        "工業場區",
+        "發電廠外殼",
+        "原機房"
+      ],
+      "route": [
+        "場區入口",
+        "廠房門檻",
+        "設備旁停點"
+      ],
+      "perception": [
+        "廠房量體",
+        "機房尺度",
+        "設備細部"
+      ],
+      "reading": "原位設備保留空間證據，卻也可能讓觀眾只記住機器的尺度。把設備旁的停點與勞動史、強迫勞動脈絡並置，讓原址成為可查證的歷史證據。"
+    }
+  },
+  {
+    "svg": "bayeux-tapestry-corridor",
+    "kind": "展示設計",
+    "t": "貝葉掛毯博物館｜以步行閱讀長卷",
+    "sub": "貝葉，法國",
+    "data": "舊館以狹長廊道展示約七十公尺的刺繡長卷。此案分析改建前的設置。",
+    "move": "以身體前進對應敘事前進，在事件轉折安排閱讀停點。",
+    "take": "用紙帶模擬長卷，測試兩組觀眾不同速度是否互相阻擋。",
+    "beats": [
+      "預讀角色",
+      "辨識故事起點",
+      "沿展示廊前行",
+      "於轉折處停讀",
+      "離廊回看全卷圖"
+    ],
+    "link": "https://www.bayeuxmuseum.com/en/actus/visitors-information-bayeux-tapestry/",
+    "src": "Bayeux Museum",
+    "date": "2026-12-15",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mus%C3%A9e_de_la_Tapisserie_de_Bayeux_%281%29.jpg/960px-Mus%C3%A9e_de_la_Tapisserie_de_Bayeux_%281%29.jpg",
+    "alt": "貝葉掛毯博物館舊館舍外觀",
+    "credit": "Avi1111（Avishai Teicher）｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_la_Tapisserie_de_Bayeux_(1).jpg",
+    "system": {
+      "form": [
+        "導入區",
+        "狹長展示廊",
+        "出口回顧"
+      ],
+      "route": [
+        "故事起點",
+        "連續場景",
+        "停點",
+        "回顧"
+      ],
+      "perception": [
+        "局部框景",
+        "近讀針腳",
+        "全卷索引"
+      ],
+      "reading": "長廊把觀看順序轉成敘事順序，但同一通道的快速通行與慢讀容易衝突。可把總覽移到入口與離場端，將長廊內的停讀放在加寬處。"
+    }
+  },
+  {
+    "svg": "mont-saint-michel-cloister",
+    "kind": "歷史建築",
+    "t": "聖米歇爾山修道院｜高處迴廊",
+    "sub": "聖米歇爾山，法國",
+    "data": "迴廊位於修道院高處，柱列圍繞露天花園。",
+    "move": "用環廊讓觀眾在連續步行中反覆看見同一座庭園。",
+    "take": "以柱間為取景框，比較庭院、柱列與遠景在不同停點的可見程度。",
+    "beats": [
+      "上行至修道院",
+      "跨過迴廊門檻",
+      "沿柱列前進",
+      "停看庭園",
+      "由轉角接回室內"
+    ],
+    "link": "https://www.abbaye-mont-saint-michel.fr/en/discover/the-cloister-between-sky-and-sea",
+    "src": "法國國家古蹟中心",
+    "date": "2026-12-15",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mont-Saint-Michel_Clo%C3%AEtre.jpg/960px-Mont-Saint-Michel_Clo%C3%AEtre.jpg",
+    "alt": "修道院的柱列迴廊與露天庭園",
+    "credit": "Jacquym｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_Clo%C3%AEtre.jpg",
+    "system": {
+      "form": [
+        "高處露臺",
+        "柱列環廊",
+        "露天庭園"
+      ],
+      "route": [
+        "高處入口",
+        "柱廊",
+        "轉角停點",
+        "室內"
+      ],
+      "perception": [
+        "廊下陰影",
+        "柱間連續視框",
+        "露天庭園"
+      ],
+      "reading": "庭園提供穩定參照，柱間的遮擋則讓步行帶有節拍。窄廊的駐足可能中斷行進，可把講解點移到轉角或退縮處並保留一段安靜通路。"
+    }
+  },
+  {
+    "svg": "london-mithraeum-light-court",
+    "kind": "地下光庭",
+    "t": "倫敦密特拉神殿｜地下遺構與光霧",
+    "sub": "倫敦，英國",
+    "data": "遺址位於地面下約七公尺，展示以人工光、霧與聲音提示神殿原有尺度。",
+    "move": "把光當作提示缺失構造的手段，引導觀眾分辨遺構與空間推演。",
+    "take": "在低照度原型中用分場照明區分實體遺構與推測輪廓。",
+    "beats": [
+      "進入街面展區",
+      "先閱讀出土物",
+      "下行至遺址層",
+      "觀看光霧",
+      "回到解說對照"
+    ],
+    "link": "https://localprojects.com/work/interactive-installations/london-mithraeum/",
+    "src": "Local Projects",
+    "date": "2026-12-15",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/London_Mithraeum.jpg/960px-London_Mithraeum.jpg",
+    "alt": "地下密特拉神殿遺址",
+    "credit": "Gapfall｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:London_Mithraeum.jpg",
+    "system": {
+      "form": [
+        "街面展區",
+        "下降連接",
+        "地下遺址室"
+      ],
+      "route": [
+        "出土物展示",
+        "下行",
+        "遺址停點"
+      ],
+      "perception": [
+        "入口環境光",
+        "低照度轉場",
+        "光霧輪廓"
+      ],
+      "reading": "光霧能讓已失去上部構造的遺址重新獲得高度感，但沉浸效果也會模糊史料與推演的界線。可先讓觀眾在清晰照明下辨認真實材料，再分場提示推演輪廓。"
+    }
+  },
+  {
+    "svg": "gardner-central-courtyard",
+    "kind": "光線與典藏",
+    "t": "伊莎貝拉・史都華・加德納博物館｜中庭與環廊藏品",
+    "sub": "波士頓，美國",
+    "data": "歷史館舍以有天窗的庭園為中心，周邊房間陳列藏品，多個上層房間可望向庭院。",
+    "move": "把明亮庭院作為回望位置，讓藏品房間維持各自的觀看節奏。",
+    "take": "在展廳照度剖面把定位視窗和藏品掛牆分開標示。",
+    "beats": [
+      "辨認庭院中央",
+      "沿周邊走廊",
+      "進入藏品房",
+      "從上層開口回望",
+      "以中庭重新定位"
+    ],
+    "link": "https://www.gardnermuseum.org/courtyard",
+    "src": "Isabella Stewart Gardner Museum",
+    "date": "2026-12-15",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Boston_-_Isabella_Stewart_Gardner_Museum_courtyard.jpg/960px-Boston_-_Isabella_Stewart_Gardner_Museum_courtyard.jpg",
+    "alt": "波士頓加德納博物館庭園中庭",
+    "credit": "P. Hughes｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Boston_-_Isabella_Stewart_Gardner_Museum_courtyard.jpg",
+    "system": {
+      "form": [
+        "頂部天窗",
+        "中央庭院",
+        "周邊房間"
+      ],
+      "route": [
+        "庭院邊緣",
+        "藏品房門檻",
+        "上層回望"
+      ],
+      "perception": [
+        "庭院頂光",
+        "環廊框景",
+        "室內藏品焦點"
+      ],
+      "reading": "反覆看見庭院有助於辨位，但明暗對比可能令剛進展室的觀眾難以閱讀。可用門口過渡照明和必要的遮光，兼顧定位、展品保護與視覺適應。"
+    }
+  },
+  {
+    "svg": "fes-festival-bab-makina",
+    "kind": "地方藝術祭",
+    "t": "非斯世界聖樂節｜巴布馬基納的夜間門檻",
+    "sub": "非斯，摩洛哥",
+    "data": "2026 年節目檔案列出巴布馬基納為開幕演出的場地。入口為歷史建築的門樓。",
+    "move": "用城市地標辨識場地，同時把入場排隊與街道行走分開。",
+    "take": "夜間實走並記錄第一眼看見門樓、驗票與散場轉向的位置。",
+    "beats": [
+      "沿街抵達",
+      "遠見門樓",
+      "辨識隊列",
+      "入場觀演",
+      "依出口指引散場"
+    ],
+    "link": "https://fesfestival.com/2026-/programme/",
+    "src": "Esprit de Fès 官方節目",
+    "date": "2026-12-15",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bab_makina.jpg/960px-Bab_makina.jpg",
+    "alt": "巴布馬基納歷史門樓場址照片",
+    "credit": "Robert Prazeres｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bab_makina.jpg",
+    "system": {
+      "form": [
+        "城市街面",
+        "歷史門樓",
+        "活動場地"
+      ],
+      "route": [
+        "接近場地",
+        "分流驗票",
+        "入場",
+        "散場"
+      ],
+      "perception": [
+        "門樓輪廓",
+        "入口辨識光",
+        "演出視線"
+      ],
+      "reading": "門樓易成為集體定位點，尖峰人群卻會遮住低位標示。可用人群上方的導引配合地面分流，並在散場時實測既有街道能否維持通行。"
+    }
   }
 ]
