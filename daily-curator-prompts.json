@@ -35287,5 +35287,241 @@
     ],
     "rawText": "【來源事實】Getty 的 Breathe Tour 是二十分鐘呼吸與單件作品慢看；Moving Mindfully 與青少年方案以作品連結身體感受與動作。【策展推論】以身體線索取代放鬆成效可減少自我評分。【原創模擬】重量—抬升—呼吸三段式是 Curator OS 原創轉場。【查證日期】2026-12-14",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-15-pro-emergency-cart-first-response",
+    "date": "2026-12-15",
+    "category": "專業策展人課題",
+    "lens": "館藏風險、應變物流與人員安全",
+    "source": "U.S. National Park Service 官方指南｜An Emergency Cart for Salvaging Water-Damaged Objects",
+    "title": "當館藏緊急應變計畫寫得很完整，真正漏水時卻找不到器材、電話與搬運路徑，策展團隊如何把文件轉成一台單人可推、每年盤點且先保人再救物的應變車？",
+    "summary": "以美國國家公園管理局的水損館藏應變車指南為案例，把風險清單轉成可移動、可盤點、可訓練的第一線救援節點。",
+    "questions": [
+      "最可能發生的是屋頂、管線、消防灑水還是地表進水？",
+      "哪一台車能由一人推過最窄的門與走道？",
+      "應變計畫、聯絡表與庫房鑰匙是否和器材放在同一處？",
+      "人員安全未確認前，誰有權禁止進入受災區？",
+      "哪些物件必須先記錄原位再移動？",
+      "吸水、支撐、包覆與標記用品是否按使用順序排列？",
+      "停電時照明、延長線與濕區用電風險如何處理？",
+      "受潮紙張、紡織、金屬與複合媒材的第一步是否不同？",
+      "誰負責年度盤點、補充消耗品與更新電話？",
+      "一次演練後，哪三項卡住的流程要立刻改寫？"
+    ],
+    "strategy": "把應變車當成最小可運作系統：外層放安全與聯絡，第一層放記錄與標籤，第二層放吸水與包覆，底層放重工具；車上貼位置圖、使用順序與年度盤點日期。",
+    "task": "在館內選一條從漏水點到安全工作區的路徑，推著空推車實走一次；記錄最窄門寬、三個阻礙與到場分鐘數，再列出首批十項用品。",
+    "training": "用一桶乾淨水做桌上演練：先封鎖、拍照、編號、吸水、支撐、移動；計時並記錄誰在何時做出安全與優先順序判斷。",
+    "caseStudy": "【真實案例】美國國家公園管理局 Conserve O Gram 21/2 說明，成功的災後回復需要最新計畫、受訓人員與可快速運往現場的物資；指南建議使用可由一人推動、能通過門道的輪式箱櫃，並列出水損清理、記錄、安全與搬運用品及年度盤點。",
+    "sourceFact": "NPS 官方頁列出應變車的容器選擇、一般用品、安全裝備、除水材料、照明工具、包覆支撐材料、物件記錄表與年度盤點步驟；頁面最後更新為 2026-11-13。",
+    "coreHypothesis": "把計畫、工具與責任集中到可移動節點，並以實走與年度盤點驗證，會比只存放紙本計畫更快暴露真正的應變瓶頸。",
+    "underlyingNeed": "在事故最混亂的前幾分鐘，同時保護人員、維持物件脈絡並快速取得基本救援物資。",
+    "realConstraints": "用品清單不能取代專業修復判斷；黴菌、污染水、電氣與結構風險必須由合格人員先判定；不同館舍需依門寬、媒材與地方災害重配。",
+    "leverage": "單人可推的分層應變車可重用於展場、庫房、工作室、地方文史館與臨時展覽場。",
+    "statusAsOf": "2026-12-15",
+    "latestUpdate": "2026-12-15 查證 NPS 官方頁；Conserve O Gram 21/2 最後更新日期為 2026-11-13，清單與表格仍公開。",
+    "references": [
+      "https://www.nps.gov/subjects/museums/conserve-o-gram-21-2-an-emergency-cart-for-salvaging-water-damaged-objects.htm",
+      "https://www.nps.gov/museum/publications/conserveogram/21-02.pdf"
+    ],
+    "photos": [
+      {
+        "url": "https://www.nps.gov/subjects/museums/images/COG-21_2_fig2.png?maxwidth=1300&autorotate=false",
+        "caption": "NPS Conserve O Gram 的輪式金屬應變物資櫃示意圖，強調器材可集中並快速移動。",
+        "credit": "U.S. National Park Service, Museum Management Program",
+        "source": "https://www.nps.gov/subjects/museums/conserve-o-gram-21-2-an-emergency-cart-for-salvaging-water-damaged-objects.htm",
+        "verified": "2026-12-15"
+      }
+    ],
+    "rawText": "【來源事實】NPS 指南要求最新計畫、受訓人員與可快速移動的物資，並提供水損應變車清單與年度盤點步驟。【策展推論】把文件與工具集中並實走能更早發現物流瓶頸。【原創模擬】四層應變車配置與館內路徑測試為 Curator OS 原創轉譯。【查證日期】2026-12-15",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-15-thinking-ai-reconstruction-evidence-boundary",
+    "date": "2026-12-15",
+    "category": "策展思考訓練",
+    "lens": "AI 重建、證據邊界與視覺誠實",
+    "source": "Rijksmuseum 官方專案｜Operation Night Watch",
+    "title": "當 AI 能把《夜巡》被裁去的邊緣補回來時，策展人如何讓觀眾同時看見「原作、十七世紀副本、模型推算與展示決定」，避免逼真的重建被誤認為找回的原件？",
+    "summary": "以 Rijksmuseum 依十七世紀副本與人工神經網路重建《夜巡》缺失邊緣為案例，建立四層證據標記與可切換比較。",
+    "questions": [
+      "現存原作、歷史副本與 AI 生成部分各提供什麼證據？",
+      "哪些形狀可由副本確認，哪些色彩只能依模型推算？",
+      "觀眾第一眼能否分辨重建板與原畫邊界？",
+      "展示文字是否使用「重建」而非「復原原件」？",
+      "模型學習的 Rembrandt 技法與色彩資料從何而來？",
+      "同一證據若用另一模型，可能產生哪些不同結果？",
+      "為什麼重建板可暫時環繞原作，卻不應併入實際修復？",
+      "比較介面能否讓觀眾逐層開關原作、副本與推算？",
+      "模型錯誤或新研究出現時，版本與日期如何更新？",
+      "重建帶來的空間與構圖洞見，哪些仍屬研究推論？"
+    ],
+    "strategy": "建立四層視圖：原作、歷史副本、可直接對應的幾何重建、AI 推算的色彩與筆觸；用不同邊框、圖例與開關呈現，任何視覺合成旁都保留證據說明。",
+    "task": "找一張有缺損的公共領域圖像，做一張四層證據表；只允許把可追溯到原作或歷史副本的內容標為已知，其餘一律標成模型推算。",
+    "training": "把同一缺口交給兩種重建方法，再請三位觀眾指出哪裡是原件、哪裡是推算；若辨識失敗，就修改邊框、圖例與標題。",
+    "caseStudy": "【真實案例】Rijksmuseum 的 Operation Night Watch 以約 1642–1655 年、歸於 Gerrit Lundens 的《夜巡》副本為基礎，訓練人工神經網路模擬 Rembrandt 的技法與色彩，重建 1715 年被裁去的四側。重建內容印在獨立板材上暫時環繞原作，館方明確表示不會把失落部分納入真正修復。",
+    "sourceFact": "Rijksmuseum 於 2021-06-23 公布 AI 重建：失落條帶從未尋回，重建依十七世紀副本與神經網路製作；原作尺寸 379.5×436 公分，重建後為 393.1×507.4 公分，且重建板不會併入修復。",
+    "coreHypothesis": "把資料來源、直接對應與模型推算分層顯示，能保留 AI 重建的研究價值，同時降低觀眾把模擬當成原件的風險。",
+    "underlyingNeed": "觀眾需要理解作品原貌的研究可能，也需要清楚知道眼前哪些部分具有物質真實性、哪些是可修訂推論。",
+    "realConstraints": "歷史副本本身不是原作；模型會受訓練資料與校準影響；視覺逼真會掩蓋不確定性；任何展示不得損及原畫。",
+    "leverage": "四層證據視圖可重用於建築復原、考古重建、數位人文、缺損照片與沉浸式展覽。",
+    "statusAsOf": "2026-12-15",
+    "latestUpdate": "2026-12-15 回查 Rijksmuseum 官方專案與新聞稿；Operation Night Watch 仍公開，現階段官方頁顯示修復人員正移除舊清漆層。",
+    "references": [
+      "https://www.rijksmuseum.nl/en/story/night-watch-including-missing-pieces",
+      "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+      "https://www.rijksmuseum.nl/en/whats-on/exhibitions/operation-night-watch"
+    ],
+    "photos": [
+      {
+        "url": "https://www.rijksmuseum.nl/asset/download/1a0c9825-488f-4749-ab4b-182128608f21/SK-C-5_VIS_Erdmann-neural-reconstruction.jpg?c=a62d25792b9ddad86e47e628f77cae2911b8bd2dcd41fdbb619447e02d249ee9",
+        "caption": "《夜巡》AI 重建版本：獨立重建板補出 1715 年被裁去的四側，使原始構圖比例可再次被研究。",
+        "credit": "Rijksmuseum；Robert Erdmann／Operation Night Watch 團隊之神經網路重建",
+        "source": "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+        "verified": "2026-12-15"
+      }
+    ],
+    "rawText": "【來源事實】Rijksmuseum 依十七世紀副本與神經網路重建《夜巡》失落四側，印在獨立板材，並明言不併入真正修復。【策展推論】分層證據可降低逼真模擬被視為原件的風險。【原創模擬】四層證據表與雙方法測試為 Curator OS 原創訓練。【查證日期】2026-12-15",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-15-participation-impact-beyond-upload-count",
+    "date": "2026-12-15",
+    "category": "國際民眾參與實作",
+    "lens": "參與評估、關係深度與新受眾",
+    "source": "Europeana PRO 官方報告｜Europe at Work Impact Assessment",
+    "title": "當民眾徵集日帶來更多故事與數位檔案，卻主要加深既有受眾關係、未明顯觸及新群體時，策展團隊如何把「參與量」改成可驗證的關係、可及性與長期行動指標？",
+    "summary": "以 Europeana《Europe at Work》參與式徵集的影響評估為案例，將上傳數量拆成深度、觸及、組織改變與後續行動。",
+    "questions": [
+      "新增故事數與新增參與者數是否被混為同一指標？",
+      "參與者原本就與機構有關係，還是真正的新受眾？",
+      "哪些群體因主題、地點、語言或數位門檻沒有出現？",
+      "故事被保存後，貢獻者是否能看見其後續使用與脈絡？",
+      "主辦方與地方夥伴的關係是否在活動後持續？",
+      "跨國平台帶來的可見度由誰實際感受到？",
+      "問卷樣本太小時，哪些結論只能標為暫時？",
+      "組織是否因此增加數位化能力與後續活動？",
+      "一年後應回訪哪些行為，而不是只問滿意度？",
+      "什麼結果會證明活動沒有擴大公共參與？"
+    ],
+    "strategy": "使用四象限評估：貢獻量、關係深度、新受眾觸及、組織後續行動；每項先寫期望證據與反證，再於活動當日、三個月、十二個月各追一次。",
+    "task": "把現有參與活動的 KPI 分成四欄，為每欄寫一個可觀察指標與一個反證；至少加入「首次參與者比例」和「三個月後仍有互動比例」。",
+    "training": "用同一活動資料分別寫一版成功敘事與一版反證敘事，標出哪些句子有數據、哪些只是主辦方感受，再刪除無法驗證的結論。",
+    "caseStudy": "【真實案例】Europeana 的《Europe at Work》是第四次以民眾生成內容為核心的參與式行動。官方影響評估訪談十個主辦點中的七個，民眾問卷樣本很小；結果顯示活動加深既有受眾與地方夥伴關係、提升主辦方數位能力，但短期內未明顯改變一般大眾與文化機構互動，也未清楚帶來新受眾。",
+    "sourceFact": "Europeana PRO 官方評估列出方法、限制與結果：七個主辦點受訪，貢獻者問卷樣本很小；既有關係與數位能力有所增強，但新受眾觸及與長期歐洲認同無法確定。",
+    "coreHypothesis": "把反證與長期回訪寫進 KPI，能避免用上傳量掩蓋受眾同質化，也能把參與設計導向真正的新關係。",
+    "underlyingNeed": "貢獻者、地方夥伴與機構都需要知道參與是否改變了關係與能力，而不只是替平台增加內容。",
+    "realConstraints": "長期追蹤需要預算與同意；小樣本不能過度外推；個資與貢獻權利須被保護；缺席群體無法只靠活動後問卷被看見。",
+    "leverage": "四象限與反證 KPI 可重用於公共藝術工作坊、地方採集、校園共創、居民會議與數位典藏。",
+    "statusAsOf": "2026-12-15",
+    "latestUpdate": "2026-12-15 查證 Europeana PRO 影響評估頁；報告於 2021-02-24 加入，方法、完整 PDF 與影像仍公開。",
+    "references": [
+      "https://pro.europeana.eu/post/impact-assessment-report-europe-at-work",
+      "https://pro.europeana.eu/project/crowd-heritage"
+    ],
+    "photos": [
+      {
+        "url": "https://pro.europeana.eu/thumbs/1240%C3%97600%C3%9780%C3%97c/Images/Communities/Impact/Impact%20Assessment%20Report%20Europe%20at%20Work%20lead.png",
+        "caption": "Europe at Work 民眾徵集日現場：參與者與工作人員共同檢視、記錄個人故事與物件。",
+        "credit": "Europeana Foundation／Europe at Work；官方頁未另列攝影者",
+        "source": "https://pro.europeana.eu/post/impact-assessment-report-europe-at-work",
+        "verified": "2026-12-15"
+      }
+    ],
+    "rawText": "【來源事實】Europeana 評估發現活動加深既有受眾與地方夥伴關係並提升數位能力，但新受眾與長期態度改變證據有限，民眾問卷樣本亦小。【策展推論】反證與長期回訪可避免把內容量等同公共影響。【原創模擬】四象限 KPI 與雙敘事訓練為 Curator OS 原創方法。【查證日期】2026-12-15",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-15-family-abstract-shape-choice",
+    "date": "2026-12-15",
+    "category": "親子觀展訓練",
+    "lens": "抽象觀看、兒童選擇與線上共畫",
+    "source": "National Gallery of Art 官方活動｜Sketchbook Club",
+    "title": "當親子一起畫抽象作品時，成人如何忍住先說「這像什麼」，改用形狀、位置與重疊關係讓孩子自己建立圖像語言，並在三十分鐘內保留選擇權？",
+    "summary": "以 National Gallery of Art 2026–2027 Sketchbook Club 的三十分鐘線上共畫為案例，設計不先命名、先由孩子選形狀與規則的觀看流程。",
+    "questions": [
+      "孩子第一眼選到的是哪個形狀、顏色或交叉點？",
+      "成人能否先描述位置而不說它像房子、魚或人？",
+      "哪三個形狀最值得先畫，為什麼？",
+      "重疊、相接與分離各產生什麼不同感覺？",
+      "孩子想轉動畫紙或改變觀看方向嗎？",
+      "只有鉛筆時，如何用線條密度代替顏色？",
+      "成人與孩子可否各選一條規則，而不是畫同一答案？",
+      "線上帶領的節奏是否給孩子停下與重來的時間？",
+      "作品完成前，誰決定何時停止添加？",
+      "分享時能否說出一個選擇，而不是評價像不像？"
+    ],
+    "strategy": "前五分鐘不命名，只說形狀、位置與關係；接著由孩子選三個形狀和一條規則，成人另選一條不衝突的規則，最後各自說出一次改變決定的時刻。",
+    "task": "看今天 NGA 的 Joaquín Torres-García 抽象作品圖，親子各選三個形狀；五分鐘內只畫位置與重疊，不說「像什麼」，最後由孩子為圖命名。",
+    "training": "連續用三張抽象作品練習，記錄成人先命名的次數、孩子主動改變構圖的次數與等待秒數；下次只調整一個指標。",
+    "caseStudy": "【真實案例】National Gallery of Art 的 Sketchbook Club 自 2026-09-08 至 2027-01-27，以每次三十分鐘、藝術家引導、只需紙筆即可參加的線上活動邀請各年齡家庭。2026-12-15 與 12-16 場次聚焦 Joaquín Torres-García 的《Untitled Composition》。",
+    "sourceFact": "NGA 官方活動頁列出期間、線上形式、三十分鐘長度、藝術家引導、各年齡家庭與可選用的彩色鉛筆、蠟筆、麥克筆或顏料；2026-12-15 與 12-16 場次使用同一件抽象作品。",
+    "coreHypothesis": "延後命名並把構圖規則交給孩子，能減少成人答案暗示，增加兒童對抽象圖像的自主組織與語言。",
+    "underlyingNeed": "孩子需要在材料簡單、沒有標準答案的情境中保有觀看與決策主導權，成人需要可操作的等待方法。",
+    "realConstraints": "活動需註冊且為線上；三十分鐘不適合所有注意力狀態；視覺、動作或感官需求需調整材料、時間與口語描述。",
+    "leverage": "三形狀一規則可重用於抽象畫、建築平面、地圖、公共藝術草圖與親子旅行速寫。",
+    "statusAsOf": "2026-12-15",
+    "latestUpdate": "2026-12-15 查證 NGA 官方行事曆；當日 17:30–18:00（美東）有 Joaquín Torres-García《Untitled Composition》線上場，12-16 另有一場。",
+    "references": [
+      "https://www.nga.gov/calendar/sketchbook-club",
+      "https://www.nga.gov/calendar/sketchbook-club-torres-garcia-untitled-composition-121526"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/a8cc0df1-436a-487b-9aa4-77f65fcbaa1a__900/0%2C69%2C900%2C600/%21950%2C634/0/default.jpg",
+        "caption": "Joaquín Torres-García《Untitled Composition》：2026-12-15 NGA Sketchbook Club 的線上共畫作品。",
+        "credit": "National Gallery of Art, Washington；官方 IIIF 館藏影像",
+        "source": "https://www.nga.gov/calendar/sketchbook-club",
+        "verified": "2026-12-15"
+      }
+    ],
+    "rawText": "【來源事實】NGA Sketchbook Club 是三十分鐘藝術家引導的線上共畫，歡迎各年齡家庭；2026-12-15 與 12-16 聚焦 Torres-García 抽象作品。【策展推論】延後命名可增加兒童自主組織圖像的空間。【原創模擬】三形狀一規則與五分鐘不命名為 Curator OS 親子練習。【查證日期】2026-12-15",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-15-life-drawing-with-inner-critic",
+    "date": "2026-12-15",
+    "category": "人生策展課題",
+    "lens": "自我批評、正念繪畫與過程導向",
+    "source": "National Gallery of Art 官方文章｜Mindful Drawing",
+    "title": "當你一拿起筆就開始批評自己「畫得不好」，如何用呼吸、握筆鬆緊與不看紙的輪廓線，把十分鐘從成品考試改成對注意力的觀察？",
+    "summary": "以 National Gallery of Art 的正念繪畫提示為案例，把成功定義為完成呼吸、感覺握筆並持續觀察，而不是產出漂亮圖像。",
+    "questions": [
+      "開始前，肩膀、呼吸與握筆有多緊？",
+      "你批評的是線條，還是對自己的能力下結論？",
+      "若三分鐘不看紙，還能以像不像評分嗎？",
+      "眼睛移動與鉛筆移動何時失去同步？",
+      "鬆開握筆後，線條的速度與壓力如何改變？",
+      "一首音樂如何讓線條轉向、停頓或重複？",
+      "哪種情緒更適合用線而不是文字描述？",
+      "畫完後能否先說過程，再看結果？",
+      "十分鐘裡哪一刻最想放棄或修正？",
+      "明天要重複同一提示，還是換一種感官入口？"
+    ],
+    "strategy": "十分鐘不評分：兩分鐘調整姿勢並做五秒吸、五秒吐；三分鐘盲輪廓；三分鐘用線條記錄一種情緒；兩分鐘只寫「我注意到……」，不改畫。",
+    "task": "設十分鐘計時：先做三輪五秒吸、五秒吐，再選身邊物件做三分鐘盲輪廓；結束只寫一句「我注意到……」，不要擦除。",
+    "training": "連續七天記錄開始與結束時的握筆緊度、批評語句數與持續觀察分鐘數；只比較注意力條件，不比較作品好壞。",
+    "caseStudy": "【真實案例】National Gallery of Art 的〈Mindful Drawing: Activities that Embrace Experimentation〉由館員 Chris Rusinko 撰寫，建議先調整姿勢、以五秒吸氣與五秒吐氣重複呼吸、感受握筆，再用音樂線條、情緒線條、盲輪廓、簡化地景與剪影等提示練習；文章把嘗試本身視為成功。",
+    "sourceFact": "NGA 官方文章發布於 2023-06-09，明確把正念繪畫重點放在觀察、實驗與過程，並提供姿勢、呼吸、握筆及多種繪畫提示，而非要求成品品質。",
+    "coreHypothesis": "當評量對象從成品轉為呼吸、握筆與持續觀察，自我批評會失去主導位置，繪畫更容易成為可重複的轉場。",
+    "underlyingNeed": "人需要一種低成本、可在家完成、容許不熟練且能恢復注意力與身體感的日常儀式。",
+    "realConstraints": "正念繪畫不能替代心理或醫療照護；呼吸與姿勢應依身體狀況調整；公開分享作品不是必要條件。",
+    "leverage": "十分鐘不評分流程可重用於下班轉場、創作暖身、會議後整理、旅行速寫與睡前回顧。",
+    "statusAsOf": "2026-12-15",
+    "latestUpdate": "2026-12-15 回查 NGA 官方文章與 Sketchbook Club 連結；文章、作品影像與活動入口仍公開。",
+    "references": [
+      "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
+      "https://www.nga.gov/calendar/sketchbook-club"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/7fda3a6f-359a-4dc3-b85f-965338a21e13/full/%2C700/0/default.jpg",
+        "caption": "Berthe Morisot《Spring Landscape》（約 1890/1891），NGA 正念繪畫文章用來提示以素描、呼吸與觀察接近風景。",
+        "credit": "National Gallery of Art, Washington；Ailsa Mellon Bruce Collection；官方 IIIF 館藏影像",
+        "source": "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
+        "verified": "2026-12-15"
+      }
+    ],
+    "rawText": "【來源事實】NGA 正念繪畫文章提供姿勢、五秒吸吐、握筆覺察與多種實驗提示，並把嘗試本身視為成功。【策展推論】把評量從成品移到注意力可削弱自我批評。【原創模擬】十分鐘不評分流程與七日記錄為 Curator OS 原創轉譯。【查證日期】2026-12-15",
+    "daily": true
   }
 ]
