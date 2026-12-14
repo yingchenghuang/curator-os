@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "items": [
     {
-      "id": "daily-2026-12-13-family-three-artwork-rhythm",
-      "case": "MoMA Family Gallery Talks: Tools and Techniques：親子在展場圍繞作品，以材料、觀察與對話共同探索。",
+      "id": "daily-2026-12-14-family-live-drawing-without-comparison",
+      "case": "Getty Drawing Days：成人與孩子在 Getty Center 石材廣場趴地共同素描，呈現不限年齡的參與方式。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMjYvMTEvMDYvNzZtM2MwbnZobF9GR1RfNF8xMF9ERUMuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgNzc1eDUyNV4gLWdyYXZpdHkgQ2VudGVyIC1jcm9wIDc3NXg1MjUrMCswIl1d/FGT%204-10%20DEC.jpg?sha=3ddece909fd8a2fc",
-      "source": "https://www.moma.org/frog/calendar/events/11930",
-      "credit": "Photo: Alycia Kravitz；The Museum of Modern Art",
-      "caption": "MoMA Family Gallery Talks: Tools and Techniques：親子在展場圍繞作品，以材料、觀察與對話共同探索。",
-      "checkedAt": "2026-12-13"
+      "image": "https://media.getty.edu/iiif/image/c872750d-9452-470f-9f0f-be387ca47a55/0%2C198%2C1920%2C1080/1920%2C/0/default.jpg",
+      "source": "https://www.getty.edu/calendar/getty-drawing-days/",
+      "credit": "J. Paul Getty Trust；官方頁未另列攝影者",
+      "caption": "Getty Drawing Days：成人與孩子在 Getty Center 石材廣場趴地共同素描，呈現不限年齡的參與方式。",
+      "checkedAt": "2026-12-14"
     },
     {
-      "id": "daily-2026-12-13-life-everyday-awe-slow-looking",
-      "case": "Giovanni Battista Tiepolo《Queen Zenobia Addressing Her Soldiers》；NGA《Finding Awe》2026 年 12 月最後場次的慢看作品。",
+      "id": "daily-2026-12-14-life-weight-lift-breath-transition",
+      "case": "Keishia Gu 帶領 Moving Mindfully 練習，動作靈感來自 Rodin《Christ and Mary Magdalene》。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://api.nga.gov/iiif/b43cb1f3-cf38-4a59-ac3c-b8e8db2acb9b/0%2C134%2C5980%2C3990/%21950%2C634/0/default.jpg",
-      "source": "https://www.nga.gov/calendar/finding-awe",
-      "credit": "National Gallery of Art, Washington；官方 IIIF 館藏影像",
-      "caption": "Giovanni Battista Tiepolo《Queen Zenobia Addressing Her Soldiers》；NGA《Finding Awe》2026 年 12 月最後場次的慢看作品。",
-      "checkedAt": "2026-12-13"
+      "image": "https://media.getty.edu/iiif/image/a350bca5-6305-4105-9624-2c99b7c1eb0b/full/9504%2C/0/default.jpg",
+      "source": "https://www.getty.edu/news/mindfulness-education-programs-museum/",
+      "credit": "J. Paul Getty Trust；活動帶領 Keishia Gu；官方頁未另列攝影者",
+      "caption": "Keishia Gu 帶領 Moving Mindfully 練習，動作靈感來自 Rodin《Christ and Mary Magdalene》。",
+      "checkedAt": "2026-12-14"
     },
     {
-      "id": "daily-2026-12-13-participation-transcription-review-governance",
-      "case": "Smithsonian Transcribe-a-thon 現場協作：參與者以筆電分組轉錄與複核館藏文件。",
+      "id": "daily-2026-12-14-participation-ocr-human-correction",
+      "case": "Citizen Archivist 官方視覺：以歷史文件拼貼呈現民眾參與轉錄、標籤與檔案描述。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://transcription.si.edu/sites/default/files/uploads/eqh2cntuwaguztq.jpeg",
-      "source": "https://transcription.si.edu/community/transcribe-a-thon",
-      "credit": "Smithsonian Transcription Center；攝影者未於官方頁面標示",
-      "caption": "Smithsonian Transcribe-a-thon 現場協作：參與者以筆電分組轉錄與複核館藏文件。",
-      "checkedAt": "2026-12-13"
+      "image": "https://www.archives.gov/files/citizen-archivist/images/ca-slide1.png",
+      "source": "https://www.archives.gov/citizen-archivist",
+      "credit": "U.S. National Archives and Records Administration",
+      "caption": "Citizen Archivist 官方視覺：以歷史文件拼貼呈現民眾參與轉錄、標籤與檔案描述。",
+      "checkedAt": "2026-12-14"
     },
     {
-      "id": "daily-2026-12-13-pro-advisory-power-traceability",
-      "case": "V&A《Design and Disability》展場中的「Visibility」展示，以抗議圖像、服裝與刊物呈現身障文化自我表述。",
+      "id": "daily-2026-12-14-pro-provenance-uncertainty-public-record",
+      "case": "二戰後「Monuments Men」人員與工作者將尋回的畫作裝箱，呈現戰時流離文物的集中與返還工作。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://vanda-production-assets.s3.amazonaws.com/2025/06/06/12/36/36/a7071a3c-c3d6-492c-ae27-ae6cacfab1ad/b.jpg",
-      "source": "https://www.vam.ac.uk/articles/design-and-disability-exhibition-guide",
-      "credit": "© Victoria and Albert Museum, London；攝影者未於官方頁面標示",
-      "caption": "V&A《Design and Disability》展場中的「Visibility」展示，以抗議圖像、服裝與刊物呈現身障文化自我表述。",
-      "checkedAt": "2026-12-13"
+      "image": "https://ids.si.edu/ids/deliveryService?id=AAA-AAA_rorijame_47907&max_w=550",
+      "source": "https://www.si.edu/spotlight/monuments-men/collectingpoints",
+      "credit": "Smithsonian Institution Archives / Archives of American Art；原頁未另列攝影者",
+      "caption": "二戰後「Monuments Men」人員與工作者將尋回的畫作裝箱，呈現戰時流離文物的集中與返還工作。",
+      "checkedAt": "2026-12-14"
     },
     {
-      "id": "daily-2026-12-13-thinking-audio-guide-service-blueprint",
-      "case": "兩位年輕訪客在 The Met 展廳使用語音導覽；案例研究將裝置、展標、工作人員與空間視為同一段服務旅程。",
+      "id": "daily-2026-12-14-thinking-ai-label-fact-boundaries",
+      "case": "The Met EmTech 個人化內容原型的使用者測試現場。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://cdn.sanity.io/images/cctd4ker/production/e31030dc279f0d5a6a7953914c78f119a4bd892f-600x399.jpg?auto=format&fit=max&q=75&w=3840",
-      "source": "https://www.metmuseum.org/perspectives/improving-the-audio-guide-a-look-at-our-visitors",
-      "credit": "Photograph by Jackie Neale；The Metropolitan Museum of Art",
-      "caption": "兩位年輕訪客在 The Met 展廳使用語音導覽；案例研究將裝置、展標、工作人員與空間視為同一段服務旅程。",
-      "checkedAt": "2026-12-13"
+      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*2Fj2Sga_G50TqD48l8BBig.jpeg",
+      "source": "https://lab.metmuseum.org/ai-to-customize-existing-content-at-scale-6ab2ceabe957",
+      "credit": "Photo by Chris Juan；EmTech at The Met",
+      "caption": "The Met EmTech 個人化內容原型的使用者測試現場。",
+      "checkedAt": "2026-12-14"
     }
   ]
 }

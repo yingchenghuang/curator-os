@@ -1,245 +1,5 @@
 [
   {
-    "id": "daily-2026-10-14-curator",
-    "date": "2026-10-14",
-    "category": "專業策展人提問思考課題",
-    "lens": "文化外交與代表權",
-    "source": "National Gallery of Art與FAPE官方資料（查證截至2026-10-14）",
-    "title": "當國家透過藝術在海外代表自己，策展如何讓文化外交不被誤認成中性的國家形象？",
-    "summary": "把作品、委託機構、外交場域、預期受眾與缺席聲音分層，讓藝術所建構的國家形象可被辨認、追問與補充，而不是被當成唯一文化真相。",
-    "questions": [
-      "這批作品由誰出資、選擇、捐贈與核准，權力分布是否對觀眾可見？",
-      "作品代表的是藝術家的個別觀點、機構收藏，還是被包裝成整個國家的形象？",
-      "大使館這類外交場域預設了哪些觀眾，又排除了哪些難以進入的人？",
-      "展覽如何說明作品與國家政策之間可能一致、緊張或完全無關？",
-      "哪些族群、地域、語言與歷史在國家形象中被反覆看見，哪些持續缺席？",
-      "「促進理解」應以觀看人數、對話內容、關係延續，還是政策變化判斷？",
-      "版畫與攝影的可複製性如何改變作品在多個外交據點流通的意義？",
-      "策展文字能否同時交代機構目的與藝術家保留的批判位置？",
-      "接收地觀眾是否有回應、質疑或補充國家敘事的正式入口？",
-      "如果拿掉國旗、使館與官方名義，作品仍會產生相同的文化解讀嗎？"
-    ],
-    "strategy": "建立「文化外交五層標示」：作品主張、選件權力、展示場域、預期公共、缺席聲音。每件作品至少公開一項機構目的、一項藝術家位置與一項接收地可回應的問題。",
-    "task": "選一件曾被用來代表地方、城市或國家的作品，完成五層標示；再邀請一位非原受眾閱讀，記錄他把哪一層誤認為中立事實，據此改寫一段展牆文字。",
-    "training": "做90分鐘「國家形象拆層」：15分鐘查委託與資金，15分鐘辨識場域與受眾，20分鐘列作品主張，15分鐘找缺席聲音，15分鐘設計回應入口，最後10分鐘寫出不可代言的範圍。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-14",
-      "country": "美國",
-      "location": "華盛頓特區",
-      "title": "American Art at Home and Abroad: FAPE’s Gift to the National Gallery",
-      "latestUpdate": "National Gallery of Art於2026年10月14日13:00至14:00舉辦Sharon Percy Rockefeller Panel Presentation。策展人Harry Cooper、Shelley Langdale、James Meyer與Diane Waggoner討論美國藝術與藝術家如何影響人們對國家歷史與文化的理解，以及藝術在國內外促進相互理解的可能。活動配合Foundation for Art and Preservation in Embassies（FAPE）捐贈給美術館的一批版畫與攝影作品；FAPE表示其任務是在美國駐外使館提供永久性的美國藝術展示。",
-      "references": [
-        {
-          "title": "American Art at Home and Abroad: FAPE’s Gift to the National Gallery",
-          "publisher": "National Gallery of Art",
-          "url": "https://www.nga.gov/calendar/american-art-home-and-abroad-fapes-gift-national-gallery-0?evd=202610141700",
-          "accessedAt": "2026-10-14"
-        },
-        {
-          "title": "Foundation for Art and Preservation in Embassies",
-          "publisher": "FAPE",
-          "url": "https://fapeculturaldiplomacy.org/",
-          "accessedAt": "2026-10-14"
-        }
-      ],
-      "context": "官方可證實活動日期、與談人、捐贈脈絡及FAPE的組織任務；「促進理解」是活動討論的問題，不是已被證明的成效。五層標示與非原受眾測試是Curator OS原創方法。"
-    },
-    "rawText": "日期：2026-10-14\n分類：專業策展人提問思考課題\n題目：當國家透過藝術在海外代表自己，策展如何讓文化外交不被誤認成中性的國家形象？\n摘要：把作品、委託機構、外交場域、預期受眾與缺席聲音分層，讓藝術所建構的國家形象可被辨認、追問與補充，而不是被當成唯一文化真相。\n\n【來源事實】\nNational Gallery of Art於2026年10月14日13:00至14:00舉辦Sharon Percy Rockefeller Panel Presentation。策展人Harry Cooper、Shelley Langdale、James Meyer與Diane Waggoner討論美國藝術與藝術家如何影響人們對國家歷史與文化的理解，以及藝術在國內外促進相互理解的可能。活動配合Foundation for Art and Preservation in Embassies（FAPE）捐贈給美術館的一批版畫與攝影作品；FAPE表示其任務是在美國駐外使館提供永久性的美國藝術展示。\n【策展推論】\n官方可證實活動日期、與談人、捐贈脈絡及FAPE的組織任務；「促進理解」是活動討論的問題，不是已被證明的成效。五層標示與非原受眾測試是Curator OS原創方法。\n【原創方法／模擬】\n建立「文化外交五層標示」：作品主張、選件權力、展示場域、預期公共、缺席聲音。每件作品至少公開一項機構目的、一項藝術家位置與一項接收地可回應的問題。\n\n【10個問題】\n1. 這批作品由誰出資、選擇、捐贈與核准，權力分布是否對觀眾可見？\n2. 作品代表的是藝術家的個別觀點、機構收藏，還是被包裝成整個國家的形象？\n3. 大使館這類外交場域預設了哪些觀眾，又排除了哪些難以進入的人？\n4. 展覽如何說明作品與國家政策之間可能一致、緊張或完全無關？\n5. 哪些族群、地域、語言與歷史在國家形象中被反覆看見，哪些持續缺席？\n6. 「促進理解」應以觀看人數、對話內容、關係延續，還是政策變化判斷？\n7. 版畫與攝影的可複製性如何改變作品在多個外交據點流通的意義？\n8. 策展文字能否同時交代機構目的與藝術家保留的批判位置？\n9. 接收地觀眾是否有回應、質疑或補充國家敘事的正式入口？\n10. 如果拿掉國旗、使館與官方名義，作品仍會產生相同的文化解讀嗎？\n\n【策略】\n建立「文化外交五層標示」：作品主張、選件權力、展示場域、預期公共、缺席聲音。每件作品至少公開一項機構目的、一項藝術家位置與一項接收地可回應的問題。\n【任務】\n選一件曾被用來代表地方、城市或國家的作品，完成五層標示；再邀請一位非原受眾閱讀，記錄他把哪一層誤認為中立事實，據此改寫一段展牆文字。\n【訓練】\n做90分鐘「國家形象拆層」：15分鐘查委託與資金，15分鐘辨識場域與受眾，20分鐘列作品主張，15分鐘找缺席聲音，15分鐘設計回應入口，最後10分鐘寫出不可代言的範圍。\n【案例】\nAmerican Art at Home and Abroad: FAPE’s Gift to the National Gallery（華盛頓特區，查證截至2026-10-14）\nNational Gallery of Art於2026年10月14日13:00至14:00舉辦Sharon Percy Rockefeller Panel Presentation。策展人Harry Cooper、Shelley Langdale、James Meyer與Diane Waggoner討論美國藝術與藝術家如何影響人們對國家歷史與文化的理解，以及藝術在國內外促進相互理解的可能。活動配合Foundation for Art and Preservation in Embassies（FAPE）捐贈給美術館的一批版畫與攝影作品；FAPE表示其任務是在美國駐外使館提供永久性的美國藝術展示。\n官方可證實活動日期、與談人、捐贈脈絡及FAPE的組織任務；「促進理解」是活動討論的問題，不是已被證明的成效。五層標示與非原受眾測試是Curator OS原創方法。\n【來源】\nNational Gallery of Art｜American Art at Home and Abroad: FAPE’s Gift to the National Gallery｜https://www.nga.gov/calendar/american-art-home-and-abroad-fapes-gift-national-gallery-0?evd=202610141700\nFAPE｜Foundation for Art and Preservation in Embassies｜https://fapeculturaldiplomacy.org/"
-  },
-  {
-    "id": "daily-2026-10-14-family",
-    "date": "2026-10-14",
-    "category": "親子觀展教育訓練",
-    "lens": "材料回看與成人退位",
-    "source": "Solomon R. Guggenheim Museum官方資料（查證截至2026-10-14）",
-    "title": "親子在展廳直接動手做時，成人如何讓材料成為重新觀看作品的工具，而不是把活動變成仿作？",
-    "summary": "先從作品選一個可觀察線索，再讓孩子用材料試驗，最後回到原作比較差異；成人只描述選擇與變化，不要求做得像，也不替孩子修正成品。",
-    "questions": [
-      "孩子先注意到作品的顏色、線條、空間、材質還是動作？",
-      "材料活動是否回應孩子自己的觀察，而不是成人預先指定的作品答案？",
-      "成人能否把「照著做」改成「你想試哪一種變化」？",
-      "孩子選錯工具或改變方向時，成人是否立刻糾正？",
-      "作品與創作桌之間是否保留一次回看的路徑？",
-      "回看時能否比較差異，而不把相似度當成成功標準？",
-      "觸覺、重量與阻力是否讓孩子發現原作圖像之外的新問題？",
-      "成人示範是為了安全與技術入口，還是在暗示唯一成品？",
-      "孩子只做一小部分、拆掉或不帶走作品，是否仍被視為完整參與？",
-      "離館後能否用一種家中材料延續觀察，而不是重做同一成品？"
-    ],
-    "strategy": "採用「看—做—回看」循環：先由孩子選一個作品線索，材料實驗只改一個變項，完成後回到作品找三個差異；成人使用描述句與可拒絕選擇，避免示範唯一造型。",
-    "task": "在一次親子觀展中選一件作品與兩種簡單材料，先看5分鐘、做10分鐘、回看5分鐘；成人記錄孩子提出的一個新差異，以及自己忍住沒有修正的一個時刻。",
-    "training": "做45分鐘「材料不是答案」：10分鐘無材料觀看，15分鐘單一變項試做，10分鐘回到作品比較，5分鐘讓孩子命名差異，最後5分鐘把三句評價改成描述。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-14",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Art Cart",
-      "latestUpdate": "Solomon R. Guggenheim Museum將Art Cart列為2026年10月的家庭活動。館方說明，參與者可透過展廳內的動手藝術創作探索館藏與當期展覽；活動隨博物館門票免費參加。",
-      "references": [
-        {
-          "title": "Art Cart",
-          "publisher": "Solomon R. Guggenheim Museum",
-          "url": "https://www.guggenheim.org/event/art-cart",
-          "accessedAt": "2026-10-14"
-        },
-        {
-          "title": "For Families",
-          "publisher": "Solomon R. Guggenheim Museum",
-          "url": "https://www.guggenheim.org/event/event_series/for-families",
-          "accessedAt": "2026-10-14"
-        }
-      ],
-      "context": "官方可證實活動月份、展廳動手創作及票務條件；未公開2026年10月14日使用的特定作品、材料、引導語或學習評估。「看—做—回看」與成人退位規則是Curator OS原創訓練，不推定館方既有教學腳本。"
-    },
-    "rawText": "日期：2026-10-14\n分類：親子觀展教育訓練\n題目：親子在展廳直接動手做時，成人如何讓材料成為重新觀看作品的工具，而不是把活動變成仿作？\n摘要：先從作品選一個可觀察線索，再讓孩子用材料試驗，最後回到原作比較差異；成人只描述選擇與變化，不要求做得像，也不替孩子修正成品。\n\n【來源事實】\nSolomon R. Guggenheim Museum將Art Cart列為2026年10月的家庭活動。館方說明，參與者可透過展廳內的動手藝術創作探索館藏與當期展覽；活動隨博物館門票免費參加。\n【策展推論】\n官方可證實活動月份、展廳動手創作及票務條件；未公開2026年10月14日使用的特定作品、材料、引導語或學習評估。「看—做—回看」與成人退位規則是Curator OS原創訓練，不推定館方既有教學腳本。\n【原創方法／模擬】\n採用「看—做—回看」循環：先由孩子選一個作品線索，材料實驗只改一個變項，完成後回到作品找三個差異；成人使用描述句與可拒絕選擇，避免示範唯一造型。\n\n【10個問題】\n1. 孩子先注意到作品的顏色、線條、空間、材質還是動作？\n2. 材料活動是否回應孩子自己的觀察，而不是成人預先指定的作品答案？\n3. 成人能否把「照著做」改成「你想試哪一種變化」？\n4. 孩子選錯工具或改變方向時，成人是否立刻糾正？\n5. 作品與創作桌之間是否保留一次回看的路徑？\n6. 回看時能否比較差異，而不把相似度當成成功標準？\n7. 觸覺、重量與阻力是否讓孩子發現原作圖像之外的新問題？\n8. 成人示範是為了安全與技術入口，還是在暗示唯一成品？\n9. 孩子只做一小部分、拆掉或不帶走作品，是否仍被視為完整參與？\n10. 離館後能否用一種家中材料延續觀察，而不是重做同一成品？\n\n【策略】\n採用「看—做—回看」循環：先由孩子選一個作品線索，材料實驗只改一個變項，完成後回到作品找三個差異；成人使用描述句與可拒絕選擇，避免示範唯一造型。\n【任務】\n在一次親子觀展中選一件作品與兩種簡單材料，先看5分鐘、做10分鐘、回看5分鐘；成人記錄孩子提出的一個新差異，以及自己忍住沒有修正的一個時刻。\n【訓練】\n做45分鐘「材料不是答案」：10分鐘無材料觀看，15分鐘單一變項試做，10分鐘回到作品比較，5分鐘讓孩子命名差異，最後5分鐘把三句評價改成描述。\n【案例】\nArt Cart（紐約，查證截至2026-10-14）\nSolomon R. Guggenheim Museum將Art Cart列為2026年10月的家庭活動。館方說明，參與者可透過展廳內的動手藝術創作探索館藏與當期展覽；活動隨博物館門票免費參加。\n官方可證實活動月份、展廳動手創作及票務條件；未公開2026年10月14日使用的特定作品、材料、引導語或學習評估。「看—做—回看」與成人退位規則是Curator OS原創訓練，不推定館方既有教學腳本。\n【來源】\nSolomon R. Guggenheim Museum｜Art Cart｜https://www.guggenheim.org/event/art-cart\nSolomon R. Guggenheim Museum｜For Families｜https://www.guggenheim.org/event/event_series/for-families"
-  },
-  {
-    "id": "daily-2026-10-14-life",
-    "date": "2026-10-14",
-    "category": "人生策展課題",
-    "lens": "身體習慣與空間自主",
-    "source": "MoMA官方資料（查證截至2026-10-14）",
-    "title": "當你發現自己的姿勢是在長期規訓中學會的，如何重新佔有空間而不把每個動作都變成自我審查？",
-    "summary": "先觀察身體在不同場域的縮放、佔位與退讓，再選一個安全情境測試新的姿勢或距離；目標不是表演自信，而是增加可選擇的身體行動。",
-    "questions": [
-      "我在家、工作場所、交通工具與公共空間裡的身體大小有何不同？",
-      "哪些縮小、交叉、避讓或保持距離的動作是安全需要，哪些已成自動習慣？",
-      "當我佔用座位、桌面或發言時間時，最先出現的是什麼情緒？",
-      "誰可以自然舒展，誰必須先確認自己不會被評價或威脅？",
-      "媒體、家庭、學校與職場各自教會我哪些「合宜」姿勢？",
-      "觀察身體時，我如何避免把自己變成全天候的監控者？",
-      "哪一個安全場域適合只改變一項姿勢、距離或目光方向？",
-      "新的姿勢讓我更自在、疲憊、警覺，還是只是看起來有自信？",
-      "如果某次退讓保護了我，能否承認它是策略而不是失敗？",
-      "一週後，我增加了哪一種可選行動，而不是強迫自己固定成另一種樣子？"
-    ],
-    "strategy": "建立「身體空間三段觀察」：先記錄場域與自動姿勢，再辨認安全、規訓與個人偏好，最後只在安全情境試一個替代動作；用舒適度與選擇感評估，不用外觀評分。",
-    "task": "連續三天各選一個日常場域，匿名記錄一次縮小、一次佔位與一次退讓；第四天在安全場域把其中一個動作調整10%，比較身體感受並保留隨時恢復的權利。",
-    "training": "做40分鐘「姿勢選擇實驗」：10分鐘回想三個場域，10分鐘畫身體佔位，10分鐘測試坐姿、距離或目光的一項微調，最後10分鐘寫出安全界線與不必改變的理由。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-14",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Taking Back Our Space: Photographic Perspectives",
-      "latestUpdate": "MoMA展出《Taking Back Our Space: Photographic Perspectives》至2027年5月2日。展覽以Marianne Wex自1972年開始的性別化身體語言視覺調查為起點，並連結Nona Faustine、Martine Gutierrez、K8 Hardy、Yuki Kihara、Joiri Minaya、Paulina Olowska與Wendy Red Star等人的作品，從黑人、酷兒與二十一世紀女性主義視角重新評估身體與公共空間，討論收回物理領域、歷史敘事與自我再現。",
-      "references": [
-        {
-          "title": "Taking Back Our Space: Photographic Perspectives",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/exhibitions/5678",
-          "accessedAt": "2026-10-14"
-        },
-        {
-          "title": "Eight photographers reclaim the body as a site of resistance",
-          "publisher": "The Museum of Modern Art Magazine",
-          "url": "https://www.moma.org/magazine/articles/1454",
-          "accessedAt": "2026-10-14"
-        }
-      ],
-      "context": "官方可證實展期、參展藝術家與展覽對身體、公共空間及自我再現的策展框架；個人的姿勢成因不能只由影像判定。三段觀察與10%微調是Curator OS原創人生練習，不取代安全判斷或專業協助。"
-    },
-    "rawText": "日期：2026-10-14\n分類：人生策展課題\n題目：當你發現自己的姿勢是在長期規訓中學會的，如何重新佔有空間而不把每個動作都變成自我審查？\n摘要：先觀察身體在不同場域的縮放、佔位與退讓，再選一個安全情境測試新的姿勢或距離；目標不是表演自信，而是增加可選擇的身體行動。\n\n【來源事實】\nMoMA展出《Taking Back Our Space: Photographic Perspectives》至2027年5月2日。展覽以Marianne Wex自1972年開始的性別化身體語言視覺調查為起點，並連結Nona Faustine、Martine Gutierrez、K8 Hardy、Yuki Kihara、Joiri Minaya、Paulina Olowska與Wendy Red Star等人的作品，從黑人、酷兒與二十一世紀女性主義視角重新評估身體與公共空間，討論收回物理領域、歷史敘事與自我再現。\n【策展推論】\n官方可證實展期、參展藝術家與展覽對身體、公共空間及自我再現的策展框架；個人的姿勢成因不能只由影像判定。三段觀察與10%微調是Curator OS原創人生練習，不取代安全判斷或專業協助。\n【原創方法／模擬】\n建立「身體空間三段觀察」：先記錄場域與自動姿勢，再辨認安全、規訓與個人偏好，最後只在安全情境試一個替代動作；用舒適度與選擇感評估，不用外觀評分。\n\n【10個問題】\n1. 我在家、工作場所、交通工具與公共空間裡的身體大小有何不同？\n2. 哪些縮小、交叉、避讓或保持距離的動作是安全需要，哪些已成自動習慣？\n3. 當我佔用座位、桌面或發言時間時，最先出現的是什麼情緒？\n4. 誰可以自然舒展，誰必須先確認自己不會被評價或威脅？\n5. 媒體、家庭、學校與職場各自教會我哪些「合宜」姿勢？\n6. 觀察身體時，我如何避免把自己變成全天候的監控者？\n7. 哪一個安全場域適合只改變一項姿勢、距離或目光方向？\n8. 新的姿勢讓我更自在、疲憊、警覺，還是只是看起來有自信？\n9. 如果某次退讓保護了我，能否承認它是策略而不是失敗？\n10. 一週後，我增加了哪一種可選行動，而不是強迫自己固定成另一種樣子？\n\n【策略】\n建立「身體空間三段觀察」：先記錄場域與自動姿勢，再辨認安全、規訓與個人偏好，最後只在安全情境試一個替代動作；用舒適度與選擇感評估，不用外觀評分。\n【任務】\n連續三天各選一個日常場域，匿名記錄一次縮小、一次佔位與一次退讓；第四天在安全場域把其中一個動作調整10%，比較身體感受並保留隨時恢復的權利。\n【訓練】\n做40分鐘「姿勢選擇實驗」：10分鐘回想三個場域，10分鐘畫身體佔位，10分鐘測試坐姿、距離或目光的一項微調，最後10分鐘寫出安全界線與不必改變的理由。\n【案例】\nTaking Back Our Space: Photographic Perspectives（紐約，查證截至2026-10-14）\nMoMA展出《Taking Back Our Space: Photographic Perspectives》至2027年5月2日。展覽以Marianne Wex自1972年開始的性別化身體語言視覺調查為起點，並連結Nona Faustine、Martine Gutierrez、K8 Hardy、Yuki Kihara、Joiri Minaya、Paulina Olowska與Wendy Red Star等人的作品，從黑人、酷兒與二十一世紀女性主義視角重新評估身體與公共空間，討論收回物理領域、歷史敘事與自我再現。\n官方可證實展期、參展藝術家與展覽對身體、公共空間及自我再現的策展框架；個人的姿勢成因不能只由影像判定。三段觀察與10%微調是Curator OS原創人生練習，不取代安全判斷或專業協助。\n【來源】\nThe Museum of Modern Art｜Taking Back Our Space: Photographic Perspectives｜https://www.moma.org/calendar/exhibitions/5678\nThe Museum of Modern Art Magazine｜Eight photographers reclaim the body as a site of resistance｜https://www.moma.org/magazine/articles/1454"
-  },
-  {
-    "id": "daily-2026-10-14-participation",
-    "date": "2026-10-14",
-    "category": "國際民眾參與策展實作",
-    "lens": "共同出版與參與回流",
-    "source": "MoMA官方資料（查證截至2026-10-14）",
-    "title": "當每位訪客都能在書頁裡排列自己的世界，參與式策展如何讓作品彼此交換，而不只累積個人產出？",
-    "summary": "為個人頁面增加匿名交換、回應與重新編排機制，追蹤參與內容如何影響下一位訪客與空間版本，讓自由加入的創作形成可見公共關係。",
-    "questions": [
-      "訪客是在完成個人作品，還是能看見先前參與者留下的選擇？",
-      "一頁內容如何被匿名交換，而不暴露不必要的個人資訊？",
-      "下一位訪客可以回應、重排或拒絕前一頁嗎？",
-      "策展人保留、淘汰與展示哪些頁面，規則是否公開？",
-      "文字、圖像與熟悉符號是否讓不同語言與年齡都能開始？",
-      "最多五人的團體限制如何影響共同創作與現場公平？",
-      "無障礙入口、座椅、聽覺支援與材料高度是否同時支持參與？",
-      "工作坊夥伴與藝術家的方法如何被署名，而不被機構吸收成通用活動？",
-      "參與頁面是否真的改變下一期提示、陳列或公共節目？",
-      "活動結束後，參與者能否知道自己的貢獻如何被使用、保存或移除？"
-    ],
-    "strategy": "設計「頁面回流三站」：創作站完成一頁，交換站匿名選擇一頁回應，重編站每週由參與者共同調整展示順序；公開保存期限、移除方式與實際改版紀錄。",
-    "task": "用12張空白頁做一場30分鐘微型書頁實驗：每人創作一頁、匿名交換一頁、以一句回應重編；活動後記錄三個被他人改變的選擇，並據此修改下一輪提示。",
-    "training": "做75分鐘「從產出到回流」：15分鐘設計低門檻提示，20分鐘創作，15分鐘匿名交換，15分鐘共同重編，最後10分鐘檢查同意、保存與下一輪改變。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-14",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Creativity Lab: Art of the Book",
-      "latestUpdate": "MoMA於2026年10月14日至2027年3月14日在Crown Creativity Lab展出《Creativity Lab: Art of the Book》。這項可自由加入的互動裝置邀請訪客透過熟悉的圖像、符號與物件在書頁中排列夢境世界，並提供繪畫提示、書籍製作工作坊與藝術家書圖書館；核心裝置《In a Dream We Entered a Book》與藝術家Chang Yuchen共同發展，公共節目亦與Center for Book Arts及Dieu Donné合作。館方列出輪椅通行、靠背座椅、助聽迴路及可事先申請的手語或即時字幕等措施。",
-      "references": [
-        {
-          "title": "Creativity Lab: Art of the Book",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/exhibitions/5943",
-          "accessedAt": "2026-10-14"
-        },
-        {
-          "title": "The Crown Creativity Lab",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/groups/83",
-          "accessedAt": "2026-10-14"
-        }
-      ],
-      "context": "官方可證實展期、參與形式、合作夥伴與列出的無障礙措施；未公布參與頁面是否互換、保留多久或如何改變後續策展。「頁面回流三站」是Curator OS原創實作，不宣稱為館方既有流程。"
-    },
-    "rawText": "日期：2026-10-14\n分類：國際民眾參與策展實作\n題目：當每位訪客都能在書頁裡排列自己的世界，參與式策展如何讓作品彼此交換，而不只累積個人產出？\n摘要：為個人頁面增加匿名交換、回應與重新編排機制，追蹤參與內容如何影響下一位訪客與空間版本，讓自由加入的創作形成可見公共關係。\n\n【來源事實】\nMoMA於2026年10月14日至2027年3月14日在Crown Creativity Lab展出《Creativity Lab: Art of the Book》。這項可自由加入的互動裝置邀請訪客透過熟悉的圖像、符號與物件在書頁中排列夢境世界，並提供繪畫提示、書籍製作工作坊與藝術家書圖書館；核心裝置《In a Dream We Entered a Book》與藝術家Chang Yuchen共同發展，公共節目亦與Center for Book Arts及Dieu Donné合作。館方列出輪椅通行、靠背座椅、助聽迴路及可事先申請的手語或即時字幕等措施。\n【策展推論】\n官方可證實展期、參與形式、合作夥伴與列出的無障礙措施；未公布參與頁面是否互換、保留多久或如何改變後續策展。「頁面回流三站」是Curator OS原創實作，不宣稱為館方既有流程。\n【原創方法／模擬】\n設計「頁面回流三站」：創作站完成一頁，交換站匿名選擇一頁回應，重編站每週由參與者共同調整展示順序；公開保存期限、移除方式與實際改版紀錄。\n\n【10個問題】\n1. 訪客是在完成個人作品，還是能看見先前參與者留下的選擇？\n2. 一頁內容如何被匿名交換，而不暴露不必要的個人資訊？\n3. 下一位訪客可以回應、重排或拒絕前一頁嗎？\n4. 策展人保留、淘汰與展示哪些頁面，規則是否公開？\n5. 文字、圖像與熟悉符號是否讓不同語言與年齡都能開始？\n6. 最多五人的團體限制如何影響共同創作與現場公平？\n7. 無障礙入口、座椅、聽覺支援與材料高度是否同時支持參與？\n8. 工作坊夥伴與藝術家的方法如何被署名，而不被機構吸收成通用活動？\n9. 參與頁面是否真的改變下一期提示、陳列或公共節目？\n10. 活動結束後，參與者能否知道自己的貢獻如何被使用、保存或移除？\n\n【策略】\n設計「頁面回流三站」：創作站完成一頁，交換站匿名選擇一頁回應，重編站每週由參與者共同調整展示順序；公開保存期限、移除方式與實際改版紀錄。\n【任務】\n用12張空白頁做一場30分鐘微型書頁實驗：每人創作一頁、匿名交換一頁、以一句回應重編；活動後記錄三個被他人改變的選擇，並據此修改下一輪提示。\n【訓練】\n做75分鐘「從產出到回流」：15分鐘設計低門檻提示，20分鐘創作，15分鐘匿名交換，15分鐘共同重編，最後10分鐘檢查同意、保存與下一輪改變。\n【案例】\nCreativity Lab: Art of the Book（紐約，查證截至2026-10-14）\nMoMA於2026年10月14日至2027年3月14日在Crown Creativity Lab展出《Creativity Lab: Art of the Book》。這項可自由加入的互動裝置邀請訪客透過熟悉的圖像、符號與物件在書頁中排列夢境世界，並提供繪畫提示、書籍製作工作坊與藝術家書圖書館；核心裝置《In a Dream We Entered a Book》與藝術家Chang Yuchen共同發展，公共節目亦與Center for Book Arts及Dieu Donné合作。館方列出輪椅通行、靠背座椅、助聽迴路及可事先申請的手語或即時字幕等措施。\n官方可證實展期、參與形式、合作夥伴與列出的無障礙措施；未公布參與頁面是否互換、保留多久或如何改變後續策展。「頁面回流三站」是Curator OS原創實作，不宣稱為館方既有流程。\n【來源】\nThe Museum of Modern Art｜Creativity Lab: Art of the Book｜https://www.moma.org/calendar/exhibitions/5943\nThe Museum of Modern Art｜The Crown Creativity Lab｜https://www.moma.org/calendar/groups/83"
-  },
-  {
-    "id": "daily-2026-10-14-thinking",
-    "date": "2026-10-14",
-    "category": "策展思考訓練",
-    "lens": "解殖建築與證據對照",
-    "source": "MoMA官方資料（查證截至2026-10-14）",
-    "title": "當現代建築同時承載解殖願景與跨國設計影響，策展訓練如何避免把形式直接等同政治進步？",
-    "summary": "把建築形式、委託制度、設計者位置、國家敘事、實際使用與後續變化分開查證，讓解殖願景與跨國現代主義互相參照，而不由外觀替政治成效背書。",
-    "questions": [
-      "建築在獨立前後由哪個政府、機構或資金系統委託？",
-      "設計者來自當地、殖民體系、國際網絡，還是多方合作？",
-      "所謂現代形式在當時被賦予進步、國族、泛非或國際化的哪種意義？",
-      "官方宣傳、建築圖與完工照片各自省略了哪些使用條件？",
-      "建築使用者如何實際進入、工作、學習、集會或被排除？",
-      "本地材料、氣候技術與工藝是核心設計，還是只被當作風格標記？",
-      "跨國設計影響如何被描述，才不會再次把知識來源單向化？",
-      "獨立後的國家願景與現存維護、改建或失修狀態有何差距？",
-      "四百件圖紙、模型、檔案影像與新委託影像之間，哪些是當時證據、哪些是今日觀看？",
-      "若建築象徵解放，還需要什麼社會與治理證據才能談政治進步？"
-    ],
-    "strategy": "使用「建築—制度—使用三軸矩陣」：每個形式主張都必須對照一項委託或治理證據，以及一項使用者或後續狀態證據；缺資料的位置明確標為待查，不以美學一致性補空白。",
-    "task": "選展覽中的一棟公共建築，建立三軸各五格的證據矩陣；圈出兩個只有形式資料卻帶有政治結論的位置，分別降低宣稱或補一項使用／制度來源。",
-    "training": "做90分鐘「形式不替政治背書」：20分鐘讀圖與模型，20分鐘查委託和設計者，20分鐘找使用與後續狀態，15分鐘標示跨國知識流，最後15分鐘重寫一段帶有限度的展覽論述。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-14",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Architects of Liberation: Modernism in Western Africa",
-      "latestUpdate": "MoMA展出《Architects of Liberation: Modernism in Western Africa》至2027年1月2日。館方稱這是首個大規模探討建築如何形塑西非解放與解殖的博物館展覽，聚焦塞內加爾、象牙海岸、迦納、多哥、貝南、奈及利亞與喀麥隆。展覽指出，新獨立國家曾以現代建築對內外投射前瞻、進步與世界性，並與泛非主義及非洲化相連；約四百件圖紙、模型、檔案影像及新委託攝影與影片呈現來自非洲與海外建築師的工作。",
-      "references": [
-        {
-          "title": "Architects of Liberation: Modernism in Western Africa",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/exhibitions/5906",
-          "accessedAt": "2026-10-14"
-        },
-        {
-          "title": "Architects of Liberation: An Introduction",
-          "publisher": "The Museum of Modern Art Magazine",
-          "url": "https://www.moma.org/magazine/articles/1440",
-          "accessedAt": "2026-10-14"
-        }
-      ],
-      "context": "官方可證實展期、涵蓋國家、物件規模與策展論點；現代建築投射政治願景不等於願景已在所有使用者生活中實現。三軸矩陣與降低宣稱練習是Curator OS原創訓練。"
-    },
-    "rawText": "日期：2026-10-14\n分類：策展思考訓練\n題目：當現代建築同時承載解殖願景與跨國設計影響，策展訓練如何避免把形式直接等同政治進步？\n摘要：把建築形式、委託制度、設計者位置、國家敘事、實際使用與後續變化分開查證，讓解殖願景與跨國現代主義互相參照，而不由外觀替政治成效背書。\n\n【來源事實】\nMoMA展出《Architects of Liberation: Modernism in Western Africa》至2027年1月2日。館方稱這是首個大規模探討建築如何形塑西非解放與解殖的博物館展覽，聚焦塞內加爾、象牙海岸、迦納、多哥、貝南、奈及利亞與喀麥隆。展覽指出，新獨立國家曾以現代建築對內外投射前瞻、進步與世界性，並與泛非主義及非洲化相連；約四百件圖紙、模型、檔案影像及新委託攝影與影片呈現來自非洲與海外建築師的工作。\n【策展推論】\n官方可證實展期、涵蓋國家、物件規模與策展論點；現代建築投射政治願景不等於願景已在所有使用者生活中實現。三軸矩陣與降低宣稱練習是Curator OS原創訓練。\n【原創方法／模擬】\n使用「建築—制度—使用三軸矩陣」：每個形式主張都必須對照一項委託或治理證據，以及一項使用者或後續狀態證據；缺資料的位置明確標為待查，不以美學一致性補空白。\n\n【10個問題】\n1. 建築在獨立前後由哪個政府、機構或資金系統委託？\n2. 設計者來自當地、殖民體系、國際網絡，還是多方合作？\n3. 所謂現代形式在當時被賦予進步、國族、泛非或國際化的哪種意義？\n4. 官方宣傳、建築圖與完工照片各自省略了哪些使用條件？\n5. 建築使用者如何實際進入、工作、學習、集會或被排除？\n6. 本地材料、氣候技術與工藝是核心設計，還是只被當作風格標記？\n7. 跨國設計影響如何被描述，才不會再次把知識來源單向化？\n8. 獨立後的國家願景與現存維護、改建或失修狀態有何差距？\n9. 四百件圖紙、模型、檔案影像與新委託影像之間，哪些是當時證據、哪些是今日觀看？\n10. 若建築象徵解放，還需要什麼社會與治理證據才能談政治進步？\n\n【策略】\n使用「建築—制度—使用三軸矩陣」：每個形式主張都必須對照一項委託或治理證據，以及一項使用者或後續狀態證據；缺資料的位置明確標為待查，不以美學一致性補空白。\n【任務】\n選展覽中的一棟公共建築，建立三軸各五格的證據矩陣；圈出兩個只有形式資料卻帶有政治結論的位置，分別降低宣稱或補一項使用／制度來源。\n【訓練】\n做90分鐘「形式不替政治背書」：20分鐘讀圖與模型，20分鐘查委託和設計者，20分鐘找使用與後續狀態，15分鐘標示跨國知識流，最後15分鐘重寫一段帶有限度的展覽論述。\n【案例】\nArchitects of Liberation: Modernism in Western Africa（紐約，查證截至2026-10-14）\nMoMA展出《Architects of Liberation: Modernism in Western Africa》至2027年1月2日。館方稱這是首個大規模探討建築如何形塑西非解放與解殖的博物館展覽，聚焦塞內加爾、象牙海岸、迦納、多哥、貝南、奈及利亞與喀麥隆。展覽指出，新獨立國家曾以現代建築對內外投射前瞻、進步與世界性，並與泛非主義及非洲化相連；約四百件圖紙、模型、檔案影像及新委託攝影與影片呈現來自非洲與海外建築師的工作。\n官方可證實展期、涵蓋國家、物件規模與策展論點；現代建築投射政治願景不等於願景已在所有使用者生活中實現。三軸矩陣與降低宣稱練習是Curator OS原創訓練。\n【來源】\nThe Museum of Modern Art｜Architects of Liberation: Modernism in Western Africa｜https://www.moma.org/calendar/exhibitions/5906\nThe Museum of Modern Art Magazine｜Architects of Liberation: An Introduction｜https://www.moma.org/magazine/articles/1440"
-  },
-  {
     "id": "daily-2026-10-15-curator",
     "date": "2026-10-15",
     "category": "專業策展人提問思考課題",
@@ -15070,6 +14830,239 @@
       }
     ],
     "rawText": "【來源事實】The Met 公開 492 份問卷、20 位訪談與可用性測試，並據此調整語言、選項、號碼與發放位置。【策展推論】多數失敗可能發生在內容播放前的入口與空間接點。【原創模擬】八站服務藍圖與三輪單變項測試為 Curator OS 原創訓練。【查證日期】2026-12-13",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-family-live-drawing-without-comparison",
+    "date": "2026-12-14",
+    "category": "親子觀展訓練",
+    "lens": "真人素描、共同觀看與非比較回饋",
+    "source": "Getty Center 官方活動｜Getty Drawing Days",
+    "title": "當親子素描面對真人模特兒時，成人如何把「畫得像」改成共同選擇姿勢、線條與觀看時間，讓不同年齡與能力都能參與而不被比較？",
+    "summary": "以 Getty Drawing Days 的全年齡真人素描、客座藝術家與現場材料為案例，將親子回饋從像不像改成看見了什麼。",
+    "questions": [
+      "孩子想先看姿勢、衣褶、表情還是負空間？",
+      "成人能否與孩子畫同一姿勢但不示範標準答案？",
+      "短時間素描如何減少對成品的比較？",
+      "非慣用手能否讓成人放下熟練優勢？",
+      "回饋時能否只描述看見的線與選擇，不說好壞？",
+      "孩子若不想畫人物，能否改畫影子、鞋子或輪廓？",
+      "站、坐、躺與使用輔具的參與方式是否同樣被接受？",
+      "模特兒的身體界線與拍照規範如何事先說明？",
+      "何時應延長觀看，何時應讓孩子換姿勢或休息？",
+      "離開前每個人能否說出對方注意到而自己沒看見的一點？"
+    ],
+    "strategy": "同姿勢、不同方法：親子共同選一個姿勢，各畫九十秒，第一輪用非慣用手；交換作品時只說「我看到你注意到……」，不得排名或修正。",
+    "task": "找一張人物或雕塑照片，親子各用非慣用手畫九十秒；交換後各說一句「我看到你注意到……」，不評分也不改畫。",
+    "training": "做三輪九十秒素描，分別只看輪廓、重量與衣褶；記錄成人評價語句是否下降、孩子主動選擇是否增加。",
+    "caseStudy": "【真實案例】Getty Center 的 Drawing Days 於 2026-03-08 與 06-28 舉行，提供真人服裝模特兒、客座藝術家與繪畫材料，歡迎所有年齡與能力者自由加入並公開無障礙資訊。",
+    "sourceFact": "Getty 官方活動頁將 Drawing Days 定義為全年齡、各能力層級皆可參加的免費自由加入活動，現場提供材料、真人服裝模特兒、客座藝術家與無障礙服務。",
+    "coreHypothesis": "同步短畫與描述式回饋能降低成人技術優勢，讓親子把重點放在觀看選擇而非成品相似度。",
+    "underlyingNeed": "孩子需要在不被比較的情境中保有選擇與觀察主導權，成人也需要簡單可行的陪伴語句。",
+    "realConstraints": "活動已結束；家庭模擬須使用可合法觀看的照片或自願模特兒；不得擅自拍攝他人；不同動作能力需提供替代工具與姿勢。",
+    "leverage": "九十秒同姿勢練習可重用於展廳雕塑、家庭照片、街景人物、戲劇暖身與長者共學。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 Getty Drawing Days 官方頁；2026-03-08 與 06-28 場次已結束，活動內容、影像與無障礙資訊仍公開。",
+    "references": [
+      "https://www.getty.edu/calendar/getty-drawing-days/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.getty.edu/iiif/image/c872750d-9452-470f-9f0f-be387ca47a55/0%2C198%2C1920%2C1080/1920%2C/0/default.jpg",
+        "caption": "Getty Drawing Days：成人與孩子在 Getty Center 石材廣場趴地共同素描，呈現不限年齡的參與方式。",
+        "credit": "J. Paul Getty Trust；官方頁未另列攝影者",
+        "source": "https://www.getty.edu/calendar/getty-drawing-days/",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】Getty Drawing Days 提供真人模特兒、客座藝術家與材料，歡迎全年齡與各能力者加入。【策展推論】同步短畫與描述式回饋可降低比較。【原創模擬】非慣用手九十秒與回饋句是 Curator OS 親子練習。【查證日期】2026-12-14",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-life-weight-lift-breath-transition",
+    "date": "2026-12-14",
+    "category": "人生策展課題",
+    "lens": "身體覺察、作品慢看與下班轉場",
+    "source": "Getty 官方文章與教育計畫｜Mindfulness Programs",
+    "title": "當下班後身體仍停留在工作節奏裡，如何用一件作品的「重量—抬升—呼吸」三個身體線索，完成二十分鐘轉場，而不是要求自己立刻放鬆？",
+    "summary": "以 Getty 的二十分鐘 Breathe Tour、單件作品慢看與 Moving Mindfully 為案例，把放鬆目標改為察覺重量、抬升與呼吸的變化。",
+    "questions": [
+      "下班此刻，身體哪裡最有重量感？",
+      "面對作品時，你先注意下沉、支撐還是抬升？",
+      "三次慢呼吸後，哪個部位有最小的變化？",
+      "作品中的姿勢如何分配重量與張力？",
+      "你能否模仿一個局部動作而不追求完全放鬆？",
+      "若焦躁沒有消失，還能描述它的位置與節奏嗎？",
+      "二十分鐘中何時又開始想到工作？",
+      "手機、空間與照顧責任造成哪些現實中斷？",
+      "今天適合靜止觀看、走動觀看還是閉眼感受？",
+      "結束後要用哪個小動作標記已從工作轉向生活？"
+    ],
+    "strategy": "二十分鐘三段式：三分鐘呼吸與落地、十二分鐘觀看一件作品並追蹤重量與抬升、五分鐘模仿一個姿勢再寫下變化；不以放鬆成功與否評分。",
+    "task": "選一件作品圖片；做三次慢呼吸，六分鐘找重量與抬升，模仿一個局部姿勢，最後寫下「哪裡變了、哪裡沒變」。",
+    "training": "連續五個工作日使用不同作品，記錄開始與結束時的重量位置、呼吸長度與最可持續的段落；只找規律，不評分情緒。",
+    "caseStudy": "【真實案例】Getty 於 2026 年介紹館內正念教育：Breathe Tour 是二十分鐘、以呼吸和單件作品慢看為核心；Moving Mindfully 透過作品姿勢探索身體。Art Impact Mindfulness 亦讓青少年以觀看、感受與動作練習把正念帶回日常。",
+    "sourceFact": "Getty 官方文章於 2026-05-20 發布，說明 Breathe Tour、Moving Mindfully 與青少年正念方案；Art Impact Mindfulness 官方頁指出計畫自 2022 年開始，持續與學校合作，以館員引導的 mindful looking 連結身心感受與日常生活。",
+    "coreHypothesis": "把目標從「立刻放鬆」改成觀察重量、抬升與呼吸，可降低自我評分並建立更可持續的下班轉場。",
+    "underlyingNeed": "人在工作與生活之間需要可感知、低門檻且不要求情緒立即改變的轉場儀式。",
+    "realConstraints": "二十分鐘練習不是醫療或心理治療；疼痛、創傷與行動能力需要替代姿勢；照顧與通勤可能中斷完整流程。",
+    "leverage": "重量—抬升—呼吸可重用於通勤後、創作前、睡前、會議後與展覽參訪中的身體校準。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 Getty News 正念教育文章與 Art Impact Mindfulness 官方頁；計畫說明與影像仍公開。",
+    "references": [
+      "https://www.getty.edu/news/mindfulness-education-programs-museum/",
+      "https://www.getty.edu/education/teen-programs/art-impact-mindfulness/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.getty.edu/iiif/image/a350bca5-6305-4105-9624-2c99b7c1eb0b/full/9504%2C/0/default.jpg",
+        "caption": "Keishia Gu 帶領 Moving Mindfully 練習，動作靈感來自 Rodin《Christ and Mary Magdalene》。",
+        "credit": "J. Paul Getty Trust；活動帶領 Keishia Gu；官方頁未另列攝影者",
+        "source": "https://www.getty.edu/news/mindfulness-education-programs-museum/",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】Getty 的 Breathe Tour 是二十分鐘呼吸與單件作品慢看；Moving Mindfully 與青少年方案以作品連結身體感受與動作。【策展推論】以身體線索取代放鬆成效可減少自我評分。【原創模擬】重量—抬升—呼吸三段式是 Curator OS 原創轉場。【查證日期】2026-12-14",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-participation-ocr-human-correction",
+    "date": "2026-12-14",
+    "category": "國際民眾參與實作",
+    "lens": "公民檔案、OCR 校正與可搜尋性",
+    "source": "U.S. National Archives 官方計畫｜Citizen Archivist",
+    "title": "當國家檔案館已能用 OCR 先產生文字時，民眾參與要如何從「重新打字」轉成標示機器錯誤、保留原貌與補上可搜尋線索，而不把自動文字誤當史料原文？",
+    "summary": "以美國國家檔案館 Citizen Archivist 的轉錄、標籤與註解任務為案例，設計可保留原貌、標記不確定字並回饋 OCR 錯誤的校正流程。",
+    "questions": [
+      "OCR 文字與掃描原件之間有哪些刪字、增字或錯字？",
+      "手寫、污損、版面分欄與舊字體各造成什麼錯誤？",
+      "轉錄者如何標示看不清的字，而不是猜測？",
+      "原始拼寫、標點與歧視性用語應保留到什麼程度？",
+      "標籤是來自文件證據，還是參與者的現代推測？",
+      "修改前後是否都能保留版本與編輯者紀錄？",
+      "第二位參與者如何複核高風險的人名、地名與日期？",
+      "哪些錯誤模式值得回饋給 OCR 系統或任務設計者？",
+      "搜尋便利與原件忠實衝突時，能否同時保存兩層文字？",
+      "社群貢獻如何被承認並回到公開檔案紀錄？"
+    ],
+    "strategy": "三層工作：第一層逐字對照原件，第二層用明確符號標記不確定與版面，第三層另加可搜尋的人名、地名與主題標籤；不在轉錄層補寫推測。",
+    "task": "選一頁公開掃描檔，將 OCR 與影像逐行比對；用三色標出刪字、增字與不確定字，並記錄一種反覆出現的機器錯誤模式。",
+    "training": "連續校正三頁不同媒材（印刷、打字、手寫），分別計算每百字錯誤、無法辨識字與需要第二人複核的專名數。",
+    "caseStudy": "【真實案例】美國國家檔案館 Citizen Archivist 邀請民眾轉錄、加標籤與註解。官方入門頁指出，OCR 可提供初始文字，但手寫內容尤其不完整，仍需要人眼校正後再發布或關閉任務。",
+    "sourceFact": "U.S. National Archives 官方頁將轉錄、標籤與註解列為 Citizen Archivist 的主要貢獻方式；轉錄指南明確提醒 OCR 特別難以準確辨識手寫文字，參與者需比對原件並修正。",
+    "coreHypothesis": "把民眾角色從重打全文改為錯誤分類、疑字標記與專名補充，能提高資料品質，也產生可改進 OCR 的結構化回饋。",
+    "underlyingNeed": "研究者需要可搜尋文字，同時必須保留史料原貌、不確定性與編輯責任。",
+    "realConstraints": "志工語言與古文字能力不一；影像可能模糊；敏感資訊需依館方規範處理；不能把現代推測寫入原始轉錄。",
+    "leverage": "三層校正可重用於地方文史、口述史字幕、家族檔案、館藏目錄與 AI 訓練資料清理。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 U.S. National Archives Citizen Archivist 與 Get Started Transcribing 官方頁；計畫與操作指南仍公開。",
+    "references": [
+      "https://www.archives.gov/citizen-archivist",
+      "https://www.archives.gov/citizen-archivist/get-started-transcribing"
+    ],
+    "photos": [
+      {
+        "url": "https://www.archives.gov/files/citizen-archivist/images/ca-slide1.png",
+        "caption": "Citizen Archivist 官方視覺：以歷史文件拼貼呈現民眾參與轉錄、標籤與檔案描述。",
+        "credit": "U.S. National Archives and Records Administration",
+        "source": "https://www.archives.gov/citizen-archivist",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】National Archives 邀請民眾轉錄、標籤與註解；官方說明 OCR 對手寫內容尤其不準，需要人眼校正。【策展推論】錯誤分類與疑字標記可同時提升檔案與 OCR 品質。【原創模擬】三色比對與三層流程是 Curator OS 原創實作。【查證日期】2026-12-14",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-pro-provenance-uncertainty-public-record",
+    "date": "2026-12-14",
+    "category": "專業策展人課題",
+    "lens": "來源研究、不確定性揭露與機構責任",
+    "source": "Smithsonian National Museum of Asian Art 官方研究｜Provenance Program",
+    "title": "當館藏來源鏈出現戰時轉手、失主不明或證據缺口時，策展人如何把「已知、推定、缺口與處置」同時公開，讓研究持續更新而不是把不確定性藏進權威語氣？",
+    "summary": "以 Smithsonian 將來源研究嵌入徵集、借展與展覽並持續更新紀錄為案例，建立可公開修訂的四層來源說明。",
+    "questions": [
+      "這件物件目前可證實的持有人、地點與日期是什麼？",
+      "哪些轉手只來自單一標籤、口述或未核實的交易紀錄？",
+      "1933 至 1945 年間是否存在所有權、地點或運輸缺口？",
+      "「沒有證據顯示非法」是否被誤寫成「已證明合法」？",
+      "館方應如何標示推定、爭議與未知，而不讓讀者誤以為同等確定？",
+      "哪些檔案、語言或跨國限制阻礙下一步查證？",
+      "是否已主動邀請原持有人家族、社群或其他機構補正？",
+      "新證據出現時，誰有權更新展標、網站與館藏紀錄？",
+      "若發現非法或不合倫理的取得線索，暫停展示與處置程序如何啟動？",
+      "觀眾如何看見研究進度、變更日期與仍未解決的問題？"
+    ],
+    "strategy": "以「可證實事實／有根據推定／證據缺口／處置與下一步」四層並列；每層附來源、查證日期與負責單位，任何新增證據都留下版本紀錄。",
+    "task": "選一件館藏或借展物件，做一張四欄來源帶：已知持有人、交易或移動證據、缺口、下一步查證；不得用推論補滿空白。",
+    "training": "連續比較三件物件的公開來源紀錄，將每個敘述標成原始檔案、二手研究、機構推定或未知，最後檢查展標是否混淆證據等級。",
+    "caseStudy": "【真實案例】Smithsonian National Museum of Asian Art 的 Provenance Program 將來源研究納入徵集、借展與展覽，並持續更新館藏紀錄；若研究發現非法或不合倫理的取得證據，館方會處理其法律與倫理狀態。Smithsonian Archives 的二戰來源研究指南亦要求針對 1933–1945 年間的所有權變動與缺口公開研究資訊。",
+    "sourceFact": "Smithsonian 官方說明把來源研究視為持續演進的工作，強調透明與問責；館藏、徵集、借展和展覽紀錄會隨新證據更新，並對非法或不合倫理取得線索採取處置。",
+    "coreHypothesis": "把證據等級與未知公開，會提高機構可信度，也讓外部研究者與受影響社群更容易補充資料。",
+    "underlyingNeed": "觀眾、原持有人與館方都需要可追溯、可修訂且不掩飾未知的所有權敘事。",
+    "realConstraints": "跨國檔案可能未數位化或受隱私、語言與法律限制；缺乏證據不等於合法；公開爭議需經法務與倫理程序且不得傷害當事人。",
+    "leverage": "四層來源說明可重用於館藏網站、展標、借展審查、徵集會議與研究交接。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 Smithsonian National Museum of Asian Art Provenance Program 與 Smithsonian Archives 二戰來源研究指南；兩頁均持續公開。",
+    "references": [
+      "https://asia.si.edu/research/provenance-program/",
+      "https://www.si.edu/spotlight/a-guide-to-provenance-research-at-the-archives-of-american-art/world-war-ii-era-provenance-research"
+    ],
+    "photos": [
+      {
+        "url": "https://ids.si.edu/ids/deliveryService?id=AAA-AAA_rorijame_47907&max_w=550",
+        "caption": "二戰後「Monuments Men」人員與工作者將尋回的畫作裝箱，呈現戰時流離文物的集中與返還工作。",
+        "credit": "Smithsonian Institution Archives / Archives of American Art；原頁未另列攝影者",
+        "source": "https://www.si.edu/spotlight/monuments-men/collectingpoints",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】Smithsonian 將來源研究納入徵集、借展與展覽，紀錄會隨新證據更新；二戰指南要求辨識 1933–1945 年所有權變動與缺口。【策展推論】公開證據層級能增加外部補正與信任。【原創模擬】四欄來源帶是 Curator OS 原創工具。【查證日期】2026-12-14",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-14-thinking-ai-label-fact-boundaries",
+    "date": "2026-12-14",
+    "category": "策展思考訓練",
+    "lens": "生成式 AI、展標治理與多語可及性",
+    "source": "The Metropolitan Museum of Art EmTech 官方研究｜Using AI to Customize Existing Content at Scale",
+    "title": "當 AI 能把同一張展標即時改寫成多語、兒童版或不同語氣時，策展團隊如何設計「不可增添的事實邊界」與抽樣複核，避免可及性擴張同時放大未經授權的詮釋？",
+    "summary": "以 The Met EmTech 的個人化展標與展廳導言原型為案例，拆開可改寫語氣與不可改寫事實，建立可追責的抽樣複核。",
+    "questions": [
+      "原始展標中哪些句子是已核實事實，哪些是策展判斷？",
+      "AI 被允許改變的是語言、長度、語氣還是內容範圍？",
+      "哪些專有名詞、年代、媒材與歸屬絕對不可推測？",
+      "兒童版是否在簡化時新增了原文沒有的因果或情緒？",
+      "多語版本由誰抽查，抽樣比例如何依風險提高？",
+      "無法由員工逐一審核的語言要如何標示與回報？",
+      "使用者是否清楚知道文字由 AI 生成或改寫？",
+      "錯誤回報能否追溯到模型、提示、來源文字與版本？",
+      "便利性與準確性衝突時，哪一項必須優先？",
+      "什麼情況應關閉生成，改用已核准的固定版本？"
+    ],
+    "strategy": "先把原文切成不可變事實、可簡化說法、需人工判斷三區；生成後以風險抽樣複核，所有新增形容詞、因果與背景都必須回指核准來源。",
+    "task": "取一張既有展標，生成一般版、兒童版與另一語言版；用螢光色標出每個新增形容詞、因果句與背景資訊，沒有核准來源者刪除或標成待審。",
+    "training": "用三件不同風險的作品重複測試，記錄每版新增事實數、人工修正數與無法判定數，據此設定低、中、高風險的複核比例。",
+    "caseStudy": "【真實案例】The Met EmTech 在 2026 年公開兩項 AI 原型：依使用者需求改寫既有展標，以及產生多語展廳導言。使用者測試肯定可及性，但館內同仁擔心準確度與語氣；團隊也指出，逐件審核約 36,000 件作品和 150 多種語言在人力上不可行。",
+    "sourceFact": "The Met EmTech 官方文章於 2026-04-21 發布，說明兩項原型、使用者測試與內部疑慮；展廳導言測試約三分之一受試者選擇非英語，文章同時承認規模化審核與責任歸屬尚未解決。",
+    "coreHypothesis": "先把生成權限限制在可改寫區，再以風險分級抽查，能在擴大語言與閱讀可及性時降低事實漂移。",
+    "underlyingNeed": "不同語言、年齡與閱讀需求的觀眾需要可理解內容，而館方仍須維持可追溯的知識責任。",
+    "realConstraints": "大型館藏與多語需求無法逐字人工核准；模型會產生未授權描述；低資源語言缺少審稿者；任何自動化都需清楚告知使用者。",
+    "leverage": "三區內容標記與風險抽樣可重用於展標、語音導覽、網站摘要、教育教材與客服回覆。",
+    "statusAsOf": "2026-12-14",
+    "latestUpdate": "2026-12-14 查證 The Met EmTech 官方文章；文章發布日為 2026-04-21，兩項原型及其限制仍公開可讀。",
+    "references": [
+      "https://lab.metmuseum.org/ai-to-customize-existing-content-at-scale-6ab2ceabe957"
+    ],
+    "photos": [
+      {
+        "url": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*2Fj2Sga_G50TqD48l8BBig.jpeg",
+        "caption": "The Met EmTech 個人化內容原型的使用者測試現場。",
+        "credit": "Photo by Chris Juan；EmTech at The Met",
+        "source": "https://lab.metmuseum.org/ai-to-customize-existing-content-at-scale-6ab2ceabe957",
+        "verified": "2026-12-14"
+      }
+    ],
+    "rawText": "【來源事實】The Met 測試個人化展標與多語展廳導言，受試者肯定可及性，員工則關切準確與語氣；全面審核在規模上不可行。【策展推論】內容分區與風險抽樣可降低事實漂移。【原創模擬】三區標記與複核比例是 Curator OS 原創方法。【查證日期】2026-12-14",
     "daily": true
   }
 ]
