@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "items": [
     {
-      "id": "daily-2026-12-14-family-live-drawing-without-comparison",
-      "case": "Getty Drawing Days：成人與孩子在 Getty Center 石材廣場趴地共同素描，呈現不限年齡的參與方式。",
+      "id": "daily-2026-12-15-family-abstract-shape-choice",
+      "case": "Joaquín Torres-García《Untitled Composition》：2026-12-15 NGA Sketchbook Club 的線上共畫作品。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://media.getty.edu/iiif/image/c872750d-9452-470f-9f0f-be387ca47a55/0%2C198%2C1920%2C1080/1920%2C/0/default.jpg",
-      "source": "https://www.getty.edu/calendar/getty-drawing-days/",
-      "credit": "J. Paul Getty Trust；官方頁未另列攝影者",
-      "caption": "Getty Drawing Days：成人與孩子在 Getty Center 石材廣場趴地共同素描，呈現不限年齡的參與方式。",
-      "checkedAt": "2026-12-14"
+      "image": "https://api.nga.gov/iiif/a8cc0df1-436a-487b-9aa4-77f65fcbaa1a__900/0%2C69%2C900%2C600/%21950%2C634/0/default.jpg",
+      "source": "https://www.nga.gov/calendar/sketchbook-club",
+      "credit": "National Gallery of Art, Washington；官方 IIIF 館藏影像",
+      "caption": "Joaquín Torres-García《Untitled Composition》：2026-12-15 NGA Sketchbook Club 的線上共畫作品。",
+      "checkedAt": "2026-12-15"
     },
     {
-      "id": "daily-2026-12-14-life-weight-lift-breath-transition",
-      "case": "Keishia Gu 帶領 Moving Mindfully 練習，動作靈感來自 Rodin《Christ and Mary Magdalene》。",
+      "id": "daily-2026-12-15-life-drawing-with-inner-critic",
+      "case": "Berthe Morisot《Spring Landscape》（約 1890/1891），NGA 正念繪畫文章用來提示以素描、呼吸與觀察接近風景。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://media.getty.edu/iiif/image/a350bca5-6305-4105-9624-2c99b7c1eb0b/full/9504%2C/0/default.jpg",
-      "source": "https://www.getty.edu/news/mindfulness-education-programs-museum/",
-      "credit": "J. Paul Getty Trust；活動帶領 Keishia Gu；官方頁未另列攝影者",
-      "caption": "Keishia Gu 帶領 Moving Mindfully 練習，動作靈感來自 Rodin《Christ and Mary Magdalene》。",
-      "checkedAt": "2026-12-14"
+      "image": "https://api.nga.gov/iiif/7fda3a6f-359a-4dc3-b85f-965338a21e13/full/%2C700/0/default.jpg",
+      "source": "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
+      "credit": "National Gallery of Art, Washington；Ailsa Mellon Bruce Collection；官方 IIIF 館藏影像",
+      "caption": "Berthe Morisot《Spring Landscape》（約 1890/1891），NGA 正念繪畫文章用來提示以素描、呼吸與觀察接近風景。",
+      "checkedAt": "2026-12-15"
     },
     {
-      "id": "daily-2026-12-14-participation-ocr-human-correction",
-      "case": "Citizen Archivist 官方視覺：以歷史文件拼貼呈現民眾參與轉錄、標籤與檔案描述。",
+      "id": "daily-2026-12-15-participation-impact-beyond-upload-count",
+      "case": "Europe at Work 民眾徵集日現場：參與者與工作人員共同檢視、記錄個人故事與物件。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://www.archives.gov/files/citizen-archivist/images/ca-slide1.png",
-      "source": "https://www.archives.gov/citizen-archivist",
-      "credit": "U.S. National Archives and Records Administration",
-      "caption": "Citizen Archivist 官方視覺：以歷史文件拼貼呈現民眾參與轉錄、標籤與檔案描述。",
-      "checkedAt": "2026-12-14"
+      "image": "https://pro.europeana.eu/thumbs/1240%C3%97600%C3%9780%C3%97c/Images/Communities/Impact/Impact%20Assessment%20Report%20Europe%20at%20Work%20lead.png",
+      "source": "https://pro.europeana.eu/post/impact-assessment-report-europe-at-work",
+      "credit": "Europeana Foundation／Europe at Work；官方頁未另列攝影者",
+      "caption": "Europe at Work 民眾徵集日現場：參與者與工作人員共同檢視、記錄個人故事與物件。",
+      "checkedAt": "2026-12-15"
     },
     {
-      "id": "daily-2026-12-14-pro-provenance-uncertainty-public-record",
-      "case": "二戰後「Monuments Men」人員與工作者將尋回的畫作裝箱，呈現戰時流離文物的集中與返還工作。",
+      "id": "daily-2026-12-15-pro-emergency-cart-first-response",
+      "case": "NPS Conserve O Gram 的輪式金屬應變物資櫃示意圖，強調器材可集中並快速移動。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://ids.si.edu/ids/deliveryService?id=AAA-AAA_rorijame_47907&max_w=550",
-      "source": "https://www.si.edu/spotlight/monuments-men/collectingpoints",
-      "credit": "Smithsonian Institution Archives / Archives of American Art；原頁未另列攝影者",
-      "caption": "二戰後「Monuments Men」人員與工作者將尋回的畫作裝箱，呈現戰時流離文物的集中與返還工作。",
-      "checkedAt": "2026-12-14"
+      "image": "https://www.nps.gov/subjects/museums/images/COG-21_2_fig2.png?maxwidth=1300&autorotate=false",
+      "source": "https://www.nps.gov/subjects/museums/conserve-o-gram-21-2-an-emergency-cart-for-salvaging-water-damaged-objects.htm",
+      "credit": "U.S. National Park Service, Museum Management Program",
+      "caption": "NPS Conserve O Gram 的輪式金屬應變物資櫃示意圖，強調器材可集中並快速移動。",
+      "checkedAt": "2026-12-15"
     },
     {
-      "id": "daily-2026-12-14-thinking-ai-label-fact-boundaries",
-      "case": "The Met EmTech 個人化內容原型的使用者測試現場。",
+      "id": "daily-2026-12-15-thinking-ai-reconstruction-evidence-boundary",
+      "case": "《夜巡》AI 重建版本：獨立重建板補出 1715 年被裁去的四側，使原始構圖比例可再次被研究。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*2Fj2Sga_G50TqD48l8BBig.jpeg",
-      "source": "https://lab.metmuseum.org/ai-to-customize-existing-content-at-scale-6ab2ceabe957",
-      "credit": "Photo by Chris Juan；EmTech at The Met",
-      "caption": "The Met EmTech 個人化內容原型的使用者測試現場。",
-      "checkedAt": "2026-12-14"
+      "image": "https://www.rijksmuseum.nl/asset/download/1a0c9825-488f-4749-ab4b-182128608f21/SK-C-5_VIS_Erdmann-neural-reconstruction.jpg?c=a62d25792b9ddad86e47e628f77cae2911b8bd2dcd41fdbb619447e02d249ee9",
+      "source": "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
+      "credit": "Rijksmuseum；Robert Erdmann／Operation Night Watch 團隊之神經網路重建",
+      "caption": "《夜巡》AI 重建版本：獨立重建板補出 1715 年被裁去的四側，使原始構圖比例可再次被研究。",
+      "checkedAt": "2026-12-15"
     }
   ]
 }
