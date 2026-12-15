@@ -5507,5 +5507,256 @@
       ],
       "reading": "門樓易成為集體定位點，尖峰人群卻會遮住低位標示。可用人群上方的導引配合地面分流，並在散場時實測既有街道能否維持通行。"
     }
+  },
+  {
+    "svg": "toronto-power-plant-waterfront",
+    "kind": "工業再生",
+    "t": "多倫多 The Power Plant｜從機房到水岸畫廊",
+    "sub": "多倫多，加拿大",
+    "data": "1926 年館舍原容納倉庫供暖及冷凍設備，後改作展覽空間，保留煙囪。",
+    "move": "以煙囪作為遠距辨識點，讓水岸行人找到文化入口。",
+    "take": "沿兩條接近路線標記看見煙囪、確認入口及停留的位置。",
+    "beats": [
+      "走上水岸",
+      "辨認煙囪",
+      "接近舊機房",
+      "進入展場",
+      "回到水岸"
+    ],
+    "link": "https://www.thepowerplant.org/learn-and-explore/features/contemporary-art-in-heritage-spaces-of-toronto",
+    "src": "The Power Plant",
+    "date": "2026-12-16",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Power_Plant_art_gallery_Toronto.jpeg/960px-Power_Plant_art_gallery_Toronto.jpeg",
+    "alt": "水岸畫廊的原機房外觀",
+    "credit": "Xavier Snelgrove｜CC BY-SA 2.5｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Power_Plant_art_gallery_Toronto.jpeg",
+    "system": {
+      "form": [
+        "水岸步道",
+        "磚造機房",
+        "展覽室"
+      ],
+      "route": [
+        "水岸接近",
+        "館前門檻",
+        "室內停留"
+      ],
+      "perception": [
+        "煙囪遠景",
+        "紅磚近景",
+        "室內作品"
+      ],
+      "reading": "煙囪高度使館舍能從水岸遠處辨認，但遠距地標無法說明從哪一側進入。可保留原構件作定位點，並在最後一個轉角補上可直接辨識的入口資訊。"
+    }
+  },
+  {
+    "svg": "london-science-making-modern-world",
+    "kind": "展示設計",
+    "t": "倫敦科學博物館｜《Making the Modern World》",
+    "sub": "倫敦，英國",
+    "data": "展覽透過交通工具、機械、分子模型等物件，呈現跨越約 250 年的科技轉變。",
+    "move": "用大型展品提供方位，以較小的物件解釋技術與日常生活的關係。",
+    "take": "為相鄰的一大一小兩件展品設計一道可用展品細節驗證的題目。",
+    "beats": [
+      "進廳看大件輪廓",
+      "沿通道前行",
+      "轉入近讀點",
+      "比較兩種尺度",
+      "退回主通道"
+    ],
+    "link": "https://collection.sciencemuseumgroup.org.uk/search/gallery/making-the-modern-world-gallery",
+    "src": "Science Museum Group",
+    "date": "2026-12-16",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Making_the_Modern_World_gallery_london_science_museum.JPG/960px-Making_the_Modern_World_gallery_london_science_museum.JPG",
+    "alt": "科技史展廳內的大型展品與通道，2012 年",
+    "credit": "Geni｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Making_the_Modern_World_gallery_london_science_museum.JPG",
+    "system": {
+      "form": [
+        "大型展品區",
+        "通行帶",
+        "細部讀解區"
+      ],
+      "route": [
+        "入口",
+        "主通道",
+        "側向近讀",
+        "回到主通道"
+      ],
+      "perception": [
+        "遠距輪廓",
+        "近讀構件",
+        "跨件比較"
+      ],
+      "reading": "大型器物讓觀眾容易確定位置，卻也會搶走小物件的注意。讓大件和小件共同回答一個問題，並提供短暫停留的空間，能把辨向轉成主動閱讀。"
+    }
+  },
+  {
+    "svg": "salisbury-cathedral-nave",
+    "kind": "歷史建築",
+    "t": "索爾茲伯里主教座堂｜中殿柱列與長軸",
+    "sub": "索爾茲伯里，英國",
+    "data": "座堂平面具有由中殿通向交叉部的長軸，室內柱列形成連續跨間。",
+    "move": "以跨間為步行節拍，選擇正軸與側廊兩條觀看路徑。",
+    "take": "從相同高度各拍一張正軸和側視照片，記錄兩條路徑能看見的構件。",
+    "beats": [
+      "跨過入口",
+      "沿長軸前進",
+      "在一跨短停",
+      "轉向側廊",
+      "回望中殿"
+    ],
+    "link": "https://collections.salisburycathedral.org.uk/im.252-178",
+    "src": "Salisbury Cathedral 館藏檔案",
+    "date": "2026-12-16",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Salisbury_Cathedral%2C_Nave.jpg/960px-Salisbury_Cathedral%2C_Nave.jpg",
+    "alt": "從入口上方望向中殿柱列與長軸",
+    "credit": "Gaius Cornelius｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Salisbury_Cathedral,_Nave.jpg",
+    "system": {
+      "form": [
+        "中殿長軸",
+        "柱列跨間",
+        "側廊"
+      ],
+      "route": [
+        "入口",
+        "中殿",
+        "交叉部",
+        "側廊"
+      ],
+      "perception": [
+        "遠端焦點",
+        "拱券節奏",
+        "側向框景"
+      ],
+      "reading": "連續柱跨讓人感到方向和距離，但把講解集中在正軸容易阻塞通行。可把團體停點放在獲准使用的側向空間，從斜角比較柱列和中殿的節奏。"
+    }
+  },
+  {
+    "svg": "naoshima-new-museum-skylit-stair",
+    "kind": "地下光庭",
+    "t": "直島新美術館｜通往地下展間的天光樓梯",
+    "sub": "直島，日本",
+    "data": "安藤忠雄設計的直島新美術館，以採天光的樓梯間串接地面與地下樓層，展間分布於兩側。",
+    "move": "用同一條亮軸維持上下層的方向感，進展間再切換觀看節奏。",
+    "take": "在剖面標出地下樓層可見的光源與轉向點，也測試搭電梯後的辨向。",
+    "beats": [
+      "自地面進館",
+      "辨認亮軸",
+      "沿樓梯下降",
+      "側轉進入展間",
+      "回到樓梯間定位"
+    ],
+    "link": "https://benesse-artsite.jp/en/art/nnmoa.html",
+    "src": "Benesse Art Site Naoshima",
+    "date": "2026-12-16",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Naoshima_New_Museum_Void_2025.jpg/960px-Naoshima_New_Museum_Void_2025.jpg",
+    "alt": "直島新美術館的挑空空間實景",
+    "credit": "Fotointheworld｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Naoshima_New_Museum_Void_2025.jpg",
+    "system": {
+      "form": [
+        "地面入口",
+        "天窗樓梯間",
+        "地下展間"
+      ],
+      "route": [
+        "入口",
+        "下行",
+        "側轉展間",
+        "回到主軸"
+      ],
+      "perception": [
+        "頂部天光",
+        "沿軸向下",
+        "展間門檻"
+      ],
+      "reading": "連續的樓梯間讓地下參觀仍有可辨識的方向，光量卻會隨深度與天候改變。可在各層出口提供一致的方位線索，並在轉入控光展間前設短暫的明暗過渡。"
+    }
+  },
+  {
+    "svg": "morgan-library-central-court",
+    "kind": "光線與典藏",
+    "t": "摩根圖書館與博物館｜採光中庭與展室",
+    "sub": "紐約，美國",
+    "data": "Renzo Piano 的擴建以鋼構玻璃量體連接歷史建築，中央庭院由玻璃屋頂引入日光。",
+    "move": "讓中庭擔任方向與休息的參照，藏品展示則在各室處理光曝露。",
+    "take": "在平剖面分別標記停留、辨向及作品所需照度，測試入室後是否能立即讀標籤。",
+    "beats": [
+      "進入中庭",
+      "選定展室",
+      "跨過明暗門檻",
+      "近讀藏品",
+      "回中庭定位"
+    ],
+    "link": "https://www.themorgan.org/architecture",
+    "src": "The Morgan Library & Museum",
+    "date": "2026-12-16",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Morgan_Central_Court_Atrium.jpg/960px-Morgan_Central_Court_Atrium.jpg",
+    "alt": "中央庭院與上方玻璃構架",
+    "credit": "Purpleturtle52-KH｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Morgan_Central_Court_Atrium.jpg",
+    "system": {
+      "form": [
+        "玻璃屋頂",
+        "中央庭院",
+        "周邊館舍"
+      ],
+      "route": [
+        "入口",
+        "庭院選路",
+        "展室",
+        "回庭院"
+      ],
+      "perception": [
+        "頂光定位",
+        "門檻過渡",
+        "近讀面"
+      ],
+      "reading": "亮庭院降低多棟建築間的迷向，也可能放大進入低照度展示區時的視覺落差。可用較柔和的門檻照明和可控展櫃，兼顧辨向與紙質文物的光曝露。"
+    }
+  },
+  {
+    "svg": "aarhus-sculpture-by-the-sea-tangkrogen",
+    "kind": "地方藝術祭",
+    "t": "奧胡斯海岸雕塑展｜從 Tangkrogen 到 Ballehage",
+    "sub": "奧胡斯，丹麥",
+    "data": "奧胡斯市檔案記錄，歷史上的 Sculpture by the Sea 沿奧胡斯灣海岸布展，路段由 Tangkrogen 延伸至 Ballehage。",
+    "move": "以沿岸的地景變化決定展點間距與休息點，而非依物件數量均分。",
+    "take": "沿海岸實走，記錄風向、停靠處與作品首次可見位置，再排定展點順序。",
+    "beats": [
+      "到達 Tangkrogen",
+      "取得路線",
+      "沿岸找到展點",
+      "在轉折停留",
+      "抵達 Ballehage"
+    ],
+    "link": "https://www.aarhusarkivet.dk/events/109219",
+    "src": "奧胡斯市檔案館",
+    "date": "2026-12-16",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tangkrogen.jpg/960px-Tangkrogen.jpg",
+    "alt": "歷史雕塑展路線起點 Tangkrogen 場址全景",
+    "credit": "Villy Fink Isaksen｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Tangkrogen.jpg",
+    "system": {
+      "form": [
+        "起點公園",
+        "海岸路段",
+        "終段海灘"
+      ],
+      "route": [
+        "集合",
+        "沿岸行走",
+        "停看",
+        "終段離場"
+      ],
+      "perception": [
+        "開闊遠景",
+        "作品與海平線",
+        "近距停看"
+      ],
+      "reading": "海平線提供連續的方向感，風勢或路面條件會縮短停留。可在開闊展點之間安排避風與可折返的位置，讓不同步行能力的觀眾各自完成一段路線。"
+    }
   }
 ]
