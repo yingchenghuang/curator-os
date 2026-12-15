@@ -35523,5 +35523,241 @@
     ],
     "rawText": "【來源事實】NGA 正念繪畫文章提供姿勢、五秒吸吐、握筆覺察與多種實驗提示，並把嘗試本身視為成功。【策展推論】把評量從成品移到注意力可削弱自我批評。【原創模擬】十分鐘不評分流程與七日記錄為 Curator OS 原創轉譯。【查證日期】2026-12-15",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-16-pro-wildfire-recovery-reopening-gate",
+    "date": "2026-12-16",
+    "category": "專業策展人課題",
+    "lens": "災後復原、跨部門協作與重新開館門檻",
+    "source": "Getty 官方報導｜Reopening the Getty Villa Museum after the Palisades Fire",
+    "title": "當野火沒有燒進館舍，灰燼、停水與受污染表面仍使美術館停擺，策展與維護團隊如何把「作品無重大損傷」轉成可開館的清潔、檢測、修復與復盤流程？",
+    "summary": "以 Getty Villa 在 2025 年 Palisades Fire 後五個月的復原為案例，把重新開館拆成公用系統、環境安全、建築設備、壁畫處理與人員訓練五道門檻。",
+    "questions": [
+      "「建築無重大損傷」與「可安全開館」之間還差哪些證據？",
+      "停水、停氣或過濾系統受影響時，哪一項必須先恢復？",
+      "灰燼清理前需要哪些環境檢測與主管機關確認？",
+      "屋頂、道路、庭院、噴泉與展廳應由誰分區負責？",
+      "哪些表面只能由專業修復人員處理，不能交給一般清潔？",
+      "攝影、紀錄與樣本如何保留災前、災後與處理後差異？",
+      "消防、保全、空調與灑水系統以什麼證據判定恢復功能？",
+      "工作人員需要哪些自保訓練，而不是被訓練成消防員？",
+      "重新開館可否分階段，哪些區域或日數應先受限？",
+      "復盤結果如何更新應變計畫、採購清單與下次演練？"
+    ],
+    "strategy": "建立五道重新開館門檻：公用系統恢復、環境安全確認、建築設備測試、館藏與裝飾表面處理、人員與營運演練。每道門檻列出責任人、證據、未通過時的停止條件。",
+    "task": "畫一張館舍災後復原圖，列出公用系統、環境檢測、設備、作品／表面、人員五欄；每欄寫一項必須取得的證據與一項未通過就不能開館的條件。",
+    "training": "用桌上推演模擬「作品沒燒到但停水、灰燼覆蓋戶外、空調待確認」；讓策展、修復、設施與營運四個角色各自提出開館條件，再找出責任空白。",
+    "caseStudy": "【真實案例】Getty Villa 在 2025-01-07 Palisades Fire 期間啟動緊急程序，建築未遭重大損傷，但場地被煙灰覆蓋且公用系統受影響。館方先恢復水、瓦斯等系統，完成環境安全檢測與多階段清理，檢查過濾、消防、保全等設備，並由修復人員處理 Outer Peristyle 壁畫；五個月後於 2025-06-27 分階段重新開館。",
+    "sourceFact": "Getty 官方於 2025-06-24 說明：火災後先恢復公用系統，灰燼清理前進行環境測試並與政府機關協作，之後檢查過濾、消防、保全等系統與戶外壁畫。",
+    "coreHypothesis": "把重新開館定義成多道證據門檻，而非單一「作品沒受損」判斷，能降低二次污染、人員暴露與設備失效風險。",
+    "underlyingNeed": "機構需要在公共期待、營運壓力與保存安全之間，建立所有部門都能看懂並共同簽認的恢復標準。",
+    "realConstraints": "災後環境可能仍有危害；公用系統與外部主管機關進度不由館方完全控制；專業修復與清理人力有限；部分區域可能只能分階段開放。",
+    "leverage": "五道重新開館門檻可重用於野火、水災、地震、停電、空污與大型工程後的博物館復原。",
+    "statusAsOf": "2026-12-16",
+    "latestUpdate": "2026-12-16 回查 Getty 官方報導；文章、復原流程與現場照片仍可公開存取。",
+    "references": [
+      "https://www.getty.edu/news/reopening-the-getty-villa-museum-after-the-palisades-fire/",
+      "https://www.getty.edu/projects/disaster-preparedness-response/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.getty.edu/iiif/image/d13f3a04-1a36-4b44-be35-e1d27f29bbaa/full/9504%2C/0/default.jpg",
+        "caption": "Getty Villa Outer Peristyle 壁畫災後清潔：修復人員以海綿處理野火後累積的灰塵與污垢。",
+        "credit": "Getty；照片 © 2025 Zebala & Partners Art Conservation",
+        "source": "https://www.getty.edu/news/reopening-the-getty-villa-museum-after-the-palisades-fire/",
+        "verified": "2026-12-16"
+      }
+    ],
+    "rawText": "【來源事實】Getty Villa 火災後雖無重大建築損傷，仍需恢復公用系統、檢測灰燼、清理場地、檢查設備並修復壁畫後才分階段開館。【策展推論】重新開館應採多道證據門檻。【原創模擬】五欄復原圖與桌上推演為 Curator OS 原創方法。【查證日期】2026-12-16",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-16-thinking-blue-venus-minimal-intervention",
+    "date": "2026-12-16",
+    "category": "策展思考訓練",
+    "lens": "修復倫理、樣本測試與最小介入",
+    "source": "The Metropolitan Museum of Art 官方研究｜Preserving the Immaterial",
+    "title": "當修復 Yves Klein 的藍色表面既要消除最顯眼缺損、又不能以不可逆全面重噴取代原材，策展人如何把樣本測試、局部處理與倫理界線一起公開？",
+    "summary": "以 The Met 2026 年公布的《Blue Venus》研究為案例，練習把視覺完整、原材保存、不可逆性與藝術家意圖拆成可比較的決策矩陣。",
+    "questions": [
+      "觀眾認為的「完整藍色」與原件材料完整是否相同？",
+      "哪些刮痕、壓痕與缺損真正阻礙展示，哪些可保留？",
+      "全面重噴能改善什麼，又會永久失去哪些證據？",
+      "為什麼必須先在仿製圓頂與色樣上測試？",
+      "目測配色與儀器分析各有哪些限制？",
+      "老化後的原始 I.K.B. 與新配方為何不會完全相同？",
+      "局部溶劑處理可能造成哪些水痕、滴痕或表面變化？",
+      "處理前後影像如何避免只宣傳「變漂亮」？",
+      "藝術家原意、材料真實與當代展示需求發生衝突時，誰決定？",
+      "未來新技術出現時，今日處理是否仍可辨識、再評估或撤回？"
+    ],
+    "strategy": "建立四欄決策矩陣：視覺干擾、原材損失、不可逆程度、未來再處理能力；每個方案必須先以仿製樣本測試，並保留未採用方案與失敗結果。",
+    "task": "挑一個有表面缺損的物件照片，提出「不處理、局部處理、全面重作」三案；用四欄矩陣評分，最後寫出一條不可跨越的倫理界線。",
+    "training": "用同一張處理前後圖分別寫成宣傳稿與修復紀錄；比較兩者刪掉了哪些不確定性，再把缺少的測試與風險補回展示文字。",
+    "caseStudy": "【真實案例】The Met 於 2026-09-22 公布對 Yves Klein《Blue Venus》的研究。團隊以八個月研究與仿製樣本測試比較全面重噴與局部處理；因重噴不可逆，最終選擇精細的局部溶劑與補色處理，降低最干擾視覺的損傷，同時保留大部分原始材料。",
+    "sourceFact": "The Met 官方說明《Blue Venus》為石膏鑄件外覆 I.K.B.；其鬆散、霧面顏料層極脆弱。研究團隊在樣本上測試後，因全面重噴具不可逆性而採局部處理。",
+    "coreHypothesis": "把未採用方案、樣本測試與不可逆風險一同展示，能讓觀眾理解修復是可辯論的證據決策，而非單純把作品變新。",
+    "underlyingNeed": "觀眾、研究者與未來修復者需要同時看見視覺改善的理由，以及原材、失敗測試與倫理界線。",
+    "realConstraints": "I.K.B. 表面極易受濕度、摩擦與溶劑影響；老化材料與新材料不會完全一致；部分判斷只能目測；藝術家已逝且版本關係複雜。",
+    "leverage": "四欄矩陣可重用於漆藝、壁畫、公共藝術補色、建築外牆與數位重建的處理決策。",
+    "statusAsOf": "2026-12-16",
+    "latestUpdate": "2026-12-16 回查 The Met 2026-09-22 官方研究；完整文章、測試影像與處理前後照片仍公開。",
+    "references": [
+      "https://www.metmuseum.org/essays/object-conservation-ethical-technical-treatment-yves-klein-blue-venus-sculpture",
+      "https://www.metmuseum.org/art/collection/search/481306"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.sanity.io/images/cctd4ker/production/f27375a36f73fe8c590bbb00e24ff6f9ef9a21b1-5120x2975.jpg?auto=format&fit=max&q=75&w=3840",
+        "caption": "仿製 I.K.B. 石膏圓頂的模擬缺損處理前後比較，用於評估局部補色與表面反應。",
+        "credit": "The Metropolitan Museum of Art；James Hughes／Objects Conservation；官方文章影像",
+        "source": "https://www.metmuseum.org/essays/object-conservation-ethical-technical-treatment-yves-klein-blue-venus-sculpture",
+        "verified": "2026-12-16"
+      }
+    ],
+    "rawText": "【來源事實】The Met 以八個月研究與仿製樣本比較處理方法，因全面重噴不可逆而選擇局部處理，保存多數原材。【策展推論】公開未採用方案能讓修復倫理可被檢視。【原創模擬】四欄決策矩陣與雙版本文字訓練為 Curator OS 原創方法。【查證日期】2026-12-16",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-16-participation-transcription-shared-knowledge",
+    "date": "2026-12-16",
+    "category": "國際民眾參與實作",
+    "lens": "數位志工、品質審核與知識共製",
+    "source": "Smithsonian Transcription Center 官方｜About Us 與 FAQ",
+    "title": "當數位志工已完成逾 164 萬頁逐字稿，機構如何把群眾參與從無償輸入文字，轉成可學習、可審核、可追蹤貢獻且能改善搜尋與無障礙的共同知識生產？",
+    "summary": "以 Smithsonian Transcription Center 自 2013 年運作的數位志工平台為案例，把任務選擇、難度支持、逐字與審核、可發現性及社群回饋設計成完整參與循環。",
+    "questions": [
+      "志工是否能自由選擇主題、時間與任務難度？",
+      "匿名參與與註冊帳號各能做什麼，差異是否清楚？",
+      "逐字、翻譯、標記與審核的角色是否被混淆？",
+      "初學者面對難辨手寫時能取得哪些具體支援？",
+      "一頁文字由誰複核，爭議如何保留與解決？",
+      "完成數量之外，如何衡量搜尋、閱讀與無障礙改善？",
+      "志工能否看見自己的貢獻後來被誰使用？",
+      "非英語材料與語言能力如何被辨識而不排除參與者？",
+      "機構如何承認無償勞動、分享決策並回饋社群？",
+      "什麼證據會顯示平台只取得免費勞力而沒有形成共同學習？"
+    ],
+    "strategy": "設計六步循環：自選任務、難度說明、操作教學、同儕／機構審核、成果回到典藏、貢獻者回饋；每一步至少有一項退出權與可觀察品質指標。",
+    "task": "選一份兩頁手稿，建立「新手逐字—第二人審核—爭議標記—可搜尋成果—回饋貢獻者」五步流程，並寫下每一步的責任人與停止條件。",
+    "training": "找三位參與者各處理同一小段難辨手寫；比較分歧字詞、所需時間與求助點，據此修正教學，而不是只統計完成頁數。",
+    "caseStudy": "【真實案例】Smithsonian Transcription Center 自 2013 年建立數位志工社群，讓任何有網路的人逐字 Smithsonian 典藏；志工可匿名參與，14 歲以上可建立帳號以追蹤活動及審核。2026-12-16 官方頁顯示已完成 16,771 個專案、1,647,983 頁逐字稿，並有 112,050 位數位志工。",
+    "sourceFact": "Smithsonian 官方將平台定位為數位志工與群眾協作，逐字成果使文件可全文搜尋並提高可發現性與使用；FAQ 明確區分逐字與翻譯，並提供歷史手寫辨識與難度選擇建議。",
+    "coreHypothesis": "當志工能選擇、學習、審核並看見成果用途時，群眾逐字才更接近共同知識生產，而非把隱形勞動外包。",
+    "underlyingNeed": "機構需要擴大典藏可發現性與無障礙；參與者需要自主、技能成長、品質回饋與可辨識的公共貢獻。",
+    "realConstraints": "原始手稿難度不一；審核需要時間；非英語能力分布不均；個人帳號與匿名參與的功能不同；完成量不能單獨代表品質或社群福祉。",
+    "leverage": "六步參與循環可重用於口述歷史校對、地方照片標註、公共藝術資料庫、地圖共製與數位館藏整理。",
+    "statusAsOf": "2026-12-16",
+    "latestUpdate": "2026-12-16 回查 Smithsonian 官方 About 與 FAQ；即時統計為 16,771 個完成專案、1,647,983 頁、112,050 位數位志工。",
+    "references": [
+      "https://transcription.si.edu/about",
+      "https://transcription.si.edu/faqs",
+      "https://transcription.si.edu/instructions"
+    ],
+    "photos": [
+      {
+        "url": "https://transcription.si.edu/sites/default/files/2026-08/sla-about-header.jpg",
+        "caption": "Smithsonian 1925 年信箋影像，作為 Transcription Center「About Us」頁首案例，呈現志工需逐字辨識的歷史文件形式。",
+        "credit": "Smithsonian Institution Archives；Walter Rathbone Bacon Traveling Scholarship Expeditions to the East and West Coasts of South America, 1925–1927",
+        "source": "https://transcription.si.edu/about",
+        "verified": "2026-12-16"
+      }
+    ],
+    "rawText": "【來源事實】Smithsonian Transcription Center 自 2013 年運作，官方即時頁顯示逾 164 萬頁、16,771 個完成專案與 112,050 位數位志工；逐字可改善全文搜尋與可發現性。【策展推論】選擇權、教學、審核與成果回饋能把輸入工作轉為共同知識生產。【原創模擬】六步循環與三人分歧測試為 Curator OS 原創方法。【查證日期】2026-12-16",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-16-family-story-to-process",
+    "date": "2026-12-16",
+    "category": "親子觀展訓練",
+    "lens": "故事轉譯、藝術家過程與幼兒選擇",
+    "source": "Museum of Modern Art 官方｜Family Programs",
+    "title": "當兩歲以上孩子在三十分鐘故事時間裡同時聽、說、移動與創作，成人如何用「藝術家的過程」取代成品評分，讓孩子把故事轉成自己的材料選擇？",
+    "summary": "以 MoMA 2026-12-16 Family Story Time 的「Artist’s Process」主題為案例，設計故事、動作、材料與孩子決策相互轉換的短流程。",
+    "questions": [
+      "故事中哪一個動作、聲音或顏色最先吸引孩子？",
+      "成人能否先問孩子想重複哪一段，而不解釋寓意？",
+      "故事角色做決定前經歷了哪些嘗試？",
+      "孩子想用身體、聲音、線條還是材料回應？",
+      "兩歲孩子與較大孩子需要不同長度與選項嗎？",
+      "材料若只有紙與一種工具，如何仍保有選擇？",
+      "成人能否描述孩子的過程，而不是說作品漂亮？",
+      "孩子改變主意時，活動是否允許拆掉、重畫或停下？",
+      "故事、觀看與製作三段之間需要哪一個轉場動作？",
+      "結束時孩子能否說出或指認自己做過的一個選擇？"
+    ],
+    "strategy": "採四段式：聽一段、選一個動作、試一種材料、說出一次改變；成人只描述動作與選擇，不替孩子命名作品意義。",
+    "task": "選一本短繪本，只讀一頁；請孩子挑一個動作做三次，再從兩種材料中選一種留下痕跡，最後成人只說「我看到你先……後來改成……」。",
+    "training": "連續三次記錄孩子主動選擇次數、成人評價成品次數與活動中途改變次數；每次只減少一種成人指令。",
+    "caseStudy": "【真實案例】MoMA Family Programs 頁列出 2026-12-16 的 Family Story Time，適合 2 歲以上、時長 10:30–11:00。活動以故事引發思考、對話、動作與創作，再探索材料、動作、色彩或形狀；本月主題為「Artist’s Process」。",
+    "sourceFact": "MoMA 官方說明 Family Story Time 每週以新故事慶祝創意與想像，並以相關活動連結材料、動作、色彩或形狀；2026-12-16 場次為三十分鐘且面向 2 歲以上。",
+    "coreHypothesis": "若成人把焦點放在孩子如何選擇、嘗試與改變，而不是成品是否漂亮，幼兒能更容易把故事轉成自己的創作語言。",
+    "underlyingNeed": "孩子需要短、可動、可停、可改變的多感官學習；成人需要不以答案與讚美控制創作的具體語句。",
+    "realConstraints": "幼兒注意力與語言能力差異大；部分孩子不願分享或觸碰材料；現場人數、噪音與感官需求可能影響參與；作品不得被觸碰。",
+    "leverage": "四段式可重用於繪本、親子觀展、公共藝術散步、睡前故事與教室暖身。",
+    "statusAsOf": "2026-12-16",
+    "latestUpdate": "2026-12-16 查證 MoMA 官方 Family Programs 頁；當日仍列 Family Story Time，主題為 Artist’s Process。",
+    "references": [
+      "https://www.moma.org/m/family-programs",
+      "https://www.moma.org/visit/families"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.sanity.io/images/476nwnl9/production/583083c34f6568d3f29236a90daae13fef0d54f9-2000x1334.jpg",
+        "caption": "MoMA Family Story Time 官方活動影像：帶領者以繪本、對話與動作連結親子創作。",
+        "credit": "The Museum of Modern Art；官方 Family Programs 頁未另列攝影者",
+        "source": "https://www.moma.org/m/family-programs",
+        "verified": "2026-12-16"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 2026-12-16 Family Story Time 適合 2 歲以上，三十分鐘內以故事連結思考、對話、動作與材料探索，本月主題為 Artist’s Process。【策展推論】描述選擇與改變能降低成品評價對幼兒的控制。【原創模擬】四段式與三次記錄為 Curator OS 原創練習。【查證日期】2026-12-16",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-16-life-five-minute-slow-looking",
+    "date": "2026-12-16",
+    "category": "人生策展課題",
+    "lens": "慢看、注意力與暫緩判斷",
+    "source": "Museum of Modern Art 官方路徑｜Slow Looking",
+    "title": "當你在快速生活裡只看見結論與標籤，如何用五分鐘慢看一件作品，先記錄視線、身體與情緒移動，再決定它對你意味著什麼？",
+    "summary": "以 MoMA Slow Looking 路徑為案例，將觀看拆成視線軌跡、形式描述、身體感、情緒命名與延後解釋五分鐘練習。",
+    "questions": [
+      "第一秒視線停在哪裡，五分鐘後是否改變？",
+      "你能否先寫顏色、線條與位置，而不急著解釋？",
+      "眼睛沿著重複形狀移動時是穩定、跳躍還是卡住？",
+      "靠近、退後、遮住一眼或傾斜頭部會改變什麼？",
+      "作品讓身體出現緊、鬆、冷、熱或想移動的感覺嗎？",
+      "哪個細節因停留更久才被看見？",
+      "閱讀標籤前後，你的注意力被帶向哪裡？",
+      "你最想快速下的結論是什麼，能否暫緩一分鐘？",
+      "哪種情緒來自作品，哪種可能來自今天的自己？",
+      "離開前，你能留下哪一個仍未回答的問題？"
+    ],
+    "strategy": "五分鐘分段：一分鐘追蹤視線、一分鐘描述形式、一分鐘改變觀看位置、一分鐘命名身體與情緒、一分鐘才閱讀標籤並寫下差異。",
+    "task": "選眼前一件作品或照片，設五分鐘計時；前四分鐘禁止查資料，只記錄視線、形式、位置與身體感，最後一分鐘才讀標籤並寫一句「它改變／沒有改變我的哪個判斷」。",
+    "training": "連續五天各慢看一件作品，固定記錄第一眼、第三分鐘與讀標籤後的三次判斷；只比較注意力如何移動，不評作品好壞。",
+    "caseStudy": "【真實案例】MoMA 的 Slow Looking 官方路徑選擇多件館藏，引導觀眾追蹤線條、形狀、材質、身體姿勢、想像聲音與情緒。官方建議先設五分鐘，暫時放下牆標，從不同距離與角度觀看，並不帶評判地注意身體感受。",
+    "sourceFact": "MoMA 官方將 Slow Looking 定義為以多種感官經驗藝術、鍛鍊觀察、處理、關聯與形成個人意義的方法，並提供五分鐘計時、描述筆記、改變視角與暫緩閱讀牆標等提示。",
+    "coreHypothesis": "把解釋延後並記錄注意力移動，能讓人區分第一反應、身體感與後來知識，減少用標籤取代觀看。",
+    "underlyingNeed": "人在快速工作與資訊環境中需要一個短、無需專業、可恢復感官與自主判斷的注意力練習。",
+    "realConstraints": "慢看不能替代心理或醫療照護；部分作品與空間無法靠近或繞行；視覺或感官需求需要口述、觸覺模型或其他替代入口。",
+    "leverage": "五分鐘慢看可重用於建築、公共藝術、材料樣本、攝影紀錄、工作簡報與日常環境觀察。",
+    "statusAsOf": "2026-12-16",
+    "latestUpdate": "2026-12-16 回查 MoMA 官方 Slow Looking 路徑；作品清單、館內位置與練習提示仍公開。",
+    "references": [
+      "https://www.moma.org/visit/itineraries/slow-looking",
+      "https://www.moma.org/calendar/events/9172"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/p/sa/Wade_Guyton_Untitled.jpg",
+        "caption": "Wade Guyton《Untitled》：MoMA Slow Looking 路徑以重複 X、噴墨暈染與觀看軌跡引導觀眾延長停留。",
+        "credit": "The Museum of Modern Art；Wade Guyton，Fund for the Twenty-First Century；官方 Slow Looking 影像",
+        "source": "https://www.moma.org/visit/itineraries/slow-looking",
+        "verified": "2026-12-16"
+      }
+    ],
+    "rawText": "【來源事實】MoMA Slow Looking 提供五分鐘計時、暫緩閱讀牆標、描述筆記、變換角度與注意身體感等方法。【策展推論】延後解釋可區分第一反應與知識影響。【原創模擬】五分鐘分段與五日記錄為 Curator OS 原創轉譯。【查證日期】2026-12-16",
+    "daily": true
   }
 ]
