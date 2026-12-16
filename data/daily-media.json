@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "items": [
     {
-      "id": "daily-2026-12-15-family-abstract-shape-choice",
-      "case": "Joaquín Torres-García《Untitled Composition》：2026-12-15 NGA Sketchbook Club 的線上共畫作品。",
+      "id": "daily-2026-12-16-family-story-to-process",
+      "case": "MoMA Family Story Time 官方活動影像：帶領者以繪本、對話與動作連結親子創作。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://api.nga.gov/iiif/a8cc0df1-436a-487b-9aa4-77f65fcbaa1a__900/0%2C69%2C900%2C600/%21950%2C634/0/default.jpg",
-      "source": "https://www.nga.gov/calendar/sketchbook-club",
-      "credit": "National Gallery of Art, Washington；官方 IIIF 館藏影像",
-      "caption": "Joaquín Torres-García《Untitled Composition》：2026-12-15 NGA Sketchbook Club 的線上共畫作品。",
-      "checkedAt": "2026-12-15"
+      "image": "https://cdn.sanity.io/images/476nwnl9/production/583083c34f6568d3f29236a90daae13fef0d54f9-2000x1334.jpg",
+      "source": "https://www.moma.org/m/family-programs",
+      "credit": "The Museum of Modern Art；官方 Family Programs 頁未另列攝影者",
+      "caption": "MoMA Family Story Time 官方活動影像：帶領者以繪本、對話與動作連結親子創作。",
+      "checkedAt": "2026-12-16"
     },
     {
-      "id": "daily-2026-12-15-life-drawing-with-inner-critic",
-      "case": "Berthe Morisot《Spring Landscape》（約 1890/1891），NGA 正念繪畫文章用來提示以素描、呼吸與觀察接近風景。",
+      "id": "daily-2026-12-16-life-five-minute-slow-looking",
+      "case": "Wade Guyton《Untitled》：MoMA Slow Looking 路徑以重複 X、噴墨暈染與觀看軌跡引導觀眾延長停留。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://api.nga.gov/iiif/7fda3a6f-359a-4dc3-b85f-965338a21e13/full/%2C700/0/default.jpg",
-      "source": "https://www.nga.gov/stories/articles/mindful-drawing-activities-embrace-experimentation",
-      "credit": "National Gallery of Art, Washington；Ailsa Mellon Bruce Collection；官方 IIIF 館藏影像",
-      "caption": "Berthe Morisot《Spring Landscape》（約 1890/1891），NGA 正念繪畫文章用來提示以素描、呼吸與觀察接近風景。",
-      "checkedAt": "2026-12-15"
+      "image": "https://www.moma.org/d/p/sa/Wade_Guyton_Untitled.jpg",
+      "source": "https://www.moma.org/visit/itineraries/slow-looking",
+      "credit": "The Museum of Modern Art；Wade Guyton，Fund for the Twenty-First Century；官方 Slow Looking 影像",
+      "caption": "Wade Guyton《Untitled》：MoMA Slow Looking 路徑以重複 X、噴墨暈染與觀看軌跡引導觀眾延長停留。",
+      "checkedAt": "2026-12-16"
     },
     {
-      "id": "daily-2026-12-15-participation-impact-beyond-upload-count",
-      "case": "Europe at Work 民眾徵集日現場：參與者與工作人員共同檢視、記錄個人故事與物件。",
+      "id": "daily-2026-12-16-participation-transcription-shared-knowledge",
+      "case": "Smithsonian Transcription Center 逐字介面：C. S. Lewis 致 Arthur C. Clarke 信件，呈現數位志工對照文件影像進行逐字與審核的工作畫面。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://pro.europeana.eu/thumbs/1240%C3%97600%C3%9780%C3%97c/Images/Communities/Impact/Impact%20Assessment%20Report%20Europe%20at%20Work%20lead.png",
-      "source": "https://pro.europeana.eu/post/impact-assessment-report-europe-at-work",
-      "credit": "Europeana Foundation／Europe at Work；官方頁未另列攝影者",
-      "caption": "Europe at Work 民眾徵集日現場：參與者與工作人員共同檢視、記錄個人故事與物件。",
-      "checkedAt": "2026-12-15"
+      "image": "https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2c/d4/2cd4c299-b6cb-488c-9108-b905f4c81765/screenshot_of_transcription_interface_with_cs_lewis_to_clarke_letter.png",
+      "source": "https://www.smithsonianmag.com/blogs/air-space-museum/2026/12/11/the-national-air-and-space-museum-has-95000-pages-of-letters-to-and-from-sci-fi-author-arthur-c-clarke-now-they-need-your-help-to-transcribe-them/",
+      "credit": "Smithsonian Transcription Center；Smithsonian’s National Air and Space Museum",
+      "caption": "Smithsonian Transcription Center 逐字介面：C. S. Lewis 致 Arthur C. Clarke 信件，呈現數位志工對照文件影像進行逐字與審核的工作畫面。",
+      "checkedAt": "2026-12-16"
     },
     {
-      "id": "daily-2026-12-15-pro-emergency-cart-first-response",
-      "case": "NPS Conserve O Gram 的輪式金屬應變物資櫃示意圖，強調器材可集中並快速移動。",
+      "id": "daily-2026-12-16-pro-wildfire-recovery-reopening-gate",
+      "case": "Getty Villa Outer Peristyle 壁畫災後清潔：修復人員以海綿處理野火後累積的灰塵與污垢。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://www.nps.gov/subjects/museums/images/COG-21_2_fig2.png?maxwidth=1300&autorotate=false",
-      "source": "https://www.nps.gov/subjects/museums/conserve-o-gram-21-2-an-emergency-cart-for-salvaging-water-damaged-objects.htm",
-      "credit": "U.S. National Park Service, Museum Management Program",
-      "caption": "NPS Conserve O Gram 的輪式金屬應變物資櫃示意圖，強調器材可集中並快速移動。",
-      "checkedAt": "2026-12-15"
+      "image": "https://media.getty.edu/iiif/image/d13f3a04-1a36-4b44-be35-e1d27f29bbaa/full/9504%2C/0/default.jpg",
+      "source": "https://www.getty.edu/news/reopening-the-getty-villa-museum-after-the-palisades-fire/",
+      "credit": "Getty；照片 © 2025 Zebala & Partners Art Conservation",
+      "caption": "Getty Villa Outer Peristyle 壁畫災後清潔：修復人員以海綿處理野火後累積的灰塵與污垢。",
+      "checkedAt": "2026-12-16"
     },
     {
-      "id": "daily-2026-12-15-thinking-ai-reconstruction-evidence-boundary",
-      "case": "《夜巡》AI 重建版本：獨立重建板補出 1715 年被裁去的四側，使原始構圖比例可再次被研究。",
+      "id": "daily-2026-12-16-thinking-blue-venus-minimal-intervention",
+      "case": "仿製 I.K.B. 石膏圓頂的模擬缺損處理前後比較，用於評估局部補色與表面反應。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://www.rijksmuseum.nl/asset/download/1a0c9825-488f-4749-ab4b-182128608f21/SK-C-5_VIS_Erdmann-neural-reconstruction.jpg?c=a62d25792b9ddad86e47e628f77cae2911b8bd2dcd41fdbb619447e02d249ee9",
-      "source": "https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again",
-      "credit": "Rijksmuseum；Robert Erdmann／Operation Night Watch 團隊之神經網路重建",
-      "caption": "《夜巡》AI 重建版本：獨立重建板補出 1715 年被裁去的四側，使原始構圖比例可再次被研究。",
-      "checkedAt": "2026-12-15"
+      "image": "https://cdn.sanity.io/images/cctd4ker/production/f27375a36f73fe8c590bbb00e24ff6f9ef9a21b1-5120x2975.jpg?auto=format&fit=max&q=75&w=3840",
+      "source": "https://www.metmuseum.org/essays/object-conservation-ethical-technical-treatment-yves-klein-blue-venus-sculpture",
+      "credit": "The Metropolitan Museum of Art；James Hughes／Objects Conservation；官方文章影像",
+      "caption": "仿製 I.K.B. 石膏圓頂的模擬缺損處理前後比較，用於評估局部補色與表面反應。",
+      "checkedAt": "2026-12-16"
     }
   ]
 }
