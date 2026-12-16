@@ -5758,5 +5758,255 @@
       ],
       "reading": "海平線提供連續的方向感，風勢或路面條件會縮短停留。可在開闊展點之間安排避風與可折返的位置，讓不同步行能力的觀眾各自完成一段路線。"
     }
+  },
+  {
+    "svg": "dundee-verdant-works-courtyard",
+    "kind": "工業再生",
+    "t": "鄧迪 Verdant Works｜黃麻工廠與院落",
+    "sub": "鄧迪，蘇格蘭",
+    "data": "舊紡織工廠改作博物館，以機械運作和工人故事解說黃麻產業。",
+    "move": "以院落銜接不同展段，讓觀眾能在機械演示前集合。",
+    "take": "將機械演示的集合範圍疊在院落平面，測試它會不會截斷通行。",
+    "beats": [
+      "抵達街口",
+      "穿過入口",
+      "在院落辨位",
+      "進廠房看演示",
+      "回到院落"
+    ],
+    "link": "https://www.dundeeheritagetrust.co.uk/attraction/verdant-works/",
+    "src": "Dundee Heritage Trust",
+    "date": "2026-12-17",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dundee_-_Verdant_Works_Museum%2C_courtyard_%28geograph_5231391%29.jpg/960px-Dundee_-_Verdant_Works_Museum%2C_courtyard_%28geograph_5231391%29.jpg",
+    "alt": "Verdant Works 工廠博物館院落",
+    "credit": "Colin Park｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dundee_-_Verdant_Works_Museum,_courtyard_(geograph_5231391).jpg",
+    "system": {
+      "form": [
+        "街屋界面",
+        "工廠院落",
+        "廠房展區"
+      ],
+      "route": [
+        "街道",
+        "入口",
+        "院落",
+        "演示空間"
+      ],
+      "perception": [
+        "入口框景",
+        "院落天光",
+        "機械細部"
+      ],
+      "reading": "院落能為方向感和團體集合提供共同參照，但場次交接可能使入口擁擠。可在實地排演把等候點往院落邊緣退，並用不同視點確認門口和下一站是否仍清楚。"
+    }
+  },
+  {
+    "svg": "pergamon-ishtar-gate-display",
+    "kind": "展示設計",
+    "t": "柏林佩加蒙博物館｜伊什塔爾門與行進大道",
+    "sub": "柏林，德國",
+    "data": "柏林展出伊什塔爾門與行進大道的重構，結合發掘構件與補配。此案分析閉館整修前的展示。",
+    "move": "以建築尺度讓觀眾先理解門與路的關係，再引導辨認重構材料。",
+    "take": "把原件位置、補配區和遺址原始朝向各畫成一張可疊合的簡圖。",
+    "beats": [
+      "預覽巴比倫地圖",
+      "沿大道接近",
+      "辨識門洞",
+      "靠近讀釉磚",
+      "離場比較重構圖"
+    ],
+    "link": "https://www.smb.museum/en/exhibitions/detail/from-fragment-to-monument",
+    "src": "Staatliche Museen zu Berlin",
+    "date": "2026-12-17",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ishtar_Gate_in_the_Pergamon_Museum_-.jpg/960px-Ishtar_Gate_in_the_Pergamon_Museum_-.jpg",
+    "alt": "整修閉館前展出的伊什塔爾門",
+    "credit": "Kurt Kaiser｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ishtar_Gate_in_the_Pergamon_Museum_-.jpg",
+    "system": {
+      "form": [
+        "大道展段",
+        "門體重構",
+        "細節解說"
+      ],
+      "route": [
+        "導入",
+        "沿大道",
+        "門前停點",
+        "側看"
+      ],
+      "perception": [
+        "遠看門洞",
+        "近看釉面",
+        "比對構件"
+      ],
+      "reading": "沿軸接近可以讓觀眾體會城門的尺度，但完整外觀可能使人忽略重構的判斷。把材料圖例放在可同時看到牆面的位置，就能讓視覺經驗和考古證據互相校對。"
+    }
+  },
+  {
+    "svg": "dublin-trinity-long-room",
+    "kind": "歷史建築",
+    "t": "都柏林三一學院舊圖書館｜長廳與書架跨間",
+    "sub": "都柏林，愛爾蘭",
+    "data": "舊圖書館長廳以連續書架跨間與拱頂構成長向空間。",
+    "move": "利用跨間建立閱讀節奏，把局部觀察點分散到不同區段。",
+    "take": "畫出長軸與兩側書架的視線，選兩個停點比較遠近構造的可辨識度。",
+    "beats": [
+      "進入長廳",
+      "看見全長",
+      "沿中央前進",
+      "停讀一跨",
+      "回望拱頂"
+    ],
+    "link": "https://www.visittrinity.ie/venue/the-long-room/",
+    "src": "Trinity College Dublin",
+    "date": "2026-12-17",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Dublin_Trinity_College_Library_Long_Room_01.jpg/960px-Dublin_Trinity_College_Library_Long_Room_01.jpg",
+    "alt": "舊圖書館長廳的拱頂與連續書架",
+    "credit": "Zairon｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dublin_Trinity_College_Library_Long_Room_01.jpg",
+    "system": {
+      "form": [
+        "長廳",
+        "兩側書架",
+        "上層與拱頂"
+      ],
+      "route": [
+        "門檻",
+        "中央長軸",
+        "側向觀察"
+      ],
+      "perception": [
+        "軸線遠景",
+        "連續書架",
+        "拱頂仰視"
+      ],
+      "reading": "重複跨間讓長距離容易理解，規律外觀也可能讓個別細節被略過。可以兩個具差異的跨間設觀察題，並把停點從中央通行線退開。照片記錄 2022 年館內狀態。"
+    }
+  },
+  {
+    "svg": "tate-st-ives-cliff-rooflights",
+    "kind": "地下光庭",
+    "t": "泰特聖艾夫斯｜岩壁內的天光展廳",
+    "sub": "聖艾夫斯，英國",
+    "data": "Jamie Fobert Architects 的擴建把新展廳嵌入岩壁，由屋頂採光。",
+    "move": "把場地高差當成展廳剖面條件，從上方引光維持隱入地形的量體。",
+    "take": "畫一張包含坡地、採光口和展牆的剖面，測試展牆亮度與定位光能否分開控制。",
+    "beats": [
+      "由既有館接近",
+      "經新舊連接段",
+      "進入新展廳",
+      "辨識上方光源",
+      "沿原連接段返回"
+    ],
+    "link": "https://jamiefobertarchitects.com/work/tate-st-ives/",
+    "src": "Jamie Fobert Architects",
+    "date": "2026-12-17",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9a/The_new_gallery_extension_at_the_Tate_St_Ives_-_geograph.org.uk_-_5578401.jpg",
+    "alt": "泰特聖艾夫斯新展廳擴建實景",
+    "credit": "Rod Allday｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:The_new_gallery_extension_at_the_Tate_St_Ives_-_geograph.org.uk_-_5578401.jpg",
+    "system": {
+      "form": [
+        "岩壁地形",
+        "埋入式展廳",
+        "屋頂採光口"
+      ],
+      "route": [
+        "既有館",
+        "連接段",
+        "新展廳"
+      ],
+      "perception": [
+        "室外日光",
+        "轉場",
+        "屋頂天光"
+      ],
+      "reading": "展廳埋入坡地能控制外部量體，頂光則維持地下空間的方向感。天候改變仍會影響展牆明度，可把定位需要的亮面和敏感作品的受光面分開測試。"
+    }
+  },
+  {
+    "svg": "paris-orangerie-water-lilies",
+    "kind": "光線與典藏",
+    "t": "巴黎橘園美術館｜《睡蓮》橢圓雙廳",
+    "sub": "巴黎，法國",
+    "data": "莫內《睡蓮》分布於兩座橢圓展廳，屋頂引入自然光。",
+    "move": "以曲面牆延續畫幅，使觀眾能轉身比較同一空間內的不同畫面。",
+    "take": "在模型上標記坐姿與站姿視線，測試長幅作品與頂光的反射角度。",
+    "beats": [
+      "經入口轉場",
+      "進入第一橢圓廳",
+      "停看曲牆",
+      "轉入第二廳",
+      "坐下比較"
+    ],
+    "link": "https://www.musee-orangerie.fr/en/node/140",
+    "src": "Musée de l’Orangerie",
+    "date": "2026-12-17",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Mus%C3%A9e_de_l%27Orangerie_01.jpg/960px-Mus%C3%A9e_de_l%27Orangerie_01.jpg",
+    "alt": "橘園美術館《睡蓮》展廳實景",
+    "credit": "LWY｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l'Orangerie_01.jpg",
+    "system": {
+      "form": [
+        "連接段",
+        "兩座橢圓廳",
+        "曲面畫牆"
+      ],
+      "route": [
+        "入口",
+        "第一廳",
+        "第二廳",
+        "停看點"
+      ],
+      "perception": [
+        "屋頂天光",
+        "曲面展牆",
+        "水平畫帶"
+      ],
+      "reading": "曲面削弱了單一正面視點，觀眾可在移動中連看畫幅。自然光變化也會改變畫面亮度與反射，可在不同時段以坐姿與站姿實測，再決定座位與遮光。"
+    }
+  },
+  {
+    "svg": "sydney-biennale-cockatoo-island",
+    "kind": "地方藝術祭",
+    "t": "雪梨雙年展｜鸚鵡島渡船與工業展點",
+    "sub": "雪梨，澳洲",
+    "data": "2018 年雪梨雙年展以鸚鵡島為展點之一，渦輪大廳呈現柳幸典的貨櫃裝置。",
+    "move": "將渡船抵達與工業館舍的尺度轉換編入觀看順序。",
+    "take": "在班船尖峰排演登島與返程，標出可停留及需保持暢通的位置。",
+    "beats": [
+      "搭渡船",
+      "從碼頭登島",
+      "沿廠區找入口",
+      "進大廳看展",
+      "依返程指引回碼頭"
+    ],
+    "link": "https://www.mca.com.au/files/documents/Biennale_of_Sydney_announce_2018_Artistic_Program.pdf#page=3",
+    "src": "Museum of Contemporary Art Australia／雪梨雙年展",
+    "date": "2026-12-17",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cockatoo_Island_building.jpg/960px-Cockatoo_Island_building.jpg",
+    "alt": "雙年展展址鸚鵡島的工業館舍實景",
+    "credit": "Carmazina｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cockatoo_Island_building.jpg",
+    "system": {
+      "form": [
+        "港灣水路",
+        "島上碼頭",
+        "工業館舍"
+      ],
+      "route": [
+        "渡船",
+        "登島分流",
+        "室內展點",
+        "返程"
+      ],
+      "perception": [
+        "水面遠景",
+        "工業外殼",
+        "室內焦點"
+      ],
+      "reading": "水路讓觀眾先建立整島尺度，到岸後卻可能同時湧向單一入口。可把下一班船與展點步行時間放進同一份地圖，另外驗證出入口是否會被等候人群遮蔽。"
+    }
   }
 ]
