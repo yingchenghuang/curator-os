@@ -35759,5 +35759,237 @@
     ],
     "rawText": "【來源事實】MoMA Slow Looking 提供五分鐘計時、暫緩閱讀牆標、描述筆記、變換角度與注意身體感等方法。【策展推論】延後解釋可區分第一反應與知識影響。【原創模擬】五分鐘分段與五日記錄為 Curator OS 原創轉譯。【查證日期】2026-12-16",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-17-pro-invisible-climate-control-carbon",
+    "date": "2026-12-17",
+    "category": "專業策展人課題",
+    "lens": "保存標準、能源風險與永續治理",
+    "source": "Getty 官方｜PST ART Climate Impact Program；Hammer Museum 官方｜Breath(e)",
+    "title": "當氣候正義展覽的最大碳排可能來自觀眾看不見的空調標準，策展團隊如何把借展條款、保存風險與能源證據一起納入決策，而不讓永續只停在主題文字？",
+    "summary": "以 Hammer Museum《Breath(e)》試行 Bizot Green Protocol 為案例，把永續從展覽論述推進到借展條款、溫濕度範圍、保存風險、能源量測與事後揭露。",
+    "questions": [
+      "展覽的碳排熱點究竟在運輸、製作、照明、空調還是觀眾移動？",
+      "若空調是主要假設，團隊用什麼基準與實測資料驗證？",
+      "哪些作品能接受較寬的溫度與相對濕度範圍，誰有權批准？",
+      "借展合約要在多早之前加入替代環境條款，才不會把風險留到佈展期？",
+      "保存、設施、登錄、策展與永續人員的責任邊界如何寫清楚？",
+      "當能源節省尚未量化時，能公開說到哪裡，哪些只能標成待驗證？",
+      "若出借方拒絕放寬條件，是否有替代作品、展示方式或不借的門檻？",
+      "巡迴展如何讓下一站沿用同一套條件，而不是重新回到舊標準？",
+      "觀眾應看見哪些營運決策、限制與失敗，才不會把永續誤認為宣傳口號？",
+      "閉展後要比較哪些保存事件、能源資料與決策偏差，才能改寫下一次制度？"
+    ],
+    "strategy": "先畫出「碳排熱點—作品風險—決策權—可量測指標」四欄圖，再把可接受的環境範圍寫進借展前置文件；開展期間留存能源與保存事件，閉展後公開已證實、未量化與未達成項目。",
+    "task": "選一件假想借展作品，做一張六欄決策卡：現行環境標準、可放寬範圍、批准者、保存風險、預計能源指標、失敗回復條件；用紅字標出目前沒有證據的假設。",
+    "training": "請保存、設施與策展三個角色各自對同一張決策卡提出一次反對意見，再改寫成一條可執行、可撤回且能留下紀錄的借展條款。",
+    "caseStudy": "【真實案例】Getty 的 PST ART Climate Impact Program 報告指出，Hammer Museum 在《Breath(e): Toward Climate and Social Justice》規劃早期判斷展廳氣候控制可能是重要碳排來源，於借展協議中請求出借方同意較寬的溫度與相對濕度範圍；所有出借方同意，展覽期間依 Bizot Green Protocol 條件運作。報告也明確說明，出版時精確節能量仍未知。",
+    "sourceFact": "Getty 官方案例研究記錄：Hammer 在借展協議加入放寬展廳環境參數的請求，所有出借方同意；該館並承諾未來展覽與自有館藏採用 Bizot Green Protocol。官方同時註明當時尚無精確節能數據。",
+    "coreHypothesis": "若把保存風險、借展批准與能源量測放進同一決策紀錄，永續承諾會比只在展牆宣示更可驗證，也較可能變成長期制度。",
+    "underlyingNeed": "策展團隊需要在保護作品、降低營運排放與維持合作信任之間，建立一套可共同審查而非單一部門背責的流程。",
+    "realConstraints": "不同材質與出借方的風險容忍度不同；節能需要基準年與實測；氣候條件改變可能受建築、設備、保險、合約與保存倫理限制，不能從單一案例推廣為所有作品通則。",
+    "leverage": "同一張決策卡可延伸到照明時數、運輸方式、包材、展牆、數位設備與巡迴條件，形成可跨展覽複用的環境決策稽核軌跡。",
+    "statusAsOf": "2026-12-17",
+    "latestUpdate": "2026-12-17 回查 Getty 2025 Climate Impact Program 官方案例研究與 Hammer Museum 官方展覽頁；展覽已於 2025-01-05閉幕，案例資料與安裝照仍公開。",
+    "references": [
+      "https://www.getty.edu/publications/pst-art-climate-impact-report-2025/case-studies/",
+      "https://hammer.ucla.edu/exhibitions/2024/breathe-toward-climate-and-social-justice"
+    ],
+    "photos": [
+      {
+        "url": "https://hammer.ucla.edu/sites/default/files/styles/large/public/2024-10/Hammer-2024-09-113-04---X-Large-%282400-px%29.jpg.jpeg?itok=J8kSMcQ_",
+        "caption": "《Breath(e): Toward Climate and Social Justice》展覽現場：多媒材作品與展廳環境控制共同構成策展的可見與不可見條件。",
+        "credit": "Hammer Museum, Los Angeles；攝影 Jeff McLane",
+        "source": "https://hammer.ucla.edu/exhibitions/2024/breathe-toward-climate-and-social-justice",
+        "verified": "2026-12-17"
+      }
+    ],
+    "rawText": "【來源事實】Getty 官方報告記錄 Hammer 以 Bizot Green Protocol 放寬展廳環境參數、所有出借方同意，但出版時精確節能量仍未知。【策展推論】把保存、合約與能源指標合併記錄，可降低永續淪為口號的風險。【原創模擬】六欄決策卡與三角色反對練習為 Curator OS 原創轉譯。【查證日期】2026-12-17",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-17-thinking-rapid-response-collecting",
+    "date": "2026-12-17",
+    "category": "策展思考訓練",
+    "lens": "快速回應收藏、代表性與脈絡",
+    "source": "London Museum 官方｜Collecting Covid",
+    "title": "當事件仍在發生、民眾投稿迅速湧入，策展人如何決定什麼應進入館藏，既保存當下聲音，又不把回覆最多的人誤當成整座城市？",
+    "summary": "以 London Museum 的 Collecting Covid 為案例，練習在時間壓力下區分回應量、代表性、權利、脈絡與長期保存價值。",
+    "questions": [
+      "這次快速回應收藏最核心的研究問題是什麼？",
+      "主動投稿者和沒有時間、語言、網路或信任而未投稿者之間有何落差？",
+      "哪些群體、地區、職業與生活條件目前缺席？",
+      "物件既有脈絡與為博物館特別製作的內容，證據性有何不同？",
+      "數位貼文、夢境、聲音、日記與實體物件各需要哪些同意與保存條件？",
+      "高流量或高情緒強度是否正在壓過平凡但關鍵的經驗？",
+      "同類投稿何時應選代表樣本，何時應保留差異？",
+      "哪些個資、創傷與第三方權利可能讓『現在可收』變成『未來不可公開』？",
+      "每個納入與排除決定要留下哪些理由，才能讓未來策展人重新判斷？",
+      "如何向公眾誠實說明這是一份有缺口的收藏，而不是完整城市縮影？"
+    ],
+    "strategy": "先寫清楚收藏問題，再用「觀點差異、脈絡完整、權利清楚、保存可行、缺席修補」五項矩陣評估；同時保留拒收理由與待補群體清單。",
+    "task": "假設收到十件事件投稿，為每件以 0–2 分評估觀點差異、脈絡、權利、保存與缺席修補；只選三件，並為另外七件各寫一句不帶價值羞辱的暫不納入理由。",
+    "training": "把同一批投稿分別交給『速度優先』『代表性優先』『保存風險優先』三種策展立場，各選三件後比較差異，找出必須共同保留的最低紀錄欄位。",
+    "caseStudy": "【真實案例】London Museum 於 2020 年 4 月啟動 Collecting Covid，蒐集倫敦人的實體與數位經驗；官方說明希望由多元倫敦人以自己的聲音記錄疫情。超過 500 人聯絡館方，館方採納約 50 項建議；最終取得超過 680 件物件，並承認時間才會證明是否足以代表不同經驗。",
+    "sourceFact": "London Museum 官方專案頁記錄：收藏主題包含封城環境、必要工作者與居家工作、兒童與年輕人；也蒐集社群貼文、夢境、齋戒月家庭紀錄、日記、部落格、Instagram 限時動態與實體物件。",
+    "coreHypothesis": "若在事件早期同時追蹤投稿者偏差、權利與缺席群體，快速收藏能保留當下性，又不把大量回應誤當成社會代表性。",
+    "underlyingNeed": "文化機構需要在證據稍縱即逝時迅速行動，同時保留對自身選擇偏差、倫理責任與未來再解讀的可追溯性。",
+    "realConstraints": "危機期間人員、時間與保存資源有限；數位平台內容可能消失；創傷敘事、兒童資料與第三方影像涉及高度同意風險；代表性無法靠單次公開徵集保證。",
+    "leverage": "五項矩陣可用於抗議、災害、選舉、社區變遷與平台文化等當代收藏，也能成為館藏委員會的共同語言。",
+    "statusAsOf": "2026-12-17",
+    "latestUpdate": "2026-12-17 回查 London Museum 官方 Collecting Covid 專案頁；專案回顧、物件圖像與方法說明仍公開。",
+    "references": [
+      "https://www.londonmuseum.org.uk/collections/projects/collecting-covid/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.londonmuseum.org.uk/images/Glass-jar-containing-pieces-of-p.width-1120.format-webp.webp",
+        "caption": "Begum 家庭於 2020 年齋戒月收集「good deeds and words」紙條的玻璃罐，呈現快速回應收藏如何保存家庭自身的聲音。",
+        "credit": "External Copyright；© Shabna Begum；London Museum 官方專案頁",
+        "source": "https://www.londonmuseum.org.uk/collections/projects/collecting-covid/",
+        "verified": "2026-12-17"
+      }
+    ],
+    "rawText": "【來源事實】London Museum 於 2020 年啟動 Collecting Covid；超過 500 人聯絡、約 50 項建議被採納，專案最終取得超過 680 件物件。【策展推論】回應量不等於代表性，需另追蹤缺席與權利風險。【原創模擬】五項評分矩陣與三立場比較為 Curator OS 原創訓練。【查證日期】2026-12-17",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-17-participation-community-interpretation",
+    "date": "2026-12-17",
+    "category": "國際民眾參與實作",
+    "lens": "社區研究志工、共同詮釋與回饋權",
+    "source": "London Museum 官方｜Collections for All",
+    "title": "當社區研究志工不只提供故事、還重新詮釋館藏時，博物館如何把「被諮詢」改成可署名、可影響展示、可追蹤回應的知識共同生產？",
+    "summary": "以 London Museum 的 Collections for All 為案例，設計讓社區詮釋能進入出版、聲景、資料庫與展示決策的共同研究流程。",
+    "questions": [
+      "館方邀請社區參與的是補充資料、提出異議，還是共同決定詮釋方向？",
+      "志工能否看見原始館藏紀錄、來源限制與館方既有假設？",
+      "個人記憶、社群知識與可查證史料要如何並列而不互相壓平？",
+      "館方如何記錄社群內部不同甚至衝突的觀點？",
+      "誰決定一段口述詮釋是否進入資料庫、出版、聲景或展牆？",
+      "參與者是否能署名、匿名、撤回或限制未來用途？",
+      "交通、餐食、照顧、語言與數位設備成本由誰承擔？",
+      "館方接受了哪些建議、拒絕了哪些，又如何把理由回覆給參與者？",
+      "成果上線後，參與者能否修訂錯誤或補充新的理解？",
+      "專案結束後，知識、關係與決策權如何留下，而不只留下成果照片？"
+    ],
+    "strategy": "建立五欄共同詮釋卡：館方既有紀錄、社區觀點、證據或經驗來源、仍有歧見、將改變的展示／資料欄位；每次會議結束都回寫採納與未採納理由。",
+    "task": "選一段口述歷史或一件社區物件，邀請三個角色填共同詮釋卡；最後只承諾一項具體改變，例如新增一段標籤、保留一項歧見或修改一個檢索詞，並寫明署名方式。",
+    "training": "由社區研究者、策展人與館藏管理者各自標記同一張卡中『事實』『經驗』『推論』『不可公開』的範圍，再協商出一份不抹去分歧的公開版本。",
+    "caseStudy": "【真實案例】London Museum 的 Collections for All 是多年度館藏民主化計畫，分為 Democratising Access 與 Democratising Knowledge。2023 年館方與智利及波蘭社區研究志工共同聆聽館藏口述歷史；志工的詮釋進入出版品與藝術家 Felix Taylor 創作、於 London Museum Docklands 展出的聲景。",
+    "sourceFact": "London Museum 官方說明，專案讓研究志工接觸與自身社群相關的館藏並收集其詮釋；館方也提供錄製口述歷史的 podcast 工作坊。官方專案頁說明 2024 年工作延伸至女性行動與現代移民故事。",
+    "coreHypothesis": "當參與者能看到原始紀錄、留下歧見、決定署名並追蹤建議去向時，參與較可能從諮詢升級為對館藏知識結構的實質影響。",
+    "underlyingNeed": "社群需要自己的歷史不只被採集，而能以可見、可修訂、有歸屬的方式進入公共知識；館方也需要修補既有紀錄的盲點。",
+    "realConstraints": "社群內部不只有單一代表；口述史涉及隱私與第三方；資料庫欄位與館藏規範可能難以表達歧見；短期補助、人力與參與成本會限制長期回覆。",
+    "leverage": "共同詮釋卡可用於口述史、館藏編目、展牆文字、公共藝術記憶採集與學校地方史，留下可稽核的參與影響。",
+    "statusAsOf": "2026-12-17",
+    "latestUpdate": "2026-12-17 回查 London Museum 官方 Collections for All 專案頁；多年度計畫的 2023–2024 方法與影像仍公開，頁面未提供 2025–2026 新進度。",
+    "references": [
+      "https://www.londonmuseum.org.uk/collections/projects/collections-for-all/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.londonmuseum.org.uk/images/WagtailSource-Collections-for-Al.width-1136.format-webp.webp",
+        "caption": "Collections for All podcast 工作坊（2023）：社區研究志工以聆聽、討論與錄音方法重新詮釋館藏口述歷史。",
+        "credit": "© London Museum；官方專案頁",
+        "source": "https://www.londonmuseum.org.uk/collections/projects/collections-for-all/",
+        "verified": "2026-12-17"
+      }
+    ],
+    "rawText": "【來源事實】London Museum 的 Collections for All 讓智利與波蘭社區研究志工共同詮釋口述史，成果進入出版與聲景。【策展推論】可署名、可留歧見與可追蹤回覆是從諮詢走向共同生產的關鍵。【原創模擬】五欄共同詮釋卡與三角色標記練習為 Curator OS 原創設計。【查證日期】2026-12-17",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-17-family-play-as-historical-inquiry",
+    "date": "2026-12-17",
+    "category": "親子觀展訓練",
+    "lens": "角色扮演、因果提問與兒童主導",
+    "source": "London Museum Docklands 官方｜Mudlarks family gallery",
+    "title": "當孩子在碼頭主題遊戲區開火車、運貨與讓船靠岸，成人如何把自由玩耍轉成對城市歷史的提問，而不急著糾正或講完答案？",
+    "summary": "以 London Museum Docklands 的 Mudlarks 為案例，用「跟隨角色—描述行動—問一個因果」把兒童主導遊戲連回碼頭、運輸與勞動歷史。",
+    "questions": [
+      "孩子此刻自己選了哪個角色，而不是成人希望他扮演哪個角色？",
+      "你能先描述孩子的行動，不用『對』『錯』『應該』嗎？",
+      "船、火車、貨物與工人之間出現了什麼因果關係？",
+      "如果貨物沒有被搬走，下一個環節會發生什麼？",
+      "水、時間、重量、距離或人力如何限制遊戲中的選擇？",
+      "孩子改變規則時，是錯誤、想像，還是在測試另一種系統？",
+      "哪個物件讓孩子開始談自己的生活經驗？",
+      "成人一次只問一題，是否比連續講解更能延長探索？",
+      "遊戲後看一件真實館藏時，孩子能找到哪些相同或不同？",
+      "孩子離開前最想留下的問題是什麼，能否先不回答？"
+    ],
+    "strategy": "三步循環：跟隨孩子選的角色；用一句話描述他正在做的動作；只問一個『如果……會怎樣？』或『為什麼需要……？』，等待孩子用動作、語言或改規則回答。",
+    "task": "進行九十秒遊戲對話：前三十秒只跟隨，接著說一句無評價描述，最後問一個因果問題；成人不提供標準答案，記下孩子用哪個動作回答。",
+    "training": "同一個場景做兩輪：第一輪成人連續解說，第二輪只用三步循環；比較孩子主動發起、停留時間與新問題數量，而不是比較答對率。",
+    "caseStudy": "【真實案例】London Museum Docklands 的 Mudlarks 是八歲以下互動空間，包含水玩區、DLR 火車軟墊遊戲、移動船隻與用手推車運貨；官方將這些活動連結到碼頭用途與昔日水手生活。官方頁面顯示活動持續至 2026-12-27。",
+    "sourceFact": "London Museum 官方頁面列出 Mudlarks 的對象、互動內容、45 分鐘場次與實體參與方式；頁面建議成人在水玩區密切陪同，並說明兒童可透過遊戲認識碼頭生活。",
+    "coreHypothesis": "成人先跟隨並把提問縮到單一因果，能保留兒童主導感，同時把自由玩耍轉成對運輸、勞動與城市系統的歷史探究。",
+    "underlyingNeed": "孩子需要以身體、角色與反覆試驗理解抽象歷史；成人需要一個不靠大量背景知識、也不壓過孩子主動性的陪伴方法。",
+    "realConstraints": "互動區有場次與人流限制；水玩需要安全陪同；感官、行動與語言需求不同；遊戲情節不等於歷史事實，仍需與館藏或簡短標示交叉核對。",
+    "leverage": "三步循環可重用於交通館、兒童館、考古沙坑、科學互動展、城市散步與家中角色扮演。",
+    "statusAsOf": "2026-12-17",
+    "latestUpdate": "2026-12-17 回查 London Museum Docklands 官方 Mudlarks 頁面；官方標示活動目前持續至 2026-12-27，場次與票價仍可能變動。",
+    "references": [
+      "https://www.londonmuseum.org.uk/whats-on/mudlarks-family-gallery/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.londonmuseum.org.uk/images/WagtailSource-Famil.6df82661.fill-1638x1024.format-webp.webp",
+        "caption": "Mudlarks family gallery：兒童在碼頭主題軟墊遊戲空間中自主選擇動作與角色。",
+        "credit": "External Copyright；© Terry Graham / London Museum",
+        "source": "https://www.londonmuseum.org.uk/whats-on/mudlarks-family-gallery/",
+        "verified": "2026-12-17"
+      }
+    ],
+    "rawText": "【來源事實】Mudlarks 為八歲以下互動空間，包含水玩、DLR 火車、移動船隻與運貨活動，官方頁面標示至 2026-12-27。【策展推論】單一因果提問可把遊戲連回城市歷史而不取代兒童主導。【原創模擬】三步循環與雙輪比較為 Curator OS 原創親子練習。【查證日期】2026-12-17",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-17-life-everyday-awe-inventory",
+    "date": "2026-12-17",
+    "category": "人生策展課題",
+    "lens": "日常敬畏、感官停留與關係重估",
+    "source": "National Gallery of Art 官方｜Awe at the National Gallery of Art；Everyday Awe",
+    "title": "當敬畏感不一定來自壯觀景色，你如何在普通一天裡找到一個讓自己暫停、縮小自我並重新連結他人的微小時刻？",
+    "summary": "以 National Gallery of Art 的 everyday awe 方法為案例，把敬畏拆成暫停、細看、感官覺察、複雜性與關係連結的三分鐘日常練習。",
+    "questions": [
+      "今天哪個普通物件、自然細節或他人行動讓你多停了一秒？",
+      "你能描述三個感官細節，而不先判斷它美不美嗎？",
+      "其中有什麼尺度、時間或複雜性超出你原先注意的範圍？",
+      "這個片刻讓你的自我感變大、變小，還是變得較有連結？",
+      "你感到的是驚奇、敬畏、感謝、好奇，還是只是新鮮？",
+      "如果多看九十秒，第一印象會改變嗎？",
+      "這個細節牽連到哪些人、材料、自然循環或歷史？",
+      "你是否把『罕見』誤當成『值得注意』的唯一標準？",
+      "記下一張照片或一個草圖，會幫助記憶還是讓你提早離開當下？",
+      "這個微小敬畏片刻會讓你今天做出哪一個較慢、較謙卑或較關照他人的行動？"
+    ],
+    "strategy": "三分鐘敬畏清單：一分鐘只看與感受，一分鐘寫三個細節與一個超出預期的複雜性，一分鐘畫出它與人、地方或自然系統的一條連結。",
+    "task": "選眼前一個普通物件或自然細節，設三分鐘計時；寫下三個感官細節、一個讓你覺得世界比自己更大的地方，以及一個因此願意採取的關照行動。",
+    "training": "連續七天在同一時段做三分鐘清單；第七天只比較注意力從『尋找壯觀』轉向『看見關係』的變化，不評哪一天最有成效。",
+    "caseStudy": "【真實案例】National Gallery of Art 的 Awe at the National Gallery of Art 官方頁將敬畏描述為面對廣大或深刻事物、使人以不同方式看世界的感受，並提醒敬畏也可來自日常：放慢、細看、啟動感官、保持好奇、感謝並反思萬物連結。2026 年官方另以 Georgia O’Keeffe 為例，引導讀者從普通自然形態中練習深看。",
+    "sourceFact": "NGA 官方頁說明，美術館可透過藝術家的技巧、建築空間、勇氣與同理的故事帶來敬畏；在家也可從葉片、陌生人的善意等日常細節練習。官方 Everyday Awe 文章於 2026-09-16 發布。",
+    "coreHypothesis": "若敬畏練習從追求壯觀改為觀察細節與關係，人更容易在普通日子裡恢復好奇、謙卑與對他人的連結。",
+    "underlyingNeed": "人在高頻資訊與自我績效壓力中需要一個極短、無需旅行或消費、可重新調整尺度感與注意力的練習。",
+    "realConstraints": "敬畏感不可被強迫或當作療效保證；感官與行動條件各異；三分鐘練習不能替代心理或醫療照護；照片與紀錄不應壓過當下經驗。",
+    "leverage": "三分鐘清單可用於通勤、居家、自然散步、作品觀看、團隊開場與照顧者的短暫恢復，也可累積成個人注意力檔案。",
+    "statusAsOf": "2026-12-17",
+    "latestUpdate": "2026-12-17 回查 National Gallery of Art 官方敬畏專頁與 2026-09-16 Everyday Awe 文章；內容與圖像仍公開。",
+    "references": [
+      "https://www.nga.gov/awe-national-gallery-art",
+      "https://www.nga.gov/stories/articles/everyday-awe-georgia-okeeffe"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/065f6c01-afa6-4943-b5b0-234a93430b5f/0%2C72%2C5373%2C4032/%21950%2C713/0/default.jpg",
+        "caption": "Alfred Stieglitz《Georgia O'Keeffe》（1918，1929/1934 印製）：NGA 2026 年 Everyday Awe 文章以 O’Keeffe 的深看方法引導讀者在熟悉事物中發現複雜性。",
+        "credit": "Alfred Stieglitz Collection；National Gallery of Art, Washington；館藏號 1980.70.82",
+        "source": "https://www.nga.gov/stories/articles/everyday-awe-georgia-okeeffe",
+        "verified": "2026-12-17"
+      }
+    ],
+    "rawText": "【來源事實】NGA 官方建議以放慢、細看、啟動感官、保持好奇、感謝與反思連結培養日常敬畏；2026 Everyday Awe 文章以 O’Keeffe 為案例。【策展推論】把敬畏從壯觀事件轉成微小關係，可降低實踐門檻。【原創模擬】三分鐘清單與七日比較為 Curator OS 原創練習。【查證日期】2026-12-17",
+    "daily": true
   }
 ]
