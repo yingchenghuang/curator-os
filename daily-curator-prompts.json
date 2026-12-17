@@ -35991,5 +35991,237 @@
     ],
     "rawText": "【來源事實】NGA 官方建議以放慢、細看、啟動感官、保持好奇、感謝與反思連結培養日常敬畏；2026 Everyday Awe 文章以 O’Keeffe 為案例。【策展推論】把敬畏從壯觀事件轉成微小關係，可降低實踐門檻。【原創模擬】三分鐘清單與七日比較為 Curator OS 原創練習。【查證日期】2026-12-17",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-18-pro-public-conservation-lab",
+    "date": "2026-12-18",
+    "category": "專業策展人課題",
+    "lens": "公開修復、風險溝通與機構信任",
+    "source": "Rijksmuseum 官方｜Operation Night Watch",
+    "title": "當修復工作在觀眾眼前持續多年，策展團隊如何公開不確定性、技術風險與決策變更，讓「透明」不只是玻璃牆而是真正可理解的公共研究？",
+    "summary": "以 Rijksmuseum 的 Operation Night Watch 為案例，練習把修復過程、研究證據、風險與尚未確定的判斷，轉化成可被觀眾持續追蹤的公開策展。",
+    "questions": [
+      "哪些修復步驟可以即時公開，哪些因安全、隱私或操作風險只能延後說明？",
+      "觀眾如何分辨已證實發現、工作假設與尚未下結論的觀察？",
+      "研究技術的名稱若只留下術語，觀眾真正能理解什麼？",
+      "每次方法改變時，館方要保留哪些舊判斷與修改理由？",
+      "公開修復會不會讓團隊為了可觀看性改變工作節奏或優先順序？",
+      "誰有權決定一項處置可逆、可接受或必須停止？",
+      "如何說明作品暫時霧暗、局部不一致或看似『變差』其實是過程的一部分？",
+      "現場參觀者與線上觀眾應獲得哪些不同但互補的證據？",
+      "合作企業與贊助者如何被揭露，而不讓研究敘事被品牌主導？",
+      "多年計畫結束後，哪些決策紀錄、影像與失敗經驗應成為可檢索的公共檔案？"
+    ],
+    "strategy": "建立「步驟—證據—風險—目前判斷—下一次更新」五欄公開日誌；每次更新都標記已知、未知與改變原因，讓觀眾能追蹤決策而非只看成果。",
+    "task": "選一項假想修復處置，做一張五欄公開日誌卡；用三種顏色標出已證實、待驗證與不可公開的內容，再寫一段 120 字觀眾說明。",
+    "training": "讓修復師、策展人與一般觀眾各讀一次說明，分別圈出技術不精確、倫理缺口與看不懂的句子；只改寫造成誤解的部分，不抹除不確定性。",
+    "caseStudy": "【真實案例】Rijksmuseum 於 2019 年啟動 Operation Night Watch，在特製玻璃室中向公眾公開研究與修復《夜巡》。官方說明，目前團隊正移除舊凡尼斯層；木製畫框已由鋁製彈簧張力框取代，並以先進影像、顯微檢查等方法持續研究。",
+    "sourceFact": "Rijksmuseum 官方頁明確記載計畫始於 2019 年、在公眾視野內進行；2022 年更換畫框，2024 年底在測試後開始移除凡尼斯。官方亦持續公開研究故事與技術說明。",
+    "coreHypothesis": "如果觀眾能看到判斷如何隨證據修正，而不只觀看修復現場，公開修復更可能提升對專業方法的理解與信任。",
+    "underlyingNeed": "機構需要在保護作品與公共問責之間建立可持續的溝通；觀眾需要理解專業決策的條件、風險與暫時性。",
+    "realConstraints": "修復流程受作品安全、研究時程、保險、合作夥伴與技術語言限制；透明不代表所有資訊可即時或完整公開，且公開現場可能影響工作。",
+    "leverage": "五欄日誌可複用於修復、館藏研究、考古、數位保存與高風險展示，形成可追蹤的決策紀錄。",
+    "statusAsOf": "2026-12-18",
+    "latestUpdate": "2026-12-18 回查 Rijksmuseum 官方 Operation Night Watch 頁；頁面顯示目前持續移除舊凡尼斯，研究與修復仍公開進行。",
+    "references": [
+      "https://www.rijksmuseum.nl/en/whats-on/exhibitions/operation-night-watch",
+      "https://www.rijksmuseum.nl/en/whats-on/exhibitions/operation-night-watch/stories"
+    ],
+    "photos": [
+      {
+        "url": "https://www.rijksmuseum.nl/assets/35465b84-7b7c-451d-a608-57c83bdfc587?c=652cee3cf0cabfdc50f8102f5beef4703a2e660386cb7a35f30d6d0f53eea2b3&fx=1630&fy=1016&h=1080&w=1920",
+        "caption": "Operation Night Watch：修復團隊在特製玻璃室內處理《夜巡》，觀眾可在館內觀看研究與修復過程。",
+        "credit": "Rijksmuseum, Amsterdam；官方專案頁（頁面未列單張攝影者）",
+        "source": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/operation-night-watch",
+        "verified": "2026-12-18"
+      }
+    ],
+    "rawText": "【來源事實】Rijksmuseum 於 2019 年啟動 Operation Night Watch，在特製玻璃室中公開研究與修復；2024 年底開始移除凡尼斯。【策展推論】透明的核心是可追蹤決策，不只是看見工作現場。【原創模擬】五欄公開日誌與三角色校讀為 Curator OS 原創設計。【查證日期】2026-12-18",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-18-thinking-six-dispositions",
+    "date": "2026-12-18",
+    "category": "策展思考訓練",
+    "lens": "複雜思考、證據推理與觀點切換",
+    "source": "National Gallery of Art 官方｜Teaching Complex Thinking through Art",
+    "title": "當一件作品同時支持多種合理解讀，策展人如何用觀察、證據、連結、觀點與複雜性逐層推進，而不急著把第一個答案包裝成定論？",
+    "summary": "以 National Gallery of Art 的 Artful Thinking 課程為案例，把六種思考傾向轉成一輪可重複的策展判斷訓練。",
+    "questions": [
+      "你先看見了什麼，哪些只是你立刻加上的意義？",
+      "哪個細節能支持目前解讀，哪個細節會反駁它？",
+      "作品與你熟悉的另一件作品、事件或個人經驗有何連結？",
+      "畫面中的不同角色可能各自如何描述同一情境？",
+      "若換成製作者、委託者、收藏者與今日觀眾，目的會如何不同？",
+      "作品的哪個部分最難被單一敘事解釋？",
+      "你目前忽略了哪些材料、技術、歷史或權力條件？",
+      "兩個互相衝突的解讀能否同時成立？各自需要什麼證據？",
+      "新資訊加入後，原判斷是被強化、修正還是推翻？",
+      "你要如何把判斷過程公開給觀眾，而不只展示最後結論？"
+    ],
+    "strategy": "依序做六步：觀察描述、證據推理、提問調查、比較連結、探索觀點、辨認複雜性；每一步只寫一句新判斷與一句尚未解決的問題。",
+    "task": "選一件作品，花 12 分鐘完成六步卡：每步兩分鐘，寫一句判斷與一項證據；最後刪掉沒有證據支持的第一印象。",
+    "training": "把同一件作品交給另一人完成六步卡，交換後只比較『證據落點』而非誰對誰錯；用差異改寫一條展牆問題。",
+    "caseStudy": "【真實案例】National Gallery of Art 的 Teaching Complex Thinking through Art 課程採用 Project Zero 的 Artful Thinking 方法，聚焦比較連結、探索觀點、辨認複雜性，並延續觀察描述、證據推理、提問調查三種思考傾向。",
+    "sourceFact": "NGA 官方頁說明兩門線上課程以藝術作品培養六種思考傾向，提供示範影片、思考常規、模板、課程計畫與藝術圖像；Complex Thinking 課程於 2024 年推出。",
+    "coreHypothesis": "若策展判斷被拆成多種可檢驗的思考動作，團隊較能看見證據缺口、立場差異與過早收斂。",
+    "underlyingNeed": "策展人需要一套不依賴權威直覺、能讓不同專業共同檢視推理過程的方法。",
+    "realConstraints": "思考常規不是歷史研究的替代品；作品脈絡、語言與學習需求不同；時間盒可能簡化複雜議題，仍需後續查證。",
+    "leverage": "六步卡可用於選件會議、展牆文字、教育活動、團隊提案與觀眾回饋，讓推理成為共同語言。",
+    "statusAsOf": "2026-12-18",
+    "latestUpdate": "2026-12-18 回查 NGA 官方 Online Courses 頁；Teaching Complex Thinking through Art 與 Teaching Critical Thinking through Art 的方法與資源說明仍公開。",
+    "references": [
+      "https://www.nga.gov/online-courses"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/95062c9a-3a7f-4084-9b2c-0f148fe61037__4000/622%2C0%2C2755%2C2668/%21950%2C920/0/default.jpg",
+        "caption": "National Gallery of Art 線上課程官方頁圖像；課程以作品觀看與開放式問題示範複雜思考常規。",
+        "credit": "National Gallery of Art, Washington；官方課程頁（頁面未列單張攝影者）",
+        "source": "https://www.nga.gov/online-courses",
+        "verified": "2026-12-18"
+      }
+    ],
+    "rawText": "【來源事實】NGA 官方課程採 Artful Thinking，培養六種思考傾向並提供實作資源。【策展推論】把判斷拆成步驟可減少直覺被誤當結論。【原創模擬】六步卡、雙人證據比較為 Curator OS 原創轉譯。【查證日期】2026-12-18",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-18-participation-arno-intergenerational",
+    "date": "2026-12-18",
+    "category": "國際民眾參與實作",
+    "lens": "跨世代共創、地方影像與文化記憶",
+    "source": "Europeana PRO 官方｜WeAre#EuropeForCulture Pisa case",
+    "title": "當長者的家庭照片與青少年的當代經驗共同進入展覽，主辦方如何讓跨世代對話改變選件與敘事，而不是只把參與者變成素材提供者？",
+    "summary": "以 Europeana 的 Pisa 共創案例為基礎，設計讓地方記憶、青年提問、檔案與展示決策都能留下可追蹤影響的跨世代工作坊。",
+    "questions": [
+      "誰決定共同討論的地方主題，為什麼是這個主題？",
+      "長者提供的家庭照片有哪些人物、地點與第三方權利需要確認？",
+      "青少年進場前能否先提出自己的當代經驗，而不只是聽故事？",
+      "家庭記憶與正式檔案衝突時，如何並列而不互相取消？",
+      "哪些故事因羞恥、創傷、語言或數位門檻仍未出現？",
+      "參與者能否決定照片的公開範圍、署名與撤回方式？",
+      "工作坊中的一句話如何具體改變選件、章節或聲音內容？",
+      "社群內部不同世代與立場的分歧要如何被保留？",
+      "數位互動、實體照片與口述聲音各自服務什麼參與需求？",
+      "活動結束後，誰能繼續修訂、補充與使用這份地方記憶？"
+    ],
+    "strategy": "用四欄共創紀錄：照片／物件、持有人記憶、青年提問、將改變的展示決定；每次選件都回寫採納、未採納與公開權限。",
+    "task": "邀請一位長者與一位青年各帶一張與同一地方有關的照片；完成四欄紀錄，只做一個 10 分鐘微型展示，並由兩人共同決定標題與公開範圍。",
+    "training": "把同一組材料先做成『長者敘事優先』與『青年問題優先』兩版，再共同選一個不可被刪除的差異，寫入第三版展籤。",
+    "caseStudy": "【真實案例】Europeana PRO 記錄 WeAre#EuropeForCulture 在 Pisa 以阿諾河為主題，先與長者一對一蒐集照片、故事與物件，再於 2019-05-31 邀請長者與青少年共同討論；成果整理為互動展、影像播放與實體照片／物件展示。",
+    "sourceFact": "官方案例說明，團隊與划船社、攝影俱樂部、攝影檔案、收藏者及地方史參與者合作；家庭照片經數位化，並與 Europeana 檔案材料結合。頁面列出共創工具與授權資訊。",
+    "coreHypothesis": "當參與者能共同決定章節、標題與公開權限，跨世代活動會從故事採集轉向可見的敘事權共享。",
+    "underlyingNeed": "地方社群需要讓私人記憶被尊重地連結到公共歷史，也需要讓年輕世代以自己的問題進入，而非只繼承既有版本。",
+    "realConstraints": "家庭照片涉及第三方與授權；參與者不代表整個社群；數位工具、語言、時間與交通成本不均；短期活動難保證長期維護。",
+    "leverage": "四欄紀錄可用於河川、街區、移民、產業、災後與學校地方史，並保留參與對展示的實際影響。",
+    "statusAsOf": "2026-12-18",
+    "latestUpdate": "2026-12-18 回查 Europeana PRO 官方 2019 專案回顧；Pisa 方法、活動圖像與授權資訊仍公開，未見 2026 後續更新。",
+    "references": [
+      "https://pro.europeana.eu/post/storytelling-co-creation-and-participation-putting-the-theory-to-the-test"
+    ],
+    "photos": [
+      {
+        "url": "https://pro.europeana.eu/thumbs/1240%C3%97600%C3%9780%C3%97c/Images/Blog_images/2019-08/WeAreEFC_Budapest.png",
+        "caption": "WeAre#EuropeForCulture 共創方法示例：參與者以數位工具與面對面討論把地方照片轉為可互動的故事。",
+        "credit": "Photoconsortium，2019；CC BY-NC-SA（Europeana PRO 官方頁）",
+        "source": "https://pro.europeana.eu/post/storytelling-co-creation-and-participation-putting-the-theory-to-the-test",
+        "verified": "2026-12-18"
+      }
+    ],
+    "rawText": "【來源事實】Europeana PRO 記錄 Pisa 案例先向長者蒐集阿諾河記憶，再於 2019-05-31 與青少年共創展示。【策展推論】共同決定選件與公開權限能把參與推向敘事權共享。【原創模擬】四欄紀錄與雙版本比較為 Curator OS 原創設計。【查證日期】2026-12-18",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-18-family-pose-as-reading",
+    "date": "2026-12-18",
+    "category": "親子觀展訓練",
+    "lens": "身體模仿、感受描述與兒童主導",
+    "source": "The Metropolitan Museum of Art 官方｜#MetKids / Endless Imagination",
+    "title": "當孩子用身體模仿雕像而不是先讀標籤，成人如何把姿勢、表情與感受轉成共同讀圖，又不把遊戲拉回標準答案？",
+    "summary": "以 The Met 的 Pose Like a Sculpture 活動為案例，用身體模仿建立『看見—感受—證據—想像』的親子觀展循環。",
+    "questions": [
+      "孩子先被作品的哪個姿勢、表情或方向吸引？",
+      "模仿之前，你們能各自說出三個可見細節嗎？",
+      "身體擺成同樣姿勢時，哪裡緊、鬆、穩或不平衡？",
+      "這種身體感受能支持什麼情緒解讀？",
+      "哪個畫面細節支持你的判斷，哪個細節讓你猶豫？",
+      "成人能否先模仿一個可能很笨拙的姿勢，降低孩子答錯的壓力？",
+      "如果角色能動起來，下一個動作會是什麼？",
+      "孩子改變姿勢時，是誤讀還是在提出另一種故事？",
+      "讀完標籤後，原本的身體解讀有哪些被保留、修正或新增？",
+      "離開前，孩子想替作品留下一句什麼問題？"
+    ],
+    "strategy": "四步循環：先找三個細節；一起擺姿勢；說一個身體感受；用作品細節支持一個想像。標籤放在最後讀，並允許原解讀繼續存在。",
+    "task": "選一件人物雕像或畫作，親子各模仿 20 秒；各說一個身體感受與一個可見證據，最後共同創作角色的下一句台詞。",
+    "training": "同一件作品做兩輪：第一輪不讀標籤，第二輪讀完再模仿；比較哪些觀察是身體先發現、哪些資訊來自文字。",
+    "caseStudy": "【真實案例】The Met 官方親子文章《Endless Imagination》建議孩子選一件雕塑，模仿姿勢與表情，拍照比較，再想像角色如果活起來會說什麼或做什麼。The Met 的 Kids & Families 頁也把 #MetKids 定義為由孩子參與製作的數位資源。",
+    "sourceFact": "The Met 官方頁於 2016-05-04 發布該活動，並列出素描、模仿雕像、為河馬寫故事、混合生物書與盔甲創作等可在展廳進行的方法。",
+    "coreHypothesis": "先用身體而非知識進入作品，能讓孩子產生自己的觀察與語言；成人再要求證據，可把遊戲轉成讀圖而不奪走主導權。",
+    "underlyingNeed": "孩子需要以身體、遊戲與想像建立觀看信心；成人需要不依賴美術史知識也能延長對話的方法。",
+    "realConstraints": "展廳安全與動線需優先；不能觸碰作品；行動與感官需求不同，模仿可改為手勢、視線或口述；姿勢推測不能當成歷史事實。",
+    "leverage": "四步循環可用於雕塑、肖像、舞蹈影像、公共藝術與家中圖畫書，亦能訓練以證據支持感受。",
+    "statusAsOf": "2026-12-18",
+    "latestUpdate": "2026-12-18 回查 The Met 官方文章與 Kids & Families 頁；活動內容、#MetKids 與親子資源仍公開。",
+    "references": [
+      "https://www.metmuseum.org/perspectives/endless-imagination",
+      "https://www.metmuseum.org/learn/kids-and-families"
+    ],
+    "photos": [
+      {
+        "url": "https://www.metmuseum.org/-/media/images/learn/kids-and-families/kids-and-families-zodiac/kids-and-families_xl.jpg?h=940&hash=77697B10FD0B410EF6F446E7E2FE515D&la=en&sc_lang=en&w=2320",
+        "caption": "The Met Kids & Families 官方頁：兒童與照顧者在展廳共同進行創作活動，示範以遊戲和製作進入作品。",
+        "credit": "The Metropolitan Museum of Art；官方頁（頁面未列單張攝影者）",
+        "source": "https://www.metmuseum.org/learn/kids-and-families",
+        "verified": "2026-12-18"
+      }
+    ],
+    "rawText": "【來源事實】The Met 官方建議孩子模仿雕像姿勢、表情並想像角色台詞；#MetKids 是為孩子、與孩子共同製作的資源。【策展推論】身體模仿可降低知識門檻，再以細節證據深化讀圖。【原創模擬】四步循環與雙輪比較為 Curator OS 原創練習。【查證日期】2026-12-18",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-18-life-quiet-morning-protocol",
+    "date": "2026-12-18",
+    "category": "人生策展課題",
+    "lens": "慢看、安靜時段與注意力邊界",
+    "source": "MoMA 官方｜Quiet Mornings",
+    "title": "當生活每天被訊息與待辦切碎，你如何為自己策展一段沒有通知、沒有產出要求、只允許慢看與安靜感受的固定時段？",
+    "summary": "以 MoMA 的 Quiet Mornings 為案例，把早晨安靜、慢看、關閉手機與短暫冥想轉成可在日常重複的 20 分鐘注意力儀式。",
+    "questions": [
+      "你一天中哪個時段最少被他人要求，可以保護 20 分鐘？",
+      "手機需要關機、飛航、離身，還是只關閉通知才足夠？",
+      "你要慢看的是作品、窗景、物件、一本書還是自己的呼吸？",
+      "沒有產出要求時，你是否仍能允許這段時間有價值？",
+      "前五分鐘最強烈的分心衝動是什麼？",
+      "哪一個細節只有在看滿三分鐘後才出現？",
+      "安靜對你是恢復、焦慮，還是兩者同時存在？",
+      "你需要坐著、走動、畫線、書寫或閉眼才能維持注意？",
+      "結束時要留下什麼最小記錄，才不會把儀式變成績效追蹤？",
+      "哪一個外在邊界能讓這段時段在明天再次成立？"
+    ],
+    "strategy": "20 分鐘安靜儀式：2 分鐘離開通知，12 分鐘只看一件事物，3 分鐘覺察身體與情緒，3 分鐘寫下一個新細節與一個明日邊界。",
+    "task": "明早選一個不被打擾的 20 分鐘，把手機放到看不見的地方；只慢看一件物件或窗景，結束時記一個此前沒看見的細節。",
+    "training": "連續三天使用同一時間與同一觀看對象，只調整一個變項：距離、光線或姿勢；比較注意力而非產出量。",
+    "caseStudy": "【真實案例】MoMA 的 Quiet Mornings 曾在每月第一個星期三提供提早、較少人潮的看展時段，鼓勵觀眾慢看、清空思緒、將手機靜音，並以 30 分鐘引導冥想結束。官方頁目前標示無即將舉行活動，並保留 22 場過往紀錄。",
+    "sourceFact": "MoMA 官方頁記載 Quiet Mornings 的形式、時間與引導冥想安排；這是已結束的歷史方案，不能被描述為 2026 年仍在常態舉辦。",
+    "coreHypothesis": "若安靜時段有明確的通知邊界、單一觀看對象與低門檻結尾，注意力恢復較可能成為可重複習慣，而非偶發逃離。",
+    "underlyingNeed": "人在被訊息與績效切割的生活中，需要一段不以完成任務為目的、能重新感受尺度與節奏的時間。",
+    "realConstraints": "照顧、工作、居住環境與感官需求可能不允許完全安靜；冥想不適合所有人；此練習不能替代醫療或心理照護。",
+    "leverage": "20 分鐘儀式可用於通勤前、午休、睡前、博物館、公園或家中，並能用一個變項測試找出個人最可持續的版本。",
+    "statusAsOf": "2026-12-18",
+    "latestUpdate": "2026-12-18 回查 MoMA 官方 Quiet Mornings 頁；目前標示『No upcoming events』並保留 22 場過往活動，因此本題只轉譯其歷史方法，不宣稱現行活動。",
+    "references": [
+      "https://www.moma.org/calendar/programs/77"
+    ],
+    "photos": [
+      {
+        "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMTYvMDkvMTYvNHZvcTB3N2t4bl9TRTAxOTQ3MV9RdWlldF9Nb3JuaW5nc19XZWJzaXRlX3YwMXRsLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4NjY3XiAtZ3Jhdml0eSBDZW50ZXIgLWNyb3AgMjAwMHg2NjcrMCswIl1d/SE019471_Quiet-Mornings_Website_v01tl.jpg?sha=b23bf15944eafdc2",
+        "caption": "MoMA Quiet Mornings 官方活動圖：以較少人潮、慢看與安靜時段支持觀眾重新分配注意力。",
+        "credit": "The Museum of Modern Art, New York；官方活動頁（頁面未列單張攝影者）",
+        "source": "https://www.moma.org/calendar/programs/77",
+        "verified": "2026-12-18"
+      }
+    ],
+    "rawText": "【來源事實】MoMA Quiet Mornings 鼓勵慢看、手機靜音與引導冥想；官方目前顯示無即將活動、22 場過往紀錄。【策展推論】把其方法拆成固定邊界與單一觀看對象，可轉譯為日常儀式。【原創模擬】20 分鐘流程與三日單變項練習為 Curator OS 原創設計。【查證日期】2026-12-18",
+    "daily": true
   }
 ]
