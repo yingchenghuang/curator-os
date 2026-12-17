@@ -6008,5 +6008,254 @@
       ],
       "reading": "水路讓觀眾先建立整島尺度，到岸後卻可能同時湧向單一入口。可把下一班船與展點步行時間放進同一份地圖，另外驗證出入口是否會被等候人群遮蔽。"
     }
+  },
+  {
+    "svg": "genk-c-mine-energy-building",
+    "kind": "工業再生",
+    "t": "亨克 C-mine｜礦井廣場與能源館",
+    "sub": "比利時亨克",
+    "data": "溫特斯拉赫舊煤礦保留井塔、能源館及其他礦務建築，轉為文化園區。",
+    "move": "把井塔與廣場當作跨館定位點。",
+    "take": "從廣場三個位置測試能否同時辨認井塔及下一棟館舍入口。",
+    "beats": [
+      "抵達廣場",
+      "辨認井塔",
+      "找能源館入口",
+      "讀舊機房",
+      "回廣場選展點"
+    ],
+    "link": "https://c-mine.be/en/history",
+    "src": "C-mine",
+    "date": "2026-12-18",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/C-Mine.jpg/960px-C-Mine.jpg",
+    "alt": "C-mine 主建築再利用後的室內",
+    "credit": "ErikRombaut｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:C-Mine.jpg",
+    "system": {
+      "form": [
+        "中央廣場",
+        "井塔",
+        "能源館"
+      ],
+      "route": [
+        "廣場",
+        "館舍門檻",
+        "室內展點"
+      ],
+      "perception": [
+        "井塔遠景",
+        "廣場視廊",
+        "機房尺度"
+      ],
+      "reading": "井塔在遠距提供方向，卻無法告知每棟館舍用途。保留看得見井塔的路段，並在廣場邊緣標示各入口，降低跨館時的折返。"
+    }
+  },
+  {
+    "svg": "york-railway-museum-great-hall",
+    "kind": "展示設計",
+    "t": "約克國家鐵路博物館｜大廳車輛與轉車台",
+    "sub": "英國約克",
+    "data": "官方導覽圖在大廳標示轉車台及 Mallard 等車輛。照片記錄大西部鐵路柴油車的歷史展示。",
+    "move": "讓大型車輛做定位，再借側向停點細讀車體。",
+    "take": "用地貼試排車頭遠觀區、側向解說和中央通行帶。",
+    "beats": [
+      "辨識大廳入口",
+      "望向轉車台",
+      "沿車列前進",
+      "停讀車側構件",
+      "回通行帶"
+    ],
+    "link": "https://www.railwaymuseum.org.uk/sites/default/files/2025-04/NRM_MuseumMap_APR25_web.pdf#page=2",
+    "src": "National Railway Museum",
+    "date": "2026-12-18",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/National_Railway_Museum_-_GWR_railcar_4_in_Great_Hall.JPG/960px-National_Railway_Museum_-_GWR_railcar_4_in_Great_Hall.JPG",
+    "alt": "2016 年大廳中的大西部鐵路柴油車",
+    "credit": "Geof Sheppard｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Railway_Museum_-_GWR_railcar_4_in_Great_Hall.JPG",
+    "system": {
+      "form": [
+        "大廳",
+        "轉車台",
+        "靜態車輛區"
+      ],
+      "route": [
+        "入口",
+        "主通路",
+        "側向停點"
+      ],
+      "perception": [
+        "遠看車頭",
+        "側看車身",
+        "近讀標牌"
+      ],
+      "reading": "車體尺度很容易形成視覺地標，也會遮蔽後方展品。可在行進方向預告下一件車輛，並把細讀點退到側面，減少停留與通行互相擠壓。"
+    }
+  },
+  {
+    "svg": "westminster-abbey-chapter-house",
+    "kind": "歷史建築",
+    "t": "西敏寺｜東迴廊與議事廳",
+    "sub": "英國倫敦",
+    "data": "議事廳位於東迴廊，原為本篤會修士與院長聚集祈禱及處理日常事務的場所。",
+    "move": "透過迴廊至集中式房間的轉換，讓步行轉為共同停留。",
+    "take": "在平面測試把團體導覽停點放到門檻內側後是否保留廊道通行。",
+    "beats": [
+      "沿東迴廊接近",
+      "辨認入口",
+      "跨過門檻",
+      "觀察廳內周邊",
+      "回到迴廊"
+    ],
+    "link": "https://www.westminster-abbey.org/history/explore-our-history/chapter-house",
+    "src": "Westminster Abbey",
+    "date": "2026-12-18",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Entrance_to_Chapter_House_Westminster_Abbey_-_geograph.org.uk_-_1125747.jpg",
+    "alt": "西敏寺議事廳的入口",
+    "credit": "Paul Farmer｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_Chapter_House_Westminster_Abbey_-_geograph.org.uk_-_1125747.jpg",
+    "system": {
+      "form": [
+        "東迴廊",
+        "開口與門檻",
+        "集中式議事廳"
+      ],
+      "route": [
+        "沿廊前進",
+        "轉入議事廳",
+        "停留",
+        "返回"
+      ],
+      "perception": [
+        "廊道縱深",
+        "門口框景",
+        "室內中心與周邊"
+      ],
+      "reading": "線性的迴廊把人導向入口，集中式房間讓彼此更容易進入對方的視野。若講解停在門口，廊道與室內流線會疊在一起。可以先讓隊伍進到寬處，再回看門檻兩側的空間。"
+    }
+  },
+  {
+    "svg": "berlin-topography-terror-exhibition-trench",
+    "kind": "地下光庭",
+    "t": "柏林恐怖地形圖｜下沉展溝",
+    "sub": "德國柏林",
+    "data": "紀錄中心在舊址設戶外下沉展溝，展示《柏林 1933 至 1945》。",
+    "move": "利用街面高差讓觀眾從城市街景切換到歷史證據。",
+    "take": "畫出街面、遺構與展板高度的剖面，再測試不同身高的閲讀視線。",
+    "beats": [
+      "從地面辨認展溝",
+      "沿入口下行",
+      "貼近史料",
+      "回看遺構與地面高差",
+      "回到地面"
+    ],
+    "link": "https://www.topographie.de/en/your-visit/directions-opening-hours",
+    "src": "Topography of Terror Foundation",
+    "date": "2026-12-18",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Topography_of_Terror_02.jpg/960px-Topography_of_Terror_02.jpg",
+    "alt": "柏林恐怖地形圖紀錄中心場址",
+    "credit": "Indrajit Das｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Topography_of_Terror_02.jpg",
+    "system": {
+      "form": [
+        "城市地面",
+        "下沉展溝",
+        "遺址與展示帶"
+      ],
+      "route": [
+        "地面接近",
+        "下降",
+        "沿展帶閱讀",
+        "回地面"
+      ],
+      "perception": [
+        "天空開口",
+        "高差遮擋",
+        "遺址近景"
+      ],
+      "reading": "下沉使視線遠離街道並集中在展板與遺跡，但天候可能縮短閱讀時間。用剖面同時測試遮蔽、閱讀高度與能否停靠，並讓室內或線上版本補足長篇史料。"
+    }
+  },
+  {
+    "svg": "dulwich-picture-gallery-soane-skylights",
+    "kind": "光線與典藏",
+    "t": "達利奇畫廊｜索恩的頂光展室",
+    "sub": "英國倫敦",
+    "data": "約翰・索恩為常設繪畫典藏設計一系列展室，從頂部引入自然光。",
+    "move": "把天光引到上方，保留側牆讓觀眾比較多件繪畫。",
+    "take": "用晴天與陰天兩組觀測，在圖上標出照度、反射與標籤可讀位置。",
+    "beats": [
+      "進入首間展室",
+      "仰看採光口",
+      "沿畫牆前進",
+      "跨門比較下一室",
+      "停看兩件畫"
+    ],
+    "link": "https://www.dulwichpicturegallery.org.uk/explore/news-stories/our-architecture/",
+    "src": "Dulwich Picture Gallery",
+    "date": "2026-12-18",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Interior_of_Dulwich_Picture_Gallery.jpg/960px-Interior_of_Dulwich_Picture_Gallery.jpg",
+    "alt": "達利奇畫廊內部與掛畫展牆",
+    "credit": "Doyle of London｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Dulwich_Picture_Gallery.jpg",
+    "system": {
+      "form": [
+        "頂部採光",
+        "連續展室",
+        "側牆掛畫"
+      ],
+      "route": [
+        "入口",
+        "沿牆近讀",
+        "跨門轉場"
+      ],
+      "perception": [
+        "上方天光",
+        "牆面明度",
+        "畫面反射"
+      ],
+      "reading": "頂光釋出連續掛畫牆，卻會隨天候改變照度，玻璃也可能反射高亮區。可先用不同材質的試片尋找站位，再依作品敏感度與展期調節採光。"
+    }
+  },
+  {
+    "svg": "desert-x-sunnylands-womens-qualities",
+    "kind": "地方藝術祭",
+    "t": "Desert X｜Sunnylands 花園《Women’s Qualities》",
+    "sub": "美國加州蘭喬米拉日",
+    "data": "Ghada Amer 為 Desert X 2021 在 Sunnylands 創作場域特定的花園雕塑。照片為展出前的花園場址。",
+    "move": "把文字作品放進步行經驗，讓距離改變觀眾如何讀字。",
+    "take": "用現地比例排一行字，從兩條步道測試初次辨識距離與停留位置。",
+    "beats": [
+      "抵達園區",
+      "沿步道尋展",
+      "辨認文字輪廓",
+      "換方向對讀",
+      "回到園路"
+    ],
+    "link": "https://desertx.org/dx/desert-x-21/ghada-amer",
+    "src": "Desert X",
+    "date": "2026-12-18",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Desert_Garden%2C_Sunnylands_2-22-14e_%2812935574543%29.jpg",
+    "alt": "Sunnylands 沙漠花園場址，2014 年",
+    "credit": "Don Graham（inkknife_2000）｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Desert_Garden,_Sunnylands_2-22-14e_(12935574543).jpg",
+    "system": {
+      "form": [
+        "訪客園區",
+        "花園步道",
+        "作品所在庭園"
+      ],
+      "route": [
+        "入園",
+        "沿路抵達",
+        "轉向觀看",
+        "回步道"
+      ],
+      "perception": [
+        "地景遠覽",
+        "文字辨識",
+        "植栽近景"
+      ],
+      "reading": "花園步道讓觀眾在移動中讀出詞語，但戶外眩光與身高差異會影響辨識。可在不踩踏植栽的觀察點測試不同視高，並在入口提供可讀的作品文字。"
+    }
   }
 ]
