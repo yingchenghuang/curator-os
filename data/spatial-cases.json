@@ -6257,5 +6257,252 @@
       ],
       "reading": "花園步道讓觀眾在移動中讀出詞語，但戶外眩光與身高差異會影響辨識。可在不踩踏植栽的觀察點測試不同視高，並在入口提供可讀的作品文字。"
     }
+  },
+  {
+    "svg": "turin-lingotto-rooftop",
+    "kind": "工業再生",
+    "t": "都靈 Lingotto｜試車道轉為屋頂公共路線",
+    "sub": "義大利都靈",
+    "data": "FIAT 舊車廠改為多用途建築，屋頂保留試車道，並設有阿涅利美術館。",
+    "move": "讓工業路徑成為步行體驗，從屋頂回讀工廠剖面。",
+    "take": "在下層入口放一張剖面，標出由室內垂直交通到屋頂的接續點。",
+    "beats": [
+      "抵達工廠外殼",
+      "找上樓入口",
+      "抵達屋頂",
+      "沿試車道步行",
+      "回館內"
+    ],
+    "link": "https://www.pinacoteca-agnelli.it/en/pinacoteca/history/",
+    "src": "Pinacoteca Agnelli",
+    "date": "2026-12-19",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Fiat_Lingotto_Rooftop_Racetrack_1.jpg/960px-Fiat_Lingotto_Rooftop_Racetrack_1.jpg",
+    "alt": "都靈 Lingotto 舊車廠屋頂試車道",
+    "credit": "Tijmen Stam（IIVQ）｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Fiat_Lingotto_Rooftop_Racetrack_1.jpg",
+    "system": {
+      "form": [
+        "舊廠房",
+        "屋頂試車道",
+        "美術館"
+      ],
+      "route": [
+        "地面入口",
+        "垂直上行",
+        "屋頂環線"
+      ],
+      "perception": [
+        "廠房長向",
+        "屋頂開闊視野",
+        "彎道轉向"
+      ],
+      "reading": "試車道的尺度讓人感受舊用途，但屋頂體驗與地面入口隔了好幾層。讓各層指引沿用同一張剖面，並把看景停點移出主要步行線。"
+    }
+  },
+  {
+    "svg": "washington-wright-flyer-gallery",
+    "kind": "展示設計",
+    "t": "華盛頓國家航空太空博物館｜萊特飛行器",
+    "sub": "美國華盛頓特區",
+    "data": "館方以原件 1903 Wright Flyer 為萊特兄弟展廳的中心。",
+    "move": "從飛行器整體輪廓切換到構造與操控證據。",
+    "take": "為同一件大展品設兩個不同距離的觀察題，再測試是否有人逆向折返。",
+    "beats": [
+      "讀入口問題",
+      "辨認機翼全形",
+      "轉至側面",
+      "對照操控說明",
+      "回望原機"
+    ],
+    "link": "https://airandspace.si.edu/exhibitions/wright-brothers",
+    "src": "Smithsonian National Air and Space Museum",
+    "date": "2026-12-19",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg/960px-NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg",
+    "alt": "展廳內的 1903 Wright Flyer，2022 年藏況紀錄",
+    "credit": "Jim Preston／Smithsonian｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:NASM-NASM2022-00100A-000001_I_1903_Wright_Flyer.jpg",
+    "system": {
+      "form": [
+        "展廳中心原件",
+        "周側觀看帶",
+        "解說區"
+      ],
+      "route": [
+        "入口",
+        "整體觀看",
+        "側面近讀"
+      ],
+      "perception": [
+        "機翼輪廓",
+        "結構細讀",
+        "圖文對照"
+      ],
+      "reading": "中心展品能迅速建立方向，展品周圍的停留也容易擠在同一處。可把輪廓和操控細節的最佳觀察點分散，並在入口提示觀眾有哪些看法。"
+    }
+  },
+  {
+    "svg": "paris-cluny-frigidarium",
+    "kind": "歷史建築",
+    "t": "巴黎克呂尼博物館｜羅馬浴場冷室",
+    "sub": "法國巴黎",
+    "data": "冷室是古代高盧羅馬浴場保存下來的大型空間，現屬克呂尼博物館。",
+    "move": "把大跨度拱頂與近身的考古物件安排成兩個觀看尺度。",
+    "take": "在一張剖面上標出仰視拱頂、近看牆腳和閱讀史料的位置。",
+    "beats": [
+      "抵達冷室門檻",
+      "看見拱頂",
+      "走向側牆",
+      "近看砌體",
+      "回望整體空間"
+    ],
+    "link": "https://archeologie.culture.gouv.fr/paris/en/cluny-museum",
+    "src": "法國文化部 Paris antique",
+    "date": "2026-12-19",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Frigidarium_Therme_de_Cluny.jpg/960px-Frigidarium_Therme_de_Cluny.jpg",
+    "alt": "克呂尼羅馬浴場冷室現場",
+    "credit": "Victorio98｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Frigidarium_Therme_de_Cluny.jpg",
+    "system": {
+      "form": [
+        "古浴場遺構",
+        "冷室拱頂",
+        "展陳區"
+      ],
+      "route": [
+        "門檻",
+        "中央觀看",
+        "側向停點"
+      ],
+      "perception": [
+        "拱頂高處",
+        "牆面砌體",
+        "近身展品"
+      ],
+      "reading": "高拱頂使觀眾立刻感受到浴場尺度，但入口的第一眼容易略過材料證據。可先留出看全室的距離，再用低位標示引人辨認牆腳和修補交界。"
+    }
+  },
+  {
+    "svg": "berlin-holocaust-memorial-information-centre",
+    "kind": "地下光庭",
+    "t": "柏林歐洲被害猶太人紀念碑｜地表碑林與地下光場",
+    "sub": "德國柏林",
+    "data": "地表是混凝土碑林，下方資訊中心以個人及家族史料呈現迫害與屠殺。",
+    "move": "以地面和地下的明暗及尺度切換，將群體紀念接到個人史料。",
+    "take": "繪製地上與地下的參觀剖面，在展前測試過渡照明與閱讀位置。",
+    "beats": [
+      "從街面見碑林",
+      "沿地表步行",
+      "下行至資訊中心",
+      "讀個人史料",
+      "返回地面"
+    ],
+    "link": "https://www.stiftung-denkmal.de/en/memorials/memorial-to-the-murdered-jews-of-europe/",
+    "src": "Stiftung Denkmal",
+    "date": "2026-12-19",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Memorial_to_the_Murdered_Jews_of_Europe_-_underground.JPG/960px-Memorial_to_the_Murdered_Jews_of_Europe_-_underground.JPG",
+    "alt": "柏林紀念碑地下資訊中心實景",
+    "credit": "Pudelek（Marcin Szala）｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Memorial_to_the_Murdered_Jews_of_Europe_-_underground.JPG",
+    "system": {
+      "form": [
+        "地表紀念碑林",
+        "下行連接",
+        "地下展室"
+      ],
+      "route": [
+        "街面",
+        "地表步行",
+        "地下閱讀",
+        "回地面"
+      ],
+      "perception": [
+        "開放天光",
+        "明暗轉場",
+        "局部閱讀光"
+      ],
+      "reading": "地表先呈現整體規模，地下的近距照明則把注意力移向姓名及個人證據。明暗落差可能影響即時閱讀，可留出適應距離並測試標籤對比度，讓低照度保有可讀性。"
+    }
+  },
+  {
+    "svg": "norwich-sainsbury-centre-daylight",
+    "kind": "光線與典藏",
+    "t": "諾里奇塞恩斯伯里中心｜開放展廳與光線分區",
+    "sub": "英國諾里奇",
+    "data": "Foster Associates 設計的塞恩斯伯里中心把典藏展示納入有自然光的大跨開放室內。",
+    "move": "利用開放視野讓觀眾先選觀看路徑，再以展件照明引導停留。",
+    "take": "標出窗面、展示櫃與通道視線，從兩個方向檢查反射及標籤。",
+    "beats": [
+      "進入長向大廳",
+      "辨認分區",
+      "選一組物件",
+      "繞到另一側比較",
+      "回主通道"
+    ],
+    "link": "https://historicengland.org.uk/listing/the-list/list-entry/1409810?section=official-list-entry",
+    "src": "Historic England",
+    "date": "2026-12-19",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sainsbury_Centre_for_Visual_Arts_interior.jpg/960px-Sainsbury_Centre_for_Visual_Arts_interior.jpg",
+    "alt": "塞恩斯伯里視覺藝術中心室內",
+    "credit": "Oxyman｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sainsbury_Centre_for_Visual_Arts_interior.jpg",
+    "system": {
+      "form": [
+        "大跨外殼",
+        "開放展區",
+        "展櫃與通行帶"
+      ],
+      "route": [
+        "入口",
+        "中央取向",
+        "分區近讀"
+      ],
+      "perception": [
+        "自然光背景",
+        "櫃面反射",
+        "展件補光"
+      ],
+      "reading": "連續室內讓人先看見多個展區，但遠處亮面和玻璃反射會搶走注意。可讓採光主導方向感，另以展櫃配光和站位控制閱讀光。"
+    }
+  },
+  {
+    "svg": "linz-ars-electronica-center-river",
+    "kind": "地方藝術祭",
+    "t": "林茲 Ars Electronica｜河岸館與車站展點",
+    "sub": "奧地利林茲",
+    "data": "2023 年藝術節使用中央車站旁的 POSTCITY 及多瑙河畔的 Ars Electronica Center 等市區展點。",
+    "move": "把跨街區移動視為節目銜接的一部分，讓不同場館各有清楚的抵達標誌。",
+    "take": "把跨點交通時間、末段步行與候場位置標在同一張節目地圖。",
+    "beats": [
+      "由車站取得路線",
+      "前往 POSTCITY",
+      "預留跨點時間",
+      "抵達河岸館",
+      "按下一場次離開"
+    ],
+    "link": "https://ars.electronica.art/who-owns-the-truth/en/locations/",
+    "src": "Ars Electronica Festival",
+    "date": "2026-12-19",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ars_Electronica_Center%2C_Linz.jpg/960px-Ars_Electronica_Center%2C_Linz.jpg",
+    "alt": "從多瑙河橋上所見的 Ars Electronica Center 夜景，2008 年",
+    "credit": "Maros Mraz｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ars_Electronica_Center,_Linz.jpg",
+    "system": {
+      "form": [
+        "車站展點",
+        "市區移動段",
+        "河岸館"
+      ],
+      "route": [
+        "車站辨位",
+        "跨區移動",
+        "河岸抵達"
+      ],
+      "perception": [
+        "街區轉角",
+        "跨河遠景",
+        "館舍辨識"
+      ],
+      "reading": "河岸館外觀可作為遠距地標，但跨點時間若未列入安排，容易錯過限時節目。把交通、步行及候場一併納入節目資訊，並從不同抵達方向測試指引。"
+    }
   }
 ]
