@@ -1,245 +1,5 @@
 [
   {
-    "id": "daily-2026-10-19-curator",
-    "date": "2026-10-19",
-    "category": "專業策展人提問思考課題",
-    "lens": "城市記憶、歷史地層與策展證據",
-    "source": "The Metropolitan Museum of Art官方資料（查證截至2026-10-19）",
-    "title": "當一座城市被一層層政權與失落覆蓋，策展如何呈現記憶地層，而不把懷舊當成完整歷史？",
-    "summary": "把建築遺跡、作品年代、當事人書寫、後世想像與策展人的當代判讀分層；讓每一層都能指出來源、缺席與衝突，使城市記憶保持可查證，也保留尚未被整合的裂縫。",
-    "questions": [
-      "展覽所稱的「城市記憶」由哪些作品、遺址、文字或口述證據支持？",
-      "哪些記憶產生於事件當時，哪些其實是後世重新建構？",
-      "改朝換代、遷徙與破壞如何改變誰能留下作品與檔案？",
-      "懷舊情緒正在照亮哪些失落，又遮蔽哪些權力與日常生活？",
-      "城市中的古樹、城牆、寺廟與地名，應被視為證據、象徵還是兩者兼具？",
-      "私人收藏與大型美術館的選件，如何重新決定這座城市的代表性記憶？",
-      "不同年代的藝術家是否用相同方式理解故鄉，還是策展敘事把差異壓平了？",
-      "展覽如何標示無法確定的作者、地點、年代與事件關聯？",
-      "如果加入普通居民、工匠、女性或移民的材料，現有城市敘事會如何改變？",
-      "觀眾離場時能否分清歷史事實、藝術表達、集體記憶與策展推論？"
-    ],
-    "strategy": "建立「五層城市記憶圖」：物質痕跡、同時代紀錄、藝術轉譯、後世回憶、當代策展判讀。每件材料只能先落在一層，再用可查來源連接其他層；遇到矛盾時保留並置，不用單一懷舊敘事消除差異。",
-    "task": "選一個你熟悉的城市地點，蒐集一項現存物、一份同時代資料、一件藝術表達與一段後來回憶；用五層城市記憶圖標示來源與空白，寫出一段不超過200字、至少保留一個衝突的展牆文字。",
-    "training": "做90分鐘「城市地層而非故事線」：20分鐘盤點材料，20分鐘標示年代與作者位置，20分鐘尋找缺席者，15分鐘建立互相矛盾的兩條解讀，最後15分鐘寫出事實、記憶與推論分層標籤。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-19",
-      "country": "美國／中國",
-      "location": "紐約／南京",
-      "title": "City of Memory: Nanjing in the Seventeenth Century",
-      "latestUpdate": "The Metropolitan Museum of Art的《City of Memory: Nanjing in the Seventeenth Century》展期為2026年6月27日至2027年1月3日，於第五大道館址展出約100件、主要來自館藏的作品。官方說明以明清鼎革前後的南京為核心，討論城牆、寺廟、古樹、藝術傳統與失落感如何形成多層文化記憶，並追蹤1640至1680年代南京繪畫的變化。",
-      "references": [
-        {
-          "title": "City of Memory: Nanjing in the Seventeenth Century",
-          "publisher": "The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/exhibitions/city-of-memory-nanjing-in-the-17th-century",
-          "accessedAt": "2026-10-19"
-        },
-        {
-          "title": "The Met Presents Focused Exhibition on Nanjing in the 17th Century",
-          "publisher": "The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/press-releases/city-of-memory",
-          "accessedAt": "2026-10-19"
-        }
-      ],
-      "context": "官方可證實展期、地點、作品數量、主要館藏來源與策展所處理的歷史範圍；作品是否代表所有南京居民、懷舊如何作用於不同群體，仍需外部史料與觀眾研究驗證。「五層城市記憶圖」是Curator OS原創方法。"
-    },
-    "rawText": "日期：2026-10-19\n分類：專業策展人提問思考課題\n題目：當一座城市被一層層政權與失落覆蓋，策展如何呈現記憶地層，而不把懷舊當成完整歷史？\n摘要：把建築遺跡、作品年代、當事人書寫、後世想像與策展人的當代判讀分層；讓每一層都能指出來源、缺席與衝突，使城市記憶保持可查證，也保留尚未被整合的裂縫。\n\n【來源事實】\nThe Metropolitan Museum of Art的《City of Memory: Nanjing in the Seventeenth Century》展期為2026年6月27日至2027年1月3日，於第五大道館址展出約100件、主要來自館藏的作品。官方說明以明清鼎革前後的南京為核心，討論城牆、寺廟、古樹、藝術傳統與失落感如何形成多層文化記憶，並追蹤1640至1680年代南京繪畫的變化。\n【策展推論】\n官方可證實展期、地點、作品數量、主要館藏來源與策展所處理的歷史範圍；作品是否代表所有南京居民、懷舊如何作用於不同群體，仍需外部史料與觀眾研究驗證。「五層城市記憶圖」是Curator OS原創方法。\n【原創方法／模擬】\n建立「五層城市記憶圖」：物質痕跡、同時代紀錄、藝術轉譯、後世回憶、當代策展判讀。每件材料只能先落在一層，再用可查來源連接其他層；遇到矛盾時保留並置，不用單一懷舊敘事消除差異。\n\n【10個問題】\n1. 展覽所稱的「城市記憶」由哪些作品、遺址、文字或口述證據支持？\n2. 哪些記憶產生於事件當時，哪些其實是後世重新建構？\n3. 改朝換代、遷徙與破壞如何改變誰能留下作品與檔案？\n4. 懷舊情緒正在照亮哪些失落，又遮蔽哪些權力與日常生活？\n5. 城市中的古樹、城牆、寺廟與地名，應被視為證據、象徵還是兩者兼具？\n6. 私人收藏與大型美術館的選件，如何重新決定這座城市的代表性記憶？\n7. 不同年代的藝術家是否用相同方式理解故鄉，還是策展敘事把差異壓平了？\n8. 展覽如何標示無法確定的作者、地點、年代與事件關聯？\n9. 如果加入普通居民、工匠、女性或移民的材料，現有城市敘事會如何改變？\n10. 觀眾離場時能否分清歷史事實、藝術表達、集體記憶與策展推論？\n\n【策略】\n建立「五層城市記憶圖」：物質痕跡、同時代紀錄、藝術轉譯、後世回憶、當代策展判讀。每件材料只能先落在一層，再用可查來源連接其他層；遇到矛盾時保留並置，不用單一懷舊敘事消除差異。\n【任務】\n選一個你熟悉的城市地點，蒐集一項現存物、一份同時代資料、一件藝術表達與一段後來回憶；用五層城市記憶圖標示來源與空白，寫出一段不超過200字、至少保留一個衝突的展牆文字。\n【訓練】\n做90分鐘「城市地層而非故事線」：20分鐘盤點材料，20分鐘標示年代與作者位置，20分鐘尋找缺席者，15分鐘建立互相矛盾的兩條解讀，最後15分鐘寫出事實、記憶與推論分層標籤。\n【案例】\nCity of Memory: Nanjing in the Seventeenth Century（紐約／南京，查證截至2026-10-19）\nThe Metropolitan Museum of Art的《City of Memory: Nanjing in the Seventeenth Century》展期為2026年6月27日至2027年1月3日，於第五大道館址展出約100件、主要來自館藏的作品。官方說明以明清鼎革前後的南京為核心，討論城牆、寺廟、古樹、藝術傳統與失落感如何形成多層文化記憶，並追蹤1640至1680年代南京繪畫的變化。\n官方可證實展期、地點、作品數量、主要館藏來源與策展所處理的歷史範圍；作品是否代表所有南京居民、懷舊如何作用於不同群體，仍需外部史料與觀眾研究驗證。「五層城市記憶圖」是Curator OS原創方法。\n【來源】\nThe Metropolitan Museum of Art｜City of Memory: Nanjing in the Seventeenth Century｜https://www.metmuseum.org/exhibitions/city-of-memory-nanjing-in-the-17th-century\nThe Metropolitan Museum of Art｜The Met Presents Focused Exhibition on Nanjing in the 17th Century｜https://www.metmuseum.org/press-releases/city-of-memory"
-  },
-  {
-    "id": "daily-2026-10-19-family",
-    "date": "2026-10-19",
-    "category": "親子觀展教育訓練",
-    "lens": "極簡繪畫、微小差異與兒童自主描述",
-    "source": "Dia Art Foundation官方資料（查證截至2026-10-19）",
-    "title": "親子面對艾格尼絲・馬丁近似的格線與淡色畫面時，成人如何帶孩子看見「幾乎一樣」裡的差異？",
-    "summary": "先用觀看距離、格線間距、色帶比例、筆觸與邊界做比較，再讓孩子選出一個最小差異並改變它；成人不急著講極簡主義，也不以找出正確答案取代孩子的觀察。",
-    "questions": [
-      "孩子第一眼說「都一樣」時，成人能否先請他指出最接近的一對？",
-      "從遠處與近處看，哪一種格線、色帶、筆觸或表面痕跡最先改變？",
-      "畫面尺度與孩子身體之間形成什麼距離與觀看姿勢？",
-      "線距或色帶比例差一點點時，整件作品的重心是否跟著變化？",
-      "自然光、陰影與觀看方向如何讓同一種淡色看起來不同？",
-      "孩子使用的顏色詞來自眼前作品、情緒、記憶還是成人提示？",
-      "如果只改一條線或一個色帶，孩子會選哪裡，理由是什麼？",
-      "成人是否把安靜觀看誤解成不能走動、不能回看或不能改變主意？",
-      "作品標題應該在觀察前、觀察後或由孩子主動詢問時提供？",
-      "離場後，孩子能否用一個身體動作重演他看見的節奏？"
-    ],
-    "strategy": "使用「最小差異三步」：先找最像的一對，再指出一個可見差異，最後改變其中一項並比較結果。成人只追問「你在哪裡看見」，不補藝術史答案；讓孩子的證據先於評價。",
-    "task": "選兩件外觀接近的格線、色帶或抽象畫，與孩子完成遠看、近看、側看三次比較；記錄孩子指出的三個差異，再用色紙只改變其中一項，請孩子說明新版本發生什麼變化。",
-    "training": "做45分鐘「幾乎一樣」：10分鐘自由走看，10分鐘選最像的一對，10分鐘用手勢描述比例與方向，10分鐘以色紙做單一變因，最後5分鐘由孩子選擇保留原作或新版本並說理由。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-19",
-      "country": "美國",
-      "location": "紐約州Beacon",
-      "title": "Agnes Martin: Painting is not making paintings／Play Sets: Agnes Martin",
-      "latestUpdate": "Dia Beacon的《Agnes Martin: Painting is not making paintings》於2026年4月4日開幕，目前標示展至2028年4月3日。展覽主要運用Dia館藏，並加入重要借展，追蹤馬丁從準有機抽象走向石墨格線、再到晚期作品的緩慢變化；相關家庭學習活動《Play Sets: Agnes Martin》安排於2026年10月24日10:30至11:15舉行。",
-      "references": [
-        {
-          "title": "Agnes Martin: Painting is not making paintings",
-          "publisher": "Dia Art Foundation",
-          "url": "https://www.diaart.org/exhibition/exhibitions-projects/agnes-martin-painting-is-not-making-paintings-exhibition",
-          "accessedAt": "2026-10-19"
-        },
-        {
-          "title": "Families",
-          "publisher": "Dia Art Foundation",
-          "url": "https://www.diaart.org/learning/families",
-          "accessedAt": "2026-10-19"
-        }
-      ],
-      "context": "官方可證實展覽期間、作品來源範圍、風格發展與家庭活動時間；兒童實際注意到哪些差異不能由官方資料推定，必須以現場觀察記錄。「最小差異三步」與練習情境為Curator OS原創。"
-    },
-    "rawText": "日期：2026-10-19\n分類：親子觀展教育訓練\n題目：親子面對艾格尼絲・馬丁近似的格線與淡色畫面時，成人如何帶孩子看見「幾乎一樣」裡的差異？\n摘要：先用觀看距離、格線間距、色帶比例、筆觸與邊界做比較，再讓孩子選出一個最小差異並改變它；成人不急著講極簡主義，也不以找出正確答案取代孩子的觀察。\n\n【來源事實】\nDia Beacon的《Agnes Martin: Painting is not making paintings》於2026年4月4日開幕，目前標示展至2028年4月3日。展覽主要運用Dia館藏，並加入重要借展，追蹤馬丁從準有機抽象走向石墨格線、再到晚期作品的緩慢變化；相關家庭學習活動《Play Sets: Agnes Martin》安排於2026年10月24日10:30至11:15舉行。\n【策展推論】\n官方可證實展覽期間、作品來源範圍、風格發展與家庭活動時間；兒童實際注意到哪些差異不能由官方資料推定，必須以現場觀察記錄。「最小差異三步」與練習情境為Curator OS原創。\n【原創方法／模擬】\n使用「最小差異三步」：先找最像的一對，再指出一個可見差異，最後改變其中一項並比較結果。成人只追問「你在哪裡看見」，不補藝術史答案；讓孩子的證據先於評價。\n\n【10個問題】\n1. 孩子第一眼說「都一樣」時，成人能否先請他指出最接近的一對？\n2. 從遠處與近處看，哪一種格線、色帶、筆觸或表面痕跡最先改變？\n3. 畫面尺度與孩子身體之間形成什麼距離與觀看姿勢？\n4. 線距或色帶比例差一點點時，整件作品的重心是否跟著變化？\n5. 自然光、陰影與觀看方向如何讓同一種淡色看起來不同？\n6. 孩子使用的顏色詞來自眼前作品、情緒、記憶還是成人提示？\n7. 如果只改一條線或一個色帶，孩子會選哪裡，理由是什麼？\n8. 成人是否把安靜觀看誤解成不能走動、不能回看或不能改變主意？\n9. 作品標題應該在觀察前、觀察後或由孩子主動詢問時提供？\n10. 離場後，孩子能否用一個身體動作重演他看見的節奏？\n\n【策略】\n使用「最小差異三步」：先找最像的一對，再指出一個可見差異，最後改變其中一項並比較結果。成人只追問「你在哪裡看見」，不補藝術史答案；讓孩子的證據先於評價。\n【任務】\n選兩件外觀接近的格線、色帶或抽象畫，與孩子完成遠看、近看、側看三次比較；記錄孩子指出的三個差異，再用色紙只改變其中一項，請孩子說明新版本發生什麼變化。\n【訓練】\n做45分鐘「幾乎一樣」：10分鐘自由走看，10分鐘選最像的一對，10分鐘用手勢描述比例與方向，10分鐘以色紙做單一變因，最後5分鐘由孩子選擇保留原作或新版本並說理由。\n【案例】\nAgnes Martin: Painting is not making paintings／Play Sets: Agnes Martin（紐約州Beacon，查證截至2026-10-19）\nDia Beacon的《Agnes Martin: Painting is not making paintings》於2026年4月4日開幕，目前標示展至2028年4月3日。展覽主要運用Dia館藏，並加入重要借展，追蹤馬丁從準有機抽象走向石墨格線、再到晚期作品的緩慢變化；相關家庭學習活動《Play Sets: Agnes Martin》安排於2026年10月24日10:30至11:15舉行。\n官方可證實展覽期間、作品來源範圍、風格發展與家庭活動時間；兒童實際注意到哪些差異不能由官方資料推定，必須以現場觀察記錄。「最小差異三步」與練習情境為Curator OS原創。\n【來源】\nDia Art Foundation｜Agnes Martin: Painting is not making paintings｜https://www.diaart.org/exhibition/exhibitions-projects/agnes-martin-painting-is-not-making-paintings-exhibition\nDia Art Foundation｜Families｜https://www.diaart.org/learning/families"
-  },
-  {
-    "id": "daily-2026-10-19-life",
-    "date": "2026-10-19",
-    "category": "人生策展課題",
-    "lens": "日常物件、使用價值與長期陪伴",
-    "source": "The Noguchi Museum官方商店資料（查證截至2026-10-19）",
-    "title": "當一件物品同時是藝術、商品與日常工具，你如何判斷它值得陪伴生活，而不是只值得被收藏？",
-    "summary": "把名氣、價格與稀有性暫時拿開，改看它是否真正改變光線、姿勢、使用節奏、維護關係與時間感；讓物品的價值由持續使用和照護證明，而不是由擁有本身完成。",
-    "questions": [
-      "如果不知道設計者姓名，我仍會因為哪一種使用經驗留下它？",
-      "它改變的是光線、坐姿、收納、移動、相處方式還是身份想像？",
-      "我實際使用它的頻率，是否支持我對它價值的說法？",
-      "物品的材料會如何老化、破損、修復與留下生活痕跡？",
-      "我喜歡的是造型本身，還是品牌、稀有性與他人目光？",
-      "它需要的空間、清潔、耗材與維修是否符合我的真實生活？",
-      "可使用會增加藝術價值，還是讓我害怕損耗而不敢靠近？",
-      "若必須在展示完整與日常使用之間選擇，我願意承擔哪一種變化？",
-      "這件物品是否能被修理、傳承或重新利用，而不是只能被替換？",
-      "五年後，我希望留下的是物品本身，還是它支持我形成的生活方式？"
-    ],
-    "strategy": "建立「陪伴價值五檢」：實際使用、感官改善、維護負擔、可修復性、時間後仍成立。購買或保留前，先完成一週模擬，只有至少三項有具體證據且維護成本可承擔，才讓它進入生活。",
-    "task": "從家中選一件被稱為設計品或藝術品、卻很少使用的物件，連續七天記錄何時接近、使用、避開與維護它；第七天依陪伴價值五檢決定重新配置、正式使用、轉讓或停止保存。",
-    "training": "做60分鐘「從擁有回到使用」：15分鐘列物品帶來的身份想像，15分鐘記真實使用證據，10分鐘估算一年維護，10分鐘測試不同位置，最後10分鐘寫下一條讓物品進入日常而非只停留展示的規則。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-19",
-      "country": "美國／日本",
-      "location": "紐約／岐阜",
-      "title": "Akari at 75",
-      "latestUpdate": "The Noguchi Museum於2026年以「Akari at 75」慶祝野口勇自1951年開始發展的Akari光雕。官方資料把Akari描述為「與生活相關的藝術」，並說明和紙與竹骨把電燈的強烈光線轉成近似日光穿過障子的溫暖；博物館商店同時作為Akari、家具及延續野口工藝與形式觀念之作品的展示與銷售空間。",
-      "references": [
-        {
-          "title": "Akari at 75",
-          "publisher": "The Noguchi Museum Shop",
-          "url": "https://shop.noguchi.org/",
-          "accessedAt": "2026-10-19"
-        },
-        {
-          "title": "Akari 20N",
-          "publisher": "The Noguchi Museum Shop",
-          "url": "https://shop.noguchi.org/products/akari-20n",
-          "accessedAt": "2026-10-19"
-        }
-      ],
-      "context": "官方可證實75週年、Akari的生活藝術定位、和紙與竹材及商店展示／銷售角色；一件物品是否值得個人長期保留仍取決於使用、財務、空間與維護條件，不能由藝術家名氣直接推定。「陪伴價值五檢」是Curator OS原創人生方法。"
-    },
-    "rawText": "日期：2026-10-19\n分類：人生策展課題\n題目：當一件物品同時是藝術、商品與日常工具，你如何判斷它值得陪伴生活，而不是只值得被收藏？\n摘要：把名氣、價格與稀有性暫時拿開，改看它是否真正改變光線、姿勢、使用節奏、維護關係與時間感；讓物品的價值由持續使用和照護證明，而不是由擁有本身完成。\n\n【來源事實】\nThe Noguchi Museum於2026年以「Akari at 75」慶祝野口勇自1951年開始發展的Akari光雕。官方資料把Akari描述為「與生活相關的藝術」，並說明和紙與竹骨把電燈的強烈光線轉成近似日光穿過障子的溫暖；博物館商店同時作為Akari、家具及延續野口工藝與形式觀念之作品的展示與銷售空間。\n【策展推論】\n官方可證實75週年、Akari的生活藝術定位、和紙與竹材及商店展示／銷售角色；一件物品是否值得個人長期保留仍取決於使用、財務、空間與維護條件，不能由藝術家名氣直接推定。「陪伴價值五檢」是Curator OS原創人生方法。\n【原創方法／模擬】\n建立「陪伴價值五檢」：實際使用、感官改善、維護負擔、可修復性、時間後仍成立。購買或保留前，先完成一週模擬，只有至少三項有具體證據且維護成本可承擔，才讓它進入生活。\n\n【10個問題】\n1. 如果不知道設計者姓名，我仍會因為哪一種使用經驗留下它？\n2. 它改變的是光線、坐姿、收納、移動、相處方式還是身份想像？\n3. 我實際使用它的頻率，是否支持我對它價值的說法？\n4. 物品的材料會如何老化、破損、修復與留下生活痕跡？\n5. 我喜歡的是造型本身，還是品牌、稀有性與他人目光？\n6. 它需要的空間、清潔、耗材與維修是否符合我的真實生活？\n7. 可使用會增加藝術價值，還是讓我害怕損耗而不敢靠近？\n8. 若必須在展示完整與日常使用之間選擇，我願意承擔哪一種變化？\n9. 這件物品是否能被修理、傳承或重新利用，而不是只能被替換？\n10. 五年後，我希望留下的是物品本身，還是它支持我形成的生活方式？\n\n【策略】\n建立「陪伴價值五檢」：實際使用、感官改善、維護負擔、可修復性、時間後仍成立。購買或保留前，先完成一週模擬，只有至少三項有具體證據且維護成本可承擔，才讓它進入生活。\n【任務】\n從家中選一件被稱為設計品或藝術品、卻很少使用的物件，連續七天記錄何時接近、使用、避開與維護它；第七天依陪伴價值五檢決定重新配置、正式使用、轉讓或停止保存。\n【訓練】\n做60分鐘「從擁有回到使用」：15分鐘列物品帶來的身份想像，15分鐘記真實使用證據，10分鐘估算一年維護，10分鐘測試不同位置，最後10分鐘寫下一條讓物品進入日常而非只停留展示的規則。\n【案例】\nAkari at 75（紐約／岐阜，查證截至2026-10-19）\nThe Noguchi Museum於2026年以「Akari at 75」慶祝野口勇自1951年開始發展的Akari光雕。官方資料把Akari描述為「與生活相關的藝術」，並說明和紙與竹骨把電燈的強烈光線轉成近似日光穿過障子的溫暖；博物館商店同時作為Akari、家具及延續野口工藝與形式觀念之作品的展示與銷售空間。\n官方可證實75週年、Akari的生活藝術定位、和紙與竹材及商店展示／銷售角色；一件物品是否值得個人長期保留仍取決於使用、財務、空間與維護條件，不能由藝術家名氣直接推定。「陪伴價值五檢」是Curator OS原創人生方法。\n【來源】\nThe Noguchi Museum Shop｜Akari at 75｜https://shop.noguchi.org/\nThe Noguchi Museum Shop｜Akari 20N｜https://shop.noguchi.org/products/akari-20n"
-  },
-  {
-    "id": "daily-2026-10-19-participation",
-    "date": "2026-10-19",
-    "category": "國際民眾參與策展實作",
-    "lens": "長期社區伙伴、決策回流與參與治理",
-    "source": "Whitney Museum of American Art官方資料（查證截至2026-10-19）",
-    "title": "美術館把計畫帶進教室、老人中心與社區組織後，如何讓長期合作反過來改變館內決策，而不只擴大觸及人數？",
-    "summary": "把合作從活動輸出改成雙向治理：為社區伙伴設定提案權、修正權、資源分配與結果回報，並記錄哪一項館內節目、詮釋、無障礙或採購決定因伙伴意見而改變。",
-    "questions": [
-      "這段合作由誰提出，最初要解決的是館方目標還是社區需求？",
-      "伙伴能決定主題、時間、語言、藝術家與預算中的哪些部分？",
-      "長期合作的最低定義是次數、年限、共同決策，還是持續回應？",
-      "社區成員提供的時間、知識、照護與組織能力如何被補償？",
-      "館方如何處理無法到館、行動不便或不信任美術館的人？",
-      "伙伴的意見最近一次改變了哪一項館內真實決策？",
-      "若建議未被採納，誰必須說明理由與後續處理？",
-      "合作成果由誰保存、署名、公開與決定再次使用？",
-      "評估除了參與人數，是否追蹤選擇權、回訪、能力與關係持續性？",
-      "當補助或承辦人結束時，哪一項機制能讓伙伴仍保有入口與影響力？"
-    ],
-    "strategy": "建立「伙伴回流帳」：每季記錄社區提出的需求、投入的資源、館方回應、實際改變的決策與尚未處理的事項；至少保留一個由伙伴共同主持的決策席位，並公開未採納理由。",
-    "task": "選一個正在合作的學校、社區或長者組織，回溯最近三次互動；製作五欄伙伴回流帳，找出一項只輸出活動、沒有回流館內的內容，在兩週內安排一次共同決策會議。",
-    "training": "做90分鐘「從外展到回流」：20分鐘畫關係史，20分鐘盤點雙方投入，20分鐘標示實際決策權，15分鐘訪談一位伙伴，最後15分鐘寫下一項館內必須因此改變的決定與驗證日期。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-19",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Whitney Community Initiatives and Partnerships",
-      "latestUpdate": "Whitney官方將Community Programs描述為超越單次參觀的持續連結，把藝術、觀念與對話帶進教室、老人中心及社區組織。Community Partnerships強調由教育者與藝術家進入伙伴機構進行延伸計畫；WECAN則由居民、教師、家長、社福與社區組織代表組成，透過定期對話思考美術館如何成為社區資源。",
-      "references": [
-        {
-          "title": "Community Initiatives",
-          "publisher": "Whitney Museum of American Art",
-          "url": "https://whitney.org/education/community",
-          "accessedAt": "2026-10-19"
-        },
-        {
-          "title": "Community Partnerships",
-          "publisher": "Whitney Museum of American Art",
-          "url": "https://whitney.org/education/community/partnerships",
-          "accessedAt": "2026-10-19"
-        }
-      ],
-      "context": "官方可證實計畫定位、伙伴類型、延伸合作與WECAN的組成；公開頁面未提供每項社區意見改變館內決策的完整紀錄，因此治理影響仍需逐案查證。「伙伴回流帳」是Curator OS原創實作。"
-    },
-    "rawText": "日期：2026-10-19\n分類：國際民眾參與策展實作\n題目：美術館把計畫帶進教室、老人中心與社區組織後，如何讓長期合作反過來改變館內決策，而不只擴大觸及人數？\n摘要：把合作從活動輸出改成雙向治理：為社區伙伴設定提案權、修正權、資源分配與結果回報，並記錄哪一項館內節目、詮釋、無障礙或採購決定因伙伴意見而改變。\n\n【來源事實】\nWhitney官方將Community Programs描述為超越單次參觀的持續連結，把藝術、觀念與對話帶進教室、老人中心及社區組織。Community Partnerships強調由教育者與藝術家進入伙伴機構進行延伸計畫；WECAN則由居民、教師、家長、社福與社區組織代表組成，透過定期對話思考美術館如何成為社區資源。\n【策展推論】\n官方可證實計畫定位、伙伴類型、延伸合作與WECAN的組成；公開頁面未提供每項社區意見改變館內決策的完整紀錄，因此治理影響仍需逐案查證。「伙伴回流帳」是Curator OS原創實作。\n【原創方法／模擬】\n建立「伙伴回流帳」：每季記錄社區提出的需求、投入的資源、館方回應、實際改變的決策與尚未處理的事項；至少保留一個由伙伴共同主持的決策席位，並公開未採納理由。\n\n【10個問題】\n1. 這段合作由誰提出，最初要解決的是館方目標還是社區需求？\n2. 伙伴能決定主題、時間、語言、藝術家與預算中的哪些部分？\n3. 長期合作的最低定義是次數、年限、共同決策，還是持續回應？\n4. 社區成員提供的時間、知識、照護與組織能力如何被補償？\n5. 館方如何處理無法到館、行動不便或不信任美術館的人？\n6. 伙伴的意見最近一次改變了哪一項館內真實決策？\n7. 若建議未被採納，誰必須說明理由與後續處理？\n8. 合作成果由誰保存、署名、公開與決定再次使用？\n9. 評估除了參與人數，是否追蹤選擇權、回訪、能力與關係持續性？\n10. 當補助或承辦人結束時，哪一項機制能讓伙伴仍保有入口與影響力？\n\n【策略】\n建立「伙伴回流帳」：每季記錄社區提出的需求、投入的資源、館方回應、實際改變的決策與尚未處理的事項；至少保留一個由伙伴共同主持的決策席位，並公開未採納理由。\n【任務】\n選一個正在合作的學校、社區或長者組織，回溯最近三次互動；製作五欄伙伴回流帳，找出一項只輸出活動、沒有回流館內的內容，在兩週內安排一次共同決策會議。\n【訓練】\n做90分鐘「從外展到回流」：20分鐘畫關係史，20分鐘盤點雙方投入，20分鐘標示實際決策權，15分鐘訪談一位伙伴，最後15分鐘寫下一項館內必須因此改變的決定與驗證日期。\n【案例】\nWhitney Community Initiatives and Partnerships（紐約，查證截至2026-10-19）\nWhitney官方將Community Programs描述為超越單次參觀的持續連結，把藝術、觀念與對話帶進教室、老人中心及社區組織。Community Partnerships強調由教育者與藝術家進入伙伴機構進行延伸計畫；WECAN則由居民、教師、家長、社福與社區組織代表組成，透過定期對話思考美術館如何成為社區資源。\n官方可證實計畫定位、伙伴類型、延伸合作與WECAN的組成；公開頁面未提供每項社區意見改變館內決策的完整紀錄，因此治理影響仍需逐案查證。「伙伴回流帳」是Curator OS原創實作。\n【來源】\nWhitney Museum of American Art｜Community Initiatives｜https://whitney.org/education/community\nWhitney Museum of American Art｜Community Partnerships｜https://whitney.org/education/community/partnerships"
-  },
-  {
-    "id": "daily-2026-10-19-thinking",
-    "date": "2026-10-19",
-    "category": "策展思考訓練",
-    "lens": "觀念藝術、保存倫理與規則衝突",
-    "source": "Solomon R. Guggenheim Museum官方資料（查證截至2026-10-19）",
-    "title": "當觀念藝術碰到「展廳禁止飲食」，策展訓練如何分清作品不可改的規則、館方慣例與可協商風險？",
-    "summary": "不要先用館規或藝術家權威結案；把作品核心指令、材料變化、觀眾行為、安全風險與替代方案逐項列出，測試哪些限制保護作品，哪些只是沿用習慣，哪些修改會讓作品不再是原作。",
-    "questions": [
-      "作品的身份主要依賴物件、文字指令、行為、感官經驗還是藝術家授權？",
-      "禁止飲食的規則要防止的是污染、害蟲、安全、法律責任還是秩序想像？",
-      "若移除食物、氣味或消耗行為，作品仍保留哪些必要條件？",
-      "館方目前把哪一項行政慣例誤寫成不可變的保存原則？",
-      "藝術家、保存人員、策展人、教育者與觀眾各自能決定什麼？",
-      "盲人或低視力觀眾需要的觸覺、嗅覺與語言描述，是否改變我們對作品核心的理解？",
-      "替代材料、複製品、示範或口述能否成立，判準由誰提出？",
-      "哪一種風險可用時間、區域、數量或清潔流程降低，而不必全面禁止？",
-      "重新展出時，哪些變更必須公開記錄，避免把新版誤認為原始狀態？",
-      "如果所有規則都被遵守，觀眾是否仍能經驗作品真正提出的問題？"
-    ],
-    "strategy": "使用「規則四分法」：作品核心、保存需求、機構慣例、可協商條件。每一條規則都附上證據、風險對象與可逆替代方案；只有會改變作品身份或造成不可接受傷害的限制，才列為不可退讓。",
-    "task": "挑一件含食物、聲音、氣味、觸摸或消耗材料的作品，列出至少12條展示規則並完成四分法；選一條機構慣例，設計一個30分鐘、可逆且有停止條件的小型測試。",
-    "training": "做75分鐘「保存不是禁止清單」：15分鐘讀作品指令，15分鐘列館規，15分鐘標示實際風險，15分鐘提出三種替代呈現，最後15分鐘由保存、無障礙與觀眾三個位置反駁你的方案。",
-    "caseStudy": {
-      "realWorld": true,
-      "statusAsOf": "2026-10-19",
-      "country": "美國",
-      "location": "紐約",
-      "title": "Caring for Conceptual Art: No Food in the Galleries?!",
-      "latestUpdate": "Guggenheim於2026年10月19日18:00舉辦《Caring for Conceptual Art: No Food in the Galleries?!》。官方首頁將其列為本月提供給盲人或低視力參與者的活動，並註明必須事先登記；活動標題直接把觀念藝術照護與展廳飲食禁令放在同一個問題中。",
-      "references": [
-        {
-          "title": "Caring for Conceptual Art: No Food in the Galleries?!",
-          "publisher": "Solomon R. Guggenheim Museum",
-          "url": "https://www.guggenheim.org/event/minds-eye-carol-bove",
-          "accessedAt": "2026-10-19"
-        },
-        {
-          "title": "Guggenheim Calendar and Accessibility Programs",
-          "publisher": "Solomon R. Guggenheim Museum",
-          "url": "https://www.guggenheim.org/",
-          "accessedAt": "2026-10-19"
-        }
-      ],
-      "context": "官方可證實活動日期、時間、服務對象、登記要求與活動名稱；頁面摘要不足以證明現場討論了哪些特定作品或最後採取何種保存決策。規則四分法與替代測試為Curator OS原創訓練。"
-    },
-    "rawText": "日期：2026-10-19\n分類：策展思考訓練\n題目：當觀念藝術碰到「展廳禁止飲食」，策展訓練如何分清作品不可改的規則、館方慣例與可協商風險？\n摘要：不要先用館規或藝術家權威結案；把作品核心指令、材料變化、觀眾行為、安全風險與替代方案逐項列出，測試哪些限制保護作品，哪些只是沿用習慣，哪些修改會讓作品不再是原作。\n\n【來源事實】\nGuggenheim於2026年10月19日18:00舉辦《Caring for Conceptual Art: No Food in the Galleries?!》。官方首頁將其列為本月提供給盲人或低視力參與者的活動，並註明必須事先登記；活動標題直接把觀念藝術照護與展廳飲食禁令放在同一個問題中。\n【策展推論】\n官方可證實活動日期、時間、服務對象、登記要求與活動名稱；頁面摘要不足以證明現場討論了哪些特定作品或最後採取何種保存決策。規則四分法與替代測試為Curator OS原創訓練。\n【原創方法／模擬】\n使用「規則四分法」：作品核心、保存需求、機構慣例、可協商條件。每一條規則都附上證據、風險對象與可逆替代方案；只有會改變作品身份或造成不可接受傷害的限制，才列為不可退讓。\n\n【10個問題】\n1. 作品的身份主要依賴物件、文字指令、行為、感官經驗還是藝術家授權？\n2. 禁止飲食的規則要防止的是污染、害蟲、安全、法律責任還是秩序想像？\n3. 若移除食物、氣味或消耗行為，作品仍保留哪些必要條件？\n4. 館方目前把哪一項行政慣例誤寫成不可變的保存原則？\n5. 藝術家、保存人員、策展人、教育者與觀眾各自能決定什麼？\n6. 盲人或低視力觀眾需要的觸覺、嗅覺與語言描述，是否改變我們對作品核心的理解？\n7. 替代材料、複製品、示範或口述能否成立，判準由誰提出？\n8. 哪一種風險可用時間、區域、數量或清潔流程降低，而不必全面禁止？\n9. 重新展出時，哪些變更必須公開記錄，避免把新版誤認為原始狀態？\n10. 如果所有規則都被遵守，觀眾是否仍能經驗作品真正提出的問題？\n\n【策略】\n使用「規則四分法」：作品核心、保存需求、機構慣例、可協商條件。每一條規則都附上證據、風險對象與可逆替代方案；只有會改變作品身份或造成不可接受傷害的限制，才列為不可退讓。\n【任務】\n挑一件含食物、聲音、氣味、觸摸或消耗材料的作品，列出至少12條展示規則並完成四分法；選一條機構慣例，設計一個30分鐘、可逆且有停止條件的小型測試。\n【訓練】\n做75分鐘「保存不是禁止清單」：15分鐘讀作品指令，15分鐘列館規，15分鐘標示實際風險，15分鐘提出三種替代呈現，最後15分鐘由保存、無障礙與觀眾三個位置反駁你的方案。\n【案例】\nCaring for Conceptual Art: No Food in the Galleries?!（紐約，查證截至2026-10-19）\nGuggenheim於2026年10月19日18:00舉辦《Caring for Conceptual Art: No Food in the Galleries?!》。官方首頁將其列為本月提供給盲人或低視力參與者的活動，並註明必須事先登記；活動標題直接把觀念藝術照護與展廳飲食禁令放在同一個問題中。\n官方可證實活動日期、時間、服務對象、登記要求與活動名稱；頁面摘要不足以證明現場討論了哪些特定作品或最後採取何種保存決策。規則四分法與替代測試為Curator OS原創訓練。\n【來源】\nSolomon R. Guggenheim Museum｜Caring for Conceptual Art: No Food in the Galleries?!｜https://www.guggenheim.org/event/minds-eye-carol-bove\nSolomon R. Guggenheim Museum｜Guggenheim Calendar and Accessibility Programs｜https://www.guggenheim.org/"
-  },
-  {
     "id": "daily-2026-10-20-curator",
     "date": "2026-10-20",
     "category": "專業策展人提問思考課題",
@@ -15057,6 +14817,240 @@
       }
     ],
     "rawText": "【來源事實】NGA 官方課程採 Artful Thinking，培養六種思考傾向並提供實作資源。【策展推論】把判斷拆成步驟可減少直覺被誤當結論。【原創模擬】六步卡、雙人證據比較為 Curator OS 原創轉譯。【查證日期】2026-12-18",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-19-family-home-still-life-choice",
+    "date": "2026-12-19",
+    "category": "親子觀展訓練",
+    "lens": "日常物件、兒童選擇權與構圖觀察",
+    "source": "Smithsonian American Art Museum 官方｜Luce Center Still Lifes Activity",
+    "title": "當親子把家中的日常物件重新排列成一幅靜物，成人如何讓孩子的分類、取捨與擺放理由主導構圖，而不是先示範一個「漂亮答案」再要求孩子照做？",
+    "summary": "以 Smithsonian American Art Museum 的居家靜物活動為起點，讓孩子先選物、分類與排布，成人只用觀察問題協助孩子說出視覺關係。",
+    "questions": [
+      "孩子先選中的物件透露他重視功能、記憶、顏色還是形狀？",
+      "哪些物件被排除，排除理由也是構圖的一部分嗎？",
+      "成人若不說『好看』，還能用哪些描述性語言回應？",
+      "物件的高低、前後與間距如何讓視線移動？",
+      "光線改變時，孩子是否願意重新排列？",
+      "同一組物件由親子各自排一次，差異出在哪裡？",
+      "孩子能否說出主角、配角與背景，而不必使用專業術語？",
+      "物件涉及家庭記憶或隱私時，誰決定是否拍照分享？",
+      "畫得不像實物時，成人應追問觀察還是糾正比例？",
+      "完成後哪一個調整最能證明孩子真的改變了決策？"
+    ],
+    "strategy": "採「孩子選、孩子排、成人只描述」三段式：成人只說可見關係，不先給美醜評價；每次改動前，孩子要說一個理由並拍下版本。",
+    "task": "請孩子從家中選五件安全物品，排成三個版本並各拍一張；成人只能問『你改了哪裡？為什麼？』，最後由孩子選一版畫下來。",
+    "training": "把三張照片打亂，請另一位家人依視線動線排序並說理由；若與孩子原順序不同，就比較兩種觀看方式，不判定誰正確。",
+    "caseStudy": "【真實案例】Smithsonian American Art Museum 的 Luce Center Activity Pages 提供可在館內或家中使用的活動；Still Lifes 單元邀請參與者尋找並描繪家中物件。官方頁以 Leigh Palmer 1983 年《Striped Tablecloth with Two Apples》圖像呈現日常物件、光線與靜物構圖。",
+    "sourceFact": "SAAM 官方頁明確把居家活動定位為從館藏引入新詞彙與想像的創作提示；作品資料頁確認圖像為 Leigh Palmer《Striped Tablecloth with Two Apples》，館藏編號 1986.6.69。",
+    "coreHypothesis": "當成人讓出選物與構圖權，孩子更可能把觀看轉成可說明的決策，而非完成成人預設的成品。",
+    "underlyingNeed": "孩子需要在家庭觀展中保有選擇與表達權；成人需要不以標準答案接管創作的具體方法。",
+    "realConstraints": "家庭物件可能易碎、具隱私或有安全風險；孩子的專注時間有限，成人也容易以效率名義代替選擇。",
+    "leverage": "三段式方法可複用於旅行照片排序、房間小展覽、自然物觀察與家庭記憶盒。",
+    "statusAsOf": "2026-12-19",
+    "latestUpdate": "2026-12-19 回查 SAAM 官方活動頁與作品資料；Still Lifes 居家活動、作品圖像與館藏資料仍在線。",
+    "references": [
+      "https://americanart.si.edu/visit/saam/luce/scavenger-hunts",
+      "https://americanart.si.edu/artwork/striped-tablecloth-two-apples-19219"
+    ],
+    "photos": [
+      {
+        "url": "https://d3ec1vt3scx7rr.cloudfront.net/files/styles/ui_medium/public/images/2021-01/1986.6.69_1a.jpg?itok=yuUPGPGK",
+        "caption": "Leigh Palmer，《Striped Tablecloth with Two Apples》，1983；SAAM Still Lifes 居家活動使用的館藏圖像。",
+        "credit": "Smithsonian American Art Museum，Gift of the Sara Roby Foundation，1986.6.69；頁面未列攝影者",
+        "source": "https://americanart.si.edu/artwork/striped-tablecloth-two-apples-19219",
+        "verified": "2026-12-19"
+      }
+    ],
+    "rawText": "【來源事實】SAAM Luce Center 活動邀請參與者在家中尋找並描繪物件；官方作品頁確認示例圖像為 Leigh Palmer 1983 年作品。【策展推論】讓孩子掌握選物與排列權能把手作轉為觀看決策。【原創模擬】三段式流程、三版本與打亂測試為 Curator OS 原創設計。【查證日期】2026-12-19",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-19-life-feeling-value-support-map",
+    "date": "2026-12-19",
+    "category": "人生策展課題",
+    "lens": "情緒辨識、價值連結與支持路徑",
+    "source": "Smithsonian American Art Museum 官方｜SEL Toolkit 1: All Feelings Are Welcome Here",
+    "title": "當情緒同時混著疲累、焦慮、失望與期待，你如何像整理一場展覽那樣，先把感受、價值、想法與需要的支持分開擺放，而不是急著替自己下結論？",
+    "summary": "以 Smithsonian American Art Museum 的 SEL Toolkit 1 為案例，把藝術觀看與書寫轉成四層情緒地圖，練習辨識感受、價值、想法及可尋求或提供的支持。",
+    "questions": [
+      "此刻最先被你命名的情緒，是感受還是對自己的評價？",
+      "身體哪個部位最先提供了可觀察的訊號？",
+      "不同情緒背後分別保護什麼價值或需要？",
+      "哪些想法是可驗證事實，哪些是疲累時的推測？",
+      "一件作品中的哪個顏色、姿勢或空間最接近你的狀態？",
+      "如果不急著消除情緒，它想提醒你調整什麼？",
+      "你需要的是休息、資訊、界線、陪伴還是實際協助？",
+      "哪一種支持可以自己開始，哪一種必須向他人提出？",
+      "你能否用一句不責怪自己的話描述今天？",
+      "明天回看這張地圖，哪個變化可以算是有效的小實驗？"
+    ],
+    "strategy": "製作「感受—價值—想法—支持」四層卡；每層只寫可被自己辨認的具體內容，將無法查證的推測標成假設，最後只選一個最小支持行動。",
+    "task": "選一件讓你有反應的作品或照片，計時 12 分鐘：四層各寫三句，圈出一個核心價值，再完成一項 10 分鐘內可開始的支持行動。",
+    "training": "隔天用另一種顏色回看四層卡，只標記有變化的句子；不重寫歷史，觀察是情緒、想法還是支持需求先改變。",
+    "caseStudy": "【真實案例】Smithsonian American Art Museum 的 SEL Toolkit 1《All Feelings Are Welcome Here》是由教育者與藝術治療師審閱的觀看與書寫活動，邀請使用者辨識情緒、連結感受、價值與想法，並思考需要或可以提供的支持；提供英文與西班牙文版本，適合十歲以上。",
+    "sourceFact": "SAAM 官方資源頁明確說明活動目的、審閱背景、語言版本與適用年齡；官方主視覺與可下載教材仍可使用。",
+    "coreHypothesis": "把感受、價值、想法與支持分層後，人能減少把暫時狀態誤認為固定自我，並更容易選出可開始的小行動。",
+    "underlyingNeed": "人在複雜情緒中需要被允許先辨識而非立刻解決，也需要把模糊不適轉成可求助或自助的具體語言。",
+    "realConstraints": "這是教育與自我反思工具，不取代心理治療或醫療；情緒過強、涉及安全風險或長期失能時應尋求專業協助。",
+    "leverage": "四層卡可複用於工作挫折、創作卡關、關係衝突、看展後反思與每週生活復盤。",
+    "statusAsOf": "2026-12-19",
+    "latestUpdate": "2026-12-19 回查 Smithsonian American Art Museum 官方資源頁；教材說明、下載資源與主視覺仍在線。",
+    "references": [
+      "https://americanart.si.edu/education/learning/sel-toolkit-1-all-feelings-are-welcome-here-english",
+      "https://americanart.si.edu/education/learn-from-home"
+    ],
+    "photos": [
+      {
+        "url": "https://d3ec1vt3scx7rr.cloudfront.net/files/styles/ui_large/public/images/2021-05/Education%20-%20Learn%20From%20Home%2C%20SEL%20Toolkit.png?itok=f3Ab34nA",
+        "caption": "SAAM《SEL Toolkit 1: All Feelings Are Welcome Here》官方資源主視覺，呈現以作品卡與書寫練習連結情緒、價值與支持。",
+        "credit": "Smithsonian American Art Museum 官方教育資源；頁面未列單張設計者或攝影者",
+        "source": "https://americanart.si.edu/education/learning/sel-toolkit-1-all-feelings-are-welcome-here-english",
+        "verified": "2026-12-19"
+      }
+    ],
+    "rawText": "【來源事實】SAAM 官方說明 SEL Toolkit 1 由教育者與藝術治療師審閱，透過作品與書寫辨識情緒、價值、想法及支持。【策展推論】分層能降低把暫時情緒誤當固定自我的風險。【原創模擬】四層卡、12 分鐘任務與隔日覆看為 Curator OS 原創設計。【查證日期】2026-12-19",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-19-participation-transcribathon-speed-quality",
+    "date": "2026-12-19",
+    "category": "國際民眾參與實作",
+    "lens": "群眾轉錄、競賽機制與史料品質",
+    "source": "Europeana PRO 官方｜Enrich Europeana Transcribathon",
+    "title": "當群眾轉錄被設計成九十分鐘競賽，策展人如何避免速度、字數與排行榜壓過史料準確、語言差異與參與者對歷史內容的真正理解？",
+    "summary": "以 Austrian National Library 與 Europeana 的 2019 Transcribathon 為案例，拆解競賽型參與如何同時追蹤產量、複核品質、歷史理解與參與者學習。",
+    "questions": [
+      "競賽應獎勵字數、正確率、完成頁數、標註品質還是歷史發現？",
+      "九十分鐘壓力會讓哪些語言、筆跡與文件被系統性忽略？",
+      "不同語言能力的參與者如何公平分工而不被排行榜懲罰？",
+      "轉錄與複核應由同一隊完成，還是必須交叉交換？",
+      "何時一個看似錯字其實是史料原貌而不應被現代化修正？",
+      "參與者如何知道自己的文字最後進入哪個搜尋或研究流程？",
+      "歷史見證者出場分享，是否真的影響轉錄理解與標註方式？",
+      "除了數量，活動結束後應留下哪些問題、發現與不確定標記？",
+      "競賽能否設計成合作達標，而不是只有少數優勝者？",
+      "若成果要回寫館藏資料，誰負責最終核准與錯誤修訂？"
+    ],
+    "strategy": "採「雙軌計分」：產量只占四成，複核正確、疑義標記、歷史發現與互助各占一定比例；每份文件必須經另一隊複核，錯誤不直接扣分而轉成學習紀錄。",
+    "task": "挑一頁公開手稿，三人分成轉錄、複核、脈絡三角色進行 20 分鐘微型 Transcribathon；最後同時公布完成字數、疑義數與一項歷史發現。",
+    "training": "將同一頁分別用速度優先與品質優先做兩輪；比較錯漏、疑義標記與參與者能說出的內容，據此改寫計分規則。",
+    "caseStudy": "【真實案例】Europeana PRO 記錄 2019 年 9 月 24 日在 Austrian National Library 舉行的迷你 Transcribathon，超過 50 位參與者以最多六人組隊，在 90 分鐘內轉錄與標註多語文件；活動完成超過 60,000 字元、105 份文件，並邀請 1989 年羅馬尼亞革命參與者分享經驗。",
+    "sourceFact": "Europeana 官方頁列出活動日期、人數、組隊方式、九十分鐘競賽規則、文件語言與成果數量；頁面於 2025-08-20 更新，照片標示 Ingrid Oentrich、Austrian National Library、CC BY。",
+    "coreHypothesis": "若競賽同時獎勵複核、疑義與理解，遊戲化能帶來投入而不必犧牲史料品質。",
+    "underlyingNeed": "機構需要可擴張的資料增補與公共參與；參與者需要知道自己的勞動如何改善可搜尋性並連回歷史理解。",
+    "realConstraints": "多語能力、筆跡難度、設備、網路、時間壓力與最終審核資源不均；排行榜可能放大既有能力差距。",
+    "leverage": "雙軌計分與三角色微型活動可複用於口述史校對、照片地名辨識、館藏標籤修訂與地方記憶資料庫。",
+    "statusAsOf": "2026-12-19",
+    "latestUpdate": "2026-12-19 回查 Europeana PRO 官方頁；文章目前標示於 2025-08-20 更新，活動數據、照片授權與來源仍完整。",
+    "references": [
+      "https://pro.europeana.eu/index.php/post/enrich-europeana-launching-the-renewed-transcribathon-platform",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "photos": [
+      {
+        "url": "https://pro.europeana.eu/thumbs/1240%C3%97600%C3%9780%C3%97c/Images/Blog_images/2019-11/Transcribathon%20image%203.png",
+        "caption": "2019 Enrich Europeana Transcribathon 參與者分組轉錄與標註歷史文件。",
+        "credit": "Ingrid Oentrich／Austrian National Library，2019，CC BY",
+        "source": "https://pro.europeana.eu/index.php/post/enrich-europeana-launching-the-renewed-transcribathon-platform",
+        "verified": "2026-12-19"
+      }
+    ],
+    "rawText": "【來源事實】Europeana PRO 記錄 2019 Transcribathon 的人數、九十分鐘競賽、多語文件與 60,000 字元／105 份文件成果；圖片為 Ingrid Oentrich、Austrian National Library、CC BY。【策展推論】只有速度排名可能壓低疑義標記與理解品質。【原創模擬】雙軌計分、三角色與兩輪測試為 Curator OS 原創設計。【查證日期】2026-12-19",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-19-pro-display-replacement-log",
+    "date": "2026-12-19",
+    "category": "專業策展人課題",
+    "lens": "展示變更、作品缺席與策展問責",
+    "source": "Getty Museum 官方｜Moving, Rearranging, and Replacing Paintings",
+    "title": "當核心畫作因出借、修護或安全處置暫時離場，策展人如何說明空牆、替代作品與重新調整間距的選擇，讓觀眾看見展示敘事正在被重寫而不是誤以為原陳列從未改變？",
+    "summary": "以 Getty Museum 對畫作離場、替代與重新掛展的公開說明為案例，練習把作品缺席視為需要解釋的策展決策，並保存每次變更對空間敘事造成的影響。",
+    "questions": [
+      "作品離場的原因、預計時間與不確定性，哪些應在現場立即公開？",
+      "空牆、替代作品與重排既有作品各自傳達什麼不同訊息？",
+      "替代作品應依年代、尺寸、題材、風格還是展廳敘事排序？",
+      "觀眾專程來看缺席作品時，機構應提供哪些補償性的資訊或觀看路徑？",
+      "臨時掛展是否可能反而暴露原陳列的盲點或新的關係？",
+      "作品只離場一天卻延長成數週時，更新機制由誰負責？",
+      "重新拉開畫距看似中性，實際上會如何改變主次與觀看節奏？",
+      "何時不放替代品比填滿牆面更誠實？",
+      "借展、修護與保險限制中，哪些屬來源事實，哪些是策展推論？",
+      "變更結束後，哪些照片、平面圖與決策理由應留成可查的版本紀錄？"
+    ],
+    "strategy": "建立「離場原因—替代方案—空間影響—觀眾告知—回復條件」變更單；每次掛展調整都保存前後照片與決策者說明，並在展廳標示版本日期。",
+    "task": "選一面假想展牆，做出空牆、替代作品、重排間距三個方案；各用 80 字說明敘事效果與觀眾代價，最後選一案並寫明撤回條件。",
+    "training": "請一位不知情的讀者只看三張方案圖，說出他認為的主角、時間線與缺席原因；將誤讀回填到變更單，而不是只修飾圖面。",
+    "caseStudy": "【真實案例】Getty Museum 曾公開說明，畫作可能因借展、修護或科學研究離開展廳；策展人會比較替代作品的內容、風格、年代、尺度與空間適配，也可能不補作品、只重新調整剩餘畫作間距。Mariotto di Nardo 的作品原預計離場一天，因掛件製作複雜而延長為六週，館方以相近尺度、年代與風格的作品暫代。",
+    "sourceFact": "Getty 官方文章記錄多種實際處理方式：以相近作品替代、重新掛展，或保留原組合並調整畫距；文章並指出替代選項受館藏與展牆尺寸限制。",
+    "coreHypothesis": "若機構把作品缺席與替代決策做成可追蹤版本，觀眾能把展示理解為持續編輯的論述，而不是固定不變的真相。",
+    "underlyingNeed": "策展團隊需要在臨時調度下維持敘事一致與公共問責；觀眾需要知道所見內容與原規劃有何差異。",
+    "realConstraints": "借展期限、修護進度、保險、安全、可用館藏、展牆尺度與人力都會限制方案；部分時程可能無法事前確定。",
+    "leverage": "五欄變更單可複用於換展、作品故障、影像授權到期、活體與新媒體維護，以及戶外公共藝術臨時撤除。",
+    "statusAsOf": "2026-12-19",
+    "latestUpdate": "2026-12-19 回查 Getty Museum 官方文章；頁面仍可讀，案例與展示變更說明完整。",
+    "references": [
+      "https://www.getty.edu/news/moving-rearranging-and-replacing-paintings-from-the-curators-point-of-view/"
+    ],
+    "photos": [
+      {
+        "url": "https://media.getty.edu/iiif/image/211d2478-421e-4639-a255-33e6910235d0/full/1600%2C/0/default.jpg",
+        "caption": "Getty Center 北館文藝復興畫廊的臨時替代掛展：左側《The Annunciation》暫代送往修護的作品。",
+        "credit": "J. Paul Getty Museum 官方文章；頁面未列單張攝影者",
+        "source": "https://www.getty.edu/news/moving-rearranging-and-replacing-paintings-from-the-curators-point-of-view/",
+        "verified": "2026-12-19"
+      }
+    ],
+    "rawText": "【來源事實】Getty Museum 官方文章記錄畫作離場、替代、重排與調整畫距的實務，並說明一日處置曾延長為六週。【策展推論】作品缺席本身會改寫展廳敘事，因此必須留下版本與理由。【原創模擬】五欄變更單與三方案測試為 Curator OS 原創設計。【查證日期】2026-12-19",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-19-thinking-story-position-test",
+    "date": "2026-12-19",
+    "category": "策展思考訓練",
+    "lens": "敘事位置、可見證據與多重可能",
+    "source": "Cleveland Museum of Art 官方｜Learning to Play in the Galleries",
+    "title": "當同一件作品可以被視為故事的開頭、中段或結尾，策展思考如何把想像與畫面證據並置，讓多種敘事可以比較，而不是把任何聯想都當成同樣成立？",
+    "summary": "以 Cleveland Museum of Art 的 Beginning, Middle, and End 練習為基礎，訓練先判定作品位於故事哪個位置，再用畫面細節支持前因與後果。",
+    "questions": [
+      "你把作品判定為開頭、中段或結尾的第一個可見證據是什麼？",
+      "哪些細節支持時間正在前進，哪些只反映你的文化習慣？",
+      "如果把同一作品改放在故事另一位置，哪個解讀會最先崩解？",
+      "人物視線、姿勢與物件方向如何暗示前因或後果？",
+      "作品外未被畫出的空間被你補入了哪些假設？",
+      "兩個相反故事能否同時由不同細節支持？",
+      "哪一項背景資料能深化解讀，哪一項會過早封閉想像？",
+      "如何區分『作品允許』的推測與純粹無法查證的投射？",
+      "小組分享時，應比較結論還是比較證據鏈？",
+      "完成故事後，哪一個新問題值得回到作品重新觀看？"
+    ],
+    "strategy": "使用「位置—證據—推測—反例」四欄卡：先各寫一個開頭、中段、結尾版本，再為每版列兩項可見證據與一項反例，最後保留最能承受反駁的版本。",
+    "task": "選一件人物或事件性作品，畫三格漫畫，分別把原作放在開頭、中段與結尾；每格只准使用兩項作品內證據，並圈出一個仍無法確定的地方。",
+    "training": "與另一人交換三格卡，只看證據不看結論，猜對方把原作放在哪一格；若猜錯，檢查是證據不足、順序不清，還是文化預設不同。",
+    "caseStudy": "【真實案例】Cleveland Museum of Art 的館內學習文章提出 Beginning, Middle, and End：觀眾先細看作品，再把它放進三格故事的不同位置，畫出之前或之後可能發生的事，並與他人比較敘事異同。官方指出這種敘事式近觀可運用創意與問題解決能力建立替代可能。",
+    "sourceFact": "Cleveland Museum of Art 官方頁明確列出三種位置練習，並鼓勵小組比較故事的相似與差異；活動改編自 Harvard Project Zero 的 Artful Thinking。",
+    "coreHypothesis": "若先要求每個想像標示可見證據與反例，多重敘事能成為可比較的推理，而不是無邊界聯想。",
+    "underlyingNeed": "學習者需要在開放解讀與證據責任之間建立中介步驟；帶領者需要讓分歧可討論。",
+    "realConstraints": "作品可能缺少歷史脈絡，圖像細節也可能支持多種文化解讀；時間太短時容易只完成故事而忽略反證。",
+    "leverage": "四欄卡可複用於展覽論述、照片判讀、公共藝術敘事、新聞影像與設計提案中的情境推演。",
+    "statusAsOf": "2026-12-19",
+    "latestUpdate": "2026-12-19 回查 Cleveland Museum of Art 官方文章；活動步驟、案例圖片與 Project Zero 來源仍在線。",
+    "references": [
+      "https://www.clevelandart.org/articles/learning-play-galleries",
+      "https://pz.harvard.edu/projects/artful-thinking"
+    ],
+    "photos": [
+      {
+        "url": "https://miro.medium.com/v2/resize%3Afit%3A875/1%2ADWE2zUo97sU4LtXEPbXA5Q.jpeg",
+        "caption": "《Rustam Lassoing His Horse, Rakhsh, in a Landscape》；CMA 以此類事件性圖像示範 Beginning, Middle, and End 敘事練習。",
+        "credit": "The Cleveland Museum of Art，Gift of Mr. and Mrs. John D. MacDonald；官方文章圖片",
+        "source": "https://www.clevelandart.org/articles/learning-play-galleries",
+        "verified": "2026-12-19"
+      }
+    ],
+    "rawText": "【來源事實】Cleveland Museum of Art 官方提出 Beginning, Middle, and End 三格故事活動，並要求分享與比較不同版本。【策展推論】開放敘事仍須標示證據與反例，才能形成可討論的推理。【原創模擬】四欄卡、三版本與交換猜測為 Curator OS 原創設計。【查證日期】2026-12-19",
     "daily": true
   }
 ]
