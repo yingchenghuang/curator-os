@@ -1815,6 +1815,49 @@ window.CuratorOS={SYS:SYS,SPACES:SPACES,EX:EX,LESSONS:LESSONS,LIB:LIB,getProject
       "notion": "https://app.notion.com/p/41734a20271a81188092e0b20e7106d0"
     }
   };
+  // Keep these verified archive links and image URLs after the rotating media feed drops this date.
+  var VERIFIED_DAILY_ARCHIVE = {
+  "daily-2026-12-18-family-pose-as-reading": {
+    "image": "https://www.metmuseum.org/-/media/images/learn/kids-and-families/kids-and-families-zodiac/kids-and-families_xl.jpg?h=940&hash=77697B10FD0B410EF6F446E7E2FE515D&la=en&sc_lang=en&w=2320",
+    "case": "The Met Kids & Families 官方頁：兒童與照顧者在展廳共同進行創作活動，示範以遊戲和製作進入作品。",
+    "source": "https://www.metmuseum.org/learn/kids-and-families",
+    "notion": "https://app.notion.com/p/43934a20271a81968794fa424603b556"
+  },
+  "daily-2026-12-18-life-quiet-morning-protocol": {
+    "image": "https://www.moma.org/d/assets/W1siZiIsIjIwMTYvMDkvMTYvNHZvcTB3N2t4bl9TRTAxOTQ3MV9RdWlldF9Nb3JuaW5nc19XZWJzaXRlX3YwMXRsLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4NjY3XiAtZ3Jhdml0eSBDZW50ZXIgLWNyb3AgMjAwMHg2NjcrMCswIl1d/SE019471_Quiet-Mornings_Website_v01tl.jpg?sha=b23bf15944eafdc2",
+    "case": "MoMA Quiet Mornings 官方活動圖：以較少人潮、慢看與安靜時段支持觀眾重新分配注意力。",
+    "source": "https://www.moma.org/calendar/programs/77",
+    "notion": "https://app.notion.com/p/43934a20271a81fcb072c7c7a9570215"
+  },
+  "daily-2026-12-18-participation-arno-intergenerational": {
+    "image": "https://images.ctfassets.net/i01duvb6kq77/e1329b90ab6f52253a474807d77d88a9/a9e2ee88263a7729b36a1b6c7fe62174/Images_Blog_images_2019-08_WeAreEFC_Budapest.png?fm=webp&q=80&w=1100",
+    "case": "WeAre#EuropeForCulture 共創方法示例：布達佩斯工作坊（非比薩現場）。影像：PHOTOCONSORTIUM／Europeana，2019。",
+    "source": "https://www.dataspace-culturalheritage.eu/en/news/storytelling-co-creation-and-participation-putting-the-theory-to-the-test",
+    "notion": "https://app.notion.com/p/43934a20271a818fa3e3cc0759b01ac8"
+  },
+  "daily-2026-12-18-pro-public-conservation-lab": {
+    "image": "https://www.rijksmuseum.nl/assets/35465b84-7b7c-451d-a608-57c83bdfc587?c=652cee3cf0cabfdc50f8102f5beef4703a2e660386cb7a35f30d6d0f53eea2b3&fx=1630&fy=1016&h=1080&w=1920",
+    "case": "Operation Night Watch：修復團隊在特製玻璃室內處理《夜巡》，觀眾可在館內觀看研究與修復過程。",
+    "source": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/operation-night-watch",
+    "notion": "https://app.notion.com/p/43934a20271a8104a68df6df2119c430"
+  },
+  "daily-2026-12-18-thinking-six-dispositions": {
+    "image": "https://api.nga.gov/iiif/95062c9a-3a7f-4084-9b2c-0f148fe61037__4000/622%2C0%2C2755%2C2668/%21950%2C920/0/default.jpg",
+    "case": "National Gallery of Art 線上課程官方頁圖像；課程以作品觀看與開放式問題示範複雜思考常規。",
+    "source": "https://www.nga.gov/online-courses",
+    "notion": "https://app.notion.com/p/43934a20271a812d86d8f64194da378f"
+  }
+};
+  function dailyMedia(id) {
+    return Object.prototype.hasOwnProperty.call(VERIFIED_DAILY_ARCHIVE,id) ? VERIFIED_DAILY_ARCHIVE[id] : DAILY_CASES[id];
+  }
+  function validDailyNotion(value) {
+    if(typeof value!=='string'||!/^https:\/\//i.test(value))return '';
+    try {
+      var url=new URL(value);
+      return /(^|\.)notion\.(so|com)$/i.test(url.hostname) && url.pathname!=='/' ? url.href : '';
+    } catch (_) { return ''; }
+  }
   var dailyShown=[];
   function taiwanDate(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
   function renderTodayFive(){
@@ -1822,12 +1865,19 @@ window.CuratorOS={SYS:SYS,SPACES:SPACES,EX:EX,LESSONS:LESSONS,LIB:LIB,getProject
     var d=dates.find(function(date){return app.LIB.filter(function(x){return x.d===date&&x.id.startsWith('daily-');}).length>=5;})||dates[0];
     dailyShown=app.LIB.filter(function(x){return x.d===d&&x.id.startsWith('daily-');}).slice(0,5);
     $('#todayFiveDate').textContent=d?(d===t?'台灣日期 '+d+' · 今日五題':'最近完整日期 '+d+' · 等待新資料同步'):'尚未取得完整的每日資料';
-    $('#todayFive').innerHTML=dailyShown.map(function(x,i){var c=DAILY_CASES[x.id];return '<button class="daily-card" type="button" data-daily="'+esc(x.id)+'"><div class="daily-image">'+(c&&c.image?'<img loading="lazy" src="'+safeUrl(c.image)+'" alt="'+esc(c.case)+' 相關實景或出版物影像">':'')+'<span>0'+(i+1)+'</span></div><div class="daily-content"><small>'+esc(x.c)+'</small><h4>'+esc(x.t)+'</h4><p>'+esc(x.s)+'</p><strong>閱讀十題與實作 ↗</strong></div></button>';}).join('')||'<p class="note">今日課題資料尚未載入。</p>';
+    $('#todayFive').innerHTML=dailyShown.map(function(x,i){var c=dailyMedia(x.id);return '<button class="daily-card" type="button" data-daily="'+esc(x.id)+'"><div class="daily-image">'+(c&&c.image?'<img loading="lazy" src="'+safeUrl(c.image)+'" alt="'+esc(c.case)+' 相關實景或出版物影像">':'')+'<span>0'+(i+1)+'</span></div><div class="daily-content"><small>'+esc(x.c)+'</small><h4>'+esc(x.t)+'</h4><p>'+esc(x.s)+'</p><strong>閱讀十題與實作 ↗</strong></div></button>';}).join('')||'<p class="note">今日課題資料尚未載入。</p>';
   }
-  function openDaily(id){var x=app.LIB.find(function(z){return z.id===id;});if(!x)return;var c=DAILY_CASES[x.id];var d=document.createElement('dialog');d.className='daily-modal';d.innerHTML='<article><button type="button" class="x" data-close-daily aria-label="關閉">×</button><p class="eyebrow">'+esc(x.d)+' / '+esc(x.c)+'</p><h2>'+esc(x.t)+'</h2>'+(c&&c.image?'<img class="daily-cover" src="'+safeUrl(c.image)+'" alt="'+esc(c.case)+' 相關影像">':'')+'<p>'+esc(x.s)+'</p><h3>十個關鍵問題</h3><ol>'+(x.q||[]).map(function(q){return '<li>'+esc(q)+'</li>';}).join('')+'</ol>'+(x.st?'<div class="task"><b>策略</b>'+esc(x.st)+'</div>':'')+(x.k?'<div class="task"><b>今日任務</b>'+esc(x.k)+'</div>':'')+(x.tr?'<div class="task"><b>訓練</b>'+esc(x.tr)+'</div>':'')+(c?'<div class="modal-links"><a href="'+safeUrl(c.source)+'" target="_blank" rel="noopener">案例官方來源 ↗</a><a href="'+safeUrl(c.notion)+'" target="_blank" rel="noopener">Notion 完整紀錄與照片 ↗</a></div>':'')+'<div class="row"><button class="btn" data-daily-use="'+esc(x.id)+'">帶入七步提案</button><button class="btn ghost" data-close-daily>關閉</button></div></article>';
+  function openDaily(id){var x=app.LIB.find(function(z){return z.id===id;});if(!x)return;var c=dailyMedia(x.id);var n=c&&validDailyNotion(c.notion);var d=document.createElement('dialog');d.className='daily-modal';d.innerHTML='<article><button type="button" class="x" data-close-daily aria-label="關閉">×</button><p class="eyebrow">'+esc(x.d)+' / '+esc(x.c)+'</p><h2>'+esc(x.t)+'</h2>'+(c&&c.image?'<img class="daily-cover" src="'+safeUrl(c.image)+'" alt="'+esc(c.case)+' 相關影像">':'')+'<p>'+esc(x.s)+'</p><h3>十個關鍵問題</h3><ol>'+(x.q||[]).map(function(q){return '<li>'+esc(q)+'</li>';}).join('')+'</ol>'+(x.st?'<div class="task"><b>策略</b>'+esc(x.st)+'</div>':'')+(x.k?'<div class="task"><b>今日任務</b>'+esc(x.k)+'</div>':'')+(x.tr?'<div class="task"><b>訓練</b>'+esc(x.tr)+'</div>':'')+(c?'<div class="modal-links"><a href="'+safeUrl(c.source)+'" target="_blank" rel="noopener">案例官方來源 ↗</a>'+(n?'<a href="'+esc(n)+'" target="_blank" rel="noopener">Notion 完整紀錄與照片 ↗</a>':'')+'</div>':'')+'<div class="row"><button class="btn" data-daily-use="'+esc(x.id)+'">帶入七步提案</button><button class="btn ghost" data-close-daily>關閉</button></div></article>';
     document.body.appendChild(d);d.addEventListener('click',function(e){if(e.target===d||e.target.closest('[data-close-daily]')){d.close();d.remove();return;}var b=e.target.closest('[data-daily-use]');if(b){app.useTopic(b.dataset.dailyUse);d.close();d.remove();}});d.showModal();
   }
   $('#todayFive').addEventListener('click',function(e){var b=e.target.closest('[data-daily]');if(b)openDaily(b.dataset.daily);});
+  // Open the published media detail from the searchable archive, not only from today's cards.
+  $('#libGrid').addEventListener('click',function(e){
+    var b=e.target.closest('[data-open]');
+    if(!b||!Object.prototype.hasOwnProperty.call(VERIFIED_DAILY_ARCHIVE,b.dataset.open))return;
+    e.stopImmediatePropagation();
+    openDaily(b.dataset.open);
+  },true);
   renderTodayFive();
 
   /* Side-by-side method comparison, with concrete mechanisms and costs. */
