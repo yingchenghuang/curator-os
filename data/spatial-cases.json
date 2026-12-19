@@ -6504,5 +6504,253 @@
       ],
       "reading": "河岸館外觀可作為遠距地標，但跨點時間若未列入安排，容易錯過限時節目。把交通、步行及候場一併納入節目資訊，並從不同抵達方向測試指引。"
     }
+  },
+  {
+    "svg": "bordeaux-capc-laine",
+    "kind": "工業再生",
+    "t": "波爾多 CAPC｜拉內倉庫與中殿",
+    "sub": "法國波爾多",
+    "data": "1824 年落成的拉內倉庫原存放殖民地商品，後改作當代藝術館。",
+    "move": "保留中殿尺度作大件展示，同時讓舊用途可被讀出。",
+    "take": "在開展前疊合倉儲歷史、現有入口與展件停點三張圖。",
+    "beats": [
+      "接近倉庫",
+      "穿過入口",
+      "進入中殿",
+      "轉向側區",
+      "回望原構造"
+    ],
+    "link": "https://www.capc-bordeaux.fr/en/node/174",
+    "src": "CAPC",
+    "date": "2026-12-20",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Entrep%C3%B4t_Lain%C3%A9.JPG/960px-Entrep%C3%B4t_Lain%C3%A9.JPG",
+    "alt": "拉內倉庫館舍外觀",
+    "credit": "Captaintapas｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_Lain%C3%A9.JPG",
+    "system": {
+      "form": [
+        "倉庫外殼",
+        "挑高中殿",
+        "側區"
+      ],
+      "route": [
+        "入口",
+        "中殿",
+        "側向停讀"
+      ],
+      "perception": [
+        "街面石牆",
+        "中殿遠景",
+        "構造近看"
+      ],
+      "reading": "中殿能容納大型作品，也可能讓觀眾只記得空間壯觀。把原倉儲用途與殖民貿易資料放在能同時看見構造的位置，讓建築成為解讀材料。"
+    }
+  },
+  {
+    "svg": "chicago-field-maximo-hall",
+    "kind": "展示設計",
+    "t": "芝加哥菲爾德博物館｜Máximo 與大廳",
+    "sub": "美國芝加哥",
+    "data": "Stanley Field Hall 展示泰坦巨龍 Máximo 骨架模型，可由大廳與樓上觀看。",
+    "move": "安排低處與高處兩種觀察，讓同一展件有不同讀法。",
+    "take": "從大廳與樓上各選一個測試點，記錄可見構件與通行干擾。",
+    "beats": [
+      "進大廳看全形",
+      "走近模型",
+      "沿側面移動",
+      "由樓上比較",
+      "回到主通路"
+    ],
+    "link": "https://www.fieldmuseum.org/page/stanley-field-hall-balcony",
+    "src": "Field Museum",
+    "date": "2026-12-20",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Patagotitan_%2843288436111%29.jpg/960px-Patagotitan_%2843288436111%29.jpg",
+    "alt": "芝加哥菲爾德博物館大廳的泰坦巨龍模型",
+    "credit": "Eden, Janine and Jim｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Patagotitan_(43288436111).jpg",
+    "system": {
+      "form": [
+        "挑高大廳",
+        "骨架模型",
+        "樓上看台"
+      ],
+      "route": [
+        "入口",
+        "模型周邊",
+        "樓上視點"
+      ],
+      "perception": [
+        "頸部遠景",
+        "腿骨近景",
+        "俯視輪廓"
+      ],
+      "reading": "大型模型能幫觀眾定向，也可能使人聚在入口。將尺度比較與構造解說分到不同視點，並替無法到達其中一處的觀眾準備同角度影像。"
+    }
+  },
+  {
+    "svg": "siena-piccolomini-library",
+    "kind": "歷史建築",
+    "t": "錫耶納主教座堂｜皮科洛米尼圖書館",
+    "sub": "義大利錫耶納",
+    "data": "圖書館約於 1492 年受委建，位於主教座堂北牆旁，保存壁畫與彩繪天花。",
+    "move": "把閱讀軸從手稿與牆面延伸到頭頂。",
+    "take": "用一張仰角剖面選兩個兼顧壁畫、天花與進出流線的停點。",
+    "beats": [
+      "沿座堂接近",
+      "轉進圖書館",
+      "掃視壁畫",
+      "停在一側仰看",
+      "由入口離開"
+    ],
+    "link": "https://operaduomo.siena.it/en/piccolomini-library/",
+    "src": "Opera Duomo Siena",
+    "date": "2026-12-20",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Siena_-_Duomo%2C_libreria_piccolomini.jpg/960px-Siena_-_Duomo%2C_libreria_piccolomini.jpg",
+    "alt": "皮科洛米尼圖書館的彩繪天花",
+    "credit": "Luca Aless｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Siena_-_Duomo,_libreria_piccolomini.jpg",
+    "system": {
+      "form": [
+        "座堂側緣",
+        "圖書館門檻",
+        "矩形室內"
+      ],
+      "route": [
+        "接近",
+        "轉入",
+        "側向停留"
+      ],
+      "perception": [
+        "入口框景",
+        "壁畫環視",
+        "天花仰視"
+      ],
+      "reading": "側入門檻把觀看從座堂長向轉成室內環視，但觀眾若一入門就抬頭，容易壓住進出動線。可在入口後留一段緩衝，將第一個仰視提示放到側邊。"
+    }
+  },
+  {
+    "svg": "vals-villa-sunken-circular-court",
+    "kind": "地下光庭",
+    "t": "瑞士瓦爾斯別墅｜嵌入坡地的圓形光庭",
+    "sub": "瑞士瓦爾斯",
+    "data": "SeARCH 與 CMA 將住宅嵌入山坡，圓形庭院引入日光、空氣與山谷景觀。",
+    "move": "以庭院同時提供方位、採光及居住空間的戶外介面。",
+    "take": "切一張穿過坡面、庭院與室內的剖面，模擬冬夏日照和各層視野。",
+    "beats": [
+      "由坡地接近",
+      "經入口通道",
+      "抵達室內",
+      "轉向庭院",
+      "回望山谷"
+    ],
+    "link": "https://www.search.nl/works/villa-vals-copy/",
+    "src": "SeARCH",
+    "date": "2026-12-20",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Villa_de_Vals.jpg/960px-Villa_de_Vals.jpg",
+    "alt": "瓦爾斯別墅外部與圓形下沉庭院",
+    "credit": "Iwan Stöcklin｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Villa_de_Vals.jpg",
+    "system": {
+      "form": [
+        "坡地覆土",
+        "圓形庭院",
+        "面庭室內"
+      ],
+      "route": [
+        "坡地入口",
+        "室內轉場",
+        "庭院"
+      ],
+      "perception": [
+        "坡地遮擋",
+        "庭院缺口",
+        "山谷框景"
+      ],
+      "reading": "庭院讓埋入地形的房間保有採光與遠景，但朝向、庭壁高度與季節會改變光線深入的範圍。可在剖面同時檢查不同樓層的日照與視線，避免把同一開口的效果套用到所有房間。"
+    }
+  },
+  {
+    "svg": "rotterdam-boijmans-depot-atrium",
+    "kind": "光線與典藏",
+    "t": "鹿特丹 Depot Boijmans｜中庭展示與庫房",
+    "sub": "荷蘭鹿特丹",
+    "data": "典藏庫以交錯樓梯與大型玻璃展櫃構成公共中庭，部分庫房可透過導覽進入。",
+    "move": "用展櫃揭示典藏內容，同時把展示光和保存條件分開規劃。",
+    "take": "用剖面標出公開視窗、控光邊界和實際可站立的觀看位置。",
+    "beats": [
+      "進入中庭",
+      "沿樓梯辨位",
+      "停看玻璃展櫃",
+      "參照庫房解說",
+      "回中庭"
+    ],
+    "link": "https://www.boijmans.nl/en/about-us/buildings-of-boijmans/the-depot",
+    "src": "Museum Boijmans Van Beuningen",
+    "date": "2026-12-20",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/42/2025DepotBoijmans.jpg",
+    "alt": "鹿特丹 Boijmans 典藏庫建築實景",
+    "credit": "Vysotsky｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2025DepotBoijmans.jpg",
+    "system": {
+      "form": [
+        "公共中庭",
+        "玻璃展櫃",
+        "分區庫房"
+      ],
+      "route": [
+        "入口",
+        "樓梯",
+        "平台觀看",
+        "返回"
+      ],
+      "perception": [
+        "跨層視線",
+        "櫃內照明",
+        "庫房界面"
+      ],
+      "reading": "交錯樓梯讓藏品從不同高度被看見，但玻璃反射與移動人流會縮短閱讀時間。可將近讀停點放到平台，分開測試櫃內照明和藏品曝露。"
+    }
+  },
+  {
+    "svg": "durham-lumiere-power-plant-garden",
+    "kind": "地方藝術祭",
+    "t": "達勒姆 Lumiere｜植物園《Power Plant》夜間路線",
+    "sub": "英國達勒姆",
+    "data": "主辦方在達勒姆大學植物園以聲音和燈光組成《Power Plant》夜間步行路線。",
+    "move": "讓光提示下一站，保留暗處作為作品段落之間的轉場。",
+    "take": "用一段步道夜測，從前後兩端檢查地面可見度、聲音串擾與停留位置。",
+    "beats": [
+      "抵達園區",
+      "確認夜間路線",
+      "沿步道進入",
+      "停看聲光作品",
+      "循指引回出口"
+    ],
+    "link": "https://www.lumiere-festival.com/programme-item/power-plant/",
+    "src": "Lumiere／Artichoke",
+    "date": "2026-12-20",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Botanic_Garden_visitor_centre%2C_Durham.jpg/960px-Botanic_Garden_visitor_centre%2C_Durham.jpg",
+    "alt": "達勒姆大學植物園訪客中心場址",
+    "credit": "Paul Harrop｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Botanic_Garden_visitor_centre,_Durham.jpg",
+    "system": {
+      "form": [
+        "園區入口",
+        "植物園步道",
+        "聲光節點"
+      ],
+      "route": [
+        "抵達",
+        "沿路前進",
+        "分段停留",
+        "離場"
+      ],
+      "perception": [
+        "入口辨位光",
+        "暗段",
+        "作品亮點"
+      ],
+      "reading": "暗段讓下一處亮點更鮮明，但也使觀眾較難看見轉彎和地面高差。可把路徑所需照明壓在低處，並將作品停留區放到不阻擋行走的位置。"
+    }
   }
 ]
