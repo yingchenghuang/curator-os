@@ -6752,5 +6752,255 @@
       ],
       "reading": "暗段讓下一處亮點更鮮明，但也使觀眾較難看見轉彎和地面高差。可把路徑所需照明壓在低處，並將作品停留區放到不阻擋行走的位置。"
     }
+  },
+  {
+    "svg": "sydney-carriageworks-rail-bays",
+    "kind": "工業再生",
+    "t": "雪梨 Carriageworks｜鐵路廠房的共享動線",
+    "sub": "澳洲雪梨",
+    "data": "原為 Eveleigh 鐵路工場的一部分，目前作為多藝文用途場地。",
+    "move": "借用原廠房跨間，把大流量活動和鄰近場地入口分開。",
+    "take": "在活動前以地貼分出等候區和貫穿通道，實測兩場活動同時散場。",
+    "beats": [
+      "接近舊廠房",
+      "辨識入口",
+      "沿共享空間移動",
+      "轉進活動區",
+      "回到共享通道"
+    ],
+    "link": "https://carriageworks.com.au/about/",
+    "src": "Carriageworks",
+    "date": "2026-12-21",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Carriageworks-farmers-market-sydney_06.jpg/960px-Carriageworks-farmers-market-sydney_06.jpg",
+    "alt": "Carriageworks 於 2018 年舉行的農夫市集",
+    "credit": "Jensbest｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Carriageworks-farmers-market-sydney_06.jpg",
+    "system": {
+      "form": [
+        "鐵路工場外殼",
+        "共享通道",
+        "活動分區"
+      ],
+      "route": [
+        "入口",
+        "公共動線",
+        "活動跨間",
+        "離場"
+      ],
+      "perception": [
+        "工場量體",
+        "跨間視線",
+        "攤位近景"
+      ],
+      "reading": "既有跨間可提供重複的方向線索，也讓相鄰活動入口看起來相似。可保留遠視通廊，在轉入各跨間前加辨識資訊，再用實際人流確認臨時設備不遮住入口。"
+    }
+  },
+  {
+    "svg": "weil-vitra-schaudepot-shelving",
+    "kind": "展示設計",
+    "t": "維特拉 Schaudepot｜以層架比較家具",
+    "sub": "德國萊茵河畔魏爾",
+    "data": "維特拉設計博物館以 Schaudepot 展示家具典藏，館舍由 Herzog & de Meuron 設計。",
+    "move": "用層架建立可比較的序列，在通道留出近讀空間。",
+    "take": "試排三件座椅與兩種標高，從坐姿與站姿檢查標籤及物件輪廓。",
+    "beats": [
+      "抵達館舍",
+      "辨認展區",
+      "沿層架行進",
+      "停看一組家具",
+      "退後比較"
+    ],
+    "link": "https://www.vitra.com/en-un/campus/architecture/architecture-vitra-schaudepot",
+    "src": "Vitra",
+    "date": "2026-12-21",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Vitra_Schaudepot_im_Weil_am_Rhein.jpg/960px-Vitra_Schaudepot_im_Weil_am_Rhein.jpg",
+    "alt": "維特拉 Schaudepot 典藏展示館舍外觀",
+    "credit": "Choinowski｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Vitra_Schaudepot_im_Weil_am_Rhein.jpg",
+    "system": {
+      "form": [
+        "館舍外殼",
+        "家具展示層架",
+        "通行區"
+      ],
+      "route": [
+        "入口",
+        "架間行走",
+        "側向近讀"
+      ],
+      "perception": [
+        "整排輪廓",
+        "物件高度差",
+        "細節照明"
+      ],
+      "reading": "層架讓不同家具能同時進入視野，密度提高也會遮住後排和較高物件的構造。可把代表作放到容易近讀的高度，並用橫向比對題引導觀眾從一件移到下一件。"
+    }
+  },
+  {
+    "svg": "mantua-palazzo-te-chamber-of-giants",
+    "kind": "歷史建築",
+    "t": "曼托瓦特宮｜巨人廳的連續壁畫",
+    "sub": "義大利曼托瓦",
+    "data": "Giulio Romano 以平滑轉角連續處理牆面與天花，巨人故事跨越不同表面。",
+    "move": "把轉頭與仰視變成閱讀情節的動作。",
+    "take": "用小比例室內模型測試畫面跨越轉角時，哪個站位最容易看見相鄰場景。",
+    "beats": [
+      "抵達門口",
+      "進室看全幅",
+      "轉向兩側",
+      "仰看天花",
+      "沿周邊離開"
+    ],
+    "link": "https://www.centropalazzote.it/en/chamber-of-the-giants/",
+    "src": "Fondazione Palazzo Te",
+    "date": "2026-12-21",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mantova_-_Palazzo_Te_-_Sala_dei_Giganti.JPG",
+    "alt": "特宮巨人廳壁畫局部",
+    "credit": "Simonetta Parrotto｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mantova_-_Palazzo_Te_-_Sala_dei_Giganti.JPG",
+    "system": {
+      "form": [
+        "門檻",
+        "牆面轉角",
+        "連續天花"
+      ],
+      "route": [
+        "入室",
+        "轉身環視",
+        "側向停留"
+      ],
+      "perception": [
+        "牆面人物",
+        "轉角連續線",
+        "天花敘事"
+      ],
+      "reading": "平滑轉角削弱牆與天花的界線，觀眾會用轉身和仰頭接起畫面。若所有人站在中央，觀看與通行便互相干擾。可在兩個側向位置各提示一段視線，讓人依序拼接全景。"
+    }
+  },
+  {
+    "svg": "utsunomiya-oya-quarry-light",
+    "kind": "地下光庭",
+    "t": "宇都宮大谷資料館｜地下採石場的光與岩壁",
+    "sub": "日本宇都宮",
+    "data": "大谷石舊採石場的大型地下空間開放參觀，照明呈現切削岩壁和洞室。",
+    "move": "用低位辨向照明支持步行，以不同方向的光揭示岩壁質地。",
+    "take": "在一處模擬岩壁測試掠射光及地面導引光，分別記錄兩者的作用。",
+    "beats": [
+      "抵達地面入口",
+      "逐步下行",
+      "適應低照度",
+      "停看切削岩面",
+      "沿指引返回"
+    ],
+    "link": "https://www.japan.travel/en/sg/jbyj-blog/the-fantastic-underground-excavation-caverns-of-oya-history-museum-remains-of-oya-quarry-and-famous-utsunomiya-gyoza/",
+    "src": "日本政府觀光局",
+    "date": "2026-12-21",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Inside_of_the_Oya_History_Museum_20251012a.jpg/960px-Inside_of_the_Oya_History_Museum_20251012a.jpg",
+    "alt": "大谷資料館地下採石場室內",
+    "credit": "掬茶｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Inside_of_the_Oya_History_Museum_20251012a.jpg",
+    "system": {
+      "form": [
+        "地面入口",
+        "下降通道",
+        "地下洞室"
+      ],
+      "route": [
+        "入口",
+        "下行",
+        "洞室停看",
+        "折返"
+      ],
+      "perception": [
+        "入口亮度",
+        "地面導引",
+        "岩壁掠光"
+      ],
+      "reading": "地下空間以人工亮點標示距離，掠光則把切削痕跡變成可讀證據。若光色太強或地面太暗，容易讓表面難讀、路徑難辨。可分開控制兩種光，從低視高與站姿各走一次。"
+    }
+  },
+  {
+    "svg": "basel-kunstmuseum-neubau-light",
+    "kind": "光線與典藏",
+    "t": "巴塞爾藝術博物館新館｜樓層與採光分配",
+    "sub": "瑞士巴塞爾",
+    "data": "新館於 2016 年加入館舍系統，展廳配置包含頂層天窗與其他樓層的窗。",
+    "move": "將樓層辨向與作品所需照明分開考量。",
+    "take": "畫出樓梯、採光口與掛牆的剖面，從樓梯抵達處測試標籤可讀性。",
+    "beats": [
+      "抵達新館",
+      "在樓梯辨位",
+      "轉入展廳",
+      "停讀作品",
+      "回到樓梯"
+    ],
+    "link": "https://kunstmuseumbasel.ch/en/museum/our-three-venues",
+    "src": "Kunstmuseum Basel",
+    "date": "2026-12-21",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kunstmuseum_Basel%2C_New_Building._Stairs_to_second-floor_exhibition_space.jpg",
+    "alt": "巴塞爾藝術博物館新館通往展廳的樓梯",
+    "credit": "Lene Knutzen｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kunstmuseum_Basel,_New_Building._Stairs_to_second-floor_exhibition_space.jpg",
+    "system": {
+      "form": [
+        "新館樓層",
+        "樓梯連接",
+        "不同採光展室"
+      ],
+      "route": [
+        "入口",
+        "樓梯",
+        "展廳門檻",
+        "回轉"
+      ],
+      "perception": [
+        "樓梯視線",
+        "窗光或頂光",
+        "展牆亮度"
+      ],
+      "reading": "採光位置因樓層而異，讓各室能依作品與展覽條件安排觀看，但亮度落差可能延遲視覺適應。可用樓梯平台作為辨位和過渡，同時在展牆依媒材實測照度。"
+    }
+  },
+  {
+    "svg": "arnhem-sonsbeek-park-route",
+    "kind": "地方藝術祭",
+    "t": "阿納姆 Sonsbeek｜公園與城市展點",
+    "sub": "荷蘭阿納姆",
+    "data": "2021 年 Sonsbeek 以勞動及聲音生態為題，展點包含 Sonsbeek 公園，以及教堂和其他市區場地。",
+    "move": "把跨場步行當成節目的間隔，讓市區與公園各有可辨識的抵達點。",
+    "take": "量測兩個展點間的步行時間，標出休息、安靜聆聽與折返位置。",
+    "beats": [
+      "由市區取得展點資訊",
+      "進公園",
+      "走向作品節點",
+      "停留聆聽",
+      "選擇下一站"
+    ],
+    "link": "https://sonsbeek.org/en/archive/sonsbeek20-24-force-times-distance-on-labour-and-its-sonic-ecologies",
+    "src": "Sonsbeek Art Projects",
+    "date": "2026-12-21",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Park_Sonsbeek.jpg/960px-Park_Sonsbeek.jpg",
+    "alt": "Sonsbeek 公園展址實景",
+    "credit": "Arnhemcity12｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Park_Sonsbeek.jpg",
+    "system": {
+      "form": [
+        "市區展點",
+        "公園入口",
+        "公園展區"
+      ],
+      "route": [
+        "城市接近",
+        "進園",
+        "沿路找點",
+        "跨點"
+      ],
+      "perception": [
+        "城市地標",
+        "公園視線轉折",
+        "作品近景"
+      ],
+      "reading": "公園與街區提供不同的背景聲和步行節奏，使相同主題能以不同尺度被感知。距離過長也容易讓觀眾放棄下一站，可將短路線與跨區路線標在同一張地圖，並查核聲音停點是否受人流干擾。"
+    }
   }
 ]
