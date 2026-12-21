@@ -7002,5 +7002,253 @@
       ],
       "reading": "公園與街區提供不同的背景聲和步行節奏，使相同主題能以不同尺度被感知。距離過長也容易讓觀眾放棄下一站，可將短路線與跨區路線標在同一張地圖，並查核聲音停點是否受人流干擾。"
     }
+  },
+  {
+    "svg": "derby-silk-mill-making",
+    "kind": "工業再生",
+    "t": "德比絲廠｜Museum of Making",
+    "sub": "英國德比",
+    "data": "德文特河畔的舊絲廠改為製造博物館，展示地方製造史。",
+    "move": "讓原廠外殼與製造展品互相解釋。",
+    "take": "沿河岸到展室畫一張路線圖，標出最適合同時說明建築與製造史的位置。",
+    "beats": [
+      "沿河抵達",
+      "辨認絲廠",
+      "找到入口",
+      "閱讀製造展品",
+      "回望河岸"
+    ],
+    "link": "https://derbymuseums.org/museum-of-making/about/",
+    "src": "Derby Museums",
+    "date": "2026-12-22",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/37/Silk_Mill_by_Derwent.jpg",
+    "alt": "德文特河畔的德比絲廠舊館舍照片",
+    "credit": "Chris Allen｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Silk_Mill_by_Derwent.jpg",
+    "system": {
+      "form": [
+        "河岸",
+        "絲廠外殼",
+        "製造展區"
+      ],
+      "route": [
+        "河岸接近",
+        "入口轉場",
+        "展區停讀"
+      ],
+      "perception": [
+        "廠房遠景",
+        "舊構造",
+        "展品近讀"
+      ],
+      "reading": "河岸可先呈現原廠與城市的關係，但進館後這層關係容易被單件展品取代。可在入口用歷史照片和位置圖將兩者接起來，再於展品旁補上一處可查證的生產線索。"
+    }
+  },
+  {
+    "svg": "speyer-boeing-747-walkthrough",
+    "kind": "展示設計",
+    "t": "施派爾科技博物館｜走進波音 747",
+    "sub": "德國施派爾",
+    "data": "館方展示可進入機艙及貨艙的實體波音 747。",
+    "move": "把觀看順序從外部辨識推進到機內機能。",
+    "take": "用地面圖和剖面標出可停看處及狹窄段，並準備地面替代視角。",
+    "beats": [
+      "地面辨認飛機",
+      "接近登機處",
+      "觀察客艙",
+      "對讀貨艙",
+      "回地面比較"
+    ],
+    "link": "https://www.speyer.technik-museum.de/en/discover/exhibits/boeing-747-jumbo-jet/",
+    "src": "Technik Museum Speyer",
+    "date": "2026-12-22",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Speyer_Technikmuseum_Boeing_747_1.jpg/960px-Speyer_Technikmuseum_Boeing_747_1.jpg",
+    "alt": "施派爾科技博物館的波音 747 實機",
+    "credit": "Zairon｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Speyer_Technikmuseum_Boeing_747_1.jpg",
+    "system": {
+      "form": [
+        "室外展示區",
+        "登機界面",
+        "客艙與貨艙"
+      ],
+      "route": [
+        "地面接近",
+        "登機",
+        "艙內閱讀",
+        "離機"
+      ],
+      "perception": [
+        "機身遠景",
+        "窄艙視線",
+        "機能細節"
+      ],
+      "reading": "可進入的機身讓尺寸與機能變得具體，但狹窄段很難兼作解說站。可把詳細資訊放到出入口旁的寬處，並提供地面可讀的同角度剖面。"
+    }
+  },
+  {
+    "svg": "saint-denis-gothic-ambulatory",
+    "kind": "歷史建築",
+    "t": "聖但尼聖殿｜雙排柱列與環廊",
+    "sub": "法國聖但尼",
+    "data": "十二世紀東端以兩列柱子組織環廊，旁接放射狀禮拜空間。",
+    "move": "透過重複跨間讓觀眾逐步讀出支撐與採光的關係。",
+    "take": "在平面選兩個轉角，比較柱列如何遮擋或框住下一處窗光。",
+    "beats": [
+      "接近東端",
+      "辨認雙排柱",
+      "沿環廊走",
+      "側看禮拜空間",
+      "回望柱網"
+    ],
+    "link": "https://www.saint-denis-basilique.fr/en/discover/le-berceau-de-l-art-gothique",
+    "src": "Centre des monuments nationaux",
+    "date": "2026-12-22",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Saint-Denis_%2893%29%2C_basilique_Saint-Denis%2C_d%C3%A9ambulatoire_1.jpg/960px-Saint-Denis_%2893%29%2C_basilique_Saint-Denis%2C_d%C3%A9ambulatoire_1.jpg",
+    "alt": "聖但尼聖殿的環廊柱列",
+    "credit": "Pierre Poschadel｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Saint-Denis_(93),_basilique_Saint-Denis,_d%C3%A9ambulatoire_1.jpg",
+    "system": {
+      "form": [
+        "東端唱詩席",
+        "雙排柱",
+        "環廊與側室"
+      ],
+      "route": [
+        "東端入口",
+        "沿廊",
+        "轉折停看"
+      ],
+      "perception": [
+        "柱間框景",
+        "側窗光",
+        "拱頂視線"
+      ],
+      "reading": "連續柱網讓人一邊走一邊辨認周邊空間，但單張正面照難以說明其深度。以同一視高拍兩處斜向視點，可看出柱距、開口與繞行如何共同作用。"
+    }
+  },
+  {
+    "svg": "rome-domus-aurea-octagonal-hall",
+    "kind": "地下光庭",
+    "t": "羅馬金宮｜地下遺址的八角廳",
+    "sub": "義大利羅馬",
+    "data": "今日埋於地表下的金宮遺址保有八角廳，其穹頂設圓形開口，官方路線由西側通往放射狀空間。",
+    "move": "用中央開口與放射房間說明古代採光構造和今日遺址觀看。",
+    "take": "製作古代與現況兩張剖面，實測是否能用低照度辨識穹頂與開口。",
+    "beats": [
+      "抵達入口",
+      "經西側遺構",
+      "進入八角廳",
+      "仰看穹頂開口",
+      "比較放射側室"
+    ],
+    "link": "https://colosseo.it/en/press_kit/domus-aurea-settore-occidentale/",
+    "src": "Parco archeologico del Colosseo",
+    "date": "2026-12-22",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Domus_Aurea_Octagon.jpg/960px-Domus_Aurea_Octagon.jpg",
+    "alt": "金宮八角廳穹頂及圓形開口",
+    "credit": "Benjamí Villoslada Gil｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Domus_Aurea_Octagon.jpg",
+    "system": {
+      "form": [
+        "覆土遺址",
+        "八角主廳",
+        "放射側室"
+      ],
+      "route": [
+        "西側入口",
+        "地下轉場",
+        "中心",
+        "側向辨讀"
+      ],
+      "perception": [
+        "低照度動線",
+        "穹頂輪廓",
+        "圓形開口"
+      ],
+      "reading": "圓形開口建立穹頂中央的視覺焦點，但古代與今日的覆土、光源條件不同。應分別畫出原構造與現況照明，避免把今天的亮度直接當作原貌。"
+    }
+  },
+  {
+    "svg": "stuttgart-neue-staatsgalerie-rotunda",
+    "kind": "光線與典藏",
+    "t": "斯圖加特新國家畫廊｜露天圓庭與典藏展室",
+    "sub": "德國斯圖加特",
+    "data": "1984 年開幕的新館由 James Stirling 等設計，露天圓庭與室內典藏展區形成明暗轉場。",
+    "move": "利用亮庭作為辨向參照，讓室內照明按展示需求調整。",
+    "take": "畫出圓庭至展室的照度剖面，於晴天模擬入室後的標籤閱讀。",
+    "beats": [
+      "沿坡道抵達",
+      "辨認圓庭",
+      "轉向館內入口",
+      "讀典藏",
+      "回到戶外定位"
+    ],
+    "link": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/staatsgalerie",
+    "src": "Stuttgart 市政府",
+    "date": "2026-12-22",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Stuttgart_-_Neue_Staatsgalerie_%2835736940202%29.jpg/960px-Stuttgart_-_Neue_Staatsgalerie_%2835736940202%29.jpg",
+    "alt": "斯圖加特新國家畫廊的建築外部實景",
+    "credit": "Fred Romero｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Stuttgart_-_Neue_Staatsgalerie_(35736940202).jpg",
+    "system": {
+      "form": [
+        "開放圓庭",
+        "公共通路",
+        "室內展區"
+      ],
+      "route": [
+        "坡道接近",
+        "圓庭定位",
+        "入館"
+      ],
+      "perception": [
+        "露天亮度",
+        "門檻過渡",
+        "展室觀看"
+      ],
+      "reading": "圓庭可用自然光提供方向感，晴天進館時的明暗落差仍會影響閱讀。可在入室前配置過渡亮度，另依作品媒材設定展室照明。"
+    }
+  },
+  {
+    "svg": "sharjah-biennial-15-art-museum",
+    "kind": "地方藝術祭",
+    "t": "沙迦雙年展 15｜藝術博物館與城市展點",
+    "sub": "阿拉伯聯合大公國沙迦",
+    "data": "2023 年沙迦雙年展列沙迦藝術博物館及 Al Mureijah Square 等為展點。",
+    "move": "把場館門口視為跨展點行程的交接處。",
+    "take": "從美術館入口實走到下一個展點，標出轉彎、遮蔭和回程位置。",
+    "beats": [
+      "由城市街道接近",
+      "辨認美術館入口",
+      "看館內展覽",
+      "確認下一站",
+      "沿城市路線離場"
+    ],
+    "link": "https://www.sharjahart.org/en/sharjah-biennial/sb-15/visit/",
+    "src": "Sharjah Art Foundation",
+    "date": "2026-12-22",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Sharjah_Art_Museum.jpg/960px-Sharjah_Art_Museum.jpg",
+    "alt": "沙迦雙年展 15 展點沙迦藝術博物館館舍",
+    "credit": "Fatima1996／Sharjah Museums Authority｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sharjah_Art_Museum.jpg",
+    "system": {
+      "form": [
+        "市區街道",
+        "美術館",
+        "其他城市展點"
+      ],
+      "route": [
+        "抵達",
+        "室內停留",
+        "跨點轉移"
+      ],
+      "perception": [
+        "遠距館舍辨識",
+        "入口陰影",
+        "街道轉折"
+      ],
+      "reading": "多展點讓觀眾把館內作品放回城市脈絡，但不同抵達方向與戶外曝曬可能壓縮停留。可用分段地圖同時標示遮蔭與步行時間，觀察觀眾能否從館門自主選路。"
+    }
   }
 ]
