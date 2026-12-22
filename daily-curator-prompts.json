@@ -37172,5 +37172,252 @@
     ],
     "rawText": "【來源事實】The Met 建議家庭模仿雕塑姿勢與表情、拍照、討論感受並想像角色接下來的行動。【策展推論】照片只有在重新回看作品證據時才是研究材料，而非活動終點。【原創模擬】先看—再擺—後比、十秒身體紀錄與雙輪廓練習為 Curator OS 原創設計。【查證日期】2026-12-22",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-23-pro-variable-media-behavior-spec",
+    "date": "2026-12-23",
+    "category": "專業策展人課題",
+    "lens": "可變媒體、作品行為與保存決策",
+    "source": "Solomon R. Guggenheim Museum 官方｜The Variable Media Initiative",
+    "title": "當可變媒體作品的載體會淘汰、材料可被替換而行為必須延續時，策展人如何把「作品怎麼運作」寫成保存決策，而不是只囤積老設備？",
+    "summary": "以 Guggenheim 的 Variable Media Initiative 為案例，先描述作品行為，再把儲存、遷移、模擬與重新詮釋轉成有證據、權限與回復條件的決策樹。",
+    "questions": [
+      "這件作品最核心的是物件、影像、聲音、互動、網路連結、表演，還是它們之間的行為關係？",
+      "哪些材料只是目前載體，哪些材料的歷史痕跡本身就是作品不可替代的一部分？",
+      "若原設備失效，儲存、遷移、模擬與重新詮釋各會改變哪些觀看經驗？",
+      "作品可接受的變化幅度由藝術家、證書、歷次安裝、保存人員或觀眾證據中的哪一項決定？",
+      "尺寸、光線、聲音、路徑、互動反應與更新頻率，哪些必須被量化或示例化？",
+      "一次成功的替換如何證明保留了作品行為，而不只是讓設備再次運轉？",
+      "當藝術家不在場或意見改變時，誰有權核准下一次轉譯？",
+      "保存文件如何同時記錄被採用方案、被拒方案、理由與不可逆風險？",
+      "觀眾能否理解眼前版本與過往版本的差異，還是轉譯被包裝成原貌？",
+      "何時應停止更新、承認作品暫時不可展，而不是以技術可行性取代作品身分？"
+    ],
+    "strategy": "建立「行為—風險—策略—權限」四欄保存表：逐項列出作品行為、載體失效風險、可用策略與核准人；每個策略另寫最低成功證據與回復方案。",
+    "task": "選一件含設備或可替換材料的作品，列三個核心行為、三個載體風險，並各比較儲存、遷移、模擬、重新詮釋四種策略；圈出目前最可逆的一個方案。",
+    "training": "把同一份保存表交給同伴，請其模擬原設備無法取得的重裝；凡出現兩種以上合理解讀處，都補上證據來源、權限與停損條件。",
+    "caseStudy": "【真實案例】Guggenheim 的 Variable Media Initiative 自 1999 年發展以作品「行為」而非僅材料清單為核心的保存方法，辨識 contained、installed、performed、reproduced、duplicated、interactive、encoded、networked 等行為，並比較 storage、migration、emulation、reinterpretation 等策略；官方案例包括 Meg Webster《Stick Spiral》（1986）。",
+    "sourceFact": "Guggenheim 官方頁說明，Variable Media 方法先定義可接受變化與作品行為，再以儲存、遷移、模擬或重新詮釋處理載體淘汰；《Stick Spiral》依據在地材料、螺旋形式與藝術家文件於不同場域重建。",
+    "coreHypothesis": "若保存文件把作品行為、可接受變化、策略證據與核准權限分開，機構更能在技術改變時保留作品身分，而非把原設備當成唯一答案。",
+    "underlyingNeed": "藝術家需要其作品行為與倫理條件被理解；保存團隊需要可執行又可追溯的決策；觀眾需要知道所見版本與歷史版本的關係。",
+    "realConstraints": "藝術家意圖可能不完整或改變，舊設備與軟體無法永久維持，轉譯會產生不可逆差異，預算與技術專長也限制可行方案。",
+    "leverage": "四欄決策表可複用於軟體藝術、互動裝置、網路藝術、現場表演、委託公共藝術與任何含替換材料的作品。",
+    "statusAsOf": "2026-12-23",
+    "latestUpdate": "2026-12-23 回查 Guggenheim 官方保存頁；Variable Media Initiative 的行為分類、四種保存策略、《Stick Spiral》案例與官方影像仍在線。",
+    "references": [
+      "https://www.guggenheim.org/conservation/the-variable-media-initiative",
+      "https://www.guggenheim.org/conservation/time-based-media"
+    ],
+    "photos": [
+      {
+        "url": "https://www.guggenheim.org/wp-content/uploads/2015/11/art-92.4083-webster-meg-1024x802.jpg",
+        "caption": "Meg Webster《Stick Spiral》（1986）安裝現場；作品以新近修剪的在地樹枝、螺旋路徑與可進入空間呈現可變媒體方法的行為保存。",
+        "credit": "Solomon R. Guggenheim Museum 官方頁；頁面未列單張攝影者",
+        "source": "https://www.guggenheim.org/conservation/the-variable-media-initiative",
+        "verified": "2026-12-23"
+      }
+    ],
+    "rawText": "【來源事實】Guggenheim 自 1999 年推動 Variable Media Initiative，以作品行為、可接受變化與 storage／migration／emulation／reinterpretation 策略處理媒體淘汰，官方頁並以《Stick Spiral》等作品說明。【策展推論】保存不應等同囤積舊設備，關鍵是可追溯地維持作品行為與核准權限。【原創模擬】四欄保存表、同伴重裝與停損條件為 Curator OS 原創設計。【查證日期】2026-12-23",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-23-thinking-parts-purposes-complexities-map",
+    "date": "2026-12-23",
+    "category": "策展思考訓練",
+    "lens": "系統拆解、功能關係與複雜性",
+    "source": "Harvard Project Zero 官方｜Parts, Purposes, Complexities",
+    "title": "當一個展覽被說成「系統」時，策展人如何用 Parts—Purposes—Complexities 拆出部件、功能與相互依賴，避免把複雜性縮成一張漂亮流程圖？",
+    "summary": "依 Harvard Project Zero 的 Parts, Purposes, Complexities 常規，先列可觀察部件，再驗證各自目的與相互依賴，最後把衝突、缺口與未知標成研究議程。",
+    "questions": [
+      "你所說的系統邊界在哪裡，哪些人、物、規則、時間與空間被算進來？",
+      "哪些部件可以直接觀察，哪些只是你為了理解而畫出的分類？",
+      "每個部件的目的由誰定義，官方目的與實際作用是否一致？",
+      "一個部件是否同時服務多個目的，甚至讓不同目的彼此衝突？",
+      "移除哪個部件會使整體停止、改道或產生意外後果？",
+      "哪些關係是單向流程，哪些其實是回饋、循環或延遲？",
+      "你畫出的複雜性來自部件數量、權力差異、時間變化，還是資訊不足？",
+      "圖上最乾淨的區域是否代表最清楚，或只是尚未被研究？",
+      "誰的經驗被流程圖省略，加入後會改變哪些目的與關係？",
+      "下一步應蒐集哪一項證據，才能讓地圖從猜測變成可更新模型？"
+    ],
+    "strategy": "分三輪畫圖：第一輪只列部件，第二輪為每個部件寫明官方與實際目的，第三輪以箭頭標出依賴、衝突、回饋與未知；禁止在前兩輪直接寫總結。",
+    "task": "選一個展覽或活動流程，列八個部件、每個部件一個目的，畫出至少五條相互依賴；最後圈出一個衝突與一個需要查證的空白。",
+    "training": "與同伴交換系統圖，請對方移除一個部件並預測連鎖反應；比較兩人的預測差異，補上被忽略的角色、時間延遲或權力關係。",
+    "caseStudy": "【真實案例】Harvard Project Zero 的 Parts, Purposes, Complexities 是用於仔細觀看物件與系統的思考常規，核心依序詢問部件、每個部件的目的，以及部件與目的間的複雜性；官方指出它可透過清單、地圖與圖畫讓思考可見。",
+    "sourceFact": "Project Zero 官方建議對物件或系統依序辨識 parts、purposes 與 complexities，並說明這個常規能延長細節觀察、刺激好奇、提出後續研究問題；對自然系統可將 purpose 改為 function。",
+    "coreHypothesis": "若先分開觀察部件與推定目的，再處理關係與衝突，策展團隊能更清楚看見系統假設，也較不會用整齊圖表掩蓋未知。",
+    "underlyingNeed": "團隊需要共同語言來拆解展覽、機構與社群系統，同時保留不同角色對目的與問題的不同理解。",
+    "realConstraints": "部件與邊界取決於觀察者，目的可能被權力角色壟斷，靜態圖也容易忽略時間、情緒、非正式互動與反饋。",
+    "leverage": "三輪系統圖可複用於觀眾旅程、合作治理、教育流程、場館營運、公共計畫與個人決策。",
+    "statusAsOf": "2026-12-23",
+    "latestUpdate": "2026-12-23 回查 Harvard Project Zero 官方資源；核心三問、用途、啟動提示、2022 版授權與 Visible Thinking 專案圖像仍在線。",
+    "references": [
+      "https://www.pz.harvard.edu/resources/parts-purposes-complexities-exploring-complexity",
+      "https://pz.harvard.edu/projects/visible-thinking"
+    ],
+    "photos": [
+      {
+        "url": "https://pz.harvard.edu/sites/default/files/styles/860x646/public/9.png.webp?itok=dRMtKe7w",
+        "caption": "Harvard Project Zero「PZ Thinking Routines」專案圖像；Parts, Purposes, Complexities 所屬的思考可見化工具脈絡。",
+        "credit": "President and Fellows of Harvard College／Project Zero 官方頁；頁面未列單張攝影者",
+        "source": "https://pz.harvard.edu/projects/visible-thinking",
+        "verified": "2026-12-23"
+      }
+    ],
+    "rawText": "【來源事實】Project Zero 將 Parts, Purposes, Complexities 定義為仔細觀看系統的思考常規，鼓勵列出部件、目的與複雜關係，並用清單、地圖或圖畫讓思考可見。【策展推論】流程圖只有在保留衝突、回饋、權力與未知時，才是研究工具而非裝飾。【原創模擬】三輪系統圖、移除部件測試與查證空白為 Curator OS 原創設計。【查證日期】2026-12-23",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-23-participation-click-ranking-translation",
+    "date": "2026-12-23",
+    "category": "國際民眾參與實作",
+    "lens": "群眾評分、展場轉譯與選擇透明度",
+    "source": "Brooklyn Museum 官方｜Click! A Crowd-Curated Exhibition",
+    "title": "當匿名網路評分決定哪些照片進入展場、排名又被轉成作品尺寸時，策展人如何讓 Click! 式群眾選擇的偏差、轉譯與館方決定都可見？",
+    "summary": "以 Brooklyn Museum 的 Click! 為案例，把投稿、匿名評分、入選門檻、尺寸轉譯與展場敘事拆開公開，讓群眾判斷與策展判斷不互相冒充。",
+    "questions": [
+      "誰可以投稿、誰可以評分，登入、語言、時間與網路門檻排除了誰？",
+      "評分者看見哪些作品資訊，匿名機制減少了哪些偏見又遮蔽了哪些脈絡？",
+      "評分尺度是在比較品質、主題相關性、個人喜好，還是無法分辨的混合？",
+      "389 件投稿只印出前 20% 時，門檻與同分處理如何事先公開？",
+      "把高排名作品印得更大，是展示資料還是再次放大人氣優勢？",
+      "隨機排列與尺寸差異如何改變觀眾對作品及群體判斷的解讀？",
+      "群眾完成的是評審、選擇、策展，還是其中一段工作？",
+      "館方在主題、投稿規格、演算法、印製、牆面與文字說明中保留了哪些權力？",
+      "哪些人口背景或專業程度的評分差異值得呈現，但不應被本質化？",
+      "展覽結束後應公開哪些資料與爭議，才能讓下一輪制度真正改進？"
+    ],
+    "strategy": "建立五段透明帳本：參與資格、評分介面、入選規則、展場轉譯、館方詮釋；每段標出資料輸入、決策者、可能偏差與觀眾可查證的輸出。",
+    "task": "為一個 30 件投稿的群眾展設計一頁規則：定義評分問題、最低評分數、入選門檻、同分處理、尺寸是否連動排名，以及館方最終可修改的範圍。",
+    "training": "把規則交給三位測試者，請其分別扮演投稿者、評分者與落選者，找出一個權力誤解與一個可被操弄處；修寫後再測一次。",
+    "caseStudy": "【真實案例】Brooklyn Museum 2008 年 Click! 以「The Changing Faces of Brooklyn」徵集 389 件攝影投稿，匿名網路群眾評分後印製前 20%（約 78 件）；展場以不同印刷尺寸與非線性排列呈現群眾排名。館方技術部落格同時反思，群眾更精確地完成了 jury／ranking，而策展敘事與安裝仍由館方建構。",
+    "sourceFact": "Brooklyn Museum 官方技術部落格記錄 389 件投稿、前 20% 展出、尺寸依排名變化與隨機式牆面配置；另一篇官方文章區分群眾評審與館方策展工作。",
+    "coreHypothesis": "若每個階段都公開權限、偏差與轉譯規則，群眾評分可成為展覽的可研究材料，而不必被誇大為完全由公眾策展。",
+    "underlyingNeed": "參與者需要知道自己的判斷實際改變了什麼；投稿者需要可預期的公平規則；觀眾需要看見數據如何被轉成空間敘事。",
+    "realConstraints": "線上參與有數位落差，匿名評分缺少脈絡，人氣與評分數可被操弄，空間與製作預算也迫使館方再次篩選與轉譯。",
+    "leverage": "五段透明帳本可複用於群眾策展、公開徵件、參與式預算、社區投票、排行榜與推薦系統。",
+    "statusAsOf": "2026-12-23",
+    "latestUpdate": "2026-12-23 回查 Brooklyn Museum 官方 BKM TECH；2008 年投稿數、前 20% 展出、尺寸轉譯、牆面配置與 crowd-curated／crowd-juried 反思仍在線。",
+    "references": [
+      "https://techblog.brooklynmuseum.org/index.html%40p%3D224.html",
+      "https://techblog.brooklynmuseum.org/index.html%40p%3D235.html"
+    ],
+    "photos": [
+      {
+        "url": "https://techblog.brooklynmuseum.org/d18xwelq3wp3pf.cloudfront.net/community/blogosphere/wp-content/uploads/Lance/click_gallery.jpg",
+        "caption": "Brooklyn Museum《Click!》其中一面展牆的粗略配置圖；作品尺寸依群眾排名變化，牆面以非線性排列呈現集體選擇。",
+        "credit": "Lance Singletary／Brooklyn Museum BKM TECH 官方頁",
+        "source": "https://techblog.brooklynmuseum.org/index.html%40p%3D224.html",
+        "verified": "2026-12-23"
+      },
+      {
+        "url": "https://techblog.brooklynmuseum.org/d18xwelq3wp3pf.cloudfront.net/community/blogosphere/wp-content/uploads/Lance/tag_cloud.jpg",
+        "caption": "官方文章用 Flickr 標籤雲比擬 Click! 展場：在多數聲音中，部分回應因群體權重而被放大。",
+        "credit": "Flickr 標籤雲截圖；收錄於 Brooklyn Museum BKM TECH 官方文章",
+        "source": "https://techblog.brooklynmuseum.org/index.html%40p%3D224.html",
+        "verified": "2026-12-23"
+      }
+    ],
+    "rawText": "【來源事實】Brooklyn Museum 官方記錄 Click! 有 389 件投稿，匿名群眾評分後展出前 20%，並以尺寸與非線性配置呈現排名；官方另反思 crowd-juried 與 crowd-curated 的差別。【策展推論】排名轉成尺寸是一種館方敘事，不能被說成純粹呈現公眾意志。【原創模擬】五段透明帳本、三角色測試與操弄檢查為 Curator OS 原創設計。【查證日期】2026-12-23",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-23-family-next-scene-evidence",
+    "date": "2026-12-23",
+    "category": "親子觀展訓練",
+    "lens": "敘事想像、作品證據與輪流共創",
+    "source": "The Museum of Modern Art 官方｜Art-Making Activities Families Can Do at Home",
+    "title": "當親子輪流替一幅畫續寫「下一幕」時，成人如何讓故事想像持續回扣人物、空間與物件線索，而不是迅速替作品定義唯一劇情？",
+    "summary": "依 MoMA 家庭活動的輪流說故事與畫下一幕，把每個新增情節綁定一項畫面證據，再用另一種可能性重寫，讓想像與細看互相推動。",
+    "questions": [
+      "第一個故事線索來自畫面中的人物、空間、光線、物件，還是你自己的記憶？",
+      "每新增一句情節，能指出哪一個可見細節支持它？",
+      "人物彼此的距離、視線與姿勢暗示了哪些關係，也可能有哪些相反解讀？",
+      "畫面邊界之外可能發生什麼，哪些只是想像而非作品事實？",
+      "成人是否搶先命名情緒、關係與結局，讓孩子只能跟隨？",
+      "孩子提出不符合成人預期的故事時，能否先追問證據而不是糾正？",
+      "同一個細節能否產生兩個不同的下一幕？",
+      "畫下一幕時，哪些原作元素應延續，哪些可以故意改變？",
+      "輪流說故事是否讓每個人真正接續前一人的線索，而不是各說各話？",
+      "最後回看原作時，你們多看見了哪一項原先忽略的細節？"
+    ],
+    "strategy": "使用「一線索、一句話、一張圖」：每人先指一項畫面線索，再補一句下一幕，最後共同畫出場景；完成後為同一線索再提出一個相反可能。",
+    "task": "選一幅含人物或建築空間的作品，親子輪流說六句下一幕；每句都要指回一項畫面線索，最後畫出其中一幕並圈出沿用的三個原作細節。",
+    "training": "把六句故事中的三句改寫成相反走向，但仍使用同一批畫面證據；比較哪個版本需要新增假設，哪些細節能支撐多種解讀。",
+    "caseStudy": "【真實案例】MoMA 於 2020 年發布六歲以上家庭可在家進行的繪畫、拼貼、聲音、動作與細看活動；其中建議家庭輪流為 Giorgio de Chirico《Gare Montparnasse (The Melancholy of Departure)》（1914）說故事，再畫出故事接下來可能發生的場景。",
+    "sourceFact": "MoMA 官方家庭活動頁明確建議輪流講述作品故事並繪製下一幕，也以 Florine Stettheimer《Family Portrait, II》（1933）等館藏作品引導家庭尋找人物與場景線索。",
+    "coreHypothesis": "當每個故事轉折都必須指出畫面證據，親子想像能延長觀看並容納多種解讀，而不是由成人快速給出答案。",
+    "underlyingNeed": "孩子需要想像與敘事的主導空間；成人需要簡單框架，把遊戲、證據、輪流傾聽與再觀看連起來。",
+    "realConstraints": "年齡與語言能力不同，成人權威容易壓過孩子，線上圖片尺度有限，故事也可能觸及家庭不想討論的情緒。",
+    "leverage": "證據式續寫可複用於人物畫、城市景觀、攝影、漫畫、歷史圖像、繪本與家庭記憶照片。",
+    "statusAsOf": "2026-12-23",
+    "latestUpdate": "2026-12-23 回查 MoMA 官方 Magazine；2020 年家庭活動、輪流說故事、繪製下一幕與相關館藏影像仍在線。",
+    "references": [
+      "https://www.moma.org/magazine/articles/254"
+    ],
+    "photos": [
+      {
+        "url": "https://cdn.sanity.io/images/476nwnl9/production/2e3fd23c6c8c2d72f61401f5035f9311573a21fa-4987x3765.jpg?auto=format",
+        "caption": "Giorgio de Chirico《Gare Montparnasse (The Melancholy of Departure)》（1914）；MoMA 家庭活動邀請觀眾輪流說故事並畫出下一幕。",
+        "credit": "The Museum of Modern Art 官方頁；作品 © 2026 Artists Rights Society (ARS), New York／SIAE, Rome（依 MoMA 權利資訊）",
+        "source": "https://www.moma.org/magazine/articles/254",
+        "verified": "2026-12-23"
+      },
+      {
+        "url": "https://cdn.sanity.io/images/476nwnl9/production/561370ec2317a5f837fe2d68031b9135c9604820-7548x5874.jpg?auto=format",
+        "caption": "Florine Stettheimer《Family Portrait, II》（1933）；官方活動以人物、場景與物件線索延伸家庭觀察與敘事。",
+        "credit": "The Museum of Modern Art 官方頁；頁面未列單張攝影者",
+        "source": "https://www.moma.org/magazine/articles/254",
+        "verified": "2026-12-23"
+      }
+    ],
+    "rawText": "【來源事實】MoMA 2020 年官方家庭活動建議六歲以上孩子與成人輪流為館藏作品說故事、畫下一幕，並以多件作品引導人物與空間觀察。【策展推論】想像若能持續指回畫面證據，就能擴大解讀而非取代細看。【原創模擬】一線索一句話一張圖、相反版本改寫與三細節圈選為 Curator OS 原創設計。【查證日期】2026-12-23",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-23-life-five-minute-creative-ledger",
+    "date": "2026-12-23",
+    "category": "人生策展課題",
+    "lens": "微型習慣、創作紀錄與生活策展",
+    "source": "National Gallery of Art 官方｜5 Ways to Be More Creative This Year",
+    "title": "當你想建立可持續的創作習慣時，如何把五分鐘、現成材料、社群支持、偶然與留存紀錄設計成可追蹤的生活策展系統，而不是只靠新年熱情？",
+    "summary": "以 National Gallery of Art 的五項創作建議為案例，把動機拆成低門檻啟動、現成材料、陪伴、偶然與紀錄五個可觀察條件，用十四天測試真正能持續的組合。",
+    "questions": [
+      "你最常在哪個時刻因時間、空間、材料或完美主義而沒有開始？",
+      "若只做五分鐘，最小的可完成動作是畫一條線、寫三句、拍一張還是整理一個素材？",
+      "家中哪些現成材料已足夠開始，購買新工具是否只是延後行動？",
+      "哪一種社群支持對你有效：同步創作、成果分享、提醒，還是安靜陪伴？",
+      "如何引入非慣用手、隨機詞或材料限制，讓偶然打破既有模式？",
+      "每次紀錄應保存作品照片、時間、材料、感受、阻力，還是只留一項關鍵證據？",
+      "你追蹤的是產量、持續天數、嘗試多樣性，還是對生活觀察的改變？",
+      "中斷一天後的重新開始門檻是否比維持連續紀錄更重要？",
+      "哪些作品值得回看，哪些失敗與未完成也應保留成為研究材料？",
+      "十四天後，你要刪除、保留或調整哪一個條件，理由由什麼紀錄支持？"
+    ],
+    "strategy": "設計十四天五欄帳本：五分鐘動作、現成材料、支持方式、偶然限制、留下的證據；每天只完成最小動作並記錄阻力，不追求作品完成度。",
+    "task": "今天設五分鐘計時器，用手邊一種材料完成最小創作；拍一張照片，記下開始前阻力、實際分鐘數與下一次最小動作。",
+    "training": "連續七天輪替兩種條件，例如獨作／共作、慣用手／非慣用手；第八天只依紀錄選出最容易重新開始的一組，而非最好看的成果。",
+    "caseStudy": "【真實案例】National Gallery of Art 於 2023 年提出五項建立創作習慣的建議：把開始降到五分鐘、使用手邊材料、尋找社群支持、擁抱偶然，以及保存創作紀錄。官方以 Anthony Caro 在甜甜圈盒紙板上的草圖、Sketchbook Club、Morris Louis 的偶然技法與 Mark Rothko 的速寫本說明。",
+    "sourceFact": "NGA 官方建議降低開始門檻、使用現有材料、透過社群維持動力、引入偶然並拍照或保存速寫本與文字紀錄；頁面指出紀錄有助看見模式與進展。",
+    "coreHypothesis": "若創作習慣被拆成可調整的環境條件與最小證據，個人能用紀錄改善系統，而不是用意志力評判自己。",
+    "underlyingNeed": "人需要低壓、可重新開始的創作節奏，也需要看見微小累積如何改變注意力與表達。",
+    "realConstraints": "工作與照顧時間不固定，居家空間與材料有限，社群可能變成比較壓力，連續天數也可能製造失敗感。",
+    "leverage": "五欄帳本可複用於寫作、攝影、閱讀、運動、研究、語言學習與任何需要長期累積的生活實驗。",
+    "statusAsOf": "2026-12-23",
+    "latestUpdate": "2026-12-23 回查 National Gallery of Art 官方文章；2023 年五項建議、作品案例、Sketchbook Club 與官方館藏影像仍在線。",
+    "references": [
+      "https://www.nga.gov/stories/articles/5-ways-be-more-creative-year"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/fee5be7c-817a-4f91-9ec5-0b4d62a68a7d__900/full/,700/0/default.jpg",
+        "caption": "Mark Rothko《Sketchbook》其中一頁；NGA 以保存速寫本、照片或文字紀錄說明如何看見創作路徑中的模式與進展。",
+        "credit": "National Gallery of Art；Gift of The Mark Rothko Foundation, Inc.，1986.56.645.33",
+        "source": "https://www.nga.gov/stories/articles/5-ways-be-more-creative-year",
+        "verified": "2026-12-23"
+      }
+    ],
+    "rawText": "【來源事實】NGA 2023 年官方文章提出五分鐘開始、使用現成材料、尋找社群、擁抱偶然與保存紀錄五項建議，並以館藏與 Sketchbook Club 說明。【策展推論】創作持續性更適合被視為可調整的生活系統，而非意志力測驗。【原創模擬】十四天五欄帳本、條件輪替與中斷後重啟指標為 Curator OS 原創設計。【查證日期】2026-12-23",
+    "daily": true
   }
 ]
