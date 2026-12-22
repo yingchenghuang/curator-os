@@ -7250,5 +7250,252 @@
       ],
       "reading": "多展點讓觀眾把館內作品放回城市脈絡，但不同抵達方向與戶外曝曬可能壓縮停留。可用分段地圖同時標示遮蔭與步行時間，觀察觀眾能否從館門自主選路。"
     }
+  },
+  {
+    "svg": "eindhoven-klokgebouw",
+    "kind": "工業再生",
+    "t": "恩荷芬 Klokgebouw｜工廠與街區入口",
+    "sub": "荷蘭恩荷芬",
+    "data": "1929 年興建的飛利浦 Philite 工廠，後轉為 Strijp-S 文化場地。",
+    "move": "以原廠量體做遠距定位，將活動入口與候場各自標清。",
+    "take": "從主要街口與站點各走一次，記錄何時看見鐘樓、何時找到實際入口。",
+    "beats": [
+      "進入街區",
+      "遠望鐘樓",
+      "辨認活動入口",
+      "進入活動區",
+      "回到街道"
+    ],
+    "link": "https://www.strijp-s.nl/en/building/klokgebouw",
+    "src": "Strijp-S",
+    "date": "2026-12-23",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Klokgebouw_Eindhoven.jpg/960px-Klokgebouw_Eindhoven.jpg",
+    "alt": "恩荷芬 Klokgebouw 廠房與鐘樓外觀",
+    "credit": "Choinowski｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Klokgebouw_Eindhoven.jpg",
+    "system": {
+      "form": [
+        "工廠外殼",
+        "鐘樓",
+        "活動場地"
+      ],
+      "route": [
+        "街區接近",
+        "館前辨位",
+        "入口分流"
+      ],
+      "perception": [
+        "鐘樓遠景",
+        "立面近景",
+        "門口資訊"
+      ],
+      "reading": "鐘樓提供穩定的街區方向，但活動入口需要更近距的線索。可在最後轉向處加入清楚的活動標示，並讓等候人群離開直接通行線。"
+    }
+  },
+  {
+    "svg": "berlin-naturkunde-giraffatitan",
+    "kind": "展示設計",
+    "t": "柏林自然博物館｜恐龍中庭的垂直觀看",
+    "sub": "德國柏林",
+    "data": "恐龍展位於中央中庭，大型長頸巨龍骨架是館方展示焦點。",
+    "move": "安排全形、支撐與化石證據三種觀看尺度。",
+    "take": "在遠中近三點測試骨架輪廓、解說可讀性與行走干擾。",
+    "beats": [
+      "入中庭",
+      "仰看骨架",
+      "轉到側面",
+      "讀化石解說",
+      "回看全形"
+    ],
+    "link": "https://www.museumfuernaturkunde.berlin/en/plan-your-visit/exhibition/the-world-of-dinosaurs/",
+    "src": "Museum für Naturkunde Berlin",
+    "date": "2026-12-23",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Giraffatitan_skeleton_in_Museum_f%C3%BCr_Naturkunde_Berlin_0816.jpg/960px-Giraffatitan_skeleton_in_Museum_f%C3%BCr_Naturkunde_Berlin_0816.jpg",
+    "alt": "柏林自然博物館中庭的長頸巨龍骨架",
+    "credit": "Dosseman｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Giraffatitan_skeleton_in_Museum_f%C3%BCr_Naturkunde_Berlin_0816.jpg",
+    "system": {
+      "form": [
+        "挑高中庭",
+        "骨架展件",
+        "周側展陳"
+      ],
+      "route": [
+        "入口",
+        "遠看",
+        "側向近讀"
+      ],
+      "perception": [
+        "高位頭骨",
+        "全身輪廓",
+        "構件細節"
+      ],
+      "reading": "高度讓骨架容易成為方向標，也使觀眾集中仰視。把構造解說移到側向停點，讓想細讀的人能停下，同時保持中庭入口暢通。"
+    }
+  },
+  {
+    "svg": "florence-laurentian-library-threshold",
+    "kind": "歷史建築",
+    "t": "佛羅倫斯勞倫齊亞納圖書館｜樓梯與閱覽廳門檻",
+    "sub": "義大利佛羅倫斯",
+    "data": "米開朗基羅的樓梯方案連接前廳與上方閱覽廳。",
+    "move": "用剖面看上行如何切換到長向閱覽空間。",
+    "take": "在樓梯底、平台與閱覽廳門口各標一條視線，測試何處適合解說。",
+    "beats": [
+      "進前廳",
+      "辨認階梯",
+      "抵達平台",
+      "跨門看閱覽廳",
+      "沿長向回望"
+    ],
+    "link": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900747351",
+    "src": "義大利文化部文化資產總目錄",
+    "date": "2026-12-23",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/LaurentianLibFromStairway.jpg",
+    "alt": "從樓梯上方門口望入閱覽廳",
+    "credit": "StuartCahill｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:LaurentianLibFromStairway.jpg",
+    "system": {
+      "form": [
+        "前廳",
+        "樓梯",
+        "閱覽廳"
+      ],
+      "route": [
+        "前廳進入",
+        "上行",
+        "跨門"
+      ],
+      "perception": [
+        "階梯近景",
+        "門框",
+        "閱覽廳長向"
+      ],
+      "reading": "高度差延遲閱覽廳全貌的出現，走到平台後才清楚看見長向空間。平台也是通行節點，可把講解前移到前廳或設在閱覽廳寬處。"
+    }
+  },
+  {
+    "svg": "paris-notre-dame-archaeological-crypt",
+    "kind": "地下光庭",
+    "t": "巴黎聖母院廣場｜地下考古展廊",
+    "sub": "法國巴黎",
+    "data": "廣場下方的考古展廊呈現興建地下停車場前發掘的遺構。此案聚焦地下照明，入口照片記錄地面轉接。",
+    "move": "讓低位照明清楚區別步行邊界與遺構。",
+    "take": "畫地表、下降段與遺構的剖面，以兩種照明測試標籤與石面是否都能辨讀。",
+    "beats": [
+      "由廣場尋入口",
+      "下行",
+      "適應暗度",
+      "沿遺構讀展",
+      "回望地表"
+    ],
+    "link": "https://archeologie.culture.gouv.fr/paris/en/archaeological-crypt-notre-dame",
+    "src": "法國文化部 Paris antique",
+    "date": "2026-12-23",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Crypte_arch%C3%A9ologique_-_Paris%2C_entr%C3%A9e.jpg/960px-Crypte_arch%C3%A9ologique_-_Paris%2C_entr%C3%A9e.jpg",
+    "alt": "巴黎聖母院廣場的地下考古展廊入口",
+    "credit": "Hadonos｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Crypte_arch%C3%A9ologique_-_Paris,_entr%C3%A9e.jpg",
+    "system": {
+      "form": [
+        "廣場",
+        "地下入口",
+        "原址遺構"
+      ],
+      "route": [
+        "地面辨位",
+        "下行",
+        "展廊停讀"
+      ],
+      "perception": [
+        "地面天光",
+        "地下過渡",
+        "遺構照明"
+      ],
+      "reading": "廣場與地下展廊的亮度落差會影響入場初段的辨識，局部照明則能讓石砌層次浮現。可將走路和看遺構所需的光分開，先確保動線，再試讀歷史表面。"
+    }
+  },
+  {
+    "svg": "saint-paul-fondation-maeght-light",
+    "kind": "光線與典藏",
+    "t": "馬格基金會｜戶外庭院與藏品展室",
+    "sub": "法國聖保羅德旺斯",
+    "data": "基金會的館舍將庭院與展室並置，新展廳延伸至賈科梅蒂庭院下方。",
+    "move": "讓室外光線服務地景與雕塑觀看，入室後依藏品條件設定照度。",
+    "take": "畫一張由庭院到展室的視覺剖面，從兩端測試眩光與門口標籤。",
+    "beats": [
+      "進入園區",
+      "走向庭院",
+      "停看戶外雕塑",
+      "切換室內照明",
+      "回到庭院"
+    ],
+    "link": "https://fondation-maeght.com/the-fondation-is-expanding/",
+    "src": "Fondation Maeght",
+    "date": "2026-12-23",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/08_Fondation_Maeght.JPG/960px-08_Fondation_Maeght.JPG",
+    "alt": "馬格基金會館舍與庭院場址",
+    "credit": "Waterborough｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:08_Fondation_Maeght.JPG",
+    "system": {
+      "form": [
+        "庭院",
+        "室內展間",
+        "庭院下方新展廳"
+      ],
+      "route": [
+        "園區進入",
+        "戶外停看",
+        "室內轉場"
+      ],
+      "perception": [
+        "戶外天光",
+        "門檻明暗",
+        "展件亮度"
+      ],
+      "reading": "戶外光能讓雕塑輪廓隨天候變化，入室時也會讓眼睛需要適應。把門檻作為照度過渡，並依不同媒材另設展品照明，可保留兩種觀看條件。"
+    }
+  },
+  {
+    "svg": "lille-2004-wazemmes-maison-folie",
+    "kind": "地方藝術祭",
+    "t": "里爾 2004｜Wazemmes 街區的 Maison Folie",
+    "sub": "法國里爾",
+    "data": "里爾市文化場館 Maison Folie Wazemmes 因里爾 2004 歐洲文化之都活動而成立，延續街區文化節目。",
+    "move": "把街區館舍做成能反覆使用的節目據點。",
+    "take": "從兩條街道實走到館門，測試活動訊息能否連到入口與下一段路線。",
+    "beats": [
+      "沿街接近",
+      "看見館舍",
+      "確認開放入口",
+      "參與活動",
+      "回到街區"
+    ],
+    "link": "https://mfwazemmes.lille.fr/maison-folie-wazemmes-0",
+    "src": "Ville de Lille",
+    "date": "2026-12-23",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lille_maison_folie_de_wazemmes.jpg/960px-Lille_maison_folie_de_wazemmes.jpg",
+    "alt": "里爾 Maison Folie Wazemmes 館舍場址",
+    "credit": "Velvet｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Lille_maison_folie_de_wazemmes.jpg",
+    "system": {
+      "form": [
+        "街道",
+        "館舍入口",
+        "活動空間"
+      ],
+      "route": [
+        "街區抵達",
+        "門口停留",
+        "入場",
+        "回街"
+      ],
+      "perception": [
+        "遠距立面",
+        "入口提示",
+        "場內焦點"
+      ],
+      "reading": "街區型場館讓節慶後仍有活動基礎，但入口如果只為節慶人潮配置，平日訪客很難辨識可使用的空間。可做一套日常可讀的門口資訊，再加上可替換的活動指引。"
+    }
   }
 ]
