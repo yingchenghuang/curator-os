@@ -37419,5 +37419,276 @@
     ],
     "rawText": "【來源事實】NGA 2023 年官方文章提出五分鐘開始、使用現成材料、尋找社群、擁抱偶然與保存紀錄五項建議，並以館藏與 Sketchbook Club 說明。【策展推論】創作持續性更適合被視為可調整的生活系統，而非意志力測驗。【原創模擬】十四天五欄帳本、條件輪替與中斷後重啟指標為 Curator OS 原創設計。【查證日期】2026-12-23",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-24-pro-open-access-asset-rights",
+    "date": "2026-12-24",
+    "category": "專業策展人課題",
+    "lens": "數位展件、開放授權與可追溯性",
+    "source": "Smithsonian Institution 官方｜Smithsonian Open Access／Apollo 11 指令艙",
+    "title": "當展覽同時引用館藏實物照片、3D 模型與詮釋文字，策展人如何逐項確認可再利用的範圍，讓觀眾分辨原物、數位替身與策展加工？",
+    "summary": "用 Smithsonian Open Access 的阿波羅 11 號指令艙建立逐項授權卡：同一件館藏不是同一個檔案，檔案的來源、權利和加工須個別記錄。",
+    "questions": [
+      "你要引用的是館藏原物、原物照片、掃描模型、網頁文字，還是另做的渲染？",
+      "館藏紀錄與實際下載檔的權利欄是否一致？",
+      "共同的館藏編號能否把照片、模型與權利證據串起來？",
+      "對模型的裁切、補洞或上色，哪些會被誤認成原物特徵？",
+      "哪些特徵可從照片判斷，哪些要靠模型旋轉或館方說明？",
+      "若只看模型，觀眾如何知道實物尺寸與材質？",
+      "檔案來源頁沒有再利用標示時，要找誰核准備選圖？",
+      "二次加工後如何留住原版本與修改紀錄？",
+      "何種來源告知能避免被誤認為館方為展覽背書？",
+      "如果來源日後撤換檔案，下一任策展人如何重查？"
+    ],
+    "strategy": "每個使用檔案各填一張卡：館藏編號、媒體檔網址、權利證據、改動、展出署名。證據不明的媒體先只留來源連結；圖像說明明示它是照片、模型或示意渲染。",
+    "task": "選同一件展品的照片、3D 模型與網頁解說，各建一列，填上出處、可否重用及你會做的加工；沒有權利證據的那列先停用。",
+    "training": "把卡片交給同伴，請他不問你就找回原件、指出加工之處，並能說明哪項素材不能直接發布。",
+    "sourceFact": "Smithsonian 於 2020-02-25 啟動 Open Access，公告首批約 280 萬張開放影像。阿波羅 11 號指令艙 Columbia（A19700102000）官方紀錄標示 CC0，官方 3D 頁另提供多種模型檔。",
+    "coreHypothesis": "逐項記錄權利與改動能讓觀眾分清原物與數位替身，也讓團隊在換檔時不丟失來源。",
+    "underlyingNeed": "觀眾要知道自己看的是什麼；接手的人要能查回檔案與權利依據。",
+    "realConstraints": "截圖、館方文字、商標與其他媒體可能適用不同條件；不能將一項 CC0 標示外推至整個頁面。",
+    "leverage": "逐項授權卡可移用到建築模型、導覽看板、教案和作品集。",
+    "latestUpdate": "2026-12-24 回查 2020 年官方公告及指令艙刊載資料；館藏編號與 CC0 標示可核對。",
+    "references": [
+      "https://www.si.edu/newsdesk/releases/smithsonian-releases-28-million-free-images-broader-public-use",
+      "https://www.si.edu/object/nasm_A19700102000",
+      "https://www.si.edu/openaccess/faq",
+      "https://commons.wikimedia.org/wiki/File:Apollo_11_Kommandomodul_%22Columbia%22.jpg"
+    ],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Apollo_11_Kommandomodul_%22Columbia%22.jpg",
+        "caption": "Apollo 11 指令艙 Columbia（A19700102000）：2016 年館藏清潔後拍攝的實物外觀，並非 3D 渲染。",
+        "credit": "Eric Long／Smithsonian National Air and Space Museum，CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_Kommandomodul_%22Columbia%22.jpg",
+        "verified": "2026-12-24"
+      }
+    ],
+    "caseStudy": "【真實案例／官方資源】Smithsonian 於 2020-02-25 啟動 Open Access，公告首批約 280 萬張開放影像。阿波羅 11 號指令艙 Columbia（A19700102000）官方紀錄標示 CC0，官方 3D 頁另提供多種模型檔。",
+    "statusAsOf": "2026-12-24",
+    "rawText": "【來源事實】Smithsonian 於 2020-02-25 啟動 Open Access，公告首批約 280 萬張開放影像。阿波羅 11 號指令艙 Columbia（A19700102000）官方紀錄標示 CC0，官方 3D 頁另提供多種模型檔。\n【策展推論】逐項記錄權利與改動能讓觀眾分清原物與數位替身，也讓團隊在換檔時不丟失來源。\n【原創模擬】選同一件展品的照片、3D 模型與網頁解說，各建一列，填上出處、可否重用及你會做的加工；沒有權利證據的那列先停用。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-24-thinking-step-inside-uncertainty",
+    "date": "2026-12-24",
+    "category": "策展思考訓練",
+    "lens": "換位、證據與代理發言的界線",
+    "source": "Harvard Project Zero 官方｜Step Inside",
+    "title": "當策展人用第一人稱想像展品或人物的立場時，如何保留換位思考的力量，又不把自己的猜測寫成對方的證詞？",
+    "summary": "以 Step Inside 的三個觀點問題做雙欄稿：一欄試說可能的角色想法，一欄補證據、信心和不能替對方回答的事。",
+    "questions": [
+      "選中的角色能直接感知什麼？",
+      "誰知道一些你選的角色不可能知道的事？",
+      "角色可能在乎的事反映的是哪一條線索？",
+      "這句第一人稱有來源，還是你替對方補的話？",
+      "同一件作品能從哪個較不顯眼的角色重讀？",
+      "哪個判斷可能只是你把自己的階級、年齡或價值觀投射過去？",
+      "什麼資料會推翻你寫的獨白？",
+      "如果展籤要保留一句原始證言，應如何標明引述來源？",
+      "什麼情況下當事人能自行發言，就不宜由策展人代替？",
+      "哪一句寧可留空，或明寫『目前不知道』？"
+    ],
+    "strategy": "依序問角色可感知、可能知道、可能重視什麼；逐句加上可觀察、已有引文、暫時推論或未知的標記。想像稿和可對外展示的版本分開。",
+    "task": "挑一張有兩個人物的展覽影像，替其中一人寫三句視角筆記；每句旁註線索，再把證據最薄弱的一句改成待查問題。",
+    "training": "讓同伴改從另一人的位置重寫，不做表演評分，只比對兩份稿中哪些推論找得到來源。",
+    "sourceFact": "Harvard Project Zero 的 Step Inside 引導學習者從角色或物件的角度思考可能的感知、知識與在意之事；官方資源也建議以短獨白或雙人訪問試作。",
+    "coreHypothesis": "把想像與證詞分層，能讓策展團隊採用換位練習而不失去引用責任。",
+    "underlyingNeed": "團隊需要發現被忽略的視角；當事人需要保留自述與不被替代的權利。",
+    "realConstraints": "靜態圖像不能證明人物想法；官方教案上的練習不能替代原始訪談。",
+    "leverage": "雙欄稿可用於展籤、訪談提綱、社區走讀與人物導覽。",
+    "latestUpdate": "2026-12-24 回查 Project Zero 官方教案與英文 PDF；原是思考例程，非有展場紀錄的活動。",
+    "references": [
+      "https://pz.harvard.edu/resources/step-inside",
+      "https://pz.harvard.edu/sites/default/files/2026-05/Step%20Inside.pdf"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://pz.harvard.edu/sites/default/files/2026-05/Step%20Inside.pdf",
+        "reason": "官方頁未見可證明此例程實施的照片；僅附英文教案原件，不以通用專案照片替代。",
+        "pending": 0
+      }
+    ],
+    "caseStudy": "【真實案例／官方資源】Harvard Project Zero 的 Step Inside 引導學習者從角色或物件的角度思考可能的感知、知識與在意之事；官方資源也建議以短獨白或雙人訪問試作。",
+    "statusAsOf": "2026-12-24",
+    "rawText": "【來源事實】Harvard Project Zero 的 Step Inside 引導學習者從角色或物件的角度思考可能的感知、知識與在意之事；官方資源也建議以短獨白或雙人訪問試作。\n【策展推論】把想像與證詞分層，能讓策展團隊採用換位練習而不失去引用責任。\n【原創模擬】挑一張有兩個人物的展覽影像，替其中一人寫三句視角筆記；每句旁註線索，再把證據最薄弱的一句改成待查問題。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-24-participation-crowd-transcript-review",
+    "date": "2026-12-24",
+    "category": "國際民眾參與實作",
+    "lens": "公眾轉錄、同儕覆核與搜尋可及性",
+    "source": "Library of Congress 官方｜By the People／Letters to Lincoln",
+    "title": "當志工把難讀的手稿轉成可搜尋的文字時，策展人如何讓第二位讀者覆核模糊字，同時保留原件、疑字與可追溯的修訂？",
+    "summary": "從美國國會圖書館的公眾轉錄流程出發，訓練以原件、逐字稿、覆核說明和搜尋測試區分完成與猜測。",
+    "questions": [
+      "哪些手稿適合入門，哪些要標記需要語言或歷史專長？",
+      "遇到模糊的一個字，要留疑字還是用上下文猜？",
+      "轉錄者能否保留原拼法，而把現代拼法放入檢索別名？",
+      "兩個人讀法不同時要呈現哪一種，誰能決定？",
+      "覆核者該對照哪一行哪一頁？",
+      "哪種改動足以推翻已有的歷史詮釋？",
+      "完成轉錄後，讀者如何返回原件的那一頁？",
+      "用人名與同義詞搜尋時，哪些材料仍會被漏掉？",
+      "志工如何知道自己的貢獻被採用或需要重做？",
+      "要怎樣區分每週完成頁數和真正可搜尋的成效？"
+    ],
+    "strategy": "把流程拆成轉錄、覆核、發布三段。每筆保留頁碼、疑字與更改理由，再用一個原文詞及一個人名測試是否能回到原件。",
+    "task": "挑一頁可公開的手稿，逐字轉錄五行，標記看不清的字；請第二人獨立讀一次，記下分歧與是否需要第三人覆核。",
+    "training": "用一個人名做反查：搜尋結果開回原頁，判斷同名、誤字、缺頁和未轉錄四者是否被清楚區分。",
+    "sourceFact": "Library of Congress 於 2018-10-24 發布 By the People，首波有 Letters to Lincoln 挑戰。官方說明志工轉錄、覆核後，成果回到館方網站；2021 年官方訪談記錄研究者利用轉錄搜尋林肯文書。",
+    "coreHypothesis": "雙人覆核與可返回原件的連結比單純追求轉錄頁數，更能改善手稿的可用性。",
+    "underlyingNeed": "讀者需要能搜尋也能回查；志工要能承認看不清，不被迫猜字。",
+    "realConstraints": "手稿可讀性不同，志工熟悉度不一，已數位化和可搜尋都不代表樣本完整。",
+    "leverage": "可用於地方文史手稿、手寫訪談、社群檔案或議事紀錄的轉錄。",
+    "latestUpdate": "2026-12-24 回查官方 2018 年公告、計畫機制與 2021 年研究訪談；未以今日進度推定挑戰完成率。",
+    "references": [
+      "https://labs.loc.gov/work/experiments/crowd/",
+      "https://www.loc.gov/item/prn-18-134/crowdsourcing-tool-enables-discovery-of-unique-treasures-at-the-library-of-congress/",
+      "https://blogs.loc.gov/thesignal/2021/10/jon-white/"
+    ],
+    "photos": [
+      {
+        "url": "https://blogs.loc.gov/thesignal/files/2021/10/ProctorJohn_to_AbrahamLincoln-768x975.jpg",
+        "caption": "John Proctor 致林肯信件首頁（1863-04-18）：可用於比對手稿筆跡、轉錄與搜尋結果。",
+        "credit": "John Proctor 原件；Library of Congress，Abraham Lincoln Papers",
+        "source": "https://blogs.loc.gov/thesignal/2021/10/jon-white/",
+        "verified": "2026-12-24"
+      },
+      {
+        "url": "https://blogs.loc.gov/thesignal/files/2021/10/Kelly_children-768x796.jpg",
+        "caption": "Edmund Kelly 於 1863 年致林肯信中所附子女影像；提醒讀者文字稿無法代替非文字附件。",
+        "credit": "攝影者未載；Library of Congress，Abraham Lincoln Papers（1863 年附件）",
+        "source": "https://blogs.loc.gov/thesignal/2021/10/jon-white/",
+        "verified": "2026-12-24"
+      }
+    ],
+    "caseStudy": "【真實案例／官方資源】Library of Congress 於 2018-10-24 發布 By the People，首波有 Letters to Lincoln 挑戰。官方說明志工轉錄、覆核後，成果回到館方網站；2021 年官方訪談記錄研究者利用轉錄搜尋林肯文書。",
+    "statusAsOf": "2026-12-24",
+    "rawText": "【來源事實】Library of Congress 於 2018-10-24 發布 By the People，首波有 Letters to Lincoln 挑戰。官方說明志工轉錄、覆核後，成果回到館方網站；2021 年官方訪談記錄研究者利用轉錄搜尋林肯文書。\n【策展推論】雙人覆核與可返回原件的連結比單純追求轉錄頁數，更能改善手稿的可用性。\n【原創模擬】挑一頁可公開的手稿，逐字轉錄五行，標記看不清的字；請第二人獨立讀一次，記下分歧與是否需要第三人覆核。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-24-family-painted-sound-map",
+    "date": "2026-12-24",
+    "category": "親子觀展訓練",
+    "lens": "看畫聽聲、空間線索與想像辨識",
+    "source": "The Metropolitan Museum of Art 官方館藏｜Washington Crossing the Delaware",
+    "title": "當孩子說一幅畫「聽起來很吵」時，親子如何把想像中的聲音標回畫面位置，分辨畫家留下的線索和自己補上的聲響？",
+    "summary": "以 Emanuel Leutze《華盛頓橫渡德拉瓦河》練習畫中聲音地圖；先從冰、水、船槳與姿勢找線索，再標示遠近和不能證實的聲音。",
+    "questions": [
+      "你想像的第一個聲音出自畫面的哪一角？",
+      "哪一道形狀或筆觸讓你想到水聲？",
+      "哪個角色附近最安靜，你能指出線索嗎？",
+      "前景與遠景的同一種聲音會有什麼差異？",
+      "遮住船槳之後，你想像的聲音會改變嗎？",
+      "樹、風或人物對話有出現在畫上，還是你補的？",
+      "家長和孩子對同一個形狀想像不同時，兩種說法能否並存？",
+      "你能用手勢或文字表示聲音，而不必真的發聲嗎？",
+      "如果畫家改用柔和的色彩，你覺得聲音會不同嗎？",
+      "畫裡的聲音能當成當時歷史現場真的有此聲響的證據嗎？"
+    ],
+    "strategy": "用透明紙或另畫的框標位置、聲音與線索，畫上實線表示看到的事、虛線表示想像，不在作品或展牆上做標記。",
+    "task": "看館藏圖 90 秒，在紙上標出三個想像聲音的位置，各寫一個畫面線索；親子交換地圖找出一個各自漏看的地方。",
+    "training": "同一張畫先默看、再看局部放大圖，各做一輪；只計算實際找到的新線索，不計誰猜對。",
+    "sourceFact": "The Met 將 Emanuel Leutze 的《Washington Crossing the Delaware》編為 97.34，作品年代 1851 年；館頁主圖標示 Public Domain。",
+    "coreHypothesis": "把想像聲音定位於畫面，有助孩子細看空間與動作，不等於作品本身有音軌或忠實錄音。",
+    "underlyingNeed": "孩子需要讓自己的感官聯想被聽見，成人需要不搶答案的陪看方式。",
+    "realConstraints": "螢幕解析度、作品尺寸與聽覺差異影響練習；可全程無聲且不以歷史細節作答。",
+    "leverage": "聲音地圖可移用到風景畫、照片、無聲電影和街道觀察。",
+    "latestUpdate": "2026-12-24 回查 The Met 館藏頁的作品紀錄及主圖；聲音地圖是原創練習，不是館方官方活動。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/11417"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11417/42494/main-image",
+        "caption": "Emanuel Leutze《Washington Crossing the Delaware》（1851）全幅：可找船槳、冰塊和遠處船隻作為想像聲音的線索。",
+        "credit": "The Metropolitan Museum of Art，97.34；Public Domain；館頁未列攝影者",
+        "source": "https://www.metmuseum.org/art/collection/search/11417",
+        "verified": "2026-12-24"
+      }
+    ],
+    "caseStudy": "【真實案例／官方資源】The Met 將 Emanuel Leutze 的《Washington Crossing the Delaware》編為 97.34，作品年代 1851 年；館頁主圖標示 Public Domain。",
+    "statusAsOf": "2026-12-24",
+    "rawText": "【來源事實】The Met 將 Emanuel Leutze 的《Washington Crossing the Delaware》編為 97.34，作品年代 1851 年；館頁主圖標示 Public Domain。\n【策展推論】把想像聲音定位於畫面，有助孩子細看空間與動作，不等於作品本身有音軌或忠實錄音。\n【原創模擬】看館藏圖 90 秒，在紙上標出三個想像聲音的位置，各寫一個畫面線索；親子交換地圖找出一個各自漏看的地方。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-24-life-archive-context-retrieval",
+    "date": "2026-12-24",
+    "category": "人生策展課題",
+    "lens": "私人檔案、最低限度脈絡與找回測試",
+    "source": "Library of Congress 官方｜Your Personal Archiving Project: Where Do You Start?",
+    "title": "當手機照片、工作草圖與家人舊信愈存愈多時，你如何用可找回的生活檔案保存脈絡，而不是把每個檔案都有備份誤當成記憶已整理？",
+    "summary": "借用國會圖書館的個人檔案建議，先分組、再選件，為最有意義的少數資料留一句脈絡，交給未參與整理的人做找回測試。",
+    "questions": [
+      "這一批資料主要要讓誰找回、為什麼找回？",
+      "原本就是一組的東西，例如信封、信件、照片，會不會被你的資料夾分散？",
+      "哪個物件本身重要，哪個保留可讀影像就足夠？",
+      "同一張照片有五份，你要留下哪個版本與理由？",
+      "照片只留日期，對五年後的你是否夠用？",
+      "你能否不揭露他人隱私，同時保留必要脈絡？",
+      "哪些資訊來自當事人，哪些只是你現在的回想？",
+      "如果硬碟不見了，你能在另一份副本還原所需資料嗎？",
+      "有照片卻沒有圖說，和有圖說但沒有原件，各損失什麼？",
+      "十分鐘內找不回指定資料時，該改檔名、分組還是索引？"
+    ],
+    "strategy": "先維持同來源物件的關聯，再做簡短索引。每個重點項目只記日期、人物或場域、重要原因與分享限制；用另一位置的備份做還原測試。",
+    "task": "從一個資料夾挑十檔，先分三組，再替三檔寫一句脈絡並複製到另一處；關掉原資料夾，用新索引找回其中一檔。",
+    "training": "請可信任的人只用目錄找一個已同意分享的項目，記錄花費時間與誤查位置；不必開放整個私人資料夾。",
+    "sourceFact": "Library of Congress 於 2016-05-12 刊出檔案工作者建議：先觀察整批，再做粗分、細分、選擇性掃描、描述與分開備份。文中用館藏整理照片說明。",
+    "coreHypothesis": "少量脈絡加找回測試比把整批重存一次，更能保住資料對後來讀者的意義。",
+    "underlyingNeed": "個人需要留下可理解的脈絡與分享界線，也需要不被大量檔案拖住的整理方式。",
+    "realConstraints": "原日期可能不確定、檔案有隱私、掃描與備份需空間，保存不代表可公開。",
+    "leverage": "三組十件法也適用於案場照片、施工筆記、展覽文案和家庭文物。",
+    "latestUpdate": "2026-12-24 回查 Library of Congress 官方 2016 年文章及圖說；未把檔案整理案例當成對個人保管的硬性標準。",
+    "references": [
+      "https://blogs.loc.gov/thesignal/2016/05/how-to-begin-a-personal-archiving-project/",
+      "https://www.loc.gov/legal/security-copyright-and-privacy/understanding-copyright/"
+    ],
+    "photos": [
+      {
+        "url": "https://blogs.loc.gov/digitalpreservation/files/2016/05/PhilbrickBoxes_425.jpg",
+        "caption": "Herbert A. Philbrick Papers 整理前後：可用於比較原始容器與歸檔盒所保留的脈絡。",
+        "credit": "Laura Kells／Library of Congress",
+        "source": "https://blogs.loc.gov/thesignal/2016/05/how-to-begin-a-personal-archiving-project/",
+        "verified": "2026-12-24"
+      },
+      {
+        "url": "https://blogs.loc.gov/digitalpreservation/files/2016/05/messy-papers_400.jpg",
+        "caption": "Library of Congress 檔案整理案例：粗分前先觀察整批資料的規模。",
+        "credit": "Laura Kells／Library of Congress",
+        "source": "https://blogs.loc.gov/thesignal/2016/05/how-to-begin-a-personal-archiving-project/",
+        "verified": "2026-12-24"
+      },
+      {
+        "url": "https://blogs.loc.gov/digitalpreservation/files/2016/05/Sorting_350.jpg",
+        "caption": "Library of Congress 檔案整理案例：按粗略類別分組後在架上安排資料。",
+        "credit": "Laura Kells／Library of Congress",
+        "source": "https://blogs.loc.gov/thesignal/2016/05/how-to-begin-a-personal-archiving-project/",
+        "verified": "2026-12-24"
+      },
+      {
+        "url": "https://blogs.loc.gov/digitalpreservation/files/2016/05/letters2sortByCorrespondent_350.jpg",
+        "caption": "Library of Congress 檔案整理案例：以通信對象為信件細分類的例子。",
+        "credit": "Laura Kells／Library of Congress",
+        "source": "https://blogs.loc.gov/thesignal/2016/05/how-to-begin-a-personal-archiving-project/",
+        "verified": "2026-12-24"
+      },
+      {
+        "url": "https://blogs.loc.gov/digitalpreservation/files/2016/05/letters3open_350.jpg",
+        "caption": "Library of Congress 檔案整理案例：打開信件後可補記單件資料層次的描述。",
+        "credit": "Laura Kells／Library of Congress",
+        "source": "https://blogs.loc.gov/thesignal/2016/05/how-to-begin-a-personal-archiving-project/",
+        "verified": "2026-12-24"
+      }
+    ],
+    "caseStudy": "【真實案例／官方資源】Library of Congress 於 2016-05-12 刊出檔案工作者建議：先觀察整批，再做粗分、細分、選擇性掃描、描述與分開備份。文中用館藏整理照片說明。",
+    "statusAsOf": "2026-12-24",
+    "rawText": "【來源事實】Library of Congress 於 2016-05-12 刊出檔案工作者建議：先觀察整批，再做粗分、細分、選擇性掃描、描述與分開備份。文中用館藏整理照片說明。\n【策展推論】少量脈絡加找回測試比把整批重存一次，更能保住資料對後來讀者的意義。\n【原創模擬】從一個資料夾挑十檔，先分三組，再替三檔寫一句脈絡並複製到另一處；關掉原資料夾，用新索引找回其中一檔。",
+    "daily": true
   }
 ]
