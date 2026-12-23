@@ -7497,5 +7497,252 @@
       ],
       "reading": "街區型場館讓節慶後仍有活動基礎，但入口如果只為節慶人潮配置，平日訪客很難辨識可使用的空間。可做一套日常可讀的門口資訊，再加上可替換的活動指引。"
     }
+  },
+  {
+    "svg": "dortmund-zollern-machine-hall",
+    "kind": "工業再生",
+    "t": "多特蒙德 Zollern 煤礦｜機械大廳",
+    "sub": "德國多特蒙德",
+    "data": "1902 至 1903 年建成的機械廳採鋼桁架，現為工業遺產博物館的一部分。",
+    "move": "讓桁架與設備同時進入視野，解釋生產如何決定廠房尺度。",
+    "take": "在同一剖面標出設備與屋架，實走確認兩者能同時被看見的位置。",
+    "beats": [
+      "穿過礦區",
+      "辨識廳門",
+      "遠看屋架",
+      "靠近設備",
+      "回看整體"
+    ],
+    "link": "https://zeche-zollern.lwl.org/en/exhibitions/machine-hall/",
+    "src": "LWL-Museum Zeche Zollern",
+    "date": "2026-12-24",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Zeche_Zollern_-_Maschinenhalle_%2836%29.jpg",
+    "alt": "Zollern 煤礦機械廳實景",
+    "credit": "© 1971markus@wikipedia.de｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Zeche_Zollern_-_Maschinenhalle_(36).jpg",
+    "system": {
+      "form": [
+        "礦區",
+        "鋼桁架大廳",
+        "設備區"
+      ],
+      "route": [
+        "入口",
+        "廳內通行",
+        "側向近讀"
+      ],
+      "perception": [
+        "屋架輪廓",
+        "設備尺度",
+        "銘牌細節"
+      ],
+      "reading": "大跨結構讓人看見整套設備的相對位置，卻容易使設備旁的小型史料失焦。可把原設備的位置畫進說明圖，再將近讀點退到通道側邊。"
+    }
+  },
+  {
+    "svg": "duxford-american-air-museum-b52",
+    "kind": "展示設計",
+    "t": "達克斯福德美國航空博物館｜B-52 的尺度",
+    "sub": "英國達克斯福德",
+    "data": "美國航空博物館展出八引擎 B-52 等飛機。",
+    "move": "把全機輪廓與機翼細節分到不同視點。",
+    "take": "以翼尖與機身中線為基準，在圖上標出站立與坐姿能看清的構件。",
+    "beats": [
+      "進館辨向",
+      "看機身全形",
+      "沿翼側移動",
+      "近讀引擎",
+      "回看比較"
+    ],
+    "link": "https://tickets.iwm.org.uk/event-tickets/72037?branches.branchID=2994&catID=67712",
+    "src": "Imperial War Museums",
+    "date": "2026-12-24",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/B-52D_at_American_Air_Museum_Duxford_%282%29.jpg/960px-B-52D_at_American_Air_Museum_Duxford_%282%29.jpg",
+    "alt": "達克斯福德美國航空博物館的 B-52D",
+    "credit": "Clemens Vasters｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:B-52D_at_American_Air_Museum_Duxford_(2).jpg",
+    "system": {
+      "form": [
+        "展廳",
+        "大型飛機展示區",
+        "周邊通行帶"
+      ],
+      "route": [
+        "入口",
+        "遠觀",
+        "側向近讀"
+      ],
+      "perception": [
+        "機尾輪廓",
+        "翼展",
+        "引擎細節"
+      ],
+      "reading": "大翼展能把觀看者引到展品周邊，但靠近後往往難以一眼理解整體比例。可先讓觀眾在遠處定位，再用少量近讀站指出引擎等構件。"
+    }
+  },
+  {
+    "svg": "amiens-cathedral-nave",
+    "kind": "歷史建築",
+    "t": "亞眠主教座堂｜中殿三層立面",
+    "sub": "法國亞眠",
+    "data": "十三世紀哥德式座堂的中殿及唱詩席分居耳堂兩側，室內立面分三層。",
+    "move": "用相同角度比較不同跨間，辨讀結構與高窗。",
+    "take": "製作一張仰視剖面，標出從中軸與側廊能看見的立面層次。",
+    "beats": [
+      "跨入口",
+      "沿中軸",
+      "停看一跨",
+      "轉往側廊",
+      "回看高窗"
+    ],
+    "link": "https://whc.unesco.org/en/list/162",
+    "src": "UNESCO",
+    "date": "2026-12-24",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cathedrale_d%27Amiens_-_nef_depuis_le_triforium.jpg/960px-Cathedrale_d%27Amiens_-_nef_depuis_le_triforium.jpg",
+    "alt": "從三拱廊層俯看亞眠主教座堂中殿",
+    "credit": "Eusebius｜CC BY 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cathedrale_d'Amiens_-_nef_depuis_le_triforium.jpg",
+    "system": {
+      "form": [
+        "中殿",
+        "柱列",
+        "高窗"
+      ],
+      "route": [
+        "入口",
+        "中軸",
+        "側向視點"
+      ],
+      "perception": [
+        "縱向長景",
+        "立面分層",
+        "高處天光"
+      ],
+      "reading": "重複柱跨穩定主軸，高窗將視線往上引，但在中軸停留會和前行的人交會。可分設遠望點與側向仰視點，讓兩種觀看各有距離。"
+    }
+  },
+  {
+    "svg": "tokyo-design-sight-sunken-court",
+    "kind": "地下光庭",
+    "t": "東京 21_21 DESIGN SIGHT｜沉入地面的光庭",
+    "sub": "日本東京",
+    "data": "安藤忠雄設計的低層館舍把大部分量體置於地下，地下兩間展廳旁設自然採光下沉庭院。",
+    "move": "把光庭用作地下參觀的定位點。",
+    "take": "畫出地面、下降段與庭院剖面，從各入口測試是否能見到下一處亮點。",
+    "beats": [
+      "沿地面接近",
+      "辨認低屋頂",
+      "進館下行",
+      "用光庭定位",
+      "轉入展廳"
+    ],
+    "link": "https://2121designsight.jp/en/designsight/architecture.html",
+    "src": "21_21 DESIGN SIGHT",
+    "date": "2026-12-24",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/71/21_21_DESIGN_SIGHT_2018-1.jpg",
+    "alt": "東京 21_21 DESIGN SIGHT 館舍實景",
+    "credit": "Kakidai｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:21_21_DESIGN_SIGHT_2018-1.jpg",
+    "system": {
+      "form": [
+        "低屋頂",
+        "下沉光庭",
+        "地下展廳"
+      ],
+      "route": [
+        "地面",
+        "下行",
+        "光庭轉向"
+      ],
+      "perception": [
+        "地面視野",
+        "自然光開口",
+        "展廳過渡"
+      ],
+      "reading": "把展覽量體埋入地面能保留周邊開放空間，庭院則補回地下方向感。若由光庭直接進深色展廳，反差可能延遲閱讀，可在門檻試做亮度過渡。"
+    }
+  },
+  {
+    "svg": "toledo-glass-pavilion-collections",
+    "kind": "光線與典藏",
+    "t": "托雷多藝術博物館玻璃館｜透明界面與玻璃藏品",
+    "sub": "美國托雷多",
+    "data": "SANAA 設計的玻璃館以玻璃牆圍合展區，館內設玻璃收藏及製作空間。",
+    "move": "用跨室視線提供方向，再用配光和背景凸顯透明展品。",
+    "take": "從兩條觀看路線測試展件輪廓、玻璃反射及標籤可讀性。",
+    "beats": [
+      "抵達玻璃館",
+      "辨認前方房間",
+      "沿曲面玻璃轉向",
+      "近讀展件",
+      "回望室外"
+    ],
+    "link": "https://store.toledomuseum.org/products/the-glass-pavilion",
+    "src": "Toledo Museum of Art",
+    "date": "2026-12-24",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Interior_del_Glass_Pavilion.jpg",
+    "alt": "玻璃館室內的雙層玻璃界面",
+    "credit": "Kiko 2709／Adam C Nelson｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Interior_del_Glass_Pavilion.jpg",
+    "system": {
+      "form": [
+        "玻璃外殼",
+        "展區",
+        "玻璃製作空間"
+      ],
+      "route": [
+        "入口",
+        "跨室辨向",
+        "展櫃停讀"
+      ],
+      "perception": [
+        "室外天光",
+        "多層反射",
+        "透明藏品輪廓"
+      ],
+      "reading": "透明牆讓觀眾同時感知多個空間，重疊反射也可能蓋掉透明藏品的邊緣。可先以可拆背景和遮光試片做一比一比較，再保留真正有助於辨向的視線。"
+    }
+  },
+  {
+    "svg": "helsinki-biennial-vallisaari",
+    "kind": "地方藝術祭",
+    "t": "赫爾辛基雙年展｜Vallisaari 島的展線",
+    "sub": "芬蘭赫爾辛基",
+    "data": "2023 年赫爾辛基雙年展在 Vallisaari 島、市立美術館與其他城市場地舉辦。",
+    "move": "把搭船、島上移動與返程納入觀展順序。",
+    "take": "將到港、可折返點和最後返程一起畫在節目地圖，沿候選路線實走。",
+    "beats": [
+      "從港口取圖",
+      "搭船",
+      "登島辨位",
+      "沿路看展",
+      "返碼頭"
+    ],
+    "link": "https://helsinkibiennaali.fi/en/hb23/",
+    "src": "Helsinki Biennial",
+    "date": "2026-12-24",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Vallisaari_Helsinki_2022-09-18_01.jpg/960px-Vallisaari_Helsinki_2022-09-18_01.jpg",
+    "alt": "Vallisaari 島展址，2022 年場址實景",
+    "credit": "Leonhard Lenz｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Vallisaari_Helsinki_2022-09-18_01.jpg",
+    "system": {
+      "form": [
+        "港口",
+        "島上路徑",
+        "地景展點"
+      ],
+      "route": [
+        "候船",
+        "登島",
+        "沿路停看",
+        "返程"
+      ],
+      "perception": [
+        "海上遠景",
+        "岸線地標",
+        "路徑近景"
+      ],
+      "reading": "海路把觀展從城市節奏切換到島上步行，但班次可能壓縮末段停留。可在登島處標示短程可看範圍與返程時間，讓觀眾自行取捨。"
+    }
   }
 ]
