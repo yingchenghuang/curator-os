@@ -1,55 +1,55 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "items": [
     {
-      "id": "daily-2026-12-22-family-pose-like-sculpture",
-      "case": "The Met 家庭觀看活動情境：家長與孩子在展廳一起觀察與創作，支持以身體、圖像與提問延伸作品觀看。",
+      "id": "daily-2026-12-23-family-next-scene-evidence",
+      "case": "Giorgio de Chirico《Gare Montparnasse (The Melancholy of Departure)》（1914）；MoMA 家庭活動邀請觀眾輪流說故事並畫出下一幕。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://cdn.sanity.io/images/cctd4ker/production/cec87fc723dded618858e4838133b36c401937ab-720x479.jpg?auto=format&fit=clip&q=75&w=3840",
-      "source": "https://www.metmuseum.org/perspectives/endless-imagination",
-      "credit": "Photo: Filip Wolak；The Metropolitan Museum of Art 官方頁",
-      "caption": "The Met 家庭觀看活動情境：家長與孩子在展廳一起觀察與創作，支持以身體、圖像與提問延伸作品觀看。",
-      "checkedAt": "2026-12-22"
+      "image": "https://cdn.sanity.io/images/476nwnl9/production/2e3fd23c6c8c2d72f61401f5035f9311573a21fa-4987x3765.jpg?auto=format",
+      "source": "https://www.moma.org/magazine/articles/254",
+      "credit": "The Museum of Modern Art 官方頁；作品 © 2026 Artists Rights Society (ARS), New York／SIAE, Rome（依 MoMA 權利資訊）",
+      "caption": "Giorgio de Chirico《Gare Montparnasse (The Melancholy of Departure)》（1914）；MoMA 家庭活動邀請觀眾輪流說故事並畫出下一幕。",
+      "checkedAt": "2026-12-23"
     },
     {
-      "id": "daily-2026-12-22-life-mindful-looking-ledger",
-      "case": "Getty「Mindfulness in the Museum」青少年於展廳以作品為中心進行注意力與反思活動。",
+      "id": "daily-2026-12-23-life-five-minute-creative-ledger",
+      "case": "Mark Rothko《Sketchbook》其中一頁；NGA 以保存速寫本、照片或文字紀錄說明如何看見創作路徑中的模式與進展。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://media.getty.edu/iiif/image/01fc9a08-65ac-427b-924a-be234801349c/0,59,799,449/799,/0/default.jpg",
-      "source": "https://www.getty.edu/projects/mindfulness/",
-      "credit": "J. Paul Getty Trust 官方專案頁；頁面未列單張攝影者",
-      "caption": "Getty「Mindfulness in the Museum」青少年於展廳以作品為中心進行注意力與反思活動。",
-      "checkedAt": "2026-12-22"
+      "image": "https://api.nga.gov/iiif/fee5be7c-817a-4f91-9ec5-0b4d62a68a7d__900/full/,700/0/default.jpg",
+      "source": "https://www.nga.gov/stories/articles/5-ways-be-more-creative-year",
+      "credit": "National Gallery of Art；Gift of The Mark Rothko Foundation, Inc.，1986.56.645.33",
+      "caption": "Mark Rothko《Sketchbook》其中一頁；NGA 以保存速寫本、照片或文字紀錄說明如何看見創作路徑中的模式與進展。",
+      "checkedAt": "2026-12-23"
     },
     {
-      "id": "daily-2026-12-22-participation-go-power-boundary",
-      "case": "Brooklyn Museum「GO」展覽安裝現場；公眾提名與策展人最終選擇在館內形成展覽。",
+      "id": "daily-2026-12-23-participation-click-ranking-translation",
+      "case": "Brooklyn Museum《Click!》其中一面展牆的粗略配置圖；作品尺寸依群眾排名變化，牆面以非線性排列呈現集體選擇。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://techblog.brooklynmuseum.org/d18xwelq3wp3pf.cloudfront.net/community/blogosphere/wp-content/uploads/2012/11/GO-installation.jpg",
-      "source": "https://techblog.brooklynmuseum.org/2012/11/27/creating-a-framework-to-collaborate-with-the-public/",
-      "credit": "Brooklyn Museum 官方 Tech Blog；官方頁未列單張攝影者",
-      "caption": "Brooklyn Museum「GO」展覽安裝現場；公眾提名與策展人最終選擇在館內形成展覽。",
-      "checkedAt": "2026-12-22"
+      "image": "https://techblog.brooklynmuseum.org/d18xwelq3wp3pf.cloudfront.net/community/blogosphere/wp-content/uploads/Lance/click_gallery.jpg",
+      "source": "https://techblog.brooklynmuseum.org/index.html%40p%3D224.html",
+      "credit": "Lance Singletary／Brooklyn Museum BKM TECH 官方頁",
+      "caption": "Brooklyn Museum《Click!》其中一面展牆的粗略配置圖；作品尺寸依群眾排名變化，牆面以非線性排列呈現集體選擇。",
+      "checkedAt": "2026-12-23"
     },
     {
-      "id": "daily-2026-12-22-pro-performance-activation-spec",
-      "case": "Rose Finn-Kelcey《Bureau de Change》（1987）；Tate 的表演保存研究以再次啟動與文件化處理作品身分。",
+      "id": "daily-2026-12-23-pro-variable-media-behavior-spec",
+      "case": "Meg Webster《Stick Spiral》（1986）安裝現場；作品以新近修剪的在地樹枝、螺旋路徑與可進入空間呈現可變媒體方法的行為保存。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://digitalstoracc.blob.core.windows.net/media/images/.width-420_lyoOkoO.jpg",
-      "source": "https://www.tate.org.uk/about-us/projects/documentation-conservation-performance",
-      "credit": "Tate；© Estate of Rose Finn-Kelcey，Courtesy Estate and Kate MacGarry；官方頁未列單張攝影者",
-      "caption": "Rose Finn-Kelcey《Bureau de Change》（1987）；Tate 的表演保存研究以再次啟動與文件化處理作品身分。",
-      "checkedAt": "2026-12-22"
+      "image": "https://www.guggenheim.org/wp-content/uploads/2015/11/art-92.4083-webster-meg-1024x802.jpg",
+      "source": "https://www.guggenheim.org/conservation/the-variable-media-initiative",
+      "credit": "Solomon R. Guggenheim Museum 官方頁；頁面未列單張攝影者",
+      "caption": "Meg Webster《Stick Spiral》（1986）安裝現場；作品以新近修剪的在地樹枝、螺旋路徑與可進入空間呈現可變媒體方法的行為保存。",
+      "checkedAt": "2026-12-23"
     },
     {
-      "id": "daily-2026-12-22-thinking-see-think-wonder-ledger",
-      "case": "Harvard Project Zero Visible Thinking 專案圖像；See, Think, Wonder 所屬的思考可見化脈絡。",
+      "id": "daily-2026-12-23-thinking-parts-purposes-complexities-map",
+      "case": "Harvard Project Zero「PZ Thinking Routines」專案圖像；Parts, Purposes, Complexities 所屬的思考可見化工具脈絡。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://pz.harvard.edu/sites/default/files/styles/860x646/public/1_5.png.webp?itok=tpkf_Jyt",
+      "image": "https://pz.harvard.edu/sites/default/files/styles/860x646/public/9.png.webp?itok=dRMtKe7w",
       "source": "https://pz.harvard.edu/projects/visible-thinking",
-      "credit": "Harvard Graduate School of Education, Project Zero 官方頁；未列攝影者",
-      "caption": "Harvard Project Zero Visible Thinking 專案圖像；See, Think, Wonder 所屬的思考可見化脈絡。",
-      "checkedAt": "2026-12-22"
+      "credit": "President and Fellows of Harvard College／Project Zero 官方頁；頁面未列單張攝影者",
+      "caption": "Harvard Project Zero「PZ Thinking Routines」專案圖像；Parts, Purposes, Complexities 所屬的思考可見化工具脈絡。",
+      "checkedAt": "2026-12-23"
     }
   ]
 }
