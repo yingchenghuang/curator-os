@@ -1,55 +1,45 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "items": [
     {
-      "id": "daily-2026-12-23-family-next-scene-evidence",
-      "case": "Giorgio de Chirico《Gare Montparnasse (The Melancholy of Departure)》（1914）；MoMA 家庭活動邀請觀眾輪流說故事並畫出下一幕。",
+      "id": "daily-2026-12-24-family-painted-sound-map",
+      "case": "Emanuel Leutze《Washington Crossing the Delaware》（1851）全幅：可找船槳、冰塊和遠處船隻作為想像聲音的線索。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://cdn.sanity.io/images/476nwnl9/production/2e3fd23c6c8c2d72f61401f5035f9311573a21fa-4987x3765.jpg?auto=format",
-      "source": "https://www.moma.org/magazine/articles/254",
-      "credit": "The Museum of Modern Art 官方頁；作品 © 2026 Artists Rights Society (ARS), New York／SIAE, Rome（依 MoMA 權利資訊）",
-      "caption": "Giorgio de Chirico《Gare Montparnasse (The Melancholy of Departure)》（1914）；MoMA 家庭活動邀請觀眾輪流說故事並畫出下一幕。",
-      "checkedAt": "2026-12-23"
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11417/42494/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/11417",
+      "credit": "The Metropolitan Museum of Art，97.34；Public Domain；館頁未列攝影者",
+      "caption": "Emanuel Leutze《Washington Crossing the Delaware》（1851）全幅：可找船槳、冰塊和遠處船隻作為想像聲音的線索。",
+      "checkedAt": "2026-12-24"
     },
     {
-      "id": "daily-2026-12-23-life-five-minute-creative-ledger",
-      "case": "Mark Rothko《Sketchbook》其中一頁；NGA 以保存速寫本、照片或文字紀錄說明如何看見創作路徑中的模式與進展。",
+      "id": "daily-2026-12-24-life-archive-context-retrieval",
+      "case": "Herbert A. Philbrick Papers 整理前後：可用於比較原始容器與歸檔盒所保留的脈絡。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://api.nga.gov/iiif/fee5be7c-817a-4f91-9ec5-0b4d62a68a7d__900/full/,700/0/default.jpg",
-      "source": "https://www.nga.gov/stories/articles/5-ways-be-more-creative-year",
-      "credit": "National Gallery of Art；Gift of The Mark Rothko Foundation, Inc.，1986.56.645.33",
-      "caption": "Mark Rothko《Sketchbook》其中一頁；NGA 以保存速寫本、照片或文字紀錄說明如何看見創作路徑中的模式與進展。",
-      "checkedAt": "2026-12-23"
+      "image": "https://blogs.loc.gov/digitalpreservation/files/2016/05/PhilbrickBoxes_425.jpg",
+      "source": "https://blogs.loc.gov/thesignal/2016/05/how-to-begin-a-personal-archiving-project/",
+      "credit": "Laura Kells／Library of Congress",
+      "caption": "Herbert A. Philbrick Papers 整理前後：可用於比較原始容器與歸檔盒所保留的脈絡。",
+      "checkedAt": "2026-12-24"
     },
     {
-      "id": "daily-2026-12-23-participation-click-ranking-translation",
-      "case": "Brooklyn Museum《Click!》其中一面展牆的粗略配置圖；作品尺寸依群眾排名變化，牆面以非線性排列呈現集體選擇。",
+      "id": "daily-2026-12-24-participation-crowd-transcript-review",
+      "case": "John Proctor 致林肯信件首頁（1863-04-18）：可用於比對手稿筆跡、轉錄與搜尋結果。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://techblog.brooklynmuseum.org/d18xwelq3wp3pf.cloudfront.net/community/blogosphere/wp-content/uploads/Lance/click_gallery.jpg",
-      "source": "https://techblog.brooklynmuseum.org/index.html%40p%3D224.html",
-      "credit": "Lance Singletary／Brooklyn Museum BKM TECH 官方頁",
-      "caption": "Brooklyn Museum《Click!》其中一面展牆的粗略配置圖；作品尺寸依群眾排名變化，牆面以非線性排列呈現集體選擇。",
-      "checkedAt": "2026-12-23"
+      "image": "https://blogs.loc.gov/thesignal/files/2021/10/ProctorJohn_to_AbrahamLincoln-768x975.jpg",
+      "source": "https://blogs.loc.gov/thesignal/2021/10/jon-white/",
+      "credit": "John Proctor 原件；Library of Congress，Abraham Lincoln Papers",
+      "caption": "John Proctor 致林肯信件首頁（1863-04-18）：可用於比對手稿筆跡、轉錄與搜尋結果。",
+      "checkedAt": "2026-12-24"
     },
     {
-      "id": "daily-2026-12-23-pro-variable-media-behavior-spec",
-      "case": "Meg Webster《Stick Spiral》（1986）安裝現場；作品以新近修剪的在地樹枝、螺旋路徑與可進入空間呈現可變媒體方法的行為保存。",
+      "id": "daily-2026-12-24-pro-open-access-asset-rights",
+      "case": "Apollo 11 指令艙 Columbia（A19700102000）：2016 年館藏清潔後拍攝的實物外觀，並非 3D 渲染。",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://www.guggenheim.org/wp-content/uploads/2015/11/art-92.4083-webster-meg-1024x802.jpg",
-      "source": "https://www.guggenheim.org/conservation/the-variable-media-initiative",
-      "credit": "Solomon R. Guggenheim Museum 官方頁；頁面未列單張攝影者",
-      "caption": "Meg Webster《Stick Spiral》（1986）安裝現場；作品以新近修剪的在地樹枝、螺旋路徑與可進入空間呈現可變媒體方法的行為保存。",
-      "checkedAt": "2026-12-23"
-    },
-    {
-      "id": "daily-2026-12-23-thinking-parts-purposes-complexities-map",
-      "case": "Harvard Project Zero「PZ Thinking Routines」專案圖像；Parts, Purposes, Complexities 所屬的思考可見化工具脈絡。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://pz.harvard.edu/sites/default/files/styles/860x646/public/9.png.webp?itok=dRMtKe7w",
-      "source": "https://pz.harvard.edu/projects/visible-thinking",
-      "credit": "President and Fellows of Harvard College／Project Zero 官方頁；頁面未列單張攝影者",
-      "caption": "Harvard Project Zero「PZ Thinking Routines」專案圖像；Parts, Purposes, Complexities 所屬的思考可見化工具脈絡。",
-      "checkedAt": "2026-12-23"
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Apollo_11_Kommandomodul_%22Columbia%22.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_Kommandomodul_%22Columbia%22.jpg",
+      "credit": "Eric Long／Smithsonian National Air and Space Museum，CC0",
+      "caption": "Apollo 11 指令艙 Columbia（A19700102000）：2016 年館藏清潔後拍攝的實物外觀，並非 3D 渲染。",
+      "checkedAt": "2026-12-24"
     }
   ]
 }
