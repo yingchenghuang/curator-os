@@ -7744,5 +7744,260 @@
       ],
       "reading": "海路把觀展從城市節奏切換到島上步行，但班次可能壓縮末段停留。可在登島處標示短程可看範圍與返程時間，讓觀眾自行取捨。"
     }
+  },
+  {
+    "svg": "berlin-kulturbrauerei-courtyards",
+    "kind": "工業再生",
+    "t": "柏林 Kulturbrauerei｜釀酒廠的六座院落",
+    "sub": "德國柏林",
+    "data": "19 世紀的 Schultheiß 釀酒廠位於普倫茨勞貝格，現址逾二十棟建築分布在六座院落，改為文化與活動場所。",
+    "move": "讓院落承擔入場分流，展演放入周邊館舍。",
+    "take": "繪製院落與門洞圖，實走兩條入場線，測試轉角是否看得見下一個入口。",
+    "beats": [
+      "街口",
+      "穿門洞",
+      "進院落",
+      "按節目分流",
+      "回院再辨位"
+    ],
+    "link": "https://www.berlin.de/en/attractions-and-sights/3560308-3104052-kulturbrauerei.en.html",
+    "src": "柏林市政府",
+    "date": "2026-12-25",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Berlin-Kulturbrauerei.jpg",
+    "alt": "紅磚保存建築與文化場館入口",
+    "credit": "Kaspar Metz｜公有領域｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Berlin-Kulturbrauerei.jpg",
+    "system": {
+      "form": [
+        "街廓",
+        "磚造廠房",
+        "六座院落",
+        "文化館舍"
+      ],
+      "route": [
+        "外街",
+        "穿越門洞",
+        "院落分流",
+        "場館"
+      ],
+      "perception": [
+        "街面立面",
+        "門洞框景",
+        "院落開敞"
+      ],
+      "reading": "院落插在街道與室內之間，觀眾可先辨認館舍再進場。多個院落也容易讓初訪者誤判方向，可在每個門洞配置一致的下一站提示。"
+    }
+  },
+  {
+    "svg": "horniman-historic-walrus-gallery",
+    "kind": "展示設計",
+    "t": "倫敦霍尼曼博物館｜海象與雙層標本廳",
+    "sub": "英國倫敦",
+    "data": "舊自然史展廳以中央海象標本、周邊玻璃櫃與上層陽台配置。展廳於 2024 年 3 月閉館改造，館方公告新展廳預定 2027 年 2 月 5 日開放。",
+    "move": "先讓中央標本建立方向，再把比較閱讀安排在周邊。",
+    "take": "選一件可遠辨的主展品，分別測試入口、側櫃及高位回看時是否仍可辨位。",
+    "beats": [
+      "沿入口坡道",
+      "看見海象",
+      "靠近標本",
+      "移到周邊玻璃櫃",
+      "上層回望"
+    ],
+    "link": "https://www.horniman.ac.uk/story/new-nature-gallery-to-open-in-february-2027/",
+    "src": "Horniman Museum and Gardens，另參考館方 Visual Story",
+    "date": "2026-12-25",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Horniman_Museum_interior.jpg",
+    "alt": "霍尼曼博物館改造前自然史展廳的雙層空間",
+    "credit": "Fæ｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Horniman_Museum_interior.jpg",
+    "system": {
+      "form": [
+        "中央展示台",
+        "周邊玻璃櫃",
+        "上層陽台"
+      ],
+      "route": [
+        "入口坡道",
+        "中央展品",
+        "周邊櫃",
+        "陽台"
+      ],
+      "perception": [
+        "遠距輪廓",
+        "近距標本",
+        "高位總覽"
+      ],
+      "reading": "中央展品讓初訪者迅速找到方向，但圍看也可能堵住入口。把近讀說明退至周邊並保留高位總覽，可讓短停與深讀同時發生。"
+    }
+  },
+  {
+    "svg": "speyer-cathedral-nave-vaults",
+    "kind": "歷史建築",
+    "t": "施派爾主教座堂｜柱跨與中殿拱頂",
+    "sub": "德國施派爾",
+    "data": "世界遺產主教座堂始建於 1030 年，11 世紀末改建為拱頂教堂，是羅馬式建築的重要例子。",
+    "move": "將中殿重複柱跨讀成行進節奏，在側邊安排停看。",
+    "take": "沿軸量測各柱跨，標示至少兩個能仰讀拱頂且不擋動線的位置。",
+    "beats": [
+      "入西側",
+      "沿中軸前行",
+      "仰讀拱頂",
+      "側移停看",
+      "回望柱列"
+    ],
+    "link": "https://whc.unesco.org/en/list/168",
+    "src": "UNESCO 世界遺產中心",
+    "date": "2026-12-25",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nave_of_Speyer_Cathedral.jpg",
+    "alt": "施派爾主教座堂中殿的柱列與拱頂",
+    "credit": "Immanuel Giel｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nave_of_Speyer_Cathedral.jpg",
+    "system": {
+      "form": [
+        "中殿",
+        "柱跨",
+        "拱頂",
+        "側廊"
+      ],
+      "route": [
+        "入殿",
+        "主軸前行",
+        "側移停看",
+        "回視"
+      ],
+      "perception": [
+        "長軸遠景",
+        "窗間亮帶",
+        "拱頂起拱線"
+      ],
+      "reading": "柱跨重複讓觀眾用步伐辨認空間尺度，抬頭卻會降低對前方行人的注意。可把行進線與觀察點按柱跨錯開，保持視野和通行。"
+    }
+  },
+  {
+    "svg": "awaji-honpukuji-water-temple-light",
+    "kind": "地下光庭",
+    "t": "淡路島本福寺水御堂｜水池切口下的光",
+    "sub": "日本淡路島",
+    "data": "安藤忠雄設計的本堂位於水池下方，入場樓梯自池心下行，地下禮拜空間的自然光從一側開口進入。",
+    "move": "以露天切口標示下降，再用側光重新建立地下方向。",
+    "take": "畫一張水面、樓梯和西側開口剖面，比較陰天與午後的辨位條件。",
+    "beats": [
+      "沿牆接近",
+      "繞至池畔",
+      "從切口下行",
+      "轉入本堂",
+      "沿梯回到天光"
+    ],
+    "link": "https://www.moma.org/documents/moma_catalogue_348_300085246.pdf#page=53",
+    "src": "MoMA《Tadao Ando》展覽圖錄",
+    "date": "2026-12-25",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/%E6%9C%AC%E7%A6%8F%E5%AF%BA%E6%9C%AC%E5%A0%82%E5%85%A5%E5%8F%A3_Honpukuji-Temple_-_panoramio.jpg",
+    "alt": "本福寺水御堂通往地下本堂的入口",
+    "credit": "iloverjoa｜CC BY 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:%E6%9C%AC%E7%A6%8F%E5%AF%BA%E6%9C%AC%E5%A0%82%E5%85%A5%E5%8F%A3_Honpukuji-Temple_-_panoramio.jpg",
+    "system": {
+      "form": [
+        "地表水池",
+        "露天樓梯切口",
+        "地下本堂"
+      ],
+      "route": [
+        "沿牆轉折",
+        "池畔折返",
+        "穿池下行",
+        "入本堂"
+      ],
+      "perception": [
+        "水面天光",
+        "階梯明暗",
+        "本堂側光"
+      ],
+      "reading": "池面先讓視線展開，切口再把身體導向下方，地下側光則另設方向焦點。自然光隨時段變化，轉用時可另設穩定的階梯與轉彎辨識照明。"
+    }
+  },
+  {
+    "svg": "doha-mia-atrium-and-collections",
+    "kind": "光線與典藏",
+    "t": "杜哈伊斯蘭藝術博物館｜天眼與館藏轉場",
+    "sub": "卡達杜哈",
+    "data": "貝聿銘設計的館舍以中央穹頂中庭組織樓層，上有天眼，北面高窗面向海灣。常設展包括金工、陶器與織品等媒材。",
+    "move": "把中庭的方向光與展間的展件照明各自設計。",
+    "take": "以兩種入室路線測試標籤辨識，分別記錄門口適應與櫃面反光。",
+    "beats": [
+      "由海濱抵達",
+      "入中庭",
+      "循雙樓梯上行",
+      "轉入典藏展廳",
+      "回中庭辨位"
+    ],
+    "link": "https://mia.org.qa/en/about-us/architecture/",
+    "src": "Museum of Islamic Art",
+    "date": "2026-12-25",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Doha_Museum_of_Islamic_Arts_Interior_Hall_01.jpg",
+    "alt": "杜哈伊斯蘭藝術博物館挑高中庭",
+    "credit": "Zairon｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Doha_Museum_of_Islamic_Arts_Interior_Hall_01.jpg",
+    "system": {
+      "form": [
+        "中庭塔",
+        "雙樓梯",
+        "樓層展廳"
+      ],
+      "route": [
+        "入大廳",
+        "選樓層",
+        "轉入展廳",
+        "回中庭"
+      ],
+      "perception": [
+        "穹頂天眼",
+        "北窗遠景",
+        "展間局部光"
+      ],
+      "reading": "天眼與海灣窗提供方向參照，明亮大廳與展間間的反差會延遲近距讀字。可留照度過渡段，並依媒材分別試調櫃內光。"
+    }
+  },
+  {
+    "svg": "aichi-triennale-ichinomiya-city-hall",
+    "kind": "地方藝術祭",
+    "t": "愛知三年展 2022｜一宮市役所與街區展線",
+    "sub": "日本愛知一宮",
+    "data": "愛知三年展 2022 在一宮市配置多個展點，包含市役所、Orinasu 一宮與鄰近街區場館。照片呈現市役所外觀。",
+    "move": "把公民建築設定為街區路標，安排可縮短的散步路線。",
+    "take": "從車站實走至市役所，記錄三個會猶豫的轉角，測試可移除導視。",
+    "beats": [
+      "從站前出發",
+      "進本町街道",
+      "辨認市役所",
+      "轉入街區展點",
+      "選路折返"
+    ],
+    "link": "https://aichitriennale.jp/2022/en/venues/index.html",
+    "src": "Aichi Triennale 2022 官方展點",
+    "date": "2026-12-25",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ichinomiya-City-Hall-1.jpg",
+    "alt": "愛知縣一宮市役所外觀，2022 年三年展展點之一",
+    "credit": "Evelyn-rose｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ichinomiya-City-Hall-1.jpg",
+    "system": {
+      "form": [
+        "車站",
+        "本町街道",
+        "市役所展點",
+        "周邊館舍"
+      ],
+      "route": [
+        "站前辨位",
+        "沿街行走",
+        "市役所分流",
+        "街區展點"
+      ],
+      "perception": [
+        "街廓遠景",
+        "入口辨識",
+        "室內作品"
+      ],
+      "reading": "公民建築可承接既有辨位習慣，分散展點也會拉長步行時間。可提供一條折返短線，並分開標明公共入口、展場入口與開放時間。"
+    }
   }
 ]
