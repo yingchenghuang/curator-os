@@ -40,6 +40,36 @@
       "credit": "Eric Long／Smithsonian National Air and Space Museum，CC0",
       "caption": "Apollo 11 指令艙 Columbia（A19700102000）：2016 年館藏清潔後拍攝的實物外觀，並非 3D 渲染。",
       "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "daily-2026-12-25-pro-anchor-object-contrast",
+      "case": "Georges Seurat《Circus Sideshow》（1887–88），2017 年展覽的主展件；為館藏圖，不是展場照。",
+      "rights": "Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437654/1652949/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/437654",
+      "credit": "Georges Seurat／The Metropolitan Museum of Art；Public Domain",
+      "caption": "Georges Seurat《Circus Sideshow》（1887–88），2017 年展覽的主展件；為館藏圖，不是展場照。",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "daily-2026-12-25-participation-flickr-metadata-provenance",
+      "case": "Bain News Service《Geo. Cohan at TITANIC Game》，1912 年；館方補述列出賑災球賽的事件脈絡。",
+      "rights": "No known restrictions on publication",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/ggbain/11200/11218v.jpg",
+      "source": "https://www.loc.gov/pictures/item/2014691305/",
+      "credit": "Bain News Service／Library of Congress；無已知出版限制",
+      "caption": "Bain News Service《Geo. Cohan at TITANIC Game》，1912 年；館方補述列出賑災球賽的事件脈絡。",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "daily-2026-12-25-family-faded-colors-proof",
+      "case": "Vincent van Gogh《Roses》（1890），用於對照花瓣與桌面的色彩線索；圖像反映館藏現況的數位呈現。",
+      "rights": "Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436534/1447064/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/436534",
+      "credit": "Vincent van Gogh／The Metropolitan Museum of Art；Public Domain",
+      "caption": "Vincent van Gogh《Roses》（1890），用於對照花瓣與桌面的色彩線索；圖像反映館藏現況的數位呈現。",
+      "checkedAt": "2026-12-25"
     }
   ]
 }
