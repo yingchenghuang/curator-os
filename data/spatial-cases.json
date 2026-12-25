@@ -7999,5 +7999,251 @@
       ],
       "reading": "公民建築可承接既有辨位習慣，分散展點也會拉長步行時間。可提供一條折返短線，並分開標明公共入口、展場入口與開放時間。"
     }
+  },
+  {
+    "svg": "granville-market-industrial-waterfront",
+    "kind": "工業再生",
+    "t": "溫哥華格蘭維爾島｜工業水岸與公共市場",
+    "sub": "加拿大溫哥華",
+    "data": "格蘭維爾島從工業用地轉型為公共市場與文化園區，既有工業建物承接新用途。",
+    "move": "保留工業尺度，利用市場入口與水岸串起日常人流。",
+    "take": "把採買、散步與補貨路線疊圖，實走檢查交會點。",
+    "beats": [
+      "橋下接近",
+      "辨識市場入口",
+      "進入棚間",
+      "移至水岸停留",
+      "回看市場外殼"
+    ],
+    "link": "https://granvilleisland.com/history-and-architecture",
+    "src": "Granville Island",
+    "date": "2026-12-26",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/43/Granville_Island_Public_Market.jpg",
+    "alt": "格蘭維爾島公共市場實景",
+    "credit": "Ben Franske｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Granville_Island_Public_Market.jpg",
+    "system": {
+      "form": [
+        "市場外殼",
+        "交易棚間",
+        "水岸前場"
+      ],
+      "route": [
+        "橋下入口",
+        "市場穿行",
+        "岸邊停留"
+      ],
+      "perception": [
+        "橋下陰影",
+        "門口亮區",
+        "水面遠景"
+      ],
+      "reading": "水岸能承接市場溢出的停留，但尖峰時入口會與採買路線交織。可把排隊位置向側面展開，留一條直通水岸的動線。"
+    }
+  },
+  {
+    "svg": "edinburgh-grand-gallery",
+    "kind": "展示設計",
+    "t": "蘇格蘭國家博物館｜大展廳的跨層視點",
+    "sub": "英國愛丁堡",
+    "data": "大展廳以挑高中庭、高窗和多層陽台組織空間，展品包含大型宴飲器和燈塔透鏡。",
+    "move": "利用遠距可辨的物件作定位點，再安排跨層比較。",
+    "take": "在平面與剖面各圈出能見展品全貌、細節與標籤的三處位置。",
+    "beats": [
+      "抵達大廳",
+      "辨認大型展品",
+      "靠近讀標籤",
+      "登上陽台回看",
+      "選擇分館展線"
+    ],
+    "link": "https://www.nms.ac.uk/national-museum-of-scotland/see-and-do/explore-the-galleries/grand-gallery",
+    "src": "National Museums Scotland",
+    "date": "2026-12-26",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/National_Museum_of_Scotland_Grand_Gallery.jpg",
+    "alt": "蘇格蘭國家博物館大展廳與多層陽台",
+    "credit": "Elshad｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Scotland_Grand_Gallery.jpg",
+    "system": {
+      "form": [
+        "挑高中庭",
+        "展品基座",
+        "跨層陽台"
+      ],
+      "route": [
+        "大廳入口",
+        "地面近讀",
+        "上層回看"
+      ],
+      "perception": [
+        "高窗漫光",
+        "遠距輪廓",
+        "近讀細節"
+      ],
+      "reading": "挑高與陽台讓同一物件可從不同距離閱讀，但高處視點容易失去背景說明。可把回看點與短標籤成對安排。"
+    }
+  },
+  {
+    "svg": "assisi-san-francesco-stacked-churches",
+    "kind": "歷史建築",
+    "t": "阿西西聖方濟各聖殿｜上下教堂與壁畫",
+    "sub": "義大利阿西西",
+    "data": "聖方濟各聖殿由上下兩座教堂疊置，下教堂可由柱廊廣場進入。聖殿與相關方濟各會遺址列入世界遺產。",
+    "move": "用上下兩層的節奏差引導觀眾比較壁畫的觀看距離。",
+    "take": "畫兩層剖面，標出各自入口、主要視軸及不阻擋通行的停看點。",
+    "beats": [
+      "抵達柱廊廣場",
+      "辨識下層入口",
+      "沿下層停看",
+      "轉至上教堂",
+      "以長向看壁畫"
+    ],
+    "link": "https://www.visit-assisi.it/en/monuments/religious-buildings/papal-basilica-of-saint-francis-and-the-sacred-convent/",
+    "src": "Visit Assisi",
+    "date": "2026-12-26",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Basilica_di_San_Francesco_interno_navata.jpg",
+    "alt": "阿西西聖方濟各聖殿中殿實景",
+    "credit": "Ugo franchini｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Francesco_interno_navata.jpg",
+    "system": {
+      "form": [
+        "坡地廣場",
+        "下教堂",
+        "上教堂"
+      ],
+      "route": [
+        "柱廊接近",
+        "下層停看",
+        "上層辨位"
+      ],
+      "perception": [
+        "近距牆面",
+        "長軸遠景",
+        "上方窗光"
+      ],
+      "reading": "垂直疊置讓同一場域有不同的觀看距離，分層也容易讓參觀者錯過轉場。可在兩個入口各放一張簡短剖面，標明當前高度與下一站。"
+    }
+  },
+  {
+    "svg": "speyer-jewry-court-mikveh",
+    "kind": "地下光庭",
+    "t": "施派爾猶太庭院｜地下儀式浴池的下降段",
+    "sub": "德國施派爾猶太庭院",
+    "data": "世界遺產施派爾猶太庭院保存中世紀地下儀式浴池，石階由地面下降至浴室。",
+    "move": "以地表開口、石階和地下室的明暗過渡解讀下沉空間。",
+    "take": "剖面標出入口、轉折與池邊，測試腳下和牆面是否能分別辨識。",
+    "beats": [
+      "進庭院",
+      "辨認入口",
+      "沿石階下行",
+      "停讀浴池空間",
+      "回到庭院"
+    ],
+    "link": "https://whc.unesco.org/document/181057#page=81",
+    "src": "UNESCO 世界遺產提名文件",
+    "date": "2026-12-26",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/53/Speyer_mikvah_stairs.jpg",
+    "alt": "從石階下行至施派爾地下儀式浴池",
+    "credit": "James Steakley｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Speyer_mikvah_stairs.jpg",
+    "system": {
+      "form": [
+        "庭院",
+        "石階入口",
+        "地下浴室"
+      ],
+      "route": [
+        "庭院辨位",
+        "循階下行",
+        "池前停讀"
+      ],
+      "perception": [
+        "地面亮區",
+        "石階明暗",
+        "地下壁面"
+      ],
+      "reading": "下降的亮度變化使地表與儀式空間界線清楚，但陰影也會削弱踏階辨識。可先測試入口亮度過渡，再以低位光指出必要的通行邊界。"
+    }
+  },
+  {
+    "svg": "zurich-kunsthaus-filtered-gallery-light",
+    "kind": "光線與典藏",
+    "t": "蘇黎世美術館新館｜石肋濾光與藏品展廳",
+    "sub": "瑞士蘇黎世",
+    "data": "David Chipperfield Architects 設計的新館 2021 年開放，石材細柱跨過大窗以過濾自然光。館內有典藏與臨展空間。",
+    "move": "用不同距離的照度與反射測試分配窗邊及深處作品。",
+    "take": "記錄上午與午後同一面牆的亮度，配合作品材質測試眩光。",
+    "beats": [
+      "從廣場接近",
+      "透過立面辨入口",
+      "進中央大廳",
+      "轉向藏品展室",
+      "回到大廳辨位"
+    ],
+    "link": "https://davidchipperfield.com/projects/kunsthaus-zurich",
+    "src": "David Chipperfield Architects",
+    "date": "2026-12-26",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kunsthaus_Zurich_interior_2.jpg/330px-Kunsthaus_Zurich_interior_2.jpg",
+    "alt": "蘇黎世美術館室內實景",
+    "credit": "Gre regiment｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kunsthaus_Zurich_interior_2.jpg",
+    "system": {
+      "form": [
+        "石材細柱",
+        "大窗",
+        "典藏展廳"
+      ],
+      "route": [
+        "廣場",
+        "中央大廳",
+        "展間"
+      ],
+      "perception": [
+        "室外日光",
+        "立面濾光",
+        "牆面展件"
+      ],
+      "reading": "細柱使採光具方向性，但透光仍受朝向與時間影響。可先比較靠窗與深處的反射，再依作品媒材調整陳列位置。"
+    }
+  },
+  {
+    "svg": "singapore-night-festival-museum-2014",
+    "kind": "地方藝術祭",
+    "t": "新加坡夜間藝術節 2014｜博物館立面與街區展線",
+    "sub": "新加坡",
+    "data": "2014 年夜間藝術節在 Bras Basah.Bugis 街區按區域配置活動，新加坡國家博物館立面也成為演出場域。",
+    "move": "以立面作遠距定向，為駐足觀看與跨區步行分配空間。",
+    "take": "在節目地圖標出遠眺點、穿行帶與可折返路線，夜間實走。",
+    "beats": [
+      "走入街區",
+      "遠辨博物館立面",
+      "側移停看",
+      "穿行至下一展區",
+      "回到街道"
+    ],
+    "link": "https://www.nhb.gov.sg/~/media/nhb/files/media/annual%20reports/nhb%20-%20annual%20report%20fy2014.pdf#page=33",
+    "src": "Singapore National Heritage Board",
+    "date": "2026-12-26",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Singapore_National_Museum_at_Night_during_Night_Festival_2014.jpg",
+    "alt": "2014 年夜間藝術節期間的新加坡國家博物館",
+    "credit": "ProjectManhattan｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Singapore_National_Museum_at_Night_during_Night_Festival_2014.jpg",
+    "system": {
+      "form": [
+        "街道",
+        "館前停留帶",
+        "博物館立面"
+      ],
+      "route": [
+        "街區抵達",
+        "館前停看",
+        "跨區續行"
+      ],
+      "perception": [
+        "夜間背景",
+        "照亮立面",
+        "下一節點"
+      ],
+      "reading": "立面在夜間提供遠距方向，集中視線也可能讓觀眾停在入口前。可先劃出穿行帶，再把主要觀看點側移到不阻塞入口的位置。"
+    }
   }
 ]
