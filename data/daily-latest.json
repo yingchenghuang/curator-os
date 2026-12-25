@@ -1,245 +1,5 @@
 [
   {
-    "id": "daily-2026-10-25-curator",
-    "daily": true,
-    "date": "2026-10-25",
-    "category": "專業策展人提問思考課題",
-    "lens": "證據分層與機構自我反身",
-    "source": "TCB: The Toni Cade Bambara School of Organizing官方資料（查證截至2026-10-25）",
-    "title": "🧭 當紀錄片把一位文化工作者寫成「組織學校」，策展如何呈現她的影響網絡，而不把集體運動重新縮成單一偶像？",
-    "summary": "把人物成就拆成她提出的方法、與誰共同實踐、哪些人承接、哪些制度條件支持或阻礙；以可追蹤的關係與具名證言呈現影響，讓主角的重要性成立而不吞沒朋友、學生、同事與社群。\n\n## 事實、推論與原創方法\n\n### 來源事實\n\nNational Gallery of Art於2026年10月25日14時至16時放映Louis Massiah與Monica Henriquez於2025年完成、片長105分鐘的《TCB: The Toni Cade Bambara School of Organizing》。官方將Toni Cade Bambara描述為作家、電影工作者與文化工作者；影片透過朋友、學生與同事分享她生命中的文化組織課題，並列入10月24至25日探討黑人文化人物之影響、遺產與脈絡的《Remembering American Icons》系列。\n\n### 查證界線\n\n官方可證實放映日期、製作資訊、片長、Bambara的角色及朋友、學生、同事共同述說的結構；公開頁面未提供完整影片論證，也不能證明所有關係人具有同等編輯權。「影響網絡四層圖」是Curator OS原創策展方法。\n\n### 待驗證假設\n\n人物影響若以具名關係、具體行動與雙向改變呈現，能在保留主角重要性的同時降低英雄化。",
-    "questions": [
-      "展覽所說的「影響」具體指向作品、方法、組織關係、教學，還是價值選擇？",
-      "哪些資料由主角本人留下，哪些來自朋友、學生、同事或後來研究者？",
-      "每位證言者描述的是親身合作、受教經驗，還是事後形成的公共形象？",
-      "人物被稱為文化偶像時，哪些集體勞動最容易從畫面與標籤中消失？",
-      "若把主角名字遮住，觀眾仍能辨認她建立的組織方法與關係結構嗎？",
-      "策展如何呈現影響並非單向傳遞，而是主角也被社群、運動與合作者改變？",
-      "哪些衝突、失敗或未被延續的方法，能防止展覽變成無條件頌揚？",
-      "朋友與學生的聲音是作為獨立知識，還是只被用來證明主角偉大？",
-      "一張關係圖應標示相識、合作、照護、教學與共同組織中的哪些不同連結？",
-      "展覽結束後，觀眾能帶走一項可實踐的組織方法，而不只記住一個名字嗎？"
-    ],
-    "strategy": "建立「影響網絡四層圖」：分列人物方法、共同實踐者、承接者與制度條件；每一條連線附上時間、具體行動、證據來源與雙向影響，另保留一欄記錄衝突、缺席與尚未證實之處。\n\n## 任務\n\n選一位常被個人化敘述的文化工作者，從三份不同位置的一手或機構資料找出八位關係人；畫出至少四種連結，刪掉所有只有「受到啟發」卻無具體行動證據的線。",
-    "task": "",
-    "training": "做90分鐘「從偶像回到組織」：20分鐘列人物主張、25分鐘找關係與行動、20分鐘標證據強弱、15分鐘加入反例，最後10分鐘把英雄式標題改成一個可被網絡證明的策展命題。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "華盛頓特區",
-      "title": "TCB: The Toni Cade Bambara School of Organizing",
-      "statusAsOf": "2026-10-25",
-      "latestUpdate": "",
-      "references": [
-        {
-          "title": "National Gallery of Art｜TCB - The Toni Cade Bambara School of Organizing",
-          "publisher": "National Gallery of Art",
-          "url": "https://www.nga.gov/calendar/remembering-american-icons/tcb-toni-cade-bambara-school-organizing",
-          "accessedAt": "2026-10-25"
-        },
-        {
-          "title": "National Gallery of Art｜Remembering American Icons",
-          "publisher": "National Gallery of Art",
-          "url": "https://www.nga.gov/calendar/remembering-american-icons",
-          "accessedAt": "2026-10-25"
-        }
-      ]
-    },
-    "rawText": "【來源事實】\n【事實／推論界線】\n【原創模擬】策略、實驗與訓練由Curator OS設計。"
-  },
-  {
-    "id": "daily-2026-10-25-family",
-    "daily": true,
-    "date": "2026-10-25",
-    "category": "親子觀展教育訓練",
-    "lens": "親子共學與開放提問",
-    "source": "案例官方資料（查證截至2026-10-25）",
-    "title": "👨‍👩‍👧 親子看服裝與人物時，成人如何讓孩子從材料、活動與場合推理，而不把穿著直接變成性別、階級或文化身份的定論？",
-    "summary": "先描述材質、結構、磨損、活動範圍與可能場合，再提出至少兩種穿著情境；每個身份推論都標成待驗證，讓做衣服與試穿成為測試功能的方式，而不是複製「誰應該穿什麼」。\n\n## 事實、推論與原創方法\n\n### 來源事實\n\nThe Metropolitan Museum of Art於2026年10月25日舉行《Discoveries—Fabulous Fashion!》分齡工作坊：5至13歲與14至22歲場次於11時開始，23歲以上場次於14時開始；官方日曆說明活動結合談論藝術與創作，三場皆免費且不需購買博物館門票。\n\n### 查證界線\n\n官方可證實日期、主題、三個年齡分組、談論與創作形式及免費免門票；公開日曆未提供完整教案，也未聲稱採用功能推理或反刻板策略。「穿著五步推理」是Curator OS原創親子訓練。\n\n### 待驗證假設\n\n先從服裝功能與身體活動推理、再查身份脈絡，可降低成人把穿著快速套入性別與文化刻板印象。",
-    "questions": [
-      "孩子先注意顏色、形狀、材質、裝飾，還是作品人物看起來像誰？",
-      "哪些細節能支持保暖、防護、儀式、工作、表演或移動等功能判斷？",
-      "同一件衣物在不同時間、地點與身體上，可能產生哪些不同意義？",
-      "成人是否把粉紅、褲裝、珠飾或制服過快連到性別與個性？",
-      "磨損、補綴、尺寸與活動空間能告訴我們什麼，哪些仍無法確定？",
-      "若孩子設計服裝，他能否先說明要支持哪種動作或需求，再選材料？",
-      "試穿或身體模擬是否尊重不想被觀看、觸碰或指定角色的孩子？",
-      "作品標籤提供的時代與文化資訊，改變了哪個原先假設，又留下哪些未知？",
-      "家庭如何比較兩件服裝的功能，而不把一件評為正常、另一件評為奇怪？",
-      "離場前，孩子能否說出一項可見事實、兩個可能用途與一個不能確定的身份？"
-    ],
-    "strategy": "採用「穿著五步推理」：看材料、找結構、模擬動作、提出雙情境、標示未知；成人禁止先問『這是男生還是女生穿的』，改問『這件衣物幫身體做什麼，又限制什麼』。\n\n## 任務\n\n選一件服裝或人物作品，親子各記五個可見細節，提出兩種互不相同的穿著情境；用紙或布做一個支援特定動作的小配件，最後把身份猜測移到『待查證』欄。",
-    "task": "",
-    "training": "做60分鐘「先看功能，再談身份」：10分鐘無標籤觀察、15分鐘材料與結構、15分鐘雙情境推理、10分鐘動作配件製作，最後10分鐘讀標籤並分成被支持、被推翻與仍未知。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "",
-      "title": "",
-      "statusAsOf": "2026-10-25",
-      "latestUpdate": "",
-      "references": [
-        {
-          "title": "The Metropolitan Museum of Art｜Events Calendar—Discoveries: Fabulous Fashion!",
-          "publisher": "The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/events/calendar",
-          "accessedAt": "2026-10-25"
-        },
-        {
-          "title": "The Metropolitan Museum of Art｜Programs for Teens—Discoveries: Fabulous Fashion!",
-          "publisher": "The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/events/programs/teens",
-          "accessedAt": "2026-10-25"
-        }
-      ]
-    },
-    "rawText": "【來源事實】\n【事實／推論界線】\n【原創模擬】策略、實驗與訓練由Curator OS設計。"
-  },
-  {
-    "id": "daily-2026-10-25-life",
-    "daily": true,
-    "date": "2026-10-25",
-    "category": "人生策展課題",
-    "lens": "生活策展與注意力配置",
-    "source": "Taking Back Our Space: Photographic Perspectives官方資料（查證截至2026-10-25）",
-    "title": "🌿 當身體習慣先替你道歉，你如何重新練習佔據合理空間，而不把每次退讓都誤認成體貼？",
-    "summary": "不把姿勢當個性或性別本質，而記錄在不同權力情境裡縮小、避讓、沉默與擴張的觸發條件；選一個低風險場景練習清楚提出需求，同時尊重他人邊界，以行為結果而非自我責備檢查。\n\n## 事實、推論與原創方法\n\n### 來源事實\n\nMoMA的《Taking Back Our Space: Photographic Perspectives》展期為2026年9月20日至2027年5月2日，集結八位藝術家，以交織性女性主義視角探討身體與空間。展覽將Marianne Wex於1977年研究父權結構下性別化身體語言的攝影計畫，與七位當代藝術家的作品並置。\n\n### 查證界線\n\n官方可證實展期、八位藝術家、身體與空間主題，以及Wex的1977年計畫與當代作品並置；這些作品不證明任何姿勢具有固定性別意義，也不構成心理診斷。「身體佔位日誌」與七日微實驗是Curator OS原創人生練習。\n\n### 待驗證假設\n\n以低風險場景記錄姿勢、需求與實際結果，能把習慣性退讓與必要的安全退讓區分開來。",
-    "questions": [
-      "你在哪些場合會自動縮小身體、收回聲音、移開視線或讓出原本合理的位置？",
-      "這些動作來自安全判斷、禮貌習慣、權力差距、性別規訓，還是當下疲憊？",
-      "你每次說「不好意思」時，是真的造成影響，還是在為自己的存在預先道歉？",
-      "哪些情境的退讓是必要保護，哪些只是不敢讓需求變得可見？",
-      "擴大身體或聲音是否會侵犯他人，什麼界線能區分合理佔位與支配？",
-      "如果不用人格標籤，你能否只記錄位置、姿勢、音量、持續時間與對方反應？",
-      "哪一個低風險場景適合先練習完整說出需求，而不是立刻挑戰最困難關係？",
-      "當對方沒有立刻同意時，你能否承受不舒服而不馬上撤回自己的需求？",
-      "一次更清楚的佔位，是否改變了決策、分工或互動，而不只讓你感覺勇敢？",
-      "一週後，你想保留哪種體貼，也想停止哪種把自己消失掉的體貼？"
-    ],
-    "strategy": "使用「身體佔位日誌」：每次只記場景、身體動作、權力關係、原始需求、外部風險、採取行為與實際結果；將安全性退讓、互惠性禮讓與習慣性消失分開，避免把所有縮小都解讀成失敗。\n\n## 任務\n\n今天記錄三次自己縮小或讓位的瞬間，選一個低風險情境，把道歉句改成清楚需求句；事後只記對方反應、決策是否改變與自己是否仍安全，不用勇敢或自私評分。",
-    "task": "",
-    "training": "做七日「合理佔位微實驗」：每天選一個小場景，依序練習不預先道歉、完整說完、保留座位、提出時間需求、詢問決策理由、拒絕一次額外工作與保留一次必要退讓；每日用可觀察結果復盤。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "紐約",
-      "title": "Taking Back Our Space: Photographic Perspectives",
-      "statusAsOf": "2026-10-25",
-      "latestUpdate": "",
-      "references": [
-        {
-          "title": "The Museum of Modern Art｜Taking Back Our Space: Photographic Perspectives",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://press.moma.org/exhibition/taking-back-our-space-photographic-perspectives/",
-          "accessedAt": "2026-10-25"
-        },
-        {
-          "title": "The Museum of Modern Art｜A Curators’ Guide to Taking Back Our Space",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/magazine/articles/1454",
-          "accessedAt": "2026-10-25"
-        }
-      ]
-    },
-    "rawText": "【來源事實】\n【事實／推論界線】\n【原創模擬】策略、實驗與訓練由Curator OS設計。"
-  },
-  {
-    "id": "daily-2026-10-25-participation",
-    "daily": true,
-    "date": "2026-10-25",
-    "category": "國際民眾參與策展實作",
-    "lens": "參與權力與可驗證影響",
-    "source": "Drawing the Guggenheim 2026官方資料（查證截至2026-10-25）",
-    "title": "🤝 三座美術館同日邀請民眾畫建築時，參與式策展如何讓各地觀察彼此可比較，又不把差異壓成同一張全球活動照片？",
-    "summary": "共同任務只固定最少核心，例如觀看位置、記錄時間與三個建築線索；其餘材料、身體條件與在地敘述保留差異。活動後公開抽樣規則、比較方式與回饋去向，使參與成果能產生跨地理解而不只累積數量。\n\n## 事實、推論與原創方法\n\n### 來源事實\n\nSolomon R. Guggenheim Foundation於2026年10月25日由紐約、威尼斯與畢爾包三座美術館共同舉行《Drawing the Guggenheim》。紐約官方列為11時至17時、面向各年齡訪客的全球繪畫活動；Peggy Guggenheim Collection則說明這是以三座標誌性建築為靈感的免費集體繪畫場次，威尼斯場為10時至18時、隨門票參與。\n\n### 查證界線\n\n官方可證實日期、三館合作、全球繪畫主題、面向各年齡與紐約／威尼斯時段；公開資料未說明作品抽樣、同意、保存、比較方法或是否改變機構實務。「共同核心／在地變項」協議是Curator OS原創模擬。\n\n### 待驗證假設\n\n跨館活動若只固定少數共同核心並記錄在地變項，能同時產生可比較資料與保留地方差異。",
-    "questions": [
-      "紐約、威尼斯與畢爾包共同固定的是主題、畫法、時間，還是只是一個品牌名稱？",
-      "三座建築的城市位置、進入門檻與觀看距離，如何影響參與者能畫到什麼？",
-      "所有年齡與不同身體能力的參與者是否能選擇坐姿、站姿、觸覺或替代記錄方式？",
-      "繪畫結果應比較線條、路徑、比例、情緒，還是每地最常被忽略的建築細節？",
-      "若只展示最漂亮作品，活動會如何改寫對大眾觀察能力的理解？",
-      "參與者是否知道作品會被保存、展示、數位發布，並可選擇署名或不公開？",
-      "三館如何翻譯題目與說明，避免同一句話在不同語境產生不對等門檻？",
-      "參與者的圖畫能否反過來改變導覽、無障礙資訊或建築詮釋？",
-      "如何抽樣才能同時保留兒童、初學者、障礙者與不同場次的聲音？",
-      "活動結束後，三館要回傳什麼比較結果，才算完成一次互惠而非收集內容？"
-    ],
-    "strategy": "設計「共同核心／在地變項」協議：共同核心僅保留三項可比較觀察；在地變項記錄入口、視角、材料、語言與身體條件。成果以分層隨機抽樣呈現，並公開同意、署名、保存與回饋規則。\n\n## 任務\n\n用同一份六句繪畫提示，在兩個差異明顯的場所各邀請五人完成；只固定三個觀察項目，記錄其餘在地變項，最後做一張不是比美醜，而是比較觀看條件如何改變結果的對照圖。",
-    "task": "",
-    "training": "做90分鐘「跨地任務壓力測試」：15分鐘寫共同核心、20分鐘模擬兩地條件、20分鐘測試替代參與、15分鐘設計抽樣與同意，最後20分鐘產出回饋頁並說明參與結果將改變哪項機構實務。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "紐約、威尼斯、畢爾包",
-      "title": "Drawing the Guggenheim 2026",
-      "statusAsOf": "2026-10-25",
-      "latestUpdate": "",
-      "references": [
-        {
-          "title": "Solomon R. Guggenheim Museum｜Drawing the Guggenheim: New York Public Programs",
-          "publisher": "Solomon R. Guggenheim Museum",
-          "url": "https://www.guggenheim.org/press-release/guggenheim-new-york-announces-summer-and-fall-public-programs",
-          "accessedAt": "2026-10-25"
-        },
-        {
-          "title": "Peggy Guggenheim Collection｜Drawing the Guggenheim 2026",
-          "publisher": "Peggy Guggenheim Collection",
-          "url": "https://www.guggenheim-venice.it/en/learn/public-programs/",
-          "accessedAt": "2026-10-25"
-        }
-      ]
-    },
-    "rawText": "【來源事實】\n【事實／推論界線】\n【原創模擬】策略、實驗與訓練由Curator OS設計。"
-  },
-  {
-    "id": "daily-2026-10-25-thinking",
-    "daily": true,
-    "date": "2026-10-25",
-    "category": "策展思考訓練",
-    "lens": "觀察、比較與策展判斷",
-    "source": "Full Disclosure: The Edge of Information Design官方資料（查證截至2026-10-25）",
-    "title": "🔎 當資料被轉成一眼看懂的圖像，策展訓練如何檢查設計增加了理解，還是只讓取捨看起來像客觀事實？",
-    "summary": "把每張資訊圖逆向拆成來源、選取、分類、尺度、視覺編碼、缺漏與預期行動；先用同一資料做兩種互相衝突但都正確的圖，再要求設計者公開取捨，證明清楚不等於中立。\n\n## 事實、推論與原創方法\n\n### 來源事實\n\nMoMA的《Full Disclosure: The Edge of Information Design》展至2027年6月13日。官方指出，展覽把資料視為必須經由設計轉譯才能使用的材料，並強調資訊設計者會把原始資料轉成視覺故事；在大數據與機構信任受損的情況下，設計選擇與資料來源同時關乎真實與信任。\n\n### 查證界線\n\n官方可證實展期、展覽命題與對來源、設計選擇及信任的強調；公開頁面未保證所有展品都公開完整資料，也未提供『資訊圖七問逆向卡』。該卡與雙版本練習是Curator OS原創訓練。\n\n### 待驗證假設\n\n同一資料製作兩個誠實但不同的視覺版本，會比只讀一張完成圖更能揭露設計選擇與隱藏假設。",
-    "questions": [
-      "圖像使用的原始資料由誰蒐集，何時蒐集，哪些人或事件從一開始就未被記錄？",
-      "設計者選擇顯示哪些變量，又把哪些變量合併、刪除或放到註腳？",
-      "長度、面積、顏色、位置、動畫與互動各自暗示了什麼重要性或因果關係？",
-      "座標軸、基準年、分母或分類邊界改變時，結論是否仍然成立？",
-      "一眼看懂的代價是細節被刪除、例外被平均，還是來源不再可追查？",
-      "同一份資料能否支持另一個相反但同樣誠實的視覺故事？",
-      "視覺作品要求觀眾理解、相信、感到緊迫，還是採取一個特定行動？",
-      "互動式圖表讓觀眾探索，還是把可選路徑限制在設計者預先允許的範圍？",
-      "不確定性、缺值與爭議分類如何被可見化，而不是被乾淨畫面抹平？",
-      "觀眾能否從展場標示回到資料來源並重做一項關鍵判斷？"
-    ],
-    "strategy": "使用「資訊圖七問逆向卡」：依序記來源、缺漏、選取、分類、尺度、視覺編碼與預期行動；每件作品至少製作一個替代版本與一個反例，並將策展推論和來源事實分開標示。\n\n## 任務\n\n選一張展覽中的資料圖，找回原始數字或可公開資料；保持資料不變，改動一次分母、尺度或排序做出第二版，寫下兩版各強化與遮蔽的內容，最後補上一句取捨聲明。",
-    "task": "",
-    "training": "做75分鐘「把漂亮圖表拆回決策」：15分鐘抄來源與變量、20分鐘逆向視覺編碼、20分鐘重畫相反版本、10分鐘找缺漏，最後10分鐘讓他人只看圖說出結論並比較是否被設計引導。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "紐約",
-      "title": "Full Disclosure: The Edge of Information Design",
-      "statusAsOf": "2026-10-25",
-      "latestUpdate": "",
-      "references": [
-        {
-          "title": "The Museum of Modern Art｜Full Disclosure: The Edge of Information Design",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/exhibitions/5926",
-          "accessedAt": "2026-10-25"
-        },
-        {
-          "title": "The Museum of Modern Art｜Full Disclosure: The Edge of Information Design Press Kit",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://press.moma.org/exhibition/fulldisclosure/",
-          "accessedAt": "2026-10-25"
-        }
-      ]
-    },
-    "rawText": "【來源事實】\n【事實／推論界線】\n【原創模擬】策略、實驗與訓練由Curator OS設計。"
-  },
-  {
     "id": "daily-2026-10-26-curator",
     "daily": true,
     "date": "2026-10-26",
@@ -15158,6 +14918,260 @@
     "caseStudy": "【真實案例／官方資源】Harvard Project Zero 的 Step Inside 引導學習者從角色或物件的角度思考可能的感知、知識與在意之事；官方資源也建議以短獨白或雙人訪問試作。",
     "statusAsOf": "2026-12-24",
     "rawText": "【來源事實】Harvard Project Zero 的 Step Inside 引導學習者從角色或物件的角度思考可能的感知、知識與在意之事；官方資源也建議以短獨白或雙人訪問試作。\n【策展推論】把想像與證詞分層，能讓策展團隊採用換位練習而不失去引用責任。\n【原創模擬】挑一張有兩個人物的展覽影像，替其中一人寫三句視角筆記；每句旁註線索，再把證據最薄弱的一句改成待查問題。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-25-family-faded-colors-proof",
+    "date": "2026-12-25",
+    "category": "親子觀展訓練",
+    "coreCategory": "教育與參與",
+    "lens": "現有色彩、歷史變色與證據",
+    "source": "The Met｜Vincent van Gogh, Roses",
+    "title": "如果孩子看到畫裡是白玫瑰，博物館卻說花原本更粉紅，親子如何用看得見的痕跡與館方說明分開回答「現在是什麼」和「以前可能是什麼」？",
+    "summary": "跟著梵谷《玫瑰》做三欄卡：現在看見、館方證據、我們的想像。",
+    "sourceFact": "The Met 將梵谷《Roses》記為 1890 年。館頁指出桌面與花瓣的粉紅痕跡提供顏色曾更鮮明的線索；數位館藏影像標示 Public Domain。",
+    "coreHypothesis": "先描述眼前，再讀證據，比直接公布原色更能讓孩子練習對不確定性說清楚。",
+    "underlyingNeed": "親子需要可以爭論、指出線索並容納不同色覺的觀察方法。",
+    "realConstraints": "螢幕與環境光會改變顏色；照片不是量測，今日顏色不等於畫家用色原貌。",
+    "leverage": "三欄卡可用於褪色的版畫、布料、老照片與建築表層。",
+    "strategy": "先靜看畫，憑位置與色調描述，不立刻命名物種或顏色；再讀館方說明，用不同符號標出觀察和推論。",
+    "task": "看《玫瑰》一分鐘，在紙上標兩處你看見的色差；再讀館方說明，把一項發現歸入『現在看見』或『過去的推論』。",
+    "training": "用另一台螢幕再看一次，記錄哪些色差穩定、哪些改變，避免把顯示差異歸給畫家。",
+    "questions": [
+      "哪裡最接近白？",
+      "哪裡看見粉色痕跡？",
+      "桌面和花瓣有相似色嗎？",
+      "背景顏色是否影響你看花？",
+      "是畫面變了還是螢幕不同？",
+      "館方用哪項線索談過去？",
+      "兩人可用同一位置說不同色名嗎？",
+      "如何讓色覺不同的人一起玩？",
+      "哪個顏色只能想像？",
+      "你現在會如何向朋友描述這幅畫？"
+    ],
+    "caseStudy": "【官方案例】The Met 將梵谷《Roses》記為 1890 年。館頁指出桌面與花瓣的粉紅痕跡提供顏色曾更鮮明的線索；數位館藏影像標示 Public Domain。",
+    "statusAsOf": "2026-12-25",
+    "latestUpdate": "2026-12-25 回查所列官方館藏、活動或教案資料；本欄記錄查核，不表示當日發生新事件。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/436534"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436534/1447064/main-image",
+        "caption": "Vincent van Gogh《Roses》（1890），用於對照花瓣與桌面的色彩線索；圖像反映館藏現況的數位呈現。",
+        "credit": "Vincent van Gogh／The Metropolitan Museum of Art；Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/436534",
+        "verified": "2026-12-25"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜先說痕跡在哪，不先猜原色。\n張力｜今天看到的色與過去描述不必一致。\n關係｜孩子、家長、館方各提供不同證據。\n想像｜畫出兩種過去色調，但標成想像。",
+    "rawText": "【來源事實】The Met 將梵谷《Roses》記為 1890 年。館頁指出桌面與花瓣的粉紅痕跡提供顏色曾更鮮明的線索；數位館藏影像標示 Public Domain。\n【策展推論】先描述眼前，再讀證據，比直接公布原色更能讓孩子練習對不確定性說清楚。\n【原創實驗】看《玫瑰》一分鐘，在紙上標兩處你看見的色差；再讀館方說明，把一項發現歸入『現在看見』或『過去的推論』。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-25-life-franklin-time-buffer",
+    "date": "2026-12-25",
+    "category": "人生策展課題",
+    "coreCategory": "人生策展",
+    "lens": "日程編排與回饋",
+    "source": "Library of Congress｜The Autobiography of Benjamin Franklin（數位本）",
+    "title": "當你把一天排得很漂亮，卻常被工作與他人的時間打亂時，如何保留早晚兩個回顧節點，讓日程是可修正的策展，而不是拿來責怪自己的清單？",
+    "summary": "讀富蘭克林的時間表及他對執行困難的自述，用兩個錨點與一段保留時間設計可改版的一天。",
+    "sourceFact": "美國國會圖書館數位藏本的自傳第 101 頁列出富蘭克林構想的日程與早晚自問。後文也記錄，他難以精確遵守安排，因為工作會遇到他人的時程。",
+    "coreHypothesis": "在容易打亂的日子，少量錨點與留白比填滿時段更有機會保住重要行動。",
+    "underlyingNeed": "人需要知道一天為何失序，以及翌日可調整什麼，而不是將外部變數當成個人失敗。",
+    "realConstraints": "工作與照顧時間不完全可控；自述是歷史個案，不是普遍生產力證據。",
+    "leverage": "早晚雙錨點與可移動時段，可用於創作、案場協調與進修。",
+    "strategy": "早晨寫一項想保護的行動；留一塊可移動時間；晚上只比較計畫與實際，記一個可調整因子。",
+    "task": "在明天行程保留早晚各三分鐘和一個十五分鐘緩衝；晚上標記一天中哪個安排被外部事件打斷。",
+    "training": "比較兩天：一天填滿，一天留白，評估延後後能否回到原本重要的事，不比做了多少件。",
+    "questions": [
+      "哪段時間你真的能支配？",
+      "哪個活動被排成假裝不可動？",
+      "干擾是誰的時間需求？",
+      "早晚問題可能只問一件事嗎？",
+      "保留多久才有用？",
+      "怎樣標示是意外非失敗？",
+      "如何讓同伴有合理預期？",
+      "什麼行動可移到另一日？",
+      "何時要改長期安排？",
+      "你的新時間表能在變動後回復嗎？"
+    ],
+    "caseStudy": "【官方案例】美國國會圖書館數位藏本的自傳第 101 頁列出富蘭克林構想的日程與早晚自問。後文也記錄，他難以精確遵守安排，因為工作會遇到他人的時程。",
+    "statusAsOf": "2026-12-25",
+    "latestUpdate": "2026-12-25 回查所列官方館藏、活動或教案資料；本欄記錄查核，不表示當日發生新事件。",
+    "references": [
+      "https://tile.loc.gov/storage-services/public/gdcmassbookdig/autobiographyofb02fran/autobiographyofb02fran.pdf#page=107"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/autobiographyofb02fran/autobiographyofb02fran.pdf#page=107",
+        "reason": "原案例是印刷日程表；已附官方數位本對應頁，未取得可確認的獨立原圖網址。"
+      }
+    ],
+    "roundtable": "觀察｜比對安排和實做時間。\n張力｜可預測節奏與他人的不可預知需求。\n關係｜標記哪些時間必須與他人協調。\n想像｜把滿格日程改成能移動的展場動線。",
+    "rawText": "【來源事實】美國國會圖書館數位藏本的自傳第 101 頁列出富蘭克林構想的日程與早晚自問。後文也記錄，他難以精確遵守安排，因為工作會遇到他人的時程。\n【策展推論】在容易打亂的日子，少量錨點與留白比填滿時段更有機會保住重要行動。\n【原創實驗】在明天行程保留早晚各三分鐘和一個十五分鐘緩衝；晚上標記一天中哪個安排被外部事件打斷。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-25-participation-flickr-metadata-provenance",
+    "date": "2026-12-25",
+    "category": "國際民眾參與實作",
+    "coreCategory": "教育與參與",
+    "lens": "公眾辨識、檔案命名與證據分級",
+    "source": "Library of Congress｜Flickr Commons Pilot",
+    "title": "當民眾為館藏舊照補上地名或事件時，策展人如何讓有用的辨識進入索引，又保留原始標題與尚未證實的說法？",
+    "summary": "以 Flickr Commons 試辦的圖片回饋為例，分開保存原題、民眾提案與館方確認後的補述。",
+    "sourceFact": "美國國會圖書館的 2008 年 Flickr 試辦報告討論留言、標籤和註記。館藏記錄將 George M. Cohan 參與賑災球賽的照片說明註為 Flickr Commons 2008 資料；另一張球場照片的波士頓芬威球場辨識標示來自 2010 年計畫回饋。",
+    "coreHypothesis": "以補註而非覆寫處理公眾投稿，可兼顧檢索功能與原始材料的可追溯性。",
+    "underlyingNeed": "社群貢獻者需要被承認；查閱者需要看出線索何時由誰提交與核對。",
+    "realConstraints": "留言可能轉述誤記，熟悉地方的人不一定同意相同譯名，館方審核有時間成本。",
+    "leverage": "原題／提案／採納說明可用於街區、地景與老照片共筆。",
+    "strategy": "把投稿拆成新名稱、影像線索、外部佐證三欄；保留舊檔號。未核實註為待查，採納時附來源與日期。",
+    "task": "選一張可公開的老照片，保留舊標題，另寫一則地名或事件提案，附一個畫面線索與一個待核對來源。",
+    "training": "讓第二人用新地名搜尋，但必須能還原舊題名；若不能，補連結或來源欄。",
+    "questions": [
+      "原始標題本來就可靠嗎？",
+      "提案所憑證據能重查嗎？",
+      "標籤和館方敘述要分層嗎？",
+      "兩個地名可能同時正確嗎？",
+      "不同語言的名稱該如何並存？",
+      "怎樣承認無姓名貢獻？",
+      "何種線索不足以上架？",
+      "新資料撤回時能否還原？",
+      "如何處理歷史上冒犯性的舊詞？",
+      "如何判斷檢索真的改善？"
+    ],
+    "caseStudy": "【官方案例】美國國會圖書館的 2008 年 Flickr 試辦報告討論留言、標籤和註記。館藏記錄將 George M. Cohan 參與賑災球賽的照片說明註為 Flickr Commons 2008 資料；另一張球場照片的波士頓芬威球場辨識標示來自 2010 年計畫回饋。",
+    "statusAsOf": "2026-12-25",
+    "latestUpdate": "2026-12-25 回查所列官方館藏、活動或教案資料；本欄記錄查核，不表示當日發生新事件。",
+    "references": [
+      "https://guides.loc.gov/flickr/pilot-project-report",
+      "https://www.loc.gov/pictures/item/2014691305/",
+      "https://www.loc.gov/pictures/item/2014692066/"
+    ],
+    "photos": [
+      {
+        "url": "https://tile.loc.gov/storage-services/service/pnp/ggbain/11200/11218v.jpg",
+        "caption": "Bain News Service《Geo. Cohan at TITANIC Game》，1912 年；館方補述列出賑災球賽的事件脈絡。",
+        "credit": "Bain News Service／Library of Congress；無已知出版限制",
+        "source": "https://www.loc.gov/pictures/item/2014691305/",
+        "verified": "2026-12-25"
+      },
+      {
+        "url": "https://tile.loc.gov/storage-services/service/pnp/ggbain/11800/11857v.jpg",
+        "caption": "Bain News Service《Fenway Park ball grounds exterior》；館藏補述引用 Flickr Commons 的球場辨識。",
+        "credit": "Bain News Service／Library of Congress；無已知出版限制",
+        "source": "https://www.loc.gov/pictures/item/2014692066/",
+        "verified": "2026-12-25"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜逐項記錄牌面、建物與球場線索。\n張力｜可搜尋性不能抹掉原始來源。\n關係｜分清提出、覆核與採納者。\n想像｜讓兩個時期地名都能把讀者帶回原件。",
+    "rawText": "【來源事實】美國國會圖書館的 2008 年 Flickr 試辦報告討論留言、標籤和註記。館藏記錄將 George M. Cohan 參與賑災球賽的照片說明註為 Flickr Commons 2008 資料；另一張球場照片的波士頓芬威球場辨識標示來自 2010 年計畫回饋。\n【策展推論】以補註而非覆寫處理公眾投稿，可兼顧檢索功能與原始材料的可追溯性。\n【原創實驗】選一張可公開的老照片，保留舊標題，另寫一則地名或事件提案，附一個畫面線索與一個待核對來源。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-25-pro-anchor-object-contrast",
+    "date": "2026-12-25",
+    "category": "專業策展人課題",
+    "coreCategory": "展覽設計",
+    "lens": "主展件、比較選件與展示證據",
+    "source": "The Met｜Seurat’s Circus Sideshow",
+    "title": "當展覽只靠一件名作吸引觀眾時，策展人如何配置對照作品與史料，讓名作成為理解時代的入口，而不是讓其他展品淪為陪襯？",
+    "summary": "由秀拉《馬戲團旁演》出發，讓每件對照材料各自完成一個任務：定位場域、說明媒介或提出反例。",
+    "sourceFact": "The Met 的 Seurat’s Circus Sideshow 於 2017-02-17 至 05-29 展出，以秀拉 1887–88 年的《馬戲團旁演》為中心，並借用相關素描、其他藝術家的畫作、印刷品與文獻重建旁演文化。",
+    "coreHypothesis": "讓每件展品提供一項錨點本身無法證明的線索，可使展覽不只放大名作的知名度。",
+    "underlyingNeed": "觀眾需要辨別作品、場景史料和策展推論各在回答什麼。",
+    "realConstraints": "借件、照明與閱讀時間有限；物件在同一展間不代表歷史上真有相互影響。",
+    "leverage": "主件／對照件／反例的分工，可重用於地方檔案與建築展。",
+    "strategy": "把牆面分成同時代場景、同題異法與後續回應；每件材料只承擔一項可核對任務，標示連結是史實或對照。",
+    "task": "選一件主展品，配三件不同用途的對照材料；各寫一句『拿掉這件，觀眾就看不到什麼』。",
+    "training": "請一位同伴只看四張圖，說出他所理解的展覽命題；若只記得名作，改寫其中一件對照展籤。",
+    "questions": [
+      "主展件能證明哪些事？",
+      "展件的歷史舞台與畫面有何不同？",
+      "對照作品要相似還是相反？",
+      "素描和成畫能回答同一個問題嗎？",
+      "先看史料或先看主件會改變什麼？",
+      "光線能否把注意力平均分配？",
+      "何處只是一項假設？",
+      "哪件借不到可用什麼證據替代？",
+      "被省略的觀眾視角有哪些？",
+      "移除主件後命題還成立嗎？"
+    ],
+    "caseStudy": "【官方案例】The Met 的 Seurat’s Circus Sideshow 於 2017-02-17 至 05-29 展出，以秀拉 1887–88 年的《馬戲團旁演》為中心，並借用相關素描、其他藝術家的畫作、印刷品與文獻重建旁演文化。",
+    "statusAsOf": "2026-12-25",
+    "latestUpdate": "2026-12-25 回查所列官方館藏、活動或教案資料；本欄記錄查核，不表示當日發生新事件。",
+    "references": [
+      "https://www.metmuseum.org/exhibitions/listings/2017/seurat-circus-sideshow",
+      "https://www.metmuseum.org/art/collection/search/437654"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437654/1652949/main-image",
+        "caption": "Georges Seurat《Circus Sideshow》（1887–88），2017 年展覽的主展件；為館藏圖，不是展場照。",
+        "credit": "Georges Seurat／The Metropolitan Museum of Art；Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/437654",
+        "verified": "2026-12-25"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://www.metmuseum.org/exhibitions/listings/2017/seurat-circus-sideshow",
+        "reason": "僅嵌入有公有領域標示的主展件；展頁其他圖像未見逐張可重用標示，不當成已嵌入展場照。"
+      }
+    ],
+    "roundtable": "觀察｜分開看舞台、燈點和觀眾輪廓。\n張力｜對照件可解釋名作，也可挑戰名作的中心位置。\n關係｜畫家、表演者與觀眾的立場不同。\n想像｜去掉主件，試做仍然成立的側展。",
+    "rawText": "【來源事實】The Met 的 Seurat’s Circus Sideshow 於 2017-02-17 至 05-29 展出，以秀拉 1887–88 年的《馬戲團旁演》為中心，並借用相關素描、其他藝術家的畫作、印刷品與文獻重建旁演文化。\n【策展推論】讓每件展品提供一項錨點本身無法證明的線索，可使展覽不只放大名作的知名度。\n【原創實驗】選一件主展品，配三件不同用途的對照材料；各寫一句『拿掉這件，觀眾就看不到什麼』。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-25-thinking-evidence-revision",
+    "date": "2026-12-25",
+    "category": "策展思考訓練",
+    "coreCategory": "研究與評估",
+    "lens": "判斷修正與反證",
+    "source": "Harvard Project Zero｜I Used to Think… Now I Think…",
+    "title": "當新證據讓你改變選件或展籤判斷時，如何記下真正改變想法的那一刻，避免把改口包裝成自己早已知道？",
+    "summary": "把舊判斷、改變它的證據、現在的解讀與尚未解決的問題放在同一張修正卡。",
+    "sourceFact": "Harvard Project Zero 的 I Used to Think… Now I Think… 要學習者比較先前與現在的想法，並説明思考如何、為何改變；官方頁標示 2022 年教案著作權資訊。",
+    "coreHypothesis": "事前留下舊判斷，比事後回想更能找出究竟是證據、語言或壓力改變了判斷。",
+    "underlyingNeed": "團隊需要可追溯地修正決策，而不把承認錯誤變成面子問題。",
+    "realConstraints": "記憶容易重寫；權力差異會讓人只敢說自己改變，不敢說尚無結論。",
+    "leverage": "修正卡可通用於作品評審、研究、試展與導覽回饋。",
+    "strategy": "先保存舊判斷及信心；閱讀新資料後寫哪條推論改變，仍保留反例欄位。",
+    "task": "挑一段舊展籤，寫下當時的判斷與今天的新證據，改寫一句，並留下仍未解決的疑問。",
+    "training": "給同伴看新舊版本，請對方指出究竟哪個新證據支撐改動；不能指出就重寫理由。",
+    "questions": [
+      "舊判斷有事前紀錄嗎？",
+      "新證據是哪一筆？",
+      "改的是事實還是價值順序？",
+      "資料是否真能推翻舊說？",
+      "改判的門檻一致嗎？",
+      "權威意見和直接證據衝突時如何處理？",
+      "還有哪些反例？",
+      "哪一點其實沒有變？",
+      "下一次如何追蹤？",
+      "哪些改動值得對觀眾公開？"
+    ],
+    "caseStudy": "【官方案例】Harvard Project Zero 的 I Used to Think… Now I Think… 要學習者比較先前與現在的想法，並説明思考如何、為何改變；官方頁標示 2022 年教案著作權資訊。",
+    "statusAsOf": "2026-12-25",
+    "latestUpdate": "2026-12-25 回查所列官方館藏、活動或教案資料；本欄記錄查核，不表示當日發生新事件。",
+    "references": [
+      "https://pz.harvard.edu/resources/i-used-think-now-i-think"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://pz.harvard.edu/resources/i-used-think-now-i-think",
+        "reason": "官方資源是文字教案，本次未取得可直接對應的實施照片；不以通用劇照替代。"
+      }
+    ],
+    "roundtable": "觀察｜逐字保留舊判斷。\n張力｜分辨面子壓力與真正的反證。\n關係｜紀錄誰提出異議及其理由。\n想像｜保留一條可以再推翻新判斷的證據線。",
+    "rawText": "【來源事實】Harvard Project Zero 的 I Used to Think… Now I Think… 要學習者比較先前與現在的想法，並説明思考如何、為何改變；官方頁標示 2022 年教案著作權資訊。\n【策展推論】事前留下舊判斷，比事後回想更能找出究竟是證據、語言或壓力改變了判斷。\n【原創實驗】挑一段舊展籤，寫下當時的判斷與今天的新證據，改寫一句，並留下仍未解決的疑問。",
     "daily": true
   }
 ]
