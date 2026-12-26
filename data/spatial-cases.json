@@ -8245,5 +8245,257 @@
       ],
       "reading": "立面在夜間提供遠距方向，集中視線也可能讓觀眾停在入口前。可先劃出穿行帶，再把主要觀看點側移到不阻塞入口的位置。"
     }
+  },
+  {
+    "svg": "battersea-turbine-reuse",
+    "kind": "工業再生",
+    "t": "倫敦巴特西發電站｜渦輪大廳再生",
+    "sub": "英國倫敦",
+    "data": "原發電站保留渦輪大廳，改造後作為公眾可進入的商業空間。",
+    "move": "讓挑高工業空間成為辨位基準。",
+    "take": "從入口和上層各畫一張視線圖，找出可閱讀舊構造的位置。",
+    "beats": [
+      "河岸接近",
+      "入原廠房",
+      "辨識挑高",
+      "沿側緣停看",
+      "上層回望"
+    ],
+    "link": "https://batterseapowerstation.co.uk/about/heritage-history/",
+    "src": "Battersea Power Station",
+    "date": "2026-12-27",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Battersea_Power_Station_%2C_interior_view%2C_Turbine_Hall_-_geograph.org.uk_-_7405986.jpg",
+    "alt": "倫敦巴特西發電站，渦輪大廳再生場域實景",
+    "credit": "Jim Osley｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_%2C_interior_view%2C_Turbine_Hall_-_geograph.org.uk_-_7405986.jpg",
+    "system": {
+      "form": [
+        "磚造廠房",
+        "渦輪大廳",
+        "上層步道"
+      ],
+      "route": [
+        "水岸",
+        "入廳",
+        "側緣",
+        "上層"
+      ],
+      "perception": [
+        "外牆輪廓",
+        "挑高視線",
+        "跨層回望"
+      ],
+      "reading": "大廳能提供方向感，但商業招牌可能遮蔽原構造的細節。可將工業解說移到側緣停留點，保留入口對上層的視線。"
+    }
+  },
+  {
+    "svg": "smithsonian-banner-gallery",
+    "kind": "展示設計",
+    "t": "美國國家歷史博物館｜星條旗展廳的暗轉場",
+    "sub": "美國華盛頓",
+    "data": "展覽以銀色旗幟牆識別入口，較暗的走道導向中央原旗展櫃。",
+    "move": "用兩段門檻把辨識入口和觀看脆弱展品分開。",
+    "take": "用兩種亮度試走，記錄何處能辨讀告示、何處開始看清展品。",
+    "beats": [
+      "辨認銀色旗牆",
+      "讀戰事背景",
+      "進入暗廊",
+      "面向展櫃",
+      "沿出口讀後續"
+    ],
+    "link": "https://www.americanhistory.si.edu/visual-descriptions/visual-description-star-spangled-banner",
+    "src": "Smithsonian National Museum of American History",
+    "date": "2026-12-27",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/43/Interior_of_the_National_Museum_of_American_History_20240531.jpg",
+    "alt": "美國國家歷史博物館，星條旗展廳的暗轉場場域實景",
+    "credit": "颐园居｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Museum_of_American_History_20240531.jpg",
+    "system": {
+      "form": [
+        "入口標誌牆",
+        "轉折暗廊",
+        "原旗展櫃"
+      ],
+      "route": [
+        "入口辨位",
+        "轉角適應",
+        "展櫃停留"
+      ],
+      "perception": [
+        "明亮標誌",
+        "適應暗度",
+        "櫃內展品"
+      ],
+      "reading": "轉角與暗廊延遲看到主件，也使觀眾有時間適應低照度。若轉角直接成為排隊點，閱讀與行走會衝突，可將背景文字前移並留出走道。"
+    }
+  },
+  {
+    "svg": "palermo-palatine-chapel",
+    "kind": "歷史建築",
+    "t": "巴勒摩帕拉蒂納禮拜堂｜柱列、金色馬賽克與木頂",
+    "sub": "義大利巴勒摩",
+    "data": "12 世紀王宮禮拜堂融合諾曼、拜占庭與伊斯蘭工藝，室內有馬賽克和木造天花。",
+    "move": "用中央與側向視點對照不同工藝的位置。",
+    "take": "以兩個站位畫仰視圖，標出柱列後方被遮蔽的圖像。",
+    "beats": [
+      "入殿",
+      "沿柱列前行",
+      "讀祭壇焦點",
+      "仰視木頂",
+      "側移回看"
+    ],
+    "link": "https://www.visitsicily.info/en/palatine-chapel/",
+    "src": "Visit Sicily",
+    "date": "2026-12-27",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Palatine_chapel_%28Palermo%29_-_Interior_01.jpg",
+    "alt": "巴勒摩帕拉蒂納禮拜堂，柱列、金色馬賽克與木頂場域實景",
+    "credit": "Derbrauni｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Palatine_chapel_%28Palermo%29_-_Interior_01.jpg",
+    "system": {
+      "form": [
+        "中殿",
+        "側柱列",
+        "祭壇半圓室",
+        "木頂"
+      ],
+      "route": [
+        "入殿",
+        "中軸進深",
+        "側移停讀"
+      ],
+      "perception": [
+        "金色牆面",
+        "祭壇焦點",
+        "上方木頂"
+      ],
+      "reading": "長向柱列把視線導向祭壇，木頂則需要觀眾放慢並抬頭。可分設正向遠讀與側向仰視位置，減少停留對通行的干擾。"
+    }
+  },
+  {
+    "svg": "ordrupgaard-underground-extension-link",
+    "kind": "地下光庭",
+    "t": "奧德魯普高美術館｜園地與地下展廳的銜接",
+    "sub": "丹麥夏洛滕隆",
+    "data": "Snøhetta 的地下擴建將既有館舍與 Hadid 展翼串接，地表保留園地。照片呈現此動線所連接的 Hadid 展翼。",
+    "move": "以可辨識的地面景觀標記出入地下展區的轉折。",
+    "take": "畫園地、展翼與地下展廳的斷面，試走雙向路線並標記需要導視的位置。",
+    "beats": [
+      "園地接近",
+      "辨認既有展翼",
+      "轉入地下展層",
+      "停讀館藏",
+      "回到地面辨位"
+    ],
+    "link": "https://www.snohetta.com/projects/ordrupgaard-museum",
+    "src": "Snøhetta",
+    "date": "2026-12-27",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Ordrupgaard_Museum_extension.jpg",
+    "alt": "奧德魯普高美術館的 Hadid 展翼外觀",
+    "credit": "jelm6｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ordrupgaard_Museum_extension.jpg",
+    "system": {
+      "form": [
+        "地面園地",
+        "Hadid 展翼",
+        "地下延伸",
+        "原館舍"
+      ],
+      "route": [
+        "園地辨位",
+        "入展翼",
+        "地下串接",
+        "回地面"
+      ],
+      "perception": [
+        "地景天光",
+        "入口亮度過渡",
+        "展室控光"
+      ],
+      "reading": "將新空間埋入園地可維持地表連續，地下轉折則缺少遠景參照。可把回到地面的方向標在分岔前，再以獨立照明處理展品。"
+    }
+  },
+  {
+    "svg": "barnes-light-court-collection",
+    "kind": "光線與典藏",
+    "t": "費城巴恩斯基金會｜光庭與典藏房間",
+    "sub": "美國費城",
+    "data": "Tod Williams Billie Tsien Architects 為遷入費城的巴恩斯典藏設計新館，光庭與重建的典藏展室形成不同的觀看環境。",
+    "move": "把寬敞明亮的停留區和需要細讀的館藏房間接成序列。",
+    "take": "分別在光庭與展室門口測試坐姿、站姿的標籤判讀和反光。",
+    "beats": [
+      "抵達館舍",
+      "穿越光庭",
+      "辨識典藏入口",
+      "進房間比較藏品",
+      "回到光庭"
+    ],
+    "link": "https://twbta.com/work/cultural/the-barnes-foundation/",
+    "src": "Tod Williams Billie Tsien Architects",
+    "date": "2026-12-27",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Lighting_Feature%2C_Barnes_Foundation%2C_Philadelphia.jpg",
+    "alt": "費城巴恩斯基金會的反射式吊燈",
+    "credit": "ArchitecturalMaterialsUSA｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Lighting_Feature%2C_Barnes_Foundation%2C_Philadelphia.jpg",
+    "system": {
+      "form": [
+        "光庭",
+        "典藏入口",
+        "相鄰展室"
+      ],
+      "route": [
+        "入館",
+        "光庭停留",
+        "展室細讀",
+        "回庭"
+      ],
+      "perception": [
+        "公共區亮面",
+        "門檻過渡",
+        "藏品辨讀"
+      ],
+      "reading": "公共空間的亮度有助回程定位，但與典藏房間的反差會讓短時間辨識變差。可在門口配置中間亮度，並把休息點放在光庭側。"
+    }
+  },
+  {
+    "svg": "documenta14-athens-emst",
+    "kind": "地方藝術祭",
+    "t": "雅典 documenta 14｜EMST 與城市展點",
+    "sub": "希臘雅典",
+    "data": "2017 年 documenta 14 以雅典 EMST 作為主要展場之一，館舍位於原 FIX 釀酒廠。照片記錄展場建築外觀。",
+    "move": "讓主要展場提供城市定向，同時提供短程街區支線。",
+    "take": "用主場館及附近展點畫一條可折返的路線，實走核對路口和停留時間。",
+    "beats": [
+      "由大道接近",
+      "辨認舊廠房",
+      "進入主展場",
+      "返回街道",
+      "轉向下個展點"
+    ],
+    "link": "https://www.documenta14.de/en/venues/14860/emst-national-museum-of-contemporary-art",
+    "src": "documenta 14",
+    "date": "2026-12-27",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/99/20211105_athenes298.jpg",
+    "alt": "雅典 documenta 14，EMST 與城市展點場域實景",
+    "credit": "Jean Housen｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:20211105_athenes298.jpg",
+    "system": {
+      "form": [
+        "大道",
+        "原廠房",
+        "主場館",
+        "城市展點"
+      ],
+      "route": [
+        "街道辨位",
+        "主館停留",
+        "回街轉場"
+      ],
+      "perception": [
+        "遠距立面",
+        "入口焦點",
+        "街道遠景"
+      ],
+      "reading": "醒目的主館有助建立展覽地圖，但觀眾可能將主館視為全部。可在出口提供以步行時間標示的短程支線，讓跨點參觀更可預期。"
+    }
   }
 ]
