@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "items": [
     {
       "id": "daily-2026-12-27-family-fuji-scale",
@@ -40,6 +40,36 @@
       "credit": "Jacques Louis David／The Metropolitan Museum of Art",
       "caption": "《The Death of Socrates》（1787）｜作品全圖；可比對床尾人物與中央人物的安排。",
       "checkedAt": "2026-12-27"
+    },
+    {
+      "id": "daily-2026-12-28-hagar-label-evidence",
+      "case": "Edmonia Lewis《Hagar》（1875）｜正面，雙手交握、足邊置水罐。",
+      "rights": "Smithsonian Open Access／CC0（官方館藏紀錄）",
+      "image": "https://ids.si.edu/ids/deliveryService?id=SAAM-1983.95.178_3-000001&max=960",
+      "source": "https://www.si.edu/object/hagar%3Asaam_1983.95.178",
+      "credit": "Edmonia Lewis／Smithsonian American Art Museum；Gift of Delta Sigma Theta Sorority, Inc.；1983.95.178",
+      "caption": "Edmonia Lewis《Hagar》（1875）｜正面，雙手交握、足邊置水罐。",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "daily-2026-12-28-cassatt-child-eye-line",
+      "case": "Mary Cassatt《Little Girl in a Blue Armchair》（1878）｜作品全圖；用來交換觀察女孩、小狗與周圍座椅的取景。",
+      "rights": "NGA Open Access／Public Domain",
+      "image": "https://api.nga.gov/iiif/6dc9ca49-ea8c-4314-985a-ba2cfc3965cd/full/!800,800/0/default.jpg",
+      "source": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+      "credit": "Mary Cassatt／National Gallery of Art, Washington, D.C.",
+      "caption": "Mary Cassatt《Little Girl in a Blue Armchair》（1878）｜作品全圖；用來交換觀察女孩、小狗與周圍座椅的取景。",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "daily-2026-12-28-degas-unseen-setup",
+      "case": "Edgar Degas《Woman Ironing》（約 1876 年動筆，約 1887 年完成）｜作品全圖；可對照雙手動作、布料與身後衣物。",
+      "rights": "NGA Open Access／Public Domain",
+      "image": "https://api.nga.gov/iiif/05a612fd-23ad-4862-8ba2-84811c563c5a/full/!800,800/0/default.jpg",
+      "source": "https://www.nga.gov/artworks/53532-woman-ironing",
+      "credit": "Edgar Degas／National Gallery of Art, Washington, D.C.",
+      "caption": "Edgar Degas《Woman Ironing》（約 1876 年動筆，約 1887 年完成）｜作品全圖；可對照雙手動作、布料與身後衣物。",
+      "checkedAt": "2026-12-28"
     }
   ]
 }
