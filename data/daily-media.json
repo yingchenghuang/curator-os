@@ -2,99 +2,9 @@
   "generatedAt": "2026-12-27",
   "items": [
     {
-      "id": "daily-2026-12-25-family-faded-colors-proof",
-      "case": "Vincent van Gogh《Roses》（1890），用於對照花瓣與桌面的色彩線索；圖像反映館藏現況的數位呈現。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436534/1447064/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/436534",
-      "credit": "Vincent van Gogh／The Metropolitan Museum of Art；Public Domain",
-      "caption": "Vincent van Gogh《Roses》（1890），用於對照花瓣與桌面的色彩線索；圖像反映館藏現況的數位呈現。",
-      "checkedAt": "2026-12-25"
-    },
-    {
-      "id": "daily-2026-12-25-participation-flickr-metadata-provenance",
-      "case": "Bain News Service《Geo. Cohan at TITANIC Game》，1912 年；館方補述列出賑災球賽的事件脈絡。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://tile.loc.gov/storage-services/service/pnp/ggbain/11200/11218v.jpg",
-      "source": "https://www.loc.gov/pictures/item/2014691305/",
-      "credit": "Bain News Service／Library of Congress；無已知出版限制",
-      "caption": "Bain News Service《Geo. Cohan at TITANIC Game》，1912 年；館方補述列出賑災球賽的事件脈絡。",
-      "checkedAt": "2026-12-25"
-    },
-    {
-      "id": "daily-2026-12-25-pro-anchor-object-contrast",
-      "case": "Georges Seurat《Circus Sideshow》（1887–88），2017 年展覽的主展件；為館藏圖，不是展場照。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437654/1652949/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/437654",
-      "credit": "Georges Seurat／The Metropolitan Museum of Art；Public Domain",
-      "caption": "Georges Seurat《Circus Sideshow》（1887–88），2017 年展覽的主展件；為館藏圖，不是展場照。",
-      "checkedAt": "2026-12-25"
-    },
-    {
-      "id": "daily-2026-12-26-pro-hero-attribution",
-      "case": "《Washington Crossing the Delaware》（1851）｜作品全圖；用來看華盛頓、旗幟和群體的位置。",
-      "rights": "The Met 館頁標示 Public Domain；原圖非 restricted 端點",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11417/42494/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/11417",
-      "credit": "Emanuel Leutze／The Metropolitan Museum of Art",
-      "caption": "《Washington Crossing the Delaware》（1851）｜作品全圖；用來看華盛頓、旗幟和群體的位置。",
-      "checkedAt": "2026-12-27"
-    },
-    {
-      "id": "daily-2026-12-26-think-missing-figure",
-      "case": "《A Maid Asleep》（約 1656–57）｜作品全圖；可從前景人物與背後的門口開始觀察。",
-      "rights": "The Met 館頁標示 Public Domain；原圖非 restricted 端點",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437878/1478816/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/437878",
-      "credit": "Johannes Vermeer／The Metropolitan Museum of Art",
-      "caption": "《A Maid Asleep》（約 1656–57）｜作品全圖；可從前景人物與背後的門口開始觀察。",
-      "checkedAt": "2026-12-27"
-    },
-    {
-      "id": "daily-2026-12-26-family-light-mapping",
-      "case": "《Young Woman with a Water Pitcher》（約 1662）｜作品全圖；對照窗框、衣料、水罐各自的明暗。",
-      "rights": "The Met 館頁標示 Public Domain；原圖非 restricted 端點",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437881/1476893/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/437881",
-      "credit": "Johannes Vermeer／The Metropolitan Museum of Art",
-      "caption": "《Young Woman with a Water Pitcher》（約 1662）｜作品全圖；對照窗框、衣料、水罐各自的明暗。",
-      "checkedAt": "2026-12-27"
-    },
-    {
-      "id": "daily-2026-12-26-life-goal-vs-route",
-      "case": "《The Voyage of Life: Youth》（1842）｜作品全圖；從河岸、船、下游轉折與空中宮殿區分眼前路徑與願景。",
-      "rights": "Public Domain；館方 Open Access",
-      "image": "https://api.nga.gov/iiif/1c3a0c23-3926-4475-b9b8-59cb1d72b410/full/!800,800/0/default.jpg",
-      "source": "https://www.nga.gov/artworks/52451-voyage-life-youth",
-      "credit": "Thomas Cole／National Gallery of Art, Washington, D.C.",
-      "caption": "《The Voyage of Life: Youth》（1842）｜作品全圖；從河岸、船、下游轉折與空中宮殿區分眼前路徑與願景。",
-      "checkedAt": "2026-12-27"
-    },
-    {
-      "id": "daily-2026-12-27-pro-harvest-label-labor",
-      "case": "《The Harvesters》（1565）｜作品全圖；比較左側田間勞動和右側樹下休息。",
-      "rights": "The Met 館頁標示 Public Domain；原圖非 restricted 端點",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435809/794356/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/435809",
-      "credit": "Pieter Bruegel the Elder／The Metropolitan Museum of Art",
-      "caption": "《The Harvesters》（1565）｜作品全圖；比較左側田間勞動和右側樹下休息。",
-      "checkedAt": "2026-12-27"
-    },
-    {
-      "id": "daily-2026-12-27-think-david-historical-distance",
-      "case": "《The Death of Socrates》（1787）｜作品全圖；可比對床尾人物與中央人物的安排。",
-      "rights": "The Met 館頁標示 Public Domain；原圖非 restricted 端點",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436105/1692908/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/436105",
-      "credit": "Jacques Louis David／The Metropolitan Museum of Art",
-      "caption": "《The Death of Socrates》（1787）｜作品全圖；可比對床尾人物與中央人物的安排。",
-      "checkedAt": "2026-12-27"
-    },
-    {
       "id": "daily-2026-12-27-family-fuji-scale",
       "case": "《Under the Wave off Kanagawa》（約 1830–32）｜作品全圖；從浪頭內側找遠處的富士山。",
-      "rights": "The Met 館頁標示 Public Domain；原圖非 restricted 端點",
+      "rights": "Official-source image preview; reuse rights not established",
       "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/45434/134438/main-image",
       "source": "https://www.metmuseum.org/art/collection/search/45434",
       "credit": "Katsushika Hokusai／The Metropolitan Museum of Art",
@@ -104,11 +14,31 @@
     {
       "id": "daily-2026-12-27-life-repair-visible-choice",
       "case": "《Floral-shaped Cup with Incised Chrysanthemum Design》（1100 至 1200 年代，高麗青瓷）｜作品館藏照；杯口有一處金色補痕。",
-      "rights": "館頁允許複製、修改及散布；CMA Open Access",
+      "rights": "Official-source image preview; reuse rights not established",
       "image": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D63EF41EF82B110F5CE5F4516BA7E6510C3A43AF1B67451EEE7126FBB8482DD5D%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D%5Cd5743%5Cu376857436%5C1918.427_o5.jpg&w=640",
       "source": "https://www.clevelandart.org/art/1918.427",
       "credit": "The Cleveland Museum of Art；Gift of John L. Severance，1918.427（館頁未列個別攝影者）",
       "caption": "《Floral-shaped Cup with Incised Chrysanthemum Design》（1100 至 1200 年代，高麗青瓷）｜作品館藏照；杯口有一處金色補痕。",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "id": "daily-2026-12-27-pro-harvest-label-labor",
+      "case": "《The Harvesters》（1565）｜作品全圖；比較左側田間勞動和右側樹下休息。",
+      "rights": "Official-source image preview; reuse rights not established",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435809/794356/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/435809",
+      "credit": "Pieter Bruegel the Elder／The Metropolitan Museum of Art",
+      "caption": "《The Harvesters》（1565）｜作品全圖；比較左側田間勞動和右側樹下休息。",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "id": "daily-2026-12-27-think-david-historical-distance",
+      "case": "《The Death of Socrates》（1787）｜作品全圖；可比對床尾人物與中央人物的安排。",
+      "rights": "Official-source image preview; reuse rights not established",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436105/1692908/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/436105",
+      "credit": "Jacques Louis David／The Metropolitan Museum of Art",
+      "caption": "《The Death of Socrates》（1787）｜作品全圖；可比對床尾人物與中央人物的安排。",
       "checkedAt": "2026-12-27"
     }
   ]
