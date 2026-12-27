@@ -8497,5 +8497,252 @@
       ],
       "reading": "醒目的主館有助建立展覽地圖，但觀眾可能將主館視為全部。可在出口提供以步行時間標示的短程支線，讓跨點參觀更可預期。"
     }
+  },
+  {
+    "svg": "hangarbicocca-factory-halls",
+    "kind": "工業再生",
+    "t": "米蘭 HangarBicocca｜火車工廠與三座展廳",
+    "sub": "義大利米蘭",
+    "data": "前 Breda 工業設施曾生產鐵路車輛，現由 Shed、Navate、Cubo 三個空間承接展覽。",
+    "move": "用既有廠房尺度分配作品，讓轉場可辨。",
+    "take": "畫三座展廳的入口與跨度，為大件和小件各選一處試展。",
+    "beats": [
+      "抵達廠區",
+      "辨入口",
+      "進 Shed",
+      "轉 Navate 或 Cubo",
+      "返回前場"
+    ],
+    "link": "https://pirellihangarbicocca.org/en/history-of-the-building/",
+    "src": "Pirelli HangarBicocca",
+    "date": "2026-12-28",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Milano_-_HangarBicocca_-_2024-09-30_00-30-11_004.jpg",
+    "alt": "HangarBicocca 廠區的入口空間",
+    "credit": "KiwiMilano｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Milano_-_HangarBicocca_-_2024-09-30_00-30-11_004.jpg",
+    "system": {
+      "form": [
+        "廠區入口",
+        "Shed",
+        "Navate",
+        "Cubo"
+      ],
+      "route": [
+        "前場辨位",
+        "展廳分流",
+        "回入口"
+      ],
+      "perception": [
+        "外部天光",
+        "門口明暗",
+        "展廳焦點"
+      ],
+      "reading": "不同跨距可分配尺度差異大的作品，轉場若缺少共同標記，觀眾容易漏掉側翼。可保留一條能回到入口的清楚路線，在分岔前提示展廳。"
+    }
+  },
+  {
+    "svg": "leeds-hall-of-steel",
+    "kind": "展示設計",
+    "t": "里茲皇家軍械博物館｜鋼鐵大廳的垂直陳列",
+    "sub": "英國里茲",
+    "data": "鋼鐵大廳是館舍的空間核心，部分軍械沿樓梯井牆面排列。",
+    "move": "把樓梯上的連續視點用於辨認陳列規律。",
+    "take": "以樓梯剖面標出總覽、局部觀察與停讀點，保留平台通行。",
+    "beats": [
+      "進樓梯井",
+      "仰看排列",
+      "沿梯上行",
+      "平台側看",
+      "回望下層"
+    ],
+    "link": "https://royalarmouries.org/leeds/galleries-and-displays/hall-of-steel",
+    "src": "Royal Armouries",
+    "date": "2026-12-28",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hall_of_steel_royal_armouries.JPG",
+    "alt": "鋼鐵大廳樓梯井沿牆陳列的軍械",
+    "credit": "Geni｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Hall_of_steel_royal_armouries.JPG",
+    "system": {
+      "form": [
+        "樓梯井",
+        "展牆",
+        "平台"
+      ],
+      "route": [
+        "地面仰望",
+        "沿階移動",
+        "平台回視"
+      ],
+      "perception": [
+        "遠距輪廓",
+        "局部構件",
+        "跨層總覽"
+      ],
+      "reading": "垂直排列讓觀眾先讀到重複節奏，單件細節容易被數量淹沒。可將少數對照件與說明配置在較寬的平台側邊。"
+    }
+  },
+  {
+    "svg": "batalha-unfinished-chapels",
+    "kind": "歷史建築",
+    "t": "巴塔利亞修道院｜未完成禮拜堂的露天中心",
+    "sub": "葡萄牙巴塔利亞",
+    "data": "修道院為紀念 1385 年阿爾茹巴羅塔戰役而建，未完成禮拜堂保留雕刻石構與敞開的上部。",
+    "move": "以門洞與露天中心對照已建和未完成的部分。",
+    "take": "畫中心及周邊的仰視剖面，標出遮蔭處與石雕停看點。",
+    "beats": [
+      "接近入口",
+      "穿過石門",
+      "進露天中心",
+      "移向側龕",
+      "回望開口"
+    ],
+    "link": "https://whc.unesco.org/en/list/264",
+    "src": "UNESCO 世界遺產中心",
+    "date": "2026-12-28",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Mosteiro_da_Batalha_Unfinished_Chapels.jpg",
+    "alt": "巴塔利亞修道院未完成禮拜堂的石構",
+    "credit": "Jaimrsilva｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mosteiro_da_Batalha_Unfinished_Chapels.jpg",
+    "system": {
+      "form": [
+        "雕刻門洞",
+        "露天中心",
+        "周緣禮拜空間"
+      ],
+      "route": [
+        "過門",
+        "抬頭",
+        "靠邊停看"
+      ],
+      "perception": [
+        "門洞陰影",
+        "天空亮面",
+        "石雕紋理"
+      ],
+      "reading": "敞開的上部讓日光直接勾勒石構輪廓，但強烈背光會減少細部辨識。可把遠望與雕刻近讀安排在兩個角度。"
+    }
+  },
+  {
+    "svg": "frankfurt-judengasse-ruins",
+    "kind": "地下光庭",
+    "t": "法蘭克福猶太巷博物館｜街面下的遺構照明",
+    "sub": "德國法蘭克福",
+    "data": "博物館以原猶太巷五棟房屋遺構為核心，從遺址和物件解讀居民日常。",
+    "move": "在地下層用照明區分行走表面與遺構。",
+    "take": "用低位光和斜射光各做一次樣段，比較地面邊界與石牆可讀性。",
+    "beats": [
+      "從街面抵達",
+      "轉入展層",
+      "辨認遺構高差",
+      "停讀房間",
+      "回到地面"
+    ],
+    "link": "https://www.juedischesmuseum.de/en/visit/museum-judengasse/",
+    "src": "Jüdisches Museum Frankfurt",
+    "date": "2026-12-28",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Blick_ins_Museum_Judengasse_mit_den_Ruinen_des_ersten_j%C3%BCdischen_Ghettos_Europas.jpg",
+    "alt": "法蘭克福猶太巷博物館室內的房屋遺構",
+    "credit": "Norbert Miguletz（Frankfurt）｜CC BY 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Blick_ins_Museum_Judengasse_mit_den_Ruinen_des_ersten_j%C3%BCdischen_Ghettos_Europas.jpg",
+    "system": {
+      "form": [
+        "街面",
+        "地下展層",
+        "房屋遺構"
+      ],
+      "route": [
+        "入口轉場",
+        "沿遺構行走",
+        "停讀回望"
+      ],
+      "perception": [
+        "通行照明",
+        "牆面斜光",
+        "石砌紋理"
+      ],
+      "reading": "地下場域可控制光線，讓相近色調的石砌層次更容易辨讀。若遺構照明同時是通行光，陰影會模糊路面邊界，可分開調整兩組照明。"
+    }
+  },
+  {
+    "svg": "stuttgart-kunstmuseum-glass-collection",
+    "kind": "光線與典藏",
+    "t": "斯圖加特藝術博物館｜玻璃立方與地下典藏",
+    "sub": "德國斯圖加特",
+    "data": "館舍以玻璃立方量體面對城市廣場，大部分展覽面積在地下舊隧道。館藏包括奧托・迪克斯作品。",
+    "move": "把玻璃立方當作辨向標記，分開配置展間的照明。",
+    "take": "比較玻璃外緣、入口與地下展間的亮度，測試看清展籤所需的適應段。",
+    "beats": [
+      "由廣場接近",
+      "辨識立方量體",
+      "進館下行",
+      "進入典藏展室",
+      "返回玻璃外緣"
+    ],
+    "link": "https://www.stuttgart.de/en/tourismus/sehenswuerdigkeiten/kunstmuseum",
+    "src": "斯圖加特市政府",
+    "date": "2026-12-28",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/Kunstmuseum_Stuttgart.jpg",
+    "alt": "斯圖加特藝術博物館臨廣場的玻璃外殼",
+    "credit": "Jaimrsilva｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kunstmuseum_Stuttgart.jpg",
+    "system": {
+      "form": [
+        "城市廣場",
+        "玻璃外殼",
+        "地下展廳"
+      ],
+      "route": [
+        "進館定位",
+        "下行",
+        "停讀藏品"
+      ],
+      "perception": [
+        "立面反光",
+        "門檻過渡",
+        "展件照明"
+      ],
+      "reading": "玻璃外殼讓館舍容易從城市中辨認，外界亮度與地下展室的落差則可能拖慢展籤閱讀。可在展廳入口安排中間亮度，並以展件需求決定局部光。"
+    }
+  },
+  {
+    "svg": "braunschweig-lichtparcours-okerhochhaus",
+    "kind": "地方藝術祭",
+    "t": "布倫瑞克燈光藝術節 2020｜Okerhochhaus 立面展點",
+    "sub": "德國布倫瑞克",
+    "data": "2020 年 Lichtparcours 的《Ekstase II》以大學塔樓立面作為投影面。照片呈現展點白天外觀。",
+    "move": "用高處立面標示展點，將停看與通過安排在不同位置。",
+    "take": "沿街找出兩個能看完整立面的站位，夜間確認轉角和可續行的方向。",
+    "beats": [
+      "走入街區",
+      "遠辨塔樓",
+      "移到停看點",
+      "沿街換角度",
+      "續往下一站"
+    ],
+    "link": "https://www.braunschweig.de/tourismus/touristinfo/prospekte/katalog/Programmheft.pdf#page=3",
+    "src": "布倫瑞克市 Lichtparcours 2020 節目冊",
+    "date": "2026-12-28",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/BS_TU_Okerhochhaus.JPG",
+    "alt": "布倫瑞克 Okerhochhaus 白天外觀，《Ekstase II》使用的立面",
+    "credit": "TeWeBs｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:BS_TU_Okerhochhaus.JPG",
+    "system": {
+      "form": [
+        "街道",
+        "塔樓立面",
+        "停看位置"
+      ],
+      "route": [
+        "沿街接近",
+        "側向停看",
+        "續行"
+      ],
+      "perception": [
+        "夜間背景",
+        "高處投影",
+        "街道出口"
+      ],
+      "reading": "塔樓把遠處觀眾聚向同一個展點，近距離仰角則可能截去畫面。可用兩個遠近站位分散停留，預留沿街步行線。"
+    }
   }
 ]
