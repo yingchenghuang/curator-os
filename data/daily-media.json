@@ -2,59 +2,17 @@
   "generatedAt": "2026-12-28",
   "items": [
     {
-      "id": "daily-2026-12-27-family-fuji-scale",
-      "case": "《Under the Wave off Kanagawa》（約 1830–32）｜作品全圖；從浪頭內側找遠處的富士山。",
+      "id": "daily-2026-12-28-access-test-choice",
+      "case": "當展覽說自己人人可進，策展團隊要怎麼測出觀眾能否自己選擇看、聽、讀或跳過，而不把「入口沒有階梯」當成無障礙已完成？",
       "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/45434/134438/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/45434",
-      "credit": "Katsushika Hokusai／The Metropolitan Museum of Art",
-      "caption": "《Under the Wave off Kanagawa》（約 1830–32）｜作品全圖；從浪頭內側找遠處的富士山。",
-      "checkedAt": "2026-12-27"
-    },
-    {
-      "id": "daily-2026-12-27-life-repair-visible-choice",
-      "case": "《Floral-shaped Cup with Incised Chrysanthemum Design》（1100 至 1200 年代，高麗青瓷）｜作品館藏照；杯口有一處金色補痕。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://www.clevelandart.org/_next/image?q=75&url=https%3A%2F%2Fpiction.clevelandart.org%2Fcma%2Fump.di%3Fe%3D63EF41EF82B110F5CE5F4516BA7E6510C3A43AF1B67451EEE7126FBB8482DD5D%26s%3D24247294%26se%3D116628280%26v%3D3%26f%3D%5Cd5743%5Cu376857436%5C1918.427_o5.jpg&w=640",
-      "source": "https://www.clevelandart.org/art/1918.427",
-      "credit": "The Cleveland Museum of Art；Gift of John L. Severance，1918.427（館頁未列個別攝影者）",
-      "caption": "《Floral-shaped Cup with Incised Chrysanthemum Design》（1100 至 1200 年代，高麗青瓷）｜作品館藏照；杯口有一處金色補痕。",
-      "checkedAt": "2026-12-27"
-    },
-    {
-      "id": "daily-2026-12-27-pro-harvest-label-labor",
-      "case": "《The Harvesters》（1565）｜作品全圖；比較左側田間勞動和右側樹下休息。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435809/794356/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/435809",
-      "credit": "Pieter Bruegel the Elder／The Metropolitan Museum of Art",
-      "caption": "《The Harvesters》（1565）｜作品全圖；比較左側田間勞動和右側樹下休息。",
-      "checkedAt": "2026-12-27"
-    },
-    {
-      "id": "daily-2026-12-27-think-david-historical-distance",
-      "case": "《The Death of Socrates》（1787）｜作品全圖；可比對床尾人物與中央人物的安排。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436105/1692908/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/436105",
-      "credit": "Jacques Louis David／The Metropolitan Museum of Art",
-      "caption": "《The Death of Socrates》（1787）｜作品全圖；可比對床尾人物與中央人物的安排。",
-      "checkedAt": "2026-12-27"
-    },
-    {
-      "id": "daily-2026-12-28-hagar-label-evidence",
-      "case": "Edmonia Lewis《Hagar》（1875）｜正面，雙手交握、足邊置水罐。",
-      "rights": "Smithsonian Open Access／CC0（官方館藏紀錄）",
-      "image": "https://ids.si.edu/ids/deliveryService?id=SAAM-1983.95.178_3-000001&max=960",
-      "source": "https://www.si.edu/object/hagar%3Asaam_1983.95.178",
-      "credit": "Edmonia Lewis／Smithsonian American Art Museum；Gift of Delta Sigma Theta Sorority, Inc.；1983.95.178",
-      "caption": "Edmonia Lewis《Hagar》（1875）｜正面，雙手交握、足邊置水罐。",
+      "image": "https://www.cooperhewitt.org/wp-content/uploads/2017/11/Screen-Shot-2017-11-27-at-12.57.14-PM.png",
+      "source": "https://www.cooperhewitt.org/2017/11/27/cooper-hewitt-presents-accessability-featuring-more-than-70-inclusive-designs/",
       "checkedAt": "2026-12-28"
     },
     {
       "id": "daily-2026-12-28-cassatt-child-eye-line",
       "case": "Mary Cassatt《Little Girl in a Blue Armchair》（1878）｜作品全圖；用來交換觀察女孩、小狗與周圍座椅的取景。",
-      "rights": "NGA Open Access／Public Domain",
+      "rights": "Official-source image preview; reuse rights not established",
       "image": "https://api.nga.gov/iiif/6dc9ca49-ea8c-4314-985a-ba2cfc3965cd/full/!800,800/0/default.jpg",
       "source": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
       "credit": "Mary Cassatt／National Gallery of Art, Washington, D.C.",
@@ -64,11 +22,29 @@
     {
       "id": "daily-2026-12-28-degas-unseen-setup",
       "case": "Edgar Degas《Woman Ironing》（約 1876 年動筆，約 1887 年完成）｜作品全圖；可對照雙手動作、布料與身後衣物。",
-      "rights": "NGA Open Access／Public Domain",
+      "rights": "Official-source image preview; reuse rights not established",
       "image": "https://api.nga.gov/iiif/05a612fd-23ad-4862-8ba2-84811c563c5a/full/!800,800/0/default.jpg",
       "source": "https://www.nga.gov/artworks/53532-woman-ironing",
       "credit": "Edgar Degas／National Gallery of Art, Washington, D.C.",
       "caption": "Edgar Degas《Woman Ironing》（約 1876 年動筆，約 1887 年完成）｜作品全圖；可對照雙手動作、布料與身後衣物。",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "daily-2026-12-28-editathon-evidence-gaps",
+      "case": "用公眾共編補上被忽略的女性科學史時，策展團隊如何記錄「新增了誰」與「誰仍缺可引用的資料」，避免只有資料本來就多的人被看見？",
+      "rights": "Official-source image preview; reuse rights not established",
+      "image": "https://library.si.edu/sites/default/files/100_women_web.png",
+      "source": "https://library.si.edu/event/wikipedia-and-women-science-edit-thon",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "daily-2026-12-28-hagar-label-evidence",
+      "case": "Edmonia Lewis《Hagar》（1875）｜正面，雙手交握、足邊置水罐。",
+      "rights": "Official-source image preview; reuse rights not established",
+      "image": "https://ids.si.edu/ids/deliveryService?id=SAAM-1983.95.178_3-000001&max=960",
+      "source": "https://www.si.edu/object/hagar%3Asaam_1983.95.178",
+      "credit": "Edmonia Lewis／Smithsonian American Art Museum；Gift of Delta Sigma Theta Sorority, Inc.；1983.95.178",
+      "caption": "Edmonia Lewis《Hagar》（1875）｜正面，雙手交握、足邊置水罐。",
       "checkedAt": "2026-12-28"
     }
   ]

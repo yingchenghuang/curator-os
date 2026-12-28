@@ -1,227 +1,5 @@
 [
   {
-    "id": "daily-2026-10-28-curator",
-    "daily": true,
-    "date": "2026-10-28",
-    "category": "專業策展人提問思考課題",
-    "lens": "證據分層與機構自我反身",
-    "source": "Walker Design Triennial: Beyond Materialism官方資料（查證截至2026-10-28）",
-    "title": "當設計三年展宣稱從物質消費轉向精神需求，策展如何證明作品真的改變了人與人的關係？",
-    "summary": "以作品的使用規則、參與權、維護成本與觀眾回饋檢驗「超越物質主義」的策展命題，避免讓精神性成為新的消費標語。",
-    "questions": [
-      "展覽中哪些作品真正讓觀眾採取行動？",
-      "策展文字裡的「精神需求」如何操作化？",
-      "共同參與的規則由誰決定？",
-      "哪一件作品可能只增加商品慾望？",
-      "哪些使用行為能被直接觀察？",
-      "作品的材料來源與維護由誰承擔？",
-      "展場允許不同意主題的觀眾留下意見嗎？",
-      "教育活動能否改變展覽的理解框架？",
-      "如果沒有訪客統計，還能收集什麼質性證據？",
-      "三個月後如何追蹤作品的社群效應？"
-    ],
-    "strategy": "建立設計影響四格表，將美學敘事與可觀察行為分開；為每件作品設定至少一個可反駁的效果指標。",
-    "task": "選三件展品，分別記錄其宣稱價值、可做的行動、誰能改變規則及一個可觀察指標；以300字提出反證。",
-    "training": "60分鐘：20分鐘讀官方策展文字、20分鐘對照作品使用方式、20分鐘重寫不依賴空泛「連結」語彙的展場標示。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "美國明尼亞波利斯",
-      "title": "Walker Design Triennial: Beyond Materialism",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "Walker Design Triennial《Beyond Materialism》展期為2026年10月17日至2027年2月14日，展出26位設計師或團體、來自13國的逾95件作品；官方提出設計從消費與利潤導向轉向社群、主體性與精神需求的命題。10月28日另舉辦面向K–12教師的免費教育活動，需報名。",
-      "references": [
-        {
-          "title": "Walker Art Center｜Walker Design Triennial: Beyond Materialism",
-          "publisher": "Walker Art Center",
-          "url": "https://www.walkerart.org/whats-on/walker-design-triennial-beyond-materialism/",
-          "accessedAt": "2026-10-29"
-        },
-        {
-          "title": "Walker Art Center｜延伸官方資料",
-          "publisher": "Walker Art Center",
-          "url": "https://www.walkerart.org/whats-on/evening-for-educators-walker-design-triennial/",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】Walker Design Triennial《Beyond Materialism》展期為2026年10月17日至2027年2月14日，展出26位設計師或團體、來自13國的逾95件作品；官方提出設計從消費與利潤導向轉向社群、主體性與精神需求的命題。10月28日另舉辦面向K–12教師的免費教育活動，需報名。\n【事實／推論界線】官方展覽論述與活動資訊可核對；實際觀眾關係變化、參與成效與長期社會影響尚無足夠證據。\n【待驗證假設】可共同改寫使用規則的設計，比僅具象徵性的社群語彙更能增加參與者的主體性。\n【底層需求】讓公共設計提供可驗證的社群連結與行動能力。\n【現實限制】展場時間有限、參與者差異大，機構不一定公開使用與維護資料。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：將每件作品套入「使用者／決策權／維護者／退出權」四格審查。\n【官方來源】[https://www.walkerart.org/whats-on/walker-design-triennial-beyond-materialism/；https://www.walkerart.org/whats-on/evening-for-educators-walker-design-triennial/](https://www.walkerart.org/whats-on/walker-design-triennial-beyond-materialism/%EF%BC%9Bhttps://www.walkerart.org/whats-on/evening-for-educators-walker-design-triennial/)"
-  },
-  {
-    "id": "daily-2026-10-28-family",
-    "daily": true,
-    "date": "2026-10-28",
-    "category": "親子觀展教育訓練",
-    "lens": "親子共學與開放提問",
-    "source": "Family Story Time: Spaces and Places官方資料（查證截至2026-10-28）",
-    "title": "親子從故事走進「空間與地方」的展廳時，成人如何讓孩子用身體與路徑建立自己的空間地圖？",
-    "summary": "把MoMA的故事、動作、形狀與展廳探索串成親子自主路徑，減少成人替孩子決定觀看順序。",
-    "questions": [
-      "孩子先記得故事中的哪種空間？",
-      "走進展廳後哪個形狀吸引他？",
-      "他選擇的第一站與成人相同嗎？",
-      "哪些轉彎由孩子主動提出？",
-      "如何用身體姿勢描述作品的大小？",
-      "聲音與光線是否影響停留？",
-      "孩子想回頭時是否允許改路？",
-      "成人講解幾次打斷了觀察？",
-      "路線圖可以只用符號不寫字嗎？",
-      "孩子最後能說出最想再訪的地方嗎？"
-    ],
-    "strategy": "讓孩子先選三個想停留的點，成人只記錄轉彎、聲音、材質與孩子的理由。",
-    "task": "在一個展廳畫出孩子選擇的三站路線，與成人預設路線疊圖，找出兩個差異。",
-    "training": "15分鐘讀故事與找形狀、15分鐘孩子帶路、10分鐘共同回畫路線；不以看完展覽為驗收標準。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "美國紐約",
-      "title": "Family Story Time: Spaces and Places",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "MoMA於2026年10月28日10:30至11:00舉行Family Story Time；10月主題為Spaces and Places，活動包含繪本、動作、材料與形狀探索，之後提供活動單讓家庭自行走訪展廳；建議2歲以上幼兒與成人同行，名額有限。",
-      "references": [
-        {
-          "title": "The Museum of Modern Art｜Family Story Time: Spaces and Places",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/events/11737",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】MoMA於2026年10月28日10:30至11:00舉行Family Story Time；10月主題為Spaces and Places，活動包含繪本、動作、材料與形狀探索，之後提供活動單讓家庭自行走訪展廳；建議2歲以上幼兒與成人同行，名額有限。\n【事實／推論界線】官方資料沒有指定每個家庭的行走路線、孩子選擇比例或學習成果；以下空間地圖為原創練習。\n【待驗證假設】讓孩子先選路徑與停留點，能提升其對空間的記憶與提問。\n【底層需求】建立兒童在展覽中的探索自主權。\n【現實限制】年齡差異、展廳安全、動線與疲勞會影響可行性。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：「選路／定點／回畫」三步驟可移植至任何博物館。\n【官方來源】[https://www.moma.org/calendar/events/11737](https://www.moma.org/calendar/events/11737)"
-  },
-  {
-    "id": "daily-2026-10-28-life",
-    "daily": true,
-    "date": "2026-10-28",
-    "category": "人生策展課題",
-    "lens": "生活策展與注意力配置",
-    "source": "Nocturnes官方資料（查證截至2026-10-28）",
-    "title": "當夜晚同時帶來平靜與不安，你如何用觀看與聲音紀錄自己的感受，而不急著替情緒命名？",
-    "summary": "借用《Nocturnes》攝影、音樂與低照度展場的多感官方法，練習辨認情緒隨環境改變的條件。",
-    "questions": [
-      "夜色讓你首先注意到什麼？",
-      "哪一個聲音改變了對空間的判斷？",
-      "光線變暗是否必然使你緊張？",
-      "哪些感受來自記憶而非眼前景象？",
-      "有什麼細節原本被白天的節奏掩蓋？",
-      "如果把畫面配樂拿掉，感受會怎麼變？",
-      "你能否容許矛盾情緒同時存在？",
-      "安全與好奇之間如何劃定界線？",
-      "隔天再看記錄時有何差異？",
-      "哪一種感官觀察能成為未來創作素材？"
-    ],
-    "strategy": "用夜間感官日誌，把外在刺激、身體反應、故事聯想分開，隔天再重新閱讀。",
-    "task": "選安全熟悉的夜間場所停留10分鐘，記三種聲音、兩種光線變化、一項身體反應，隔天比較記錄。",
-    "training": "10分鐘觀察、5分鐘寫三欄、5分鐘將情緒形容詞改成可辨識的身體或環境線索。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "美國華盛頓特區",
-      "title": "Nocturnes",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "美國國家藝廊《Nocturnes》展期2026年7月23日至2027年1月31日，呈現八位攝影家的夜間影像，搭配委託音樂與特殊燈光；官方邀請觀眾以故事、詩或反思回應。",
-      "references": [
-        {
-          "title": "National Gallery of Art｜Nocturnes",
-          "publisher": "National Gallery of Art",
-          "url": "https://www.nga.gov/exhibitions/nocturnes",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】美國國家藝廊《Nocturnes》展期2026年7月23日至2027年1月31日，呈現八位攝影家的夜間影像，搭配委託音樂與特殊燈光；官方邀請觀眾以故事、詩或反思回應。\n【事實／推論界線】展覽提供感官經驗與創作邀請，但未宣稱具醫療效果；情緒變化屬個人記錄與原創練習。\n【待驗證假設】分開記錄聲音、光線與身體反應，可減少以單一詞語概括複雜情緒。\n【底層需求】發展對環境與內在狀態的精確覺察。\n【現實限制】個人安全、夜間可及性與不同感官敏感度。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：以「場景／感官／反應」三欄建立可回看日誌。\n【官方來源】[https://www.nga.gov/exhibitions/nocturnes](https://www.nga.gov/exhibitions/nocturnes)"
-  },
-  {
-    "id": "daily-2026-10-28-participation",
-    "daily": true,
-    "date": "2026-10-28",
-    "category": "國際民眾參與策展實作",
-    "lens": "參與權力與可驗證影響",
-    "source": "Prime Time Film Screening: Moonstruck官方資料（查證截至2026-10-28）",
-    "title": "當美術館為65歲以上觀眾安排電影與映後對話，參與品質如何超越出席人數與年齡標籤？",
-    "summary": "檢視高齡友善放映的參與設計，從時間、無障礙、對話主導權與記憶差異建立可評估的公共教育模型。",
-    "questions": [
-      "為何設定65歲以上的觀眾範圍？",
-      "免費與需登記如何同時影響可近性？",
-      "交通與場次時間會排除哪些人？",
-      "映後誰先發言，主持人如何分配時間？",
-      "不願談個人家庭經驗者如何參與？",
-      "字幕與聽覺協助有哪些需求？",
-      "電影中的家庭敘事是否可能引起相反回憶？",
-      "觀眾的回應如何影響下次選片？",
-      "活動如何避免把高齡者當成單一群體？",
-      "成功指標應如何包含沉默與退出權？"
-    ],
-    "strategy": "將放映活動拆成抵達、觀看、回應與後續回饋四階段，逐項設計選擇權。",
-    "task": "設計一場20人、60分鐘的高齡觀影對話，提出兩種非口語回饋方法及一項成效觀察表。",
-    "training": "模擬三種參與者：願意分享、需要較長回應時間、只想觀看；檢查主持規則是否同等尊重。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "美國紐約",
-      "title": "Prime Time Film Screening: Moonstruck",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "MoMA於2026年10月28日13:00安排Prime Time電影《Moonstruck》放映，面向65歲以上訪客，免費但需登記或回覆；官方說明放映後有交流對話，影片被納入家庭關係主題系列。",
-      "references": [
-        {
-          "title": "The Museum of Modern Art｜Prime Time Film Screening: Moonstruck",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/events/11762",
-          "accessedAt": "2026-10-29"
-        },
-        {
-          "title": "The Museum of Modern Art｜延伸官方資料",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/programs/63",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】MoMA於2026年10月28日13:00安排Prime Time電影《Moonstruck》放映，面向65歲以上訪客，免費但需登記或回覆；官方說明放映後有交流對話，影片被納入家庭關係主題系列。\n【事實／推論界線】可核對放映日期、對象、報名與對話形式；公開頁面無法證明參與者實際感受、對話比例或活動成效。\n【待驗證假設】允許不同生活經驗改寫討論問題，比單向映後講座更能支持高齡觀眾的文化主體性。\n【底層需求】讓不同年齡的觀眾擁有可安全表達與被聽見的空間。\n【現實限制】名額、交通、聽覺、語速及映後時間可能限制參與。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：用「進場門檻／發言機會／回饋用途」三項評估活動。\n【官方來源】[https://www.moma.org/calendar/events/11762；https://www.moma.org/calendar/programs/63](https://www.moma.org/calendar/events/11762%EF%BC%9Bhttps://www.moma.org/calendar/programs/63)"
-  },
-  {
-    "id": "daily-2026-10-28-thinking",
-    "daily": true,
-    "date": "2026-10-28",
-    "category": "策展思考訓練",
-    "lens": "觀察、比較與策展判斷",
-    "source": "Sketchbook Club: Cecilia Beaux’s Sita and Sarita官方資料（查證截至2026-10-28）",
-    "title": "當肖像中的黑貓看向觀眾，策展分析如何分辨畫面構圖、觀看心理與後加的神祕敘事？",
-    "summary": "從 Cecilia Beaux 的《Sita and Sarita》出發，把可見的姿勢、視線、光線與物件關係和觀眾的心理投射分開記錄。",
-    "questions": [
-      "貓的眼神與人物視線指向何處？",
-      "光源落在人物與貓的哪些部分？",
-      "哪個物件最先吸引視線，為什麼？",
-      "畫面是否真的提供故事發生的時間？",
-      "「神祕」一詞能由哪項形式證據支持？",
-      "衣料與姿勢傳達哪些可以描述的差異？",
-      "描摹時自己省略了哪些元素？",
-      "如果去掉黑貓，作品的重心如何改變？",
-      "作品標題如何影響先入為主的閱讀？",
-      "什麼外部資料才能驗證畫家與模特的關係？"
-    ],
-    "strategy": "建立三欄圖像證據卡，先記錄構圖與視線，再提出互相競爭的解釋。",
-    "task": "觀察《Sita and Sarita》5分鐘，列出八項可見細節、三個相反敘事與兩項需查證的藝術史資訊。",
-    "training": "30分鐘限時素描，再用10分鐘對照自己畫出的細節與原圖；刪去沒有視覺證據的心理形容詞。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "美國華盛頓特區／線上",
-      "title": "Sketchbook Club: Cecilia Beaux’s Sita and Sarita",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "美國國家藝廊於2026年10月28日19:00至19:30安排線上Sketchbook Club，以Cecilia Beaux的《Sita and Sarita》為靈感畫黑貓；官方指出活動只需紙筆，面向不同年齡家庭。",
-      "references": [
-        {
-          "title": "National Gallery of Art｜Sketchbook Club: Cecilia Beaux’s Sita and Sarita",
-          "publisher": "National Gallery of Art",
-          "url": "https://www.nga.gov/calendar/sketchbook-club/sketchbook-club-cecilia-beauxs-sita-and-sarita",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】美國國家藝廊於2026年10月28日19:00至19:30安排線上Sketchbook Club，以Cecilia Beaux的《Sita and Sarita》為靈感畫黑貓；官方指出活動只需紙筆，面向不同年齡家庭。\n【事實／推論界線】作品中的黑貓、人物與視線可由館方圖像及文字核對；「神祕」「孤獨」等情緒判讀是觀者推論，活動未宣稱此種心理結論。\n【待驗證假設】將觀察與聯想分欄，能提高策展圖像論述的可檢驗性。\n【底層需求】形成不依賴權威標籤的視覺分析能力。\n【現實限制】線上觀看受影像解析度、色差與螢幕限制。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：用「看到／推測／仍待查」三欄快速整理任何藝術圖像。\n【官方來源】[https://www.nga.gov/calendar/sketchbook-club/sketchbook-club-cecilia-beauxs-sita-and-sarita](https://www.nga.gov/calendar/sketchbook-club/sketchbook-club-cecilia-beauxs-sita-and-sarita)"
-  },
-  {
     "id": "daily-2026-10-29-curator",
     "daily": true,
     "date": "2026-10-29",
@@ -15353,5 +15131,295 @@
         "answer": "不能。館方解讀柏拉圖在畫中指向敘事來源，而非目擊者。"
       }
     ]
+  },
+  {
+    "id": "daily-2026-12-28-access-test-choice",
+    "date": "2026-12-28",
+    "category": "專業策展人課題",
+    "coreCategory": "展覽設計",
+    "lens": "無障礙展示、選擇權與到場測試",
+    "source": "Cooper Hewitt｜Access+Ability",
+    "title": "當展覽說自己人人可進，策展團隊要怎麼測出觀眾能否自己選擇看、聽、讀或跳過，而不把「入口沒有階梯」當成無障礙已完成？",
+    "summary": "以《Access+Ability》為案例，把無障礙從設施清單轉成觀眾實際能完成的選擇。",
+    "sourceFact": "Cooper Hewitt 的《Access+Ability》於 2017 年 12 月 15 日至 2018 年 9 月 3 日展出，收錄超過 70 項設計。館方以由不同能力者參與或為其發展的設計為主軸。",
+    "coreHypothesis": "把同一重點提供兩種能獨立使用的入口，比只增加一張總說明牌更能保住觀眾的選擇權。",
+    "underlyingNeed": "觀眾想自己決定怎麼理解作品，以及何時停下或離開。",
+    "realConstraints": "形式不是越多越好；必須有空間、維護與實際使用者回饋。不以蒙眼或模擬身心障礙代替當事人的經驗。",
+    "leverage": "做一張『想做的動作／可用路徑／是否需請人幫忙』測試表。",
+    "strategy": "挑一個展件，以文字與另一種媒介各做一個可獨立使用的入口；訂出同一個理解目標，再用不同路徑試做。",
+    "task": "拿手邊一件作品，做一張 60 字展籤與一份 30 秒口述稿。請兩人各選一種方式，一分鐘後用自己的話重述重點，並標記需不需要別人幫忙。",
+    "training": "下一輪委託有相關使用經驗且同意參與的人試走，記下需開口求助的節點；先修一個節點後再測。",
+    "questions": [
+      "觀眾進門後想完成的第一個動作是什麼？",
+      "有哪一步必須開口求助？",
+      "兩種入口各傳達了同一重點嗎？",
+      "是否能不看手機就開始？",
+      "哪些資訊只有聲音或顏色承載？",
+      "觀眾能選擇略過又回來嗎？",
+      "誰尚未被邀請試用？",
+      "添加媒介會產生什麼維護責任？",
+      "如何檢查不是只測到熟悉博物館的人？",
+      "哪個實測結果會讓你打掉原本的入口？"
+    ],
+    "caseStudy": "【官方案例】Cooper Hewitt 的《Access+Ability》於 2017 年 12 月 15 日至 2018 年 9 月 3 日展出，收錄超過 70 項設計。館方以由不同能力者參與或為其發展的設計為主軸。\n【策展推論】把同一重點提供兩種能獨立使用的入口，比只增加一張總說明牌更能保住觀眾的選擇權。\n【原創實作】拿手邊一件作品，做一張 60 字展籤與一份 30 秒口述稿。請兩人各選一種方式，一分鐘後用自己的話重述重點，並標記需不需要別人幫忙。",
+    "statusAsOf": "2026-12-28",
+    "latestUpdate": "2026-12-28 回查官方來源；此為查核日期，不代表案例在當日有新進展。",
+    "references": [
+      "https://www.cooperhewitt.org/channel/access-ability/",
+      "https://www.cooperhewitt.org/2017/11/27/cooper-hewitt-presents-accessability-featuring-more-than-70-inclusive-designs/"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://www.cooperhewitt.org/channel/access-ability/",
+        "originalUrl": "https://www.cooperhewitt.org/wp-content/uploads/2017/12/IMG_0160-copy.jpg",
+        "caption": "Access+Ability 官方展覽頁首圖，拍攝多件展出物件。",
+        "verified": "2026-12-28",
+        "reason": "圖片未嵌入：展場照片與展件圖未見逐張開放重用標示，保留官方圖文頁。"
+      }
+    ],
+    "roundtable": "觀察｜先想清楚要完成的動作。\n張力｜更多媒介不必然等於更多選擇。\n關係｜把設計者與使用者的回饋放在同一張表。\n想像｜重畫一條無需求助的路線。",
+    "quiz": [
+      {
+        "question": "哪個較能證明改善：新增語音設備，還是觀眾能自主重述同一重點？",
+        "answer": "後者是較直接的行為證據；設備是手段。"
+      }
+    ],
+    "rawText": "【來源事實】Cooper Hewitt 的《Access+Ability》於 2017 年 12 月 15 日至 2018 年 9 月 3 日展出，收錄超過 70 項設計。館方以由不同能力者參與或為其發展的設計為主軸。\n【待驗證推論】把同一重點提供兩種能獨立使用的入口，比只增加一張總說明牌更能保住觀眾的選擇權。\n【原創實作】拿手邊一件作品，做一張 60 字展籤與一份 30 秒口述稿。請兩人各選一種方式，一分鐘後用自己的話重述重點，並標記需不需要別人幫忙。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-28-cassatt-child-eye-line",
+    "date": "2026-12-28",
+    "category": "親子觀展訓練",
+    "coreCategory": "教育與參與",
+    "lens": "孩子的取景、視線高度與姿勢",
+    "source": "National Gallery of Art｜Mary Cassatt, Little Girl in a Blue Armchair",
+    "title": "看卡薩特《藍色扶手椅上的小女孩》時，大人和孩子能不能各選一個先看的角落，再用椅子、人物和小狗的位置找出為什麼你們看見的是不同的房間？",
+    "summary": "用兩張取景框比較親子視線，讓孩子先決定從哪裡進入畫面。",
+    "sourceFact": "美國國家藝廊把卡薩特《Little Girl in a Blue Armchair》定年為 1878 年；畫面包含坐在藍色扶手椅上的女孩、小狗和其他座椅，館方圖像標示公有領域。",
+    "coreHypothesis": "先問孩子看哪裡，再請他用位置線索說明，比先說『請看小女孩』更容易聽見孩子自己的觀看方式。",
+    "underlyingNeed": "孩子要有選擇起點的權利，大人也需要能分享不同看法而不把它變成標準答案。",
+    "realConstraints": "紙框不能碰展品；不要求孩子蹲下，可用手指、畫線或換位置描述。",
+    "leverage": "用『先看哪裡／哪個形狀吸引我／換框後改了什麼』卡片做親子交換。",
+    "strategy": "先分開看，再互換紙框；用空間位置而不是『應該怎麼坐』解讀姿勢。",
+    "task": "大人和孩子各用手指比一個紙框大小的角落，說出框內哪兩樣東西相鄰，再互換取景，找一樣原先沒看到的東西。",
+    "training": "換到另一張人物畫，由孩子發第一個問題；記下成人補充前後各自看到了什麼。",
+    "questions": [
+      "你最先看到誰或什麼？",
+      "哪張椅子看起來離你最近？",
+      "小狗在女孩哪一邊？",
+      "如果只看地面，能猜出房間形狀嗎？",
+      "有哪件東西被椅子擋住？",
+      "框外哪個細節會改變你的猜測？",
+      "大人和孩子的起點不一樣，有什麼好處？",
+      "如果讓小狗選，第一眼可能看向哪裡？",
+      "姿勢能證明女孩心裡在想什麼嗎？",
+      "交換取景框後，你會保留或改掉哪一句描述？"
+    ],
+    "caseStudy": "【官方案例】美國國家藝廊把卡薩特《Little Girl in a Blue Armchair》定年為 1878 年；畫面包含坐在藍色扶手椅上的女孩、小狗和其他座椅，館方圖像標示公有領域。\n【策展推論】先問孩子看哪裡，再請他用位置線索說明，比先說『請看小女孩』更容易聽見孩子自己的觀看方式。\n【原創實作】大人和孩子各用手指比一個紙框大小的角落，說出框內哪兩樣東西相鄰，再互換取景，找一樣原先沒看到的東西。",
+    "statusAsOf": "2026-12-28",
+    "latestUpdate": "2026-12-28 回查官方來源；此為查核日期，不代表案例在當日有新進展。",
+    "references": [
+      "https://www.nga.gov/artworks/61368-little-girl-blue-armchair"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/6dc9ca49-ea8c-4314-985a-ba2cfc3965cd/full/!800,800/0/default.jpg",
+        "caption": "Mary Cassatt《Little Girl in a Blue Armchair》（1878）｜作品全圖；用來交換觀察女孩、小狗與周圍座椅的取景。",
+        "credit": "Mary Cassatt／National Gallery of Art, Washington, D.C.",
+        "rights": "NGA Open Access／Public Domain",
+        "source": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+        "verified": "2026-12-28"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜畫下我們看到的第一角。\n張力｜最顯眼不等於最重要。\n關係｜用相鄰與遮擋比較兩種讀法。\n想像｜讓小狗想像中也選一個框。",
+    "quiz": [
+      {
+        "question": "畫中女生坐得很放鬆，能證明她不禮貌嗎？",
+        "answer": "不能；先區分可見的姿勢與觀者加上的評價。"
+      }
+    ],
+    "rawText": "【來源事實】美國國家藝廊把卡薩特《Little Girl in a Blue Armchair》定年為 1878 年；畫面包含坐在藍色扶手椅上的女孩、小狗和其他座椅，館方圖像標示公有領域。\n【待驗證推論】先問孩子看哪裡，再請他用位置線索說明，比先說『請看小女孩』更容易聽見孩子自己的觀看方式。\n【原創實作】大人和孩子各用手指比一個紙框大小的角落，說出框內哪兩樣東西相鄰，再互換取景，找一樣原先沒看到的東西。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-28-degas-unseen-setup",
+    "date": "2026-12-28",
+    "category": "人生策展課題",
+    "coreCategory": "人生策展",
+    "lens": "不易被看見的工時與交接",
+    "source": "National Gallery of Art｜Edgar Degas, Woman Ironing",
+    "title": "當我們只記錄完成的作品，怎麼替準備、清理和交接這些不顯眼的工作留下位置，才不會把公平誤當成每個人交出一樣多的成品？",
+    "summary": "以竇加畫裡的工作動作為觀察起點，做一張準備、製作、收尾都能被看見的排程。",
+    "sourceFact": "美國國家藝廊將竇加《Woman Ironing》標為約 1876 年動筆、約 1887 年完成，畫中人物站在桌邊熨衣，旁邊有懸掛的衣物。用它反思今日分工是原創延伸，並非這件作品的歷史結論。",
+    "coreHypothesis": "先把準備、收尾與交接時間記下來，再分工，比只算成品件數更能解釋一週為何超時。",
+    "underlyingNeed": "需要讓一向沒算進工時的工作有人承認、有人接手，也讓時間預估更真實。",
+    "realConstraints": "不要把估時變成監控個人；用團隊自願分享的流程資料，保留照顧與休息時間。",
+    "leverage": "使用『準備／製作／收尾／交接』四欄時間卡和一個可輪替項目。",
+    "strategy": "選一件例行工作，把全過程按四欄估時；一週只挑一項低風險的收尾工作改由另一人輪值或簡化。",
+    "task": "拿今天一件小工作，把準備、製作、收尾、交接各寫出一個動作並估分鐘。圈出你平常不算的那一段，先把它排進下一次行程。",
+    "training": "記一次實際耗時和一個交接失誤；看改動是否減少重工，而非只比較誰做最多。",
+    "questions": [
+      "完成品看不到哪一段準備？",
+      "誰通常會補最後一步？",
+      "照顧工具時間被排進去了嗎？",
+      "哪段最常被估短？",
+      "現在的分工把什麼留到下班後？",
+      "有哪一步可以省去而不是換人負擔？",
+      "交接訊息最少要含什麼？",
+      "公平是工時相等、負擔相當，還是機會相同？",
+      "哪些記錄不要留個人姓名？",
+      "一週後什麼變化才值得保留新做法？"
+    ],
+    "caseStudy": "【官方案例】美國國家藝廊將竇加《Woman Ironing》標為約 1876 年動筆、約 1887 年完成，畫中人物站在桌邊熨衣，旁邊有懸掛的衣物。用它反思今日分工是原創延伸，並非這件作品的歷史結論。\n【策展推論】先把準備、收尾與交接時間記下來，再分工，比只算成品件數更能解釋一週為何超時。\n【原創實作】拿今天一件小工作，把準備、製作、收尾、交接各寫出一個動作並估分鐘。圈出你平常不算的那一段，先把它排進下一次行程。",
+    "statusAsOf": "2026-12-28",
+    "latestUpdate": "2026-12-28 回查官方來源；此為查核日期，不代表案例在當日有新進展。",
+    "references": [
+      "https://www.nga.gov/artworks/53532-woman-ironing"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/05a612fd-23ad-4862-8ba2-84811c563c5a/full/!800,800/0/default.jpg",
+        "caption": "Edgar Degas《Woman Ironing》（約 1876 年動筆，約 1887 年完成）｜作品全圖；可對照雙手動作、布料與身後衣物。",
+        "credit": "Edgar Degas／National Gallery of Art, Washington, D.C.",
+        "rights": "NGA Open Access／Public Domain",
+        "source": "https://www.nga.gov/artworks/53532-woman-ironing",
+        "verified": "2026-12-28"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜先看到人物的兩手分別在做什麼。\n張力｜容易數的產出不等於全部工作。\n關係｜把前手與後手的時間一起算進去。\n想像｜畫一張沒有無名收尾者的排程。",
+    "quiz": [
+      {
+        "question": "件數一樣就能判斷負荷相同嗎？",
+        "answer": "不能；應一起看準備、收尾、交接、實際耗時及必要休息。"
+      }
+    ],
+    "rawText": "【來源事實】美國國家藝廊將竇加《Woman Ironing》標為約 1876 年動筆、約 1887 年完成，畫中人物站在桌邊熨衣，旁邊有懸掛的衣物。用它反思今日分工是原創延伸，並非這件作品的歷史結論。\n【待驗證推論】先把準備、收尾與交接時間記下來，再分工，比只算成品件數更能解釋一週為何超時。\n【原創實作】拿今天一件小工作，把準備、製作、收尾、交接各寫出一個動作並估分鐘。圈出你平常不算的那一段，先把它排進下一次行程。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-28-editathon-evidence-gaps",
+    "date": "2026-12-28",
+    "category": "國際民眾參與實作",
+    "coreCategory": "教育與參與",
+    "lens": "公眾共編、史料偏差與成果評估",
+    "source": "Smithsonian Libraries and Archives｜Wikipedia and Women in Science Edit-a-thon",
+    "title": "用公眾共編補上被忽略的女性科學史時，策展團隊如何記錄「新增了誰」與「誰仍缺可引用的資料」，避免只有資料本來就多的人被看見？",
+    "summary": "以史密森尼維基共編為例，把可完成的條目編修和未被解決的史料缺口分開驗收。",
+    "sourceFact": "史密森尼圖書館與檔案館和美國女性歷史倡議在 2022 年 1 月 20 日舉行女性科學史維基共編。活動公告說明，參與者可學習編修，並以檔案研究辨認出的女性科學史人物為素材。",
+    "coreHypothesis": "同時公布編修成果及仍缺證據的人物清單，比只公布完成數更能看出檔案本身的偏向。",
+    "underlyingNeed": "志工要有可完成的貢獻，讀者也要能追查資料如何進入公共敘事。",
+    "realConstraints": "史料不足不能靠推測補上；便於搜尋的舊報紙和機構檔案也可能偏重特定群體。",
+    "leverage": "用『候選人物／現有來源／已做的編修／待查線索』記錄編修與後續研究。",
+    "strategy": "模擬兩路分工：一組編修可佐證的條目，另一組建立欠來源的研究卡，成果離場前互相覆核。",
+    "task": "在同一主題挑兩位公開人物：一位來源豐富、一位資料稀少。各列一項可引用的事實與一個待查問題，請他人測試能否找回原始來源。",
+    "training": "一週後檢查欠來源的人物找到了什麼新文獻；用新增的證據與尚未解決的缺口兩欄驗收，不以條目數定成敗。",
+    "questions": [
+      "共有多少人進了候選清單？",
+      "誰符合收錄條件卻仍缺來源？",
+      "一項主張可被查證的最低要求是什麼？",
+      "哪個來源只重複了另一項來源？",
+      "姓名或機構歸屬有沒有歧義？",
+      "新手能作哪些低門檻貢獻？",
+      "誰處理引文錯配？",
+      "要如何記錄沒找到資料而不是沒貢獻？",
+      "編修後誰依資料所示能被找到？",
+      "下一輪應先找文獻還是先增活動人數？"
+    ],
+    "caseStudy": "【官方案例】史密森尼圖書館與檔案館和美國女性歷史倡議在 2022 年 1 月 20 日舉行女性科學史維基共編。活動公告說明，參與者可學習編修，並以檔案研究辨認出的女性科學史人物為素材。\n【策展推論】同時公布編修成果及仍缺證據的人物清單，比只公布完成數更能看出檔案本身的偏向。\n【原創實作】在同一主題挑兩位公開人物：一位來源豐富、一位資料稀少。各列一項可引用的事實與一個待查問題，請他人測試能否找回原始來源。",
+    "statusAsOf": "2026-12-28",
+    "latestUpdate": "2026-12-28 回查官方來源；此為查核日期，不代表案例在當日有新進展。",
+    "references": [
+      "https://womenshistory.si.edu/blog/100-women-science-smithsonian-history",
+      "https://library.si.edu/event/wikipedia-and-women-science-edit-thon",
+      "https://www.si.edu/object/wikipedia-edit-thon-100-women-science-smithsonian%3Ayt_LdRERws7wlk"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://womenshistory.si.edu/blog/100-women-science-smithsonian-history",
+        "caption": "專案文章附 Ursula Marvin 約 1978–82 年南極考察照，為計畫人物檔案，不是共編現場。",
+        "credit": "Smithsonian Institution Archives；Acc. 19-001，SIA2021-003906",
+        "verified": "2026-12-28",
+        "reason": "圖片未嵌入：未找到能確認重用權的同場活動照片；官方文章的人物檔案照片亦未查得逐件開放重用標示。"
+      }
+    ],
+    "roundtable": "觀察｜不只數編輯，還數查不到的項目。\n張力｜能查到不等於歷史上比較重要。\n關係｜讓查證者接得住新手的紀錄。\n想像｜把沒有答案的項目變成下一輪研究。",
+    "quiz": [
+      {
+        "question": "無可引用資料時，該先寫摘要還是記研究線索？",
+        "answer": "先記待查線索。不得把猜想寫成可引用的履歷。"
+      }
+    ],
+    "rawText": "【來源事實】史密森尼圖書館與檔案館和美國女性歷史倡議在 2022 年 1 月 20 日舉行女性科學史維基共編。活動公告說明，參與者可學習編修，並以檔案研究辨認出的女性科學史人物為素材。\n【待驗證推論】同時公布編修成果及仍缺證據的人物清單，比只公布完成數更能看出檔案本身的偏向。\n【原創實作】在同一主題挑兩位公開人物：一位來源豐富、一位資料稀少。各列一項可引用的事實與一個待查問題，請他人測試能否找回原始來源。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-28-hagar-label-evidence",
+    "date": "2026-12-28",
+    "category": "策展思考訓練",
+    "coreCategory": "倫理與權力",
+    "lens": "藝術家生平、作品主題與館方詮釋",
+    "source": "Smithsonian American Art Museum｜Edmonia Lewis, Hagar",
+    "title": "為艾德蒙妮亞・路易斯的《夏甲》寫展籤時，怎麼同時交代雕像的敘事、館方提出的歷史連結與藝術家的創作，而不把她的身分當成解釋作品的唯一答案？",
+    "summary": "用三種證據層次寫展籤，區分雕像可見細節、館方解讀與策展人的開放問題。",
+    "sourceFact": "史密森尼美國藝術博物館將路易斯的大理石雕像《Hagar》定年為 1875 年；館方將它與美國內戰後的歷史脈絡、十九世紀非裔美國女性處境連結。這是館方闡釋，不等於藝術家本人第一人稱證詞。",
+    "coreHypothesis": "用清楚的歸屬動詞標記館方解讀，能讓觀眾看見歷史脈絡又不誤認作品只有一解。",
+    "underlyingNeed": "觀眾需要知道展籤中誰在說話、哪一項資訊如何被支持。",
+    "realConstraints": "勿推測藝術家私人動機；試讀人數少只能用來修稿，不代表所有觀眾。",
+    "leverage": "把展籤拆成『可見線索／清楚歸屬的詮釋／還可追問』三層。",
+    "strategy": "先寫不含作者生平的作品描述，再補一項有署名的館方解讀，最後留下開放問題。",
+    "task": "把展籤縮成三句：一句只寫手勢或姿態，一句用「館方提出」帶入歷史脈絡，最後一句讓讀者提出自己的觀察。",
+    "training": "請試讀者各圈出一句事實與一句詮釋；如果分不出來，把「顯然」「必定」改成能交代證據的動詞。",
+    "questions": [
+      "你能指出哪一個手勢？",
+      "雕像的材質與造成年份由哪裡查到？",
+      "館方如何把題材放進歷史脈絡？",
+      "哪一句是館方的詮釋？",
+      "哪一句還沒有資料支持？",
+      "身分資訊出現在第一句會改變什麼？",
+      "拿掉身分資訊又可能漏掉什麼？",
+      "展籤是否把一位藝術家變成整群人的代言者？",
+      "另一種合理讀法會從哪個細節開始？",
+      "如何知道讀者沒有把館方讀法聽成作者自述？"
+    ],
+    "caseStudy": "【官方案例】史密森尼美國藝術博物館將路易斯的大理石雕像《Hagar》定年為 1875 年；館方將它與美國內戰後的歷史脈絡、十九世紀非裔美國女性處境連結。這是館方闡釋，不等於藝術家本人第一人稱證詞。\n【策展推論】用清楚的歸屬動詞標記館方解讀，能讓觀眾看見歷史脈絡又不誤認作品只有一解。\n【原創實作】把展籤縮成三句：一句只寫手勢或姿態，一句用「館方提出」帶入歷史脈絡，最後一句讓讀者提出自己的觀察。",
+    "statusAsOf": "2026-12-28",
+    "latestUpdate": "2026-12-28 回查官方來源；此為查核日期，不代表案例在當日有新進展。",
+    "references": [
+      "https://americanart.si.edu/artwork/hagar-14627",
+      "https://www.si.edu/object/hagar%3Asaam_1983.95.178"
+    ],
+    "photos": [
+      {
+        "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1983.95.178_3-000001&max=960",
+        "caption": "Edmonia Lewis《Hagar》（1875）｜正面，雙手交握、足邊置水罐。",
+        "credit": "Edmonia Lewis／Smithsonian American Art Museum；Gift of Delta Sigma Theta Sorority, Inc.；1983.95.178",
+        "rights": "Smithsonian Open Access／CC0（官方館藏紀錄）",
+        "source": "https://www.si.edu/object/hagar%3Asaam_1983.95.178",
+        "verified": "2026-12-28"
+      },
+      {
+        "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-1983.95.178_4-000001&max=960",
+        "caption": "Edmonia Lewis《Hagar》（1875）｜斜側面，比較肩臂、衣褶與足旁水罐的相對位置。",
+        "credit": "Edmonia Lewis／Smithsonian American Art Museum；Gift of Delta Sigma Theta Sorority, Inc.；1983.95.178",
+        "rights": "Smithsonian Open Access／CC0（官方館藏紀錄）",
+        "source": "https://www.si.edu/object/hagar%3Asaam_1983.95.178",
+        "verified": "2026-12-28"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜從可指認的手勢和材料出發。\n張力｜歷史脈絡重要，但不是唯一讀法。\n關係｜分清館方、藝術家與讀者。\n想像｜試寫沒有替作者發言的第二種展籤。",
+    "quiz": [
+      {
+        "question": "『館方將雕像與內戰後脈絡連結』是作者原話嗎？",
+        "answer": "不是；那是須具名的館方詮釋。"
+      }
+    ],
+    "rawText": "【來源事實】史密森尼美國藝術博物館將路易斯的大理石雕像《Hagar》定年為 1875 年；館方將它與美國內戰後的歷史脈絡、十九世紀非裔美國女性處境連結。這是館方闡釋，不等於藝術家本人第一人稱證詞。\n【待驗證推論】用清楚的歸屬動詞標記館方解讀，能讓觀眾看見歷史脈絡又不誤認作品只有一解。\n【原創實作】把展籤縮成三句：一句只寫手勢或姿態，一句用「館方提出」帶入歷史脈絡，最後一句讓讀者提出自己的觀察。",
+    "daily": true
   }
 ]
