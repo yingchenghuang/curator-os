@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "items": [
     {
       "id": "daily-2026-12-28-access-test-choice",
@@ -46,6 +46,46 @@
       "credit": "Edmonia Lewis／Smithsonian American Art Museum；Gift of Delta Sigma Theta Sorority, Inc.；1983.95.178",
       "caption": "Edmonia Lewis《Hagar》（1875）｜正面，雙手交握、足邊置水罐。",
       "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "daily-2026-12-29-pro-plaza-pilot-counterfactual",
+      "case": "百老匯時報廣場步行試辦（2009）｜臨時綠椅上的停留活動，可與通行範圍分開觀察。",
+      "rights": "攝影者釋出至公有領域；未改圖",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Tsq_green_chairs_jeh.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tsq_green_chairs_jeh.jpg",
+      "credit": "Jim.henderson／Wikimedia Commons",
+      "caption": "百老匯時報廣場步行試辦（2009）｜臨時綠椅上的停留活動，可與通行範圍分開觀察。",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "daily-2026-12-29-thinking-plinth-site-swap",
+      "case": "殷卡・修尼巴瑞《Nelson’s Ship in a Bottle》｜格林威治國家海事博物館永久設置照片，非 2010 年廣場現場。",
+      "rights": "CC BY 2.0（照片）；未改圖",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Nelson%27s_Ship_in_a_Bottle_-_National_Maritime_Museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Ship_in_a_Bottle_-_National_Maritime_Museum.jpg",
+      "credit": "Elliott Brown／Wikimedia Commons；作品：Yinka Shonibare",
+      "caption": "殷卡・修尼巴瑞《Nelson’s Ship in a Bottle》｜格林威治國家海事博物館永久設置照片，非 2010 年廣場現場。",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "daily-2026-12-29-family-relief-edge-faces",
+      "case": "《肖與第 54 團紀念浮雕》｜波士頓公園銅像版本；觀察騎馬軍官與中央兩側的步行士兵。",
+      "rights": "NPS 機關攝影，原頁未附版權標記",
+      "image": "https://www.nps.gov/articles/000/images/Shaw-Teuten2.jpg?autorotate=false&maxwidth=1300",
+      "source": "https://www.nps.gov/articles/000/shaw-memorial-moments.htm",
+      "credit": "NPS Photo／Teuten；雕塑：Augustus Saint-Gaudens",
+      "caption": "《肖與第 54 團紀念浮雕》｜波士頓公園銅像版本；觀察騎馬軍官與中央兩側的步行士兵。",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "daily-2026-12-29-life-one-image-context",
+      "case": "Dorothea Lange《Migrant Mother》系列（1936）｜代表照片修整版；用於辨識取景集中在人物、淡化周圍環境的效果。",
+      "rights": "館方系列指南：無已知使用限制",
+      "image": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29516v.jpg",
+      "source": "https://www.loc.gov/item/2017762891/",
+      "credit": "Dorothea Lange／Library of Congress, Prints & Photographs Division",
+      "caption": "Dorothea Lange《Migrant Mother》系列（1936）｜代表照片修整版；用於辨識取景集中在人物、淡化周圍環境的效果。",
+      "checkedAt": "2026-12-29"
     }
   ]
 }
