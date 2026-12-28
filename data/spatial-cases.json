@@ -8744,5 +8744,251 @@
       ],
       "reading": "塔樓把遠處觀眾聚向同一個展點，近距離仰角則可能截去畫面。可用兩個遠近站位分散停留，預留沿街步行線。"
     }
+  },
+  {
+    "svg": "coal-drops-yard-roof",
+    "kind": "工業再生",
+    "t": "倫敦 Coal Drops Yard｜煤倉與抬升屋頂",
+    "sub": "英國倫敦",
+    "data": "Heatherwick Studio 改造兩排舊煤炭轉運建築，抬升部分屋頂並在高處連接兩翼。",
+    "move": "把兩排建物之間的空地留作辨向與分流。",
+    "take": "疊畫地面與上層路線，標記能同時看見兩翼入口的位置。",
+    "beats": [
+      "街道接近",
+      "抵達院落",
+      "辨認兩翼",
+      "上層跨接",
+      "回望院落"
+    ],
+    "link": "https://heatherwick.com/project/coal-drops-yard/",
+    "src": "Heatherwick Studio",
+    "date": "2026-12-29",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/03/Coal_Drops_Yard_%2850193171592%29.jpg",
+    "alt": "國王十字區 Coal Drops Yard 再生場域",
+    "credit": "Alex Liivet｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Coal_Drops_Yard_%2850193171592%29.jpg",
+    "system": {
+      "form": [
+        "煤倉雙翼",
+        "中間院落",
+        "上層接點"
+      ],
+      "route": [
+        "入院",
+        "分流",
+        "跨接"
+      ],
+      "perception": [
+        "磚牆輪廓",
+        "屋頂交會",
+        "跨院視線"
+      ],
+      "reading": "抬升屋頂把兩翼的接點變成遠處可辨的地標，但上層通行入口仍可能從院內被遮住。可在分流前保留共同視點，再用短指標提示上行位置。"
+    }
+  },
+  {
+    "svg": "seattle-mopop-sky-church",
+    "kind": "展示設計",
+    "t": "西雅圖流行文化博物館｜Sky Church 的集體觀看",
+    "sub": "美國西雅圖",
+    "data": "館方將 Sky Church 作為可集會的影音活動空間，館舍由 Frank Gehry 設計。照片記錄博物館外部。",
+    "move": "把集體觀看的正面區與可自由進出的側邊路線分開。",
+    "take": "在同一張平面畫出聲畫焦點、坐姿視線和跨場行走線，試走進出。",
+    "beats": [
+      "抵達館舍",
+      "尋找活動入口",
+      "辨識主畫面",
+      "側邊停留",
+      "回到展區"
+    ],
+    "link": "https://www.mopop.org/book-the-venue",
+    "src": "Museum of Pop Culture",
+    "date": "2026-12-29",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/97/Museum_of_Pop_Culture_Seattle_Washington1.jpg",
+    "alt": "西雅圖流行文化博物館外觀",
+    "credit": "Burley Packwood｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Museum_of_Pop_Culture_Seattle_Washington1.jpg",
+    "system": {
+      "form": [
+        "館舍外殼",
+        "活動大廳",
+        "影音主面"
+      ],
+      "route": [
+        "入場",
+        "側向分流",
+        "停看"
+      ],
+      "perception": [
+        "外部色彩",
+        "室內亮度過渡",
+        "主畫面"
+      ],
+      "reading": "主畫面集中注意力，也會讓晚到的觀眾穿過觀看區。可保留側向進出帶，從坐姿與站姿測試兩股人流是否互擋。"
+    }
+  },
+  {
+    "svg": "la-tourette-slope-and-windows",
+    "kind": "歷史建築",
+    "t": "拉圖雷特修道院｜坡地剖面與下層窗面",
+    "sub": "法國埃沃",
+    "data": "勒・柯比意的修道院依坡地安排修士居住、學習與禮拜空間，照片呈現下層廚區窗面及後設遮陽。",
+    "move": "在剖面上對照地形、共用層與個人空間。",
+    "take": "從坡上、坡下各取一個視點，記錄能讀出的樓層關係與遮擋。",
+    "beats": [
+      "坡上接近",
+      "辨識入口層",
+      "沿共用走道",
+      "比較窗面",
+      "回看坡地"
+    ],
+    "link": "https://www.fondationlecorbusier.fr/en/work-architecture/achievements-sainte-marie-de-la-tourette-monastery-eveux-france-1953-1960/",
+    "src": "Fondation Le Corbusier",
+    "date": "2026-12-29",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/23/Sainte-Marie_de_la_Tourette%2C_Untergeschoss._2.jpg",
+    "alt": "拉圖雷特修道院下層廚區窗面與遮陽",
+    "credit": "Peter Christian Riemann｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Sainte-Marie_de_la_Tourette%2C_Untergeschoss._2.jpg",
+    "system": {
+      "form": [
+        "坡地",
+        "下層共用空間",
+        "上層住室"
+      ],
+      "route": [
+        "坡上進入",
+        "沿廊行走",
+        "回看落差"
+      ],
+      "perception": [
+        "坡地遠景",
+        "遮陽窗面",
+        "室內光"
+      ],
+      "reading": "坡地使各層與地面關係沿途改變，單張立面容易讀錯哪一層接地。可用兩處視點配對同一張剖面，說明坡度如何改變樓層與採光。"
+    }
+  },
+  {
+    "svg": "mleiha-sunken-tomb-court",
+    "kind": "地下光庭",
+    "t": "姆萊哈考古中心｜露天遺構與高差觀看",
+    "sub": "阿聯沙迦",
+    "data": "考古中心鄰接圓形墓葬遺構，館舍坡道可通向屋面並俯看墓葬格局。",
+    "move": "利用高差與露天光辨認遺構，將俯看與近讀安排在不同站位。",
+    "take": "畫一張坡道、墓環與遺構的剖面，測試陰影下是否仍能分辨構造邊界。",
+    "beats": [
+      "抵達考古中心",
+      "辨認圓形遺址",
+      "沿坡道上行",
+      "俯看遺構",
+      "回到展室"
+    ],
+    "link": "https://culturalmap.gov.ae/en/facilities/mleiha-archaeological-site",
+    "src": "阿聯國家文化地圖",
+    "date": "2026-12-29",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/76/Mleiha_museum.jpg",
+    "alt": "姆萊哈考古中心和圓形墓葬遺構",
+    "credit": "Angela Manthorpe｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mleiha_museum.jpg",
+    "system": {
+      "form": [
+        "館舍坡道",
+        "露天墓環",
+        "下方遺構"
+      ],
+      "route": [
+        "入口",
+        "坡道上行",
+        "俯視回館"
+      ],
+      "perception": [
+        "天光",
+        "石牆陰影",
+        "平面輪廓"
+      ],
+      "reading": "俯看能讓墓環的平面關係一次呈現，正午與斜陽則會改變石牆陰影。可保留一組近距觀察資料，補足高處無法辨讀的細節。"
+    }
+  },
+  {
+    "svg": "langen-foundation-glass-and-collection",
+    "kind": "光線與典藏",
+    "t": "諾伊斯朗根基金會｜玻璃外層與典藏觀看",
+    "sub": "德國諾伊斯",
+    "data": "安藤忠雄為朗根基金會設計館舍，以玻璃、混凝土與景觀構成觀展環境。",
+    "move": "把看景的光和閱讀作品的光分開測試。",
+    "take": "從玻璃邊緣到展間畫照度與反射測點，分兩個時段比較。",
+    "beats": [
+      "走過園地",
+      "接近玻璃外殼",
+      "沿交界移動",
+      "進展間細讀",
+      "回望景觀"
+    ],
+    "link": "https://langenfoundation.de/en/about/history",
+    "src": "Langen Foundation",
+    "date": "2026-12-29",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Langen_Foundation_Neuss_01.jpg",
+    "alt": "朗根基金會玻璃與混凝土館舍外觀",
+    "credit": "Perlblau｜CC BY-SA 2.0 DE｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Langen_Foundation_Neuss_01.jpg",
+    "system": {
+      "form": [
+        "園地",
+        "玻璃外層",
+        "混凝土展體"
+      ],
+      "route": [
+        "外部接近",
+        "過渡",
+        "進展室"
+      ],
+      "perception": [
+        "景觀天光",
+        "玻璃反射",
+        "作品焦點"
+      ],
+      "reading": "玻璃維持與外部的視覺連續，反射也可能蓋過細部。可把停看景觀的位置留在過渡區，再依媒材設定進入展室後的照明。"
+    }
+  },
+  {
+    "svg": "lyon-biennale-fagor-2022",
+    "kind": "地方藝術祭",
+    "t": "里昂雙年展 2022｜Fagor 舊廠的展點分流",
+    "sub": "法國里昂",
+    "data": "2022 年里昂當代藝術雙年展以 Fagor 舊廠為展點之一。照片記錄該屆活動的舊廠場域。",
+    "move": "將大跨廠房的分區與街區展點一起編入導覽。",
+    "take": "實走從街道、入口到第一個展示區的路線，量出可折返的短線。",
+    "beats": [
+      "抵達街區",
+      "辨識廠房",
+      "進主入口",
+      "選擇展段",
+      "回街換點"
+    ],
+    "link": "https://www.labiennaledelyon.com/files/303aab07/pk_biennale_de_lyon2022_sept_gb_bd.pdf#page=106",
+    "src": "Biennale de Lyon",
+    "date": "2026-12-29",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/95/Lyon_7e_-_Rue_Challemel-Lacour_-_Anciennes_usines_Fagor-Brandt_-_Biennale_d%27art_contemporain_2022_%2803%29.jpg",
+    "alt": "2022 里昂雙年展 Fagor 舊廠現場",
+    "credit": "Romainbehar｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Rue_Challemel-Lacour_-_Anciennes_usines_Fagor-Brandt_-_Biennale_d%27art_contemporain_2022_%2803%29.jpg",
+    "system": {
+      "form": [
+        "街道",
+        "工廠入口",
+        "廠內展段"
+      ],
+      "route": [
+        "街區抵達",
+        "廠內分流",
+        "回街"
+      ],
+      "perception": [
+        "遠距廠房",
+        "入口提示",
+        "展區焦點"
+      ],
+      "reading": "廠房尺度可承接大件，長距離也會讓初訪者低估步行時間。可在入口標出短線、可折返位置與下一個城市展點。"
+    }
   }
 ]
