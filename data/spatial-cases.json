@@ -8990,5 +8990,258 @@
       ],
       "reading": "廠房尺度可承接大件，長距離也會讓初訪者低估步行時間。可在入口標出短線、可折返位置與下一個城市展點。"
     }
+  },
+  {
+    "svg": "glasgow-tramway-depot",
+    "kind": "工業再生",
+    "t": "格拉斯哥 Tramway｜電車舊廠的展演分流",
+    "sub": "英國格拉斯哥",
+    "data": "原電車設施改為當代藝術與表演場館。",
+    "move": "工業場館可容納尺度不同的作品，但同時開演會把兩股人流集中到門口。",
+    "take": "把等候區後退，從街面實測兩條入場線。",
+    "beats": [
+      "街道接近",
+      "辨入口",
+      "前場分流",
+      "進展演廳",
+      "回街"
+    ],
+    "link": "https://www.tramway.org/tramways-history/",
+    "src": "Tramway",
+    "date": "2026-12-30",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e4/25_Albert_Drive%2C_Tramway_Theatre%2C_Glasgow.jpg",
+    "alt": "Tramway 場館街面入口",
+    "credit": "Stinglehammer｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:25_Albert_Drive%2C_Tramway_Theatre%2C_Glasgow.jpg",
+    "system": {
+      "form": [
+        "街道入口",
+        "前場",
+        "展演廳"
+      ],
+      "route": [
+        "街道接近",
+        "前場分流",
+        "進展演廳",
+        "回街"
+      ],
+      "perception": [
+        "街面天光",
+        "入口提示",
+        "室內焦點"
+      ],
+      "reading": "工業場館可容納尺度不同的作品，但同時開演會把兩股人流集中到門口。把等候區後退，從街面實測兩條入場線。"
+    }
+  },
+  {
+    "svg": "portsmouth-mary-rose-gallery",
+    "kind": "展示設計",
+    "t": "瑪麗玫瑰博物館｜船體與出土器物",
+    "sub": "英國樸次茅斯",
+    "data": "館舍展示都鐸軍艦瑪麗玫瑰號船體及出土器物。",
+    "move": "船體提供尺度，小件與船上原位置的關係容易中斷。",
+    "take": "選三件器物，在標籤上用同一張剖面定位。",
+    "beats": [
+      "抵達",
+      "讀背景",
+      "看船體",
+      "讀出土件",
+      "回看整體"
+    ],
+    "link": "https://maryrose.org/discover/highlights/",
+    "src": "Mary Rose Museum",
+    "date": "2026-12-30",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gallery_in_the_Mary_Rose_Museum.jpg",
+    "alt": "瑪麗玫瑰博物館展廳實景",
+    "credit": "Tim Sheerman-Chase｜CC BY 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Gallery_in_the_Mary_Rose_Museum.jpg",
+    "system": {
+      "form": [
+        "船體展廳",
+        "器物展區",
+        "觀察點"
+      ],
+      "route": [
+        "抵達",
+        "看船體",
+        "讀出土件",
+        "回看整體"
+      ],
+      "perception": [
+        "船體輪廓",
+        "木構細節",
+        "近距器物"
+      ],
+      "reading": "船體提供尺度，小件與船上原位置的關係容易中斷。選三件器物，在標籤上用同一張剖面定位。"
+    }
+  },
+  {
+    "svg": "monreale-cathedral-mosaics",
+    "kind": "歷史建築",
+    "t": "蒙雷阿萊主教座堂｜柱列與馬賽克",
+    "sub": "義大利蒙雷阿萊",
+    "data": "主教座堂為阿拉伯諾曼世界遺產系列的一部分，內部有馬賽克裝飾。",
+    "move": "柱列讓視線集中在後殿，斜視時也會遮住部分壁面。",
+    "take": "畫中軸與側廊兩張仰視草圖，將停看點移出主通道。",
+    "beats": [
+      "跨入中殿",
+      "沿柱列行走",
+      "辨後殿",
+      "移至側廊",
+      "回望"
+    ],
+    "link": "https://whc.unesco.org/en/list/1487/",
+    "src": "UNESCO 世界遺產中心",
+    "date": "2026-12-30",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Cathedral_%28Monreale%29_-_Inside_2.JPG",
+    "alt": "蒙雷阿萊主教座堂室內",
+    "credit": "Kamares｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Cathedral_%28Monreale%29_-_Inside_2.JPG",
+    "system": {
+      "form": [
+        "中殿",
+        "柱列",
+        "側廊",
+        "後殿"
+      ],
+      "route": [
+        "跨入中殿",
+        "辨後殿",
+        "移至側廊",
+        "回望"
+      ],
+      "perception": [
+        "長軸視線",
+        "後殿圖像",
+        "近距馬賽克"
+      ],
+      "reading": "柱列讓視線集中在後殿，斜視時也會遮住部分壁面。畫中軸與側廊兩張仰視草圖，將停看點移出主通道。"
+    }
+  },
+  {
+    "svg": "paris-catacombs-light-transition",
+    "kind": "地下光庭",
+    "t": "巴黎地下墓穴｜舊採石廊的光線轉場",
+    "sub": "法國巴黎",
+    "data": "地下墓穴沿舊採石場通道設置，此案聚焦地下廊道的人工照明。",
+    "move": "狹廊把觀看與通行疊在一起，駐足容易中斷後方人流。",
+    "take": "在較寬處設閱讀點，另外測試轉角與踏階的通行照明。",
+    "beats": [
+      "街面入場",
+      "循階下行",
+      "適應低照度",
+      "沿廊停看",
+      "上行離場"
+    ],
+    "link": "https://catacombes.paris.fr/en",
+    "src": "Catacombes de Paris",
+    "date": "2026-12-30",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Catacombes_de_Paris_%2822267893139%29.jpg",
+    "alt": "巴黎地下墓穴通道實景",
+    "credit": "Jorge Láscar｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Catacombes_de_Paris_%2822267893139%29.jpg",
+    "system": {
+      "form": [
+        "街面",
+        "下降段",
+        "採石廊"
+      ],
+      "route": [
+        "街面入場",
+        "適應低照度",
+        "沿廊停看",
+        "上行離場"
+      ],
+      "perception": [
+        "地面天光",
+        "低照度過渡",
+        "石面局部光"
+      ],
+      "reading": "狹廊把觀看與通行疊在一起，駐足容易中斷後方人流。在較寬處設閱讀點，另外測試轉角與踏階的通行照明。"
+    }
+  },
+  {
+    "svg": "blenheim-state-rooms-collection-light",
+    "kind": "光線與典藏",
+    "t": "布倫海姆宮｜國事廳的館藏照明",
+    "sub": "英國伍德斯托克",
+    "data": "宮殿國事廳展示館藏與室內陳設，照明設計方為部分畫作提供 LED 畫燈。",
+    "move": "畫燈能凸顯作品，反光也可能剛好落在主要視點。",
+    "take": "從窗側與入口比較玻璃光斑，再微調畫燈角度。",
+    "beats": [
+      "抵達宮殿",
+      "跨入國事廳",
+      "沿邊行走",
+      "停看作品",
+      "轉入下一室"
+    ],
+    "link": "https://www.blenheimpalace.com/visitus/what-to-do/palace-state-rooms.html",
+    "src": "Blenheim Palace；照明參考 TM Lighting",
+    "date": "2026-12-30",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Third_State_Room%2C_Blenheim_Palace.jpg",
+    "alt": "第三國事廳桌面陳設細節",
+    "credit": "Manisha Mishra｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Third_State_Room%2C_Blenheim_Palace.jpg",
+    "system": {
+      "form": [
+        "國事廳",
+        "畫牆",
+        "室內陳設"
+      ],
+      "route": [
+        "抵達宮殿",
+        "沿邊行走",
+        "停看作品",
+        "轉入下一室"
+      ],
+      "perception": [
+        "窗側亮度",
+        "畫燈焦點",
+        "展件反射"
+      ],
+      "reading": "畫燈能凸顯作品，反光也可能剛好落在主要視點。從窗側與入口比較玻璃光斑，再微調畫燈角度。"
+    }
+  },
+  {
+    "svg": "liverpool-biennial-tobacco-warehouse",
+    "kind": "地方藝術祭",
+    "t": "利物浦雙年展 2023｜菸草倉庫與碼頭展線",
+    "sub": "英國利物浦",
+    "data": "2023 年利物浦雙年展以 Stanley Dock 舊菸草倉庫為展點之一。",
+    "move": "倉庫量體遠處易辨，沿岸行走仍可能找不到可進的門。",
+    "take": "在第一個轉角標出入口方向、剩餘距離與折返點。",
+    "beats": [
+      "進碼頭區",
+      "遠認倉庫",
+      "尋找展口",
+      "停留觀展",
+      "折返或續行"
+    ],
+    "link": "https://www.biennial.com/venue/tobacco-warehouse/",
+    "src": "Liverpool Biennial",
+    "date": "2026-12-30",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/44/Tobacco_Warehouse_-_geograph.org.uk_-_8088165.jpg",
+    "alt": "利物浦菸草倉庫場址外觀",
+    "credit": "Arthur C Harris｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Tobacco_Warehouse_-_geograph.org.uk_-_8088165.jpg",
+    "system": {
+      "form": [
+        "碼頭水岸",
+        "倉庫量體",
+        "展覽入口"
+      ],
+      "route": [
+        "進碼頭區",
+        "尋找展口",
+        "停留觀展",
+        "折返或續行"
+      ],
+      "perception": [
+        "水岸遠景",
+        "磚牆輪廓",
+        "入口提示"
+      ],
+      "reading": "倉庫量體遠處易辨，沿岸行走仍可能找不到可進的門。在第一個轉角標出入口方向、剩餘距離與折返點。"
+    }
   }
 ]
