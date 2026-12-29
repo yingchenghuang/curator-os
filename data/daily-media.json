@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-29T20:09:45Z",
   "items": [
     {
       "id": "daily-2026-12-29-family-relief-edge-faces",
@@ -48,6 +48,46 @@
       "credit": "Elliott Brown／Wikimedia Commons；作品：Yinka Shonibare",
       "caption": "殷卡・修尼巴瑞《Nelson’s Ship in a Bottle》｜格林威治國家海事博物館永久設置照片，非 2010 年廣場現場。",
       "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "daily-2026-12-30-pro-ticket-access-window",
+      "case": "1851 年萬國工業博覽會｜Asprey 大燭臺，觀察金屬造型如何把桌上用品呈現為展品。",
+      "rights": "The Met 館藏標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/834055/1915216/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/834055",
+      "credit": "Asprey；數位圖像：The Metropolitan Museum of Art",
+      "caption": "1851 年萬國工業博覽會｜Asprey 大燭臺，觀察金屬造型如何把桌上用品呈現為展品。",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "daily-2026-12-30-thinking-repeat-design-authorship",
+      "case": "威廉・莫里斯《Trellis》｜館藏主圖，觀察枝蔓與藍松鴉如何共有一格重複單元。",
+      "rights": "The Met 館藏標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/384020/1298856/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/384020",
+      "credit": "William Morris；藍松鴉圖案：Philip Webb；數位圖像：The Metropolitan Museum of Art",
+      "caption": "威廉・莫里斯《Trellis》｜館藏主圖，觀察枝蔓與藍松鴉如何共有一格重複單元。",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "daily-2026-12-30-family-bouquet-two-labels",
+      "case": "克拉拉・彼得斯《一束花》｜留意垂下的花、石臺上的簽名，以及花葉的小缺口。",
+      "rights": "The Met 館藏標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/827660/1989968/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/827660",
+      "credit": "Clara Peeters；數位圖像：The Metropolitan Museum of Art",
+      "caption": "克拉拉・彼得斯《一束花》｜留意垂下的花、石臺上的簽名，以及花葉的小缺口。",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "daily-2026-12-30-life-protect-unfinished-work",
+      "case": "喬治・秀拉《大碗島的星期日下午》習作｜這是 The Met 館藏的最後習作，不是芝加哥所藏成畫。",
+      "rights": "The Met 館藏標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437658/802352/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/437658",
+      "credit": "Georges Seurat；數位圖像：The Metropolitan Museum of Art",
+      "caption": "喬治・秀拉《大碗島的星期日下午》習作｜這是 The Met 館藏的最後習作，不是芝加哥所藏成畫。",
+      "checkedAt": "2026-12-30"
     }
   ]
 }
