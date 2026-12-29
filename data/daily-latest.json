@@ -1,227 +1,5 @@
 [
   {
-    "id": "daily-2026-10-29-curator",
-    "daily": true,
-    "date": "2026-10-29",
-    "category": "專業策展人提問思考課題",
-    "lens": "證據分層與機構自我反身",
-    "source": "Back and Forth: Rozeal., Titian, Cezanne官方資料（查證截至2026-10-29）",
-    "title": "四幅相隔數百年的繪畫被放在一起時，策展如何區分形式巧合、藝術史影響與當代重新詮釋？",
-    "summary": "以Rozeal.、提香與塞尚的四幅畫作訓練跨時代策展比較，建立「看起來相似」與「有史料證據的影響」的清楚界線。",
-    "questions": [
-      "四件畫作的共同構圖是什麼？",
-      "人物視線和身體位置有何差異？",
-      "哪些相似可能源自廣泛的繪畫慣例？",
-      "畫家是否曾接觸彼此作品，有何證據？",
-      "年代差距如何影響「影響」的可能性？",
-      "展場順序是否暗示了單向傳承？",
-      "不同文化脈絡的符號能否直接對等？",
-      "哪一項官方說明主動限制了因果推論？",
-      "觀眾能否提出與策展不同的比較路徑？",
-      "如果刪除藝術家姓名，形式分析還成立嗎？"
-    ],
-    "strategy": "先只比較構圖與視線，再逐件查證年代、傳播渠道與藝術家接觸資料，明示未知。",
-    "task": "挑選兩組跨時代作品，各寫一段100字形式比較及一段100字證據限制，最後重寫一個展覽標題。",
-    "training": "60分鐘：20分鐘盲看四畫、20分鐘查來源與時間線、20分鐘將因果語句改為可被證明的陳述。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "美國華盛頓特區",
-      "title": "Back and Forth: Rozeal., Titian, Cezanne",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "美國國家藝廊《Back and Forth》展期為2025年4月26日至2027年1月3日，將Rozeal.、Titian與Cezanne的四件畫作並置。官方明確指出，畫作具有視覺相似性，卻不能因此推定Rozeal.作畫時想著Titian，或Cezanne作畫時想著Titian的特定作品。",
-      "references": [
-        {
-          "title": "National Gallery of Art｜Back and Forth: Rozeal., Titian, Cezanne",
-          "publisher": "National Gallery of Art",
-          "url": "https://www.nga.gov/exhibitions/back-and-forth",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】美國國家藝廊《Back and Forth》展期為2025年4月26日至2027年1月3日，將Rozeal.、Titian與Cezanne的四件畫作並置。官方明確指出，畫作具有視覺相似性，卻不能因此推定Rozeal.作畫時想著Titian，或Cezanne作畫時想著Titian的特定作品。\n【事實／推論界線】作品並置與官方對影響關係的限制可查；觀眾自行推導的直接師承關係不能當作已證事實。\n【待驗證假設】同時展示形式相似與影響證據的缺口，可提高觀眾的藝術史判讀品質。\n【底層需求】讓比較展覽保有複雜性與不確定性。\n【現實限制】有限展牆文字難以完整呈現跨文化的流通路徑。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：建立「相似／接觸／證據／反證」四欄比較表。\n【官方來源】[https://www.nga.gov/exhibitions/back-and-forth](https://www.nga.gov/exhibitions/back-and-forth)"
-  },
-  {
-    "id": "daily-2026-10-29-family",
-    "daily": true,
-    "date": "2026-10-29",
-    "category": "親子觀展教育訓練",
-    "lens": "親子共學與開放提問",
-    "source": "I Spy Love，發現愛官方資料（查證截至2026-10-29）",
-    "title": "親子在美術館交換角色談「愛」時，如何讓孩子表達自己的感受，而不被要求給出大人期待的答案？",
-    "summary": "以北美館《I Spy Love，發現愛》為案例，把感官體驗、角色交換與情緒語言分開，讓孩子保有不分享的選擇。",
-    "questions": [
-      "孩子先注意到作品的哪一種感官線索？",
-      "成人是否先說出了自己的感受？",
-      "角色交換時誰決定情境？",
-      "孩子能否拒絕談私密記憶？",
-      "哪個動作比語言更能表達感受？",
-      "成人是否將「愛」預設成單一答案？",
-      "家庭經驗不同的觀眾如何被尊重？",
-      "孩子提出相反意見時怎麼回應？",
-      "作品與家庭經驗之間有哪些界線？",
-      "回家後可保留哪個由孩子提出的問題？"
-    ],
-    "strategy": "每輪先觀察作品，再交換視角，最後讓孩子選擇畫、說、動作或沉默。",
-    "task": "與孩子選一件作品，各自寫或畫一張角色交換卡；比較雙方說法，記下成人替孩子解釋的次數。",
-    "training": "30分鐘：10分鐘感官觀察、10分鐘角色交換、10分鐘自主表達；不評判感受是否正確。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "臺灣臺北",
-      "title": "I Spy Love，發現愛",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "臺北市立美術館兒藝中心《I Spy Love，發現愛》展期為2026年10月3日至2027年2月21日，集合四位藝術家，以聲音、攝影、雕塑、錄像與互動探索心跳、距離、記憶及關係；館方規劃角色對調情境卡與創作體驗。",
-      "references": [
-        {
-          "title": "臺北市立美術館｜I Spy Love，發現愛",
-          "publisher": "臺北市立美術館",
-          "url": "https://www.tfam.museum/Exhibition/Exhibition_Special.aspx?ddlLang=zh-tw&id=816",
-          "accessedAt": "2026-10-29"
-        },
-        {
-          "title": "臺北市立美術館｜延伸官方資料",
-          "publisher": "臺北市立美術館",
-          "url": "https://www.tfam.museum/News/News_page.aspx?ddlLang=zh-tw&id=2136",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】臺北市立美術館兒藝中心《I Spy Love，發現愛》展期為2026年10月3日至2027年2月21日，集合四位藝術家，以聲音、攝影、雕塑、錄像與互動探索心跳、距離、記憶及關係；館方規劃角色對調情境卡與創作體驗。\n【事實／推論界線】官方活動設計可核對；角色交換是否改善親子溝通屬待測試假設，不能預先宣稱效果。\n【待驗證假設】允許孩子拒答並選擇表達媒介，會提高親子對話的真實性。\n【底層需求】讓兒童在關係議題中保有安全與表達自主權。\n【現實限制】年齡、語言能力、家庭背景及展廳公共性會限制分享深度。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：「我看到／我感到／我願意說」三句可移植到家庭對話。\n【官方來源】[https://www.tfam.museum/Exhibition/Exhibition\\_Special.aspx?ddlLang=zh-tw&id=816；https://www.tfam.museum/News/News\\_page.aspx?ddlLang=zh-tw&id=2136](https://www.tfam.museum/Exhibition/Exhibition_Special.aspx?ddlLang=zh-tw&id=816%EF%BC%9Bhttps://www.tfam.museum/News/News_page.aspx?ddlLang=zh-tw&id=2136)"
-  },
-  {
-    "id": "daily-2026-10-29-life",
-    "daily": true,
-    "date": "2026-10-29",
-    "category": "人生策展課題",
-    "lens": "生活策展與注意力配置",
-    "source": "Open Art Space: MoMA Teens Monster Mash官方資料（查證截至2026-10-29）",
-    "title": "當一個創作空間說「你可以做自己」，真正讓人敢留下來的條件是什麼？",
-    "summary": "從MoMA青少年自由創作活動檢視歸屬感的實際條件，區分宣傳語言、參與門檻與可持續的同儕支持。",
-    "questions": [
-      "第一次進入陌生創作空間時最在意什麼？",
-      "免費活動還可能有哪些隱形成本？",
-      "是否允許只觀看而不動手？",
-      "什麼樣的主持方式降低被評價的感覺？",
-      "服裝或怪物創作能否讓人安全表達？",
-      "誰可以拒絕被拍照或分享？",
-      "一次活動與每週持續開放有何差異？",
-      "遇到衝突時誰負責維持界線？",
-      "你如何辨認真正的同儕支持？",
-      "下一次參與時願意測試哪個微小改變？"
-    ],
-    "strategy": "盤點一個創作社群的加入成本、發言權、退出方式與回訪機制。",
-    "task": "選一個你參與的創作群體，訪談兩位成員何時覺得能做自己，提出一個可在下次聚會測試的改善。",
-    "training": "用20分鐘寫三欄：環境提供的支持、自己實際感受、尚未得到的選擇權；再設計一項可驗證的微調。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "美國紐約",
-      "title": "Open Art Space: MoMA Teens Monster Mash",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "MoMA於2026年10月29日16:00至18:00安排免費Open Art Space: MoMA Teens Monster Mash，以製作針氈怪物、服裝與交流為活動；Open Art Space是每週提供高中年齡青少年創作與連結的課後計畫，官方特別提到LGBTQ+青少年及其盟友，無需既有藝術經驗。",
-      "references": [
-        {
-          "title": "The Museum of Modern Art｜Open Art Space: MoMA Teens Monster Mash",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/events/11679",
-          "accessedAt": "2026-10-29"
-        },
-        {
-          "title": "The Museum of Modern Art｜延伸官方資料",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/programs/199",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】MoMA於2026年10月29日16:00至18:00安排免費Open Art Space: MoMA Teens Monster Mash，以製作針氈怪物、服裝與交流為活動；Open Art Space是每週提供高中年齡青少年創作與連結的課後計畫，官方特別提到LGBTQ+青少年及其盟友，無需既有藝術經驗。\n【事實／推論界線】官方可證明開放形式與目標群體；活動對歸屬感的長期影響與每位參與者的安全感未有公開測量。\n【待驗證假設】持續性、退出自由與非競爭性的創作環境，比一次性宣稱包容更能支持歸屬。\n【底層需求】建立能夠持續探索身份與創作的支持關係。\n【現實限制】社交焦慮、身份揭露風險、活動時段與參與者差異。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：用「可加入／可拒絕／可再來」三項衡量社群空間。\n【官方來源】[https://www.moma.org/calendar/events/11679；https://www.moma.org/calendar/programs/199](https://www.moma.org/calendar/events/11679%EF%BC%9Bhttps://www.moma.org/calendar/programs/199)"
-  },
-  {
-    "id": "daily-2026-10-29-participation",
-    "daily": true,
-    "date": "2026-10-29",
-    "category": "國際民眾參與策展實作",
-    "lens": "參與權力與可驗證影響",
-    "source": "Art Club: Analog FYP官方資料（查證截至2026-10-29）",
-    "title": "當參與者不能使用對象的照片，卻要拼貼出他的社群檔案，策展如何揭露我們對他人的刻板想像？",
-    "summary": "透過Walker的Analog FYP活動，測試參與者如何以缺席圖像建構身份，並設計當事人可回應與修正的機制。",
-    "questions": [
-      "你用哪些符號替代了對象的照片？",
-      "這些符號來自觀察還是社群慣例？",
-      "誰有權決定檔案的標題？",
-      "拼貼能否讓當事人提出異議？",
-      "沒有直接圖像是否真的降低偏見？",
-      "哪些素材可能侵犯他人權益？",
-      "ASL支援如何改變參與方式？",
-      "材料先到先得會排除哪些訪客？",
-      "作品展示前需要何種同意？",
-      "活動結束後如何測量觀眾理解的改變？"
-    ],
-    "strategy": "以圖像來源標籤與匿名回應卡，區分觀察、推測與投射，允許撤回展示。",
-    "task": "選一個非真人的公共場所做九宮格拼貼，不使用該場所照片；邀請兩人猜測後記錄誤解來源。",
-    "training": "40分鐘：15分鐘拼貼、10分鐘交換解讀、10分鐘標記推測、5分鐘制定公開與撤回規則。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "美國明尼亞波利斯",
-      "title": "Art Club: Analog FYP",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "Walker Art Center於2026年10月29日17:00至20:00舉行免費Art Club: Analog FYP，邀請參與者用拼貼製作人物、地點或事物的社群檔案，但不得使用該對象本身的圖像；活動免報名、材料先到先得且數量有限，現場提供ASL手語翻譯。",
-      "references": [
-        {
-          "title": "Walker Art Center｜Art Club: Analog FYP",
-          "publisher": "Walker Art Center",
-          "url": "https://www.walkerart.org/whats-on/art-club-analog-fyp/",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】Walker Art Center於2026年10月29日17:00至20:00舉行免費Art Club: Analog FYP，邀請參與者用拼貼製作人物、地點或事物的社群檔案，但不得使用該對象本身的圖像；活動免報名、材料先到先得且數量有限，現場提供ASL手語翻譯。\n【事實／推論界線】官方活動規則可查，但沒有證據表明作品一定揭露偏見或改變參與者態度。\n【待驗證假設】禁止直接使用對象影像，會讓參與者更清楚察覺自己倚賴的聯想與偏見。\n【底層需求】讓公眾在創作中反省身份再現的權力。\n【現實限制】材料有限、作品可能冒犯對象、無法保證當事人同意公開。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：「先拼貼／再自評／由對象回應」三階段可複用。\n【官方來源】[https://www.walkerart.org/whats-on/art-club-analog-fyp/](https://www.walkerart.org/whats-on/art-club-analog-fyp/)"
-  },
-  {
-    "id": "daily-2026-10-29-thinking",
-    "daily": true,
-    "date": "2026-10-29",
-    "category": "策展思考訓練",
-    "lens": "觀察、比較與策展判斷",
-    "source": "Tours \\| Arts of Japan官方資料（查證截至2026-10-29）",
-    "title": "一小時日本藝術導覽橫跨繪畫、屏風與金工時，策展如何避免讓媒材分類遮蔽作品的使用情境？",
-    "summary": "以Smithsonian日本藝術導覽為基礎，練習同時從材質、身體尺度、移動方式與歷史用途閱讀作品。",
-    "questions": [
-      "屏風與掛軸的觀看姿態有何差異？",
-      "陶瓷原本可能如何被持握或使用？",
-      "金工物件的功能與裝飾是否可分？",
-      "季節主題會凸顯哪些作品又排除哪些？",
-      "原本的室內光線與展櫃光線有何差異？",
-      "不同媒材能否用同一套審美標準評價？",
-      "作品的移動與收藏歷史需要哪些證據？",
-      "一小時應保留幾件核心作品？",
-      "如何避免將日本文化寫成單一傳統？",
-      "觀眾可以用哪個問題反向改變導覽路線？"
-    ],
-    "strategy": "先挑三種媒材，對照觀看距離、原用途與展櫃限制，再用一條季節線索串接。",
-    "task": "以一件屏風、一件陶瓷、一件版畫設計15分鐘導覽，為每件加入一項與生活使用相關的問題。",
-    "training": "用30分鐘練習媒材卡：每張卡記錄物件用途、身體尺度、展示限制與尚未查證之處。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "",
-      "location": "美國華盛頓特區",
-      "title": "Tours \\| Arts of Japan",
-      "statusAsOf": "2026-10-29",
-      "latestUpdate": "Smithsonian國立亞洲藝術博物館於2026年10月29日12:00至13:00提供免費日本藝術導覽，無須報名；館方列出繪畫、版畫、屏風、陶瓷、金工等多種媒材，並以季節變化作為觀看入口。",
-      "references": [
-        {
-          "title": "Smithsonian National Museum of Asian Art｜Tours \\| Arts of Japan",
-          "publisher": "Smithsonian National Museum of Asian Art",
-          "url": "https://asia.si.edu/whats-on/events/search/event%3A206667579/",
-          "accessedAt": "2026-10-29"
-        }
-      ]
-    },
-    "rawText": "【來源事實】Smithsonian國立亞洲藝術博物館於2026年10月29日12:00至13:00提供免費日本藝術導覽，無須報名；館方列出繪畫、版畫、屏風、陶瓷、金工等多種媒材，並以季節變化作為觀看入口。\n【事實／推論界線】館方只列出導覽範圍與形式，沒有公開逐件選品、實際導覽詞與觀眾回應。\n【待驗證假設】將物件原有使用方式納入導覽，能修正單靠美術媒材分類造成的理解偏差。\n【底層需求】建立跨媒材且對生活情境敏感的策展語彙。\n【現實限制】一小時內物件多、歷史脈絡龐雜，容易落入概括式文化敘事。\n【原創模擬】策略、實驗與訓練為Curator OS原創教學設計；可複用方法：每件物件問「誰用／在哪用／怎麼移動／如何保存」。\n【官方來源】[https://asia.si.edu/whats-on/events/search/event%3A206667579/](https://asia.si.edu/whats-on/events/search/event%3A206667579/)"
-  },
-  {
     "id": "daily-2026-10-30-curator",
     "daily": true,
     "date": "2026-10-30",
@@ -15420,6 +15198,362 @@
       }
     ],
     "rawText": "【來源事實】史密森尼美國藝術博物館將路易斯的大理石雕像《Hagar》定年為 1875 年；館方將它與美國內戰後的歷史脈絡、十九世紀非裔美國女性處境連結。這是館方闡釋，不等於藝術家本人第一人稱證詞。\n【待驗證推論】用清楚的歸屬動詞標記館方解讀，能讓觀眾看見歷史脈絡又不誤認作品只有一解。\n【原創實作】把展籤縮成三句：一句只寫手勢或姿態，一句用「館方提出」帶入歷史脈絡，最後一句讓讀者提出自己的觀察。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-29-family-relief-edge-faces",
+    "date": "2026-12-29",
+    "category": "親子觀展訓練",
+    "coreCategory": "教育與參與",
+    "lens": "公共紀念物的前後層次與角色辨識",
+    "source": "National Gallery of Art｜The Shaw 54th Regiment Memorial",
+    "title": "和孩子看《肖與第 54 團紀念浮雕》時，怎樣從中央的騎馬者看到邊緣的步行者，讓孩子自己發現：誰最醒目，不一定誰是故事裡唯一重要的人？",
+    "summary": "用換焦點的方式讀一件紀念浮雕，把『誰最突出』與『還有誰值得知道』分開。",
+    "sourceFact": "美國國家藝廊展示奧古斯都・聖高登斯的紀念浮雕石膏版本，標示 1900 年。畫面有騎馬軍官與成列步行士兵；館方說明創作者著力刻畫不同的非裔美國士兵面容。",
+    "coreHypothesis": "把第一眼看到的人和第二眼找到的人各說一句，能讓孩子從中心構圖走向多個主角。",
+    "underlyingNeed": "孩子能自選要問的角色，也能說『我看得到他，但還不知道他的名字』。",
+    "realConstraints": "不能根據長相推定某個人的身分；石膏版本與波士頓戶外銅像要分開標示。",
+    "leverage": "先指中心、再指邊緣、補一句未知，形成適用於紀念物的觀察卡。",
+    "strategy": "先不讀牌，各找一個人物，再辨中央和邊緣位置，最後查館方資料分開記已知與未知。",
+    "task": "先讓孩子指第一眼看到的人，再請他找一個他想多知道的步行者。一起寫兩句：我看到什麼；還不知道什麼。",
+    "training": "換看一件群像，讓孩子選一個不在正中央的人來發問；成人只補找到的資料，不替角色編生平。",
+    "questions": [
+      "你第一眼看見什麼？",
+      "誰在畫面中間？",
+      "哪個步行者最容易被忽略？",
+      "前後人物靠什麼線索分開？",
+      "你能找到兩種不同姿態嗎？",
+      "位置清楚就知道姓名嗎？",
+      "館方資料與你看見的是哪兩件事？",
+      "換一個站位會先看到誰？",
+      "你會問哪個還沒被回答的問題？",
+      "怎樣和家人分享不同觀察而不搶答？"
+    ],
+    "caseStudy": "【官方案例】美國國家藝廊展示奧古斯都・聖高登斯的紀念浮雕石膏版本，標示 1900 年。畫面有騎馬軍官與成列步行士兵；館方說明創作者著力刻畫不同的非裔美國士兵面容。\n【策展推論】把第一眼看到的人和第二眼找到的人各說一句，能讓孩子從中心構圖走向多個主角。\n【原創實作】先讓孩子指第一眼看到的人，再請他找一個他想多知道的步行者。一起寫兩句：我看到什麼；還不知道什麼。",
+    "statusAsOf": "2026-12-29",
+    "latestUpdate": "2026-12-29 回查官方資料；此為查核日，不是案例有新進展的日期。",
+    "references": [
+      "https://www.nga.gov/exhibitions/shaw-54th-regiment-memorial",
+      "https://www.nps.gov/articles/000/shaw-memorial-moments.htm",
+      "https://www.nps.gov/places/robert-gould-shaw-massachusetts-54th-regiment-memorial.htm"
+    ],
+    "photos": [
+      {
+        "url": "https://www.nps.gov/articles/000/images/Shaw-Teuten2.jpg?autorotate=false&maxwidth=1300",
+        "caption": "《肖與第 54 團紀念浮雕》｜波士頓公園銅像版本；觀察騎馬軍官與中央兩側的步行士兵。",
+        "credit": "NPS Photo／Teuten；雕塑：Augustus Saint-Gaudens",
+        "rights": "NPS 機關攝影，原頁未附版權標記",
+        "source": "https://www.nps.gov/articles/000/shaw-memorial-moments.htm",
+        "verified": "2026-12-29"
+      },
+      {
+        "url": "https://www.nps.gov/common/uploads/cropped_image/primary/54AA2354-E7D2-3846-B0EB4CABAAAB1A7F.jpg?mode=crop&quality=90&width=1600",
+        "caption": "《肖與第 54 團紀念浮雕》｜新罕布夏州 Cornish 的 1997 年鑄造版本，與波士頓銅像、國家藝廊石膏版本不同。",
+        "credit": "U.S. National Park Service；雕塑：Augustus Saint-Gaudens",
+        "rights": "NPS 機關攝影，原頁未附版權標記",
+        "source": "https://www.nps.gov/places/robert-gould-shaw-massachusetts-54th-regiment-memorial.htm",
+        "verified": "2026-12-29"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://www.nga.gov/exhibitions/shaw-54th-regiment-memorial",
+        "caption": "美國國家藝廊展示的 1900 年石膏版本。",
+        "reason": "圖片未嵌入：館頁圖可讀，但未查到此特定攝影檔的重用標示，留官方展頁。",
+        "verified": "2026-12-29",
+        "count": 1
+      }
+    ],
+    "roundtable": "觀察｜把中心和邊緣各看一次。\n張力｜最醒目的角色不代表完整故事。\n關係｜找相互遮擋和相鄰的臉。\n想像｜讓孩子為兩個人物各留一張提問卡。",
+    "quiz": [
+      {
+        "question": "我們能靠臉判斷浮雕裡每個人的姓名嗎？",
+        "answer": "不能。先記可見線索；姓名要有其他資料。"
+      }
+    ],
+    "rawText": "【來源事實】美國國家藝廊展示奧古斯都・聖高登斯的紀念浮雕石膏版本，標示 1900 年。畫面有騎馬軍官與成列步行士兵；館方說明創作者著力刻畫不同的非裔美國士兵面容。\n【待驗證推論】把第一眼看到的人和第二眼找到的人各說一句，能讓孩子從中心構圖走向多個主角。\n【原創實作】先讓孩子指第一眼看到的人，再請他找一個他想多知道的步行者。一起寫兩句：我看到什麼；還不知道什麼。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-29-life-one-image-context",
+    "date": "2026-12-29",
+    "category": "人生策展課題",
+    "coreCategory": "人生策展",
+    "lens": "選圖脈絡、自我敘事與證據限制",
+    "source": "Library of Congress｜Dorothea Lange’s Migrant Mother Photographs",
+    "title": "當你只用一張照片回顧一段生活，怎麼挑一張相鄰影像和一句「我還不知道」，避免把最動人的瞬間當成整段經歷？",
+    "summary": "以《移民母親》系列練習從單張代表照回到一組影像，保留鏡頭之外的未知。",
+    "sourceFact": "美國國會圖書館說明，《Migrant Mother》是多蘿西亞・蘭格 1936 年 3 月在加州尼波莫拍攝 Florence Owens Thompson 與子女的系列之一；館方提醒，不能由後來編配的底片號碼確定拍攝順序。",
+    "coreHypothesis": "讓代表照和一張帶出場景的相鄰照片並讀，比只選表情最強烈的一張更能看見敘事取捨。",
+    "underlyingNeed": "回顧時需要誠實呈現仍不知道的部分，並尊重照片裡其他人的分享意願。",
+    "realConstraints": "照片不能證明畫外人心情、順序或全部處境；現代練習只用自己有權分享的照片。",
+    "leverage": "用『代表影像／補脈絡影像／仍未知』三格策展卡。",
+    "strategy": "先選一張通常會上封面的照片，再選一張補出場所或前後工作的照片，把能從圖辨認的事與記憶寫在不同欄。",
+    "task": "從自己的相簿選兩張同一事件的照片，一張做封面、一張補脈絡。各寫一句看得到的事，最後加一句「這兩張仍不能告訴我什麼」。",
+    "training": "交換兩張照片順序；請一人先只看圖說再描述事件，核對他是否誤把兩張排序讀成時間順序。",
+    "questions": [
+      "你為什麼想選這張做封面？",
+      "相鄰影像透露了哪些場所線索？",
+      "哪些資訊只存在於你的記憶？",
+      "哪張畫外的人可能要補問？",
+      "你的圖說有沒有替他人代言？",
+      "暫時排不出先後時要怎麼標？",
+      "分享前哪位當事人還需要同意？",
+      "哪個細節會改變讀者對事件的理解？",
+      "換第一張圖片會有什麼不同的故事？",
+      "不確定時，最誠實的一句話是什麼？"
+    ],
+    "caseStudy": "【官方案例】美國國會圖書館說明，《Migrant Mother》是多蘿西亞・蘭格 1936 年 3 月在加州尼波莫拍攝 Florence Owens Thompson 與子女的系列之一；館方提醒，不能由後來編配的底片號碼確定拍攝順序。\n【策展推論】讓代表照和一張帶出場景的相鄰照片並讀，比只選表情最強烈的一張更能看見敘事取捨。\n【原創實作】從自己的相簿選兩張同一事件的照片，一張做封面、一張補脈絡。各寫一句看得到的事，最後加一句「這兩張仍不能告訴我什麼」。",
+    "statusAsOf": "2026-12-29",
+    "latestUpdate": "2026-12-29 回查官方資料；此為查核日，不是案例有新進展的日期。",
+    "references": [
+      "https://guides.loc.gov/migrant-mother",
+      "https://guides.loc.gov/migrant-mother/images/"
+    ],
+    "photos": [
+      {
+        "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29516v.jpg",
+        "caption": "Dorothea Lange《Migrant Mother》系列（1936）｜代表照片修整版；用於辨識取景集中在人物、淡化周圍環境的效果。",
+        "credit": "Dorothea Lange／Library of Congress, Prints & Photographs Division",
+        "rights": "館方系列指南：無已知使用限制",
+        "source": "https://www.loc.gov/item/2017762891/",
+        "verified": "2026-12-29"
+      },
+      {
+        "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29523v.jpg",
+        "caption": "Dorothea Lange《Migrant Mother》系列（1936）｜底片 9093-C；人物旁的棚布、支柱和燈補足近景之外的環境。",
+        "credit": "Dorothea Lange／Library of Congress, Prints & Photographs Division",
+        "rights": "館方系列指南：無已知使用限制",
+        "source": "https://www.loc.gov/item/2017762903/",
+        "verified": "2026-12-29"
+      },
+      {
+        "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29525v.jpg",
+        "caption": "Dorothea Lange《Migrant Mother》系列（1936）｜底片 9095；畫面帶入桌邊物件和人物的視線，與橫向近景並讀。",
+        "credit": "Dorothea Lange／Library of Congress, Prints & Photographs Division",
+        "rights": "館方系列指南：無已知使用限制",
+        "source": "https://www.loc.gov/item/2017762905/",
+        "verified": "2026-12-29"
+      },
+      {
+        "url": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29500/8b29527v.jpg",
+        "caption": "Dorothea Lange《Migrant Mother》系列（1936）｜底片 9097-C；以不同的取景呈現坐姿與近旁物件。",
+        "credit": "Dorothea Lange／Library of Congress, Prints & Photographs Division",
+        "rights": "館方系列指南：無已知使用限制",
+        "source": "https://www.loc.gov/item/2017762907/",
+        "verified": "2026-12-29"
+      },
+      {
+        "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/03000/03054r.jpg",
+        "caption": "Dorothea Lange《Migrant Mother》系列（1936）｜系列遠景；帳棚全貌與生活物品顯示代表照框外的環境。",
+        "credit": "Dorothea Lange／Library of Congress, Prints & Photographs Division",
+        "rights": "館方系列指南：無已知使用限制",
+        "source": "https://www.loc.gov/item/2017762908/",
+        "verified": "2026-12-29"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://guides.loc.gov/migrant-mother/images/",
+        "caption": "館方同一畫面的未修整版（LC-DIG-ppmsca-12883）。",
+        "reason": "圖片未嵌入：保留可供研究對照的官方圖集；未取得可確認載入的原圖端點。",
+        "verified": "2026-12-29",
+        "count": 1
+      }
+    ],
+    "roundtable": "觀察｜從圖中確實可見的範圍開始。\n張力｜代表照很有力，也容易遮掉畫外。\n關係｜把拍攝者、被攝者和後來的讀者分開。\n想像｜做兩張不同的封面，看敘事如何移動。",
+    "quiz": [
+      {
+        "question": "底片號碼可以直接當作拍攝先後嗎？",
+        "answer": "不行。館方指出編號由機構事後編配。"
+      }
+    ],
+    "rawText": "【來源事實】美國國會圖書館說明，《Migrant Mother》是多蘿西亞・蘭格 1936 年 3 月在加州尼波莫拍攝 Florence Owens Thompson 與子女的系列之一；館方提醒，不能由後來編配的底片號碼確定拍攝順序。\n【待驗證推論】讓代表照和一張帶出場景的相鄰照片並讀，比只選表情最強烈的一張更能看見敘事取捨。\n【原創實作】從自己的相簿選兩張同一事件的照片，一張做封面、一張補脈絡。各寫一句看得到的事，最後加一句「這兩張仍不能告訴我什麼」。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-29-participation-mural-influence-trace",
+    "date": "2026-12-29",
+    "category": "國際民眾參與實作",
+    "coreCategory": "教育與參與",
+    "lens": "社區決策權、藝術共作與影響評估",
+    "source": "Mural Arts Philadelphia｜Porch Light；Yale 評估報告",
+    "title": "當居民一起畫社區壁畫，怎麼追查他們究竟改變了哪個決定，而不把出席人數或活動照片當成居民已共同策展的證明？",
+    "summary": "以費城 Porch Light 為例，練習分開記錄出席、能影響什麼、以及成品是否真的改變。",
+    "sourceFact": "Mural Arts Philadelphia 與費城市府行為健康部門合作推動 Porch Light，以居民參與的公共藝術支持社區連結等目標。官方計畫與評估資料可供核對；本練習的三欄決策紀錄是原創，不是原計畫流程。",
+    "coreHypothesis": "若能找到居民提議、採納理由與成品改版之間的連續紀錄，比只數到場者更能辨認實質影響。",
+    "underlyingNeed": "居民需要知道自己能決定哪些事、意見若未採納由誰說明。",
+    "realConstraints": "小組不能代表整個社區；不收集與設計無關的敏感健康資料，保留匿名與退出選項。",
+    "leverage": "用『誰提出／誰能決定／前後有何改變』做一張決策追跡卡。",
+    "strategy": "先公布可決定和不可改的條件；每輪只追一項居民有權影響的事項，保留草圖前後版與不採納的原因。",
+    "task": "選一個壁畫草案，用三張便條模擬居民提議、設計決定與最後版。請朋友只看便條，指出居民實際改變了哪一筆。",
+    "training": "把相同練習改成一個提案沒有被採納的版本，檢查第三人能否分清未參與、參與但未採納，以及提議讓方案改版。",
+    "questions": [
+      "居民可影響哪些決定？",
+      "誰有預算與施工的最終決定權？",
+      "哪個提議最早出現在什麼版本？",
+      "沒被採納的想法會去哪裡？",
+      "沒有來工作坊的人要如何表達？",
+      "出席人數能證明什麼、不能證明什麼？",
+      "怎麼把合作關係和個人健康成效分開？",
+      "哪些回饋可以匿名紀錄？",
+      "成品外有哪些成果值得保留？",
+      "怎麼把採納與否回報給參與者？"
+    ],
+    "caseStudy": "【官方案例】Mural Arts Philadelphia 與費城市府行為健康部門合作推動 Porch Light，以居民參與的公共藝術支持社區連結等目標。官方計畫與評估資料可供核對；本練習的三欄決策紀錄是原創，不是原計畫流程。\n【策展推論】若能找到居民提議、採納理由與成品改版之間的連續紀錄，比只數到場者更能辨認實質影響。\n【原創實作】選一個壁畫草案，用三張便條模擬居民提議、設計決定與最後版。請朋友只看便條，指出居民實際改變了哪一筆。",
+    "statusAsOf": "2026-12-29",
+    "latestUpdate": "2026-12-29 回查官方資料；此為查核日，不是案例有新進展的日期。",
+    "references": [
+      "https://muralarts.org/programs/porch-light/",
+      "https://dbhids.org/wp-content/uploads/2016/01/Community_Mural-Arts_Porch-Light-Evaluation.pdf"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://muralarts.org/programs/porch-light/",
+        "caption": "Porch Light 官方圖文紀錄，包含計畫相關壁畫與場域。",
+        "reason": "圖片未嵌入：未查得可確認重用權且對應本計畫的照片授權；保留官方圖片頁。",
+        "verified": "2026-12-29"
+      }
+    ],
+    "roundtable": "觀察｜找得到意見首次出現的位置。\n張力｜出席與有權改變作品不是同一件事。\n關係｜把居民、藝術家和主辦方的權限分開。\n想像｜想像一份能查到每次修改的壁畫草圖。",
+    "quiz": [
+      {
+        "question": "活動很多人到場，是否可寫居民共同決定題材？",
+        "answer": "不行。應檢查決策分工與可追溯的採納紀錄。"
+      }
+    ],
+    "rawText": "【來源事實】Mural Arts Philadelphia 與費城市府行為健康部門合作推動 Porch Light，以居民參與的公共藝術支持社區連結等目標。官方計畫與評估資料可供核對；本練習的三欄決策紀錄是原創，不是原計畫流程。\n【待驗證推論】若能找到居民提議、採納理由與成品改版之間的連續紀錄，比只數到場者更能辨認實質影響。\n【原創實作】選一個壁畫草案，用三張便條模擬居民提議、設計決定與最後版。請朋友只看便條，指出居民實際改變了哪一筆。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-29-pro-plaza-pilot-counterfactual",
+    "date": "2026-12-29",
+    "category": "專業策展人課題",
+    "coreCategory": "場域與公共性",
+    "lens": "公共空間試辦、行為觀察與成效歸因",
+    "source": "NYC DOT｜Green Light for Midtown",
+    "title": "當公共藝術讓原本只用來通行的街角出現停留，策展人如何證明人們多了一種使用街道的方式，而不是只把原有的人群移到另一側？",
+    "summary": "借用紐約百老匯步行空間試辦的評估方法，分開量通行、停留與鄰近路段的變化。",
+    "sourceFact": "紐約市交通局的《Green Light for Midtown》評估報告記錄百老匯部分路段的交通改造，並分別檢查行人流量、安全、交通及滿意度。本題借用它的評估設計，不把街道改造當作公共藝術成效。",
+    "coreHypothesis": "若目標街角的停留增加，鄰近對照點沒有同幅下降，而且通行未明顯受阻，才比較有理由認為試辦新增了用途。",
+    "underlyingNeed": "居民和路過者都需要能選擇停留或繼續走，不能只因場面熱鬧就忽略原本的通行。",
+    "realConstraints": "小樣本無法單獨證明因果。天候、店家活動、施工和時段都可能影響人流；器材不得阻礙通道。",
+    "leverage": "用同時段、固定觀察範圍、鄰近對照點和可撤場試辦組成一頁評估卡。",
+    "strategy": "先記基線，再測有作品和無作品；旁邊保留一個不變的觀察點，分開記通行、停留和繞行，不辨識個人。",
+    "task": "選一個常經過的街角和鄰近路段，各觀察 10 分鐘。分別記走過、主動停留超過 30 秒、繞行的人次，作為未來試辦的基線。",
+    "training": "同一週再用相同時段重測；如果當天有活動、施工或下雨，註明，不拿這一組直接下成效結論。",
+    "questions": [
+      "藝術介入原本要改變哪一種街道用法？",
+      "你的停留門檻如何定義？",
+      "路人因等紅燈停住要不要另計？",
+      "哪一段路最可能承接被移走的人？",
+      "哪幾個時段才適合互相比較？",
+      "天氣和店家排隊能否另作記號？",
+      "如何不靠臉部資料追蹤整體趨勢？",
+      "哪些人可能不會來到這個觀察點？",
+      "什麼結果會讓你立刻調整擺位？",
+      "哪一種結果只能說有關聯，不能說是作品造成？"
+    ],
+    "caseStudy": "【官方案例】紐約市交通局的《Green Light for Midtown》評估報告記錄百老匯部分路段的交通改造，並分別檢查行人流量、安全、交通及滿意度。本題借用它的評估設計，不把街道改造當作公共藝術成效。\n【策展推論】若目標街角的停留增加，鄰近對照點沒有同幅下降，而且通行未明顯受阻，才比較有理由認為試辦新增了用途。\n【原創實作】選一個常經過的街角和鄰近路段，各觀察 10 分鐘。分別記走過、主動停留超過 30 秒、繞行的人次，作為未來試辦的基線。",
+    "statusAsOf": "2026-12-29",
+    "latestUpdate": "2026-12-29 回查官方資料；此為查核日，不是案例有新進展的日期。",
+    "references": [
+      "https://www.nyc.gov/html/dot/downloads/pdf/broadway_report_final2010_web2.pdf"
+    ],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Tsq_green_chairs_jeh.jpg",
+        "caption": "百老匯時報廣場步行試辦（2009）｜臨時綠椅上的停留活動，可與通行範圍分開觀察。",
+        "credit": "Jim.henderson／Wikimedia Commons",
+        "rights": "攝影者釋出至公有領域；未改圖",
+        "source": "https://commons.wikimedia.org/wiki/File:Tsq_green_chairs_jeh.jpg",
+        "verified": "2026-12-29"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/TSq_Bwy_pedestrianized_jeh.jpg",
+        "caption": "百老匯時報廣場步行試辦（2009）｜向南看行人化後、尚未翻修的路段與原街道尺度。",
+        "credit": "Jim.henderson／Wikimedia Commons",
+        "rights": "攝影者釋出至公有領域；未改圖",
+        "source": "https://commons.wikimedia.org/wiki/File:TSq_Bwy_pedestrianized_jeh.jpg",
+        "verified": "2026-12-29"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜把走過、停留、繞行分開記。\n張力｜熱鬧和通行不一定同時改善。\n關係｜把鄰近路段也納入。\n想像｜試做一個可撤回的座點。",
+    "quiz": [
+      {
+        "question": "人潮增加是否足以證明介入新增用途？",
+        "answer": "不足；還須看停留方式、鄰點是否下降、其他干擾及通行代價。"
+      }
+    ],
+    "rawText": "【來源事實】紐約市交通局的《Green Light for Midtown》評估報告記錄百老匯部分路段的交通改造，並分別檢查行人流量、安全、交通及滿意度。本題借用它的評估設計，不把街道改造當作公共藝術成效。\n【待驗證推論】若目標街角的停留增加，鄰近對照點沒有同幅下降，而且通行未明顯受阻，才比較有理由認為試辦新增了用途。\n【原創實作】選一個常經過的街角和鄰近路段，各觀察 10 分鐘。分別記走過、主動停留超過 30 秒、繞行的人次，作為未來試辦的基線。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-29-thinking-plinth-site-swap",
+    "date": "2026-12-29",
+    "category": "策展思考訓練",
+    "coreCategory": "場域與公共性",
+    "lens": "移地比較、相鄰地標與公眾詮釋",
+    "source": "London City Hall｜Fourth Plinth past commissions",
+    "title": "當《瓶中船》從特拉法加廣場移到國家海事博物館，哪些公共意義隨作品搬走，哪些原來是由旁邊的納爾遜紀念柱和廣場觀看路線產生的？",
+    "summary": "以同一件作品的兩個場址，拆出物件本身、鄰近地標與觀看方式各自做了什麼。",
+    "sourceFact": "倫敦市府記載，殷卡・修尼巴瑞 2010 年的第四基座委託《Nelson’s Ship in a Bottle》以 1:30 比例呈現 HMS Victory，採花紋織物製作船帆，作品後來在格林威治國家海事博物館落腳。市府把廣場位置與納爾遜紀念柱連讀。",
+    "coreHypothesis": "保留原作品與標題、只換相鄰地標，一部分解讀仍成立，但和廣場紀念體系的直接對話可能需要新的線索。",
+    "underlyingNeed": "居民和訪客需要能從作品所在的地方開始提問，而不是先讀完一篇歷史才有資格理解。",
+    "realConstraints": "兩處觀眾、尺度和標示都不同，不能把兩地反應差異全歸因於地標。",
+    "leverage": "用『作品不變／鄰接改變／觀者可能讀到什麼』三欄比較移地案例。",
+    "strategy": "把兩個場址畫成草圖，不假裝實地測繪；先寫兩地都可用的一句，再各寫一句必須靠現場關係才成立的讀法。",
+    "task": "各畫一張廣場和館前示意圖，只標作品、鄰近地標和第一個觀看點。寫一句兩地都成立、以及一句只在廣場成立的展籤。",
+    "training": "請一人只看草圖和兩句展籤，指出哪個判斷需要地標或現場證據，再補一個他能自行驗證的線索。",
+    "questions": [
+      "哪個特徵不隨場址改變？",
+      "廣場哪個紀念物可能改變第一印象？",
+      "進博物館與穿越廣場的目的有什麼差別？",
+      "花紋船帆如何改變對模型的讀法？",
+      "哪句解讀屬館方或市府，不是每個人的感受？",
+      "你怎麼知道觀者真的看見兩件作品的關係？",
+      "搬遷之後有哪種解讀反而更容易？",
+      "什麼資訊適合在近看時提供？",
+      "你會用哪個參照點測試看法？",
+      "移到第三個場址，哪個問題要先重問？"
+    ],
+    "caseStudy": "【官方案例】倫敦市府記載，殷卡・修尼巴瑞 2010 年的第四基座委託《Nelson’s Ship in a Bottle》以 1:30 比例呈現 HMS Victory，採花紋織物製作船帆，作品後來在格林威治國家海事博物館落腳。市府把廣場位置與納爾遜紀念柱連讀。\n【策展推論】保留原作品與標題、只換相鄰地標，一部分解讀仍成立，但和廣場紀念體系的直接對話可能需要新的線索。\n【原創實作】各畫一張廣場和館前示意圖，只標作品、鄰近地標和第一個觀看點。寫一句兩地都成立、以及一句只在廣場成立的展籤。",
+    "statusAsOf": "2026-12-29",
+    "latestUpdate": "2026-12-29 回查官方資料；此為查核日，不是案例有新進展的日期。",
+    "references": [
+      "https://www.london.gov.uk/what-we-do/arts-and-culture/current-culture-projects/fourth-plinth-trafalgar-square/fourth-plinth-past-commissions",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-563014"
+    ],
+    "photos": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Nelson%27s_Ship_in_a_Bottle_-_National_Maritime_Museum.jpg",
+        "caption": "殷卡・修尼巴瑞《Nelson’s Ship in a Bottle》｜格林威治國家海事博物館永久設置照片，非 2010 年廣場現場。",
+        "credit": "Elliott Brown／Wikimedia Commons；作品：Yinka Shonibare",
+        "rights": "CC BY 2.0（照片）；未改圖",
+        "source": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Ship_in_a_Bottle_-_National_Maritime_Museum.jpg",
+        "verified": "2026-12-29",
+        "license": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://www.london.gov.uk/what-we-do/arts-and-culture/current-culture-projects/fourth-plinth-trafalgar-square/fourth-plinth-past-commissions",
+        "caption": "《瓶中船》在特拉法加廣場的第四基座展出紀錄。",
+        "reason": "圖片未嵌入：可確認廣場相片中的作品，但該處為暫展，未確認作品本身的重用條件，留市府官方照片頁。",
+        "verified": "2026-12-29",
+        "count": 1
+      }
+    ],
+    "roundtable": "觀察｜記觀者在哪裡第一次看見船。\n張力｜作品移動，鄰接關係不會自動跟著走。\n關係｜讓紀念柱、船和觀眾分別入圖。\n想像｜替第三種場址寫一張新展籤。",
+    "quiz": [
+      {
+        "question": "能不能直接用兩地反應差異證明紀念柱的作用？",
+        "answer": "不能；場址的觀眾、標示及參觀目的也不同，先把地標效果寫成假設。"
+      }
+    ],
+    "rawText": "【來源事實】倫敦市府記載，殷卡・修尼巴瑞 2010 年的第四基座委託《Nelson’s Ship in a Bottle》以 1:30 比例呈現 HMS Victory，採花紋織物製作船帆，作品後來在格林威治國家海事博物館落腳。市府把廣場位置與納爾遜紀念柱連讀。\n【待驗證推論】保留原作品與標題、只換相鄰地標，一部分解讀仍成立，但和廣場紀念體系的直接對話可能需要新的線索。\n【原創實作】各畫一張廣場和館前示意圖，只標作品、鄰近地標和第一個觀看點。寫一句兩地都成立、以及一句只在廣場成立的展籤。",
     "daily": true
   }
 ]
