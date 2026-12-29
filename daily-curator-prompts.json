@@ -39226,5 +39226,347 @@
     ],
     "rawText": "【來源事實】美國國會圖書館說明，《Migrant Mother》是多蘿西亞・蘭格 1936 年 3 月在加州尼波莫拍攝 Florence Owens Thompson 與子女的系列之一；館方提醒，不能由後來編配的底片號碼確定拍攝順序。\n【待驗證推論】讓代表照和一張帶出場景的相鄰照片並讀，比只選表情最強烈的一張更能看見敘事取捨。\n【原創實作】從自己的相簿選兩張同一事件的照片，一張做封面、一張補脈絡。各寫一句看得到的事，最後加一句「這兩張仍不能告訴我什麼」。",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-30-pro-ticket-access-window",
+    "date": "2026-12-30",
+    "category": "專業策展人課題",
+    "coreCategory": "研究與評估",
+    "lens": "票價分流與實質可近性",
+    "source": "Victoria and Albert Museum｜The Great Exhibition of 1851；The Met｜Asprey",
+    "title": "如果展覽把低票價放在較冷門的時段，策展人怎麼判斷它真的降低了入場門檻，而不是讓時間最不自由的人依然進不來？",
+    "summary": "把票價、可行時段與完整觀展時間放在同一張表，檢查低票價是否真的換來新的入場機會。",
+    "sourceFact": "V&A 記載，1851 年倫敦萬國工業博覽會在海德公園水晶宮舉辦，逾六百萬人次到訪。The Met 館藏記錄指出，Asprey 桌上用具曾在博覽會展出。人次並未告訴我們誰無法入場。",
+    "coreHypothesis": "如果同樣價格提供一個工作日與一個晚間或週末時段，至少部分在原安排下無法參與的人將找到可行時段。",
+    "underlyingNeed": "有興趣的人能在付得起、也排得出的時間裡完整看展。",
+    "realConstraints": "兩組的停留時間、名額與宣傳管道要一致；小樣本只能揭露困難，不能估全體需求。",
+    "leverage": "把『付得起』與『去得了』拆成兩欄，增加能證明排除或改善的實際行程證據。",
+    "strategy": "以同票價、同名額、只改時段做比較，分開記錄無法抵達、無法結伴、無法待滿三種阻礙。",
+    "task": "畫兩張同價票卡，只改時段：平日下午對比週末傍晚。請三人不留個資地用各自行程圈出能到的場次，寫下一個仍會阻止他們進場的條件。",
+    "training": "做 20 分鐘原型：先比三名受試者的可行路線，再用四週的小規模試辦確認新觀眾是否實際入場；用匿名計數，不追問私人收入。",
+    "questions": [
+      "看得起票，就代表能到場嗎？",
+      "如果一班車錯過，哪張票變得不可用？",
+      "誰能改班、誰不能改班？",
+      "同一張票對有照顧責任的人多出什麼時間成本？",
+      "展場只剩二十分鐘就關門還算有效入場嗎？",
+      "如何把新增入場與原本觀眾改期分開？",
+      "誰因資訊太晚而沒有機會選時段？",
+      "客滿和交通不便應如何分別記錄？",
+      "要控制哪些因素，才能比較時段效果？",
+      "什麼證據會讓你撤回『已降低門檻』？"
+    ],
+    "caseStudy": "【來源事實】V&A 記載，1851 年倫敦萬國工業博覽會在海德公園水晶宮舉辦，逾六百萬人次到訪。The Met 館藏記錄指出，Asprey 桌上用具曾在博覽會展出。人次並未告訴我們誰無法入場。\n【待驗證推論】如果同樣價格提供一個工作日與一個晚間或週末時段，至少部分在原安排下無法參與的人將找到可行時段。\n【原創實作】畫兩張同價票卡，只改時段：平日下午對比週末傍晚。請三人不留個資地用各自行程圈出能到的場次，寫下一個仍會阻止他們進場的條件。",
+    "statusAsOf": "2026-12-30",
+    "latestUpdate": "2026-12-30 回查官方公開資料；查核日不代表案例發生更新。1851 年展覽為歷史事件；本題不以歷史人流推估現代政策成效。",
+    "references": [
+      "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851",
+      "https://www.metmuseum.org/art/collection/search/834055",
+      "https://www.metmuseum.org/art/collection/search/875735",
+      "https://www.metmuseum.org/art/collection/search/207279",
+      "https://www.loc.gov/pictures/item/2024636242/",
+      "https://www.loc.gov/pictures/item/2005677874/"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/834055/1915216/main-image",
+        "caption": "1851 年萬國工業博覽會｜Asprey 大燭臺，觀察金屬造型如何把桌上用品呈現為展品。",
+        "credit": "Asprey；數位圖像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/834055",
+        "verified": "2026-12-30"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/875735/2252652/main-image",
+        "caption": "1851 年博覽會｜Asprey 墨水臺正面，與同組燭臺對照金屬及孔雀石的搭配。",
+        "credit": "Asprey；數位圖像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/875735",
+        "verified": "2026-12-30"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/875735/2252651/main-image",
+        "caption": "1851 年博覽會｜Asprey 墨水臺第二視角，補看主圖沒有呈現的結構。",
+        "credit": "Asprey；數位圖像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/875735",
+        "verified": "2026-12-30"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/207279/1690513/main-image",
+        "caption": "1851 年博覽會｜Asprey 裁紙刀第一視角，可比較桌上配件的尺寸與裝飾。",
+        "credit": "Asprey；數位圖像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/207279",
+        "verified": "2026-12-30"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/207279/1690514/main-image",
+        "caption": "1851 年博覽會｜Asprey 裁紙刀第二視角，供對照兩面的輪廓與構造。",
+        "credit": "Asprey；數位圖像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/207279",
+        "verified": "2026-12-30"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://www.loc.gov/pictures/item/2024636242/",
+        "caption": "水晶宮內部：玻璃屋頂、水池與雕塑。",
+        "reason": "圖片未嵌入：書目標示無已知公開限制，但本次未能回讀官方影像檔。",
+        "verified": "2026-12-30",
+        "count": 1
+      },
+      {
+        "url": "https://www.loc.gov/pictures/item/2005677874/",
+        "caption": "水晶宮東側中殿：展品與欄杆上的旗幟。",
+        "reason": "圖片未嵌入：官方館藏目錄可查，影像檔未取得驗證。",
+        "verified": "2026-12-30",
+        "count": 1
+      }
+    ],
+    "roundtable": "觀察｜看見票控，往前畫到抵達場館。\n張力｜原型要分辨低價格與不方便時段。\n關係｜將交通、照顧與關門時間放在同一張行程圖。\n想像｜想像一張票背面直接印著『你還有多久能看』。",
+    "quiz": [
+      {
+        "question": "為什麼售出更多低價票還不夠？",
+        "answer": "它可能只是原有觀眾換了票種；要另查原本無法成行的人是否真的入場。"
+      }
+    ],
+    "rawText": "【來源事實】V&A 記載，1851 年倫敦萬國工業博覽會在海德公園水晶宮舉辦，逾六百萬人次到訪。The Met 館藏記錄指出，Asprey 桌上用具曾在博覽會展出。人次並未告訴我們誰無法入場。\n【待驗證推論】如果同樣價格提供一個工作日與一個晚間或週末時段，至少部分在原安排下無法參與的人將找到可行時段。\n【原創實作】畫兩張同價票卡，只改時段：平日下午對比週末傍晚。請三人不留個資地用各自行程圈出能到的場次，寫下一個仍會阻止他們進場的條件。\n【訓練】做 20 分鐘原型：先比三名受試者的可行路線，再用四週的小規模試辦確認新觀眾是否實際入場；用匿名計數，不追問私人收入。\n【查核】2026-12-30 回查官方公開資料；查核日不代表案例發生更新。1851 年展覽為歷史事件；本題不以歷史人流推估現代政策成效。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-30-thinking-repeat-design-authorship",
+    "date": "2026-12-30",
+    "category": "策展思考訓練",
+    "coreCategory": "提案與傳播",
+    "lens": "量產設計與可見的共同作者",
+    "source": "The Metropolitan Museum of Art｜William Morris, Trellis",
+    "title": "當一款圖案以設計師之名販售，展牌如何指出哪個細節來自合作者、哪個源於製作過程，讓人看見設計的價值並不只等於署名？",
+    "summary": "從《Trellis》的枝蔓、鳥與重複單元拆解設計、協作和製作，把可查的貢獻寫在看得到的位置。",
+    "sourceFact": "The Met 記載，威廉・莫里斯於 1862 年構思首款壁紙圖案《Trellis》，菲利普・韋布參與設計其中的藍松鴉；圖案至 1864 年才上市。館方記錄所用技法為木版印製。",
+    "coreHypothesis": "把『誰做了什麼』放在相應圖像細節旁，比只在末端列人名更能讓讀者辨識不同貢獻。",
+    "underlyingNeed": "觀眾能描述具體貢獻；合作者不必只靠品牌名稱被看見。",
+    "realConstraints": "沒有資料就標示未查明；不能從圖案推定誰刻版或誰執行印製。",
+    "leverage": "用『可見細節 → 已知貢獻 → 未知工序』做成三段式展牌。",
+    "strategy": "做一張名牌版、一張細節標註版；請觀眾看同樣秒數後口述一項可驗證貢獻。",
+    "task": "打開《Trellis》館藏圖，圈一隻鳥和一段玫瑰枝。寫出兩句 40 字內的展牌：一句交代韋布做了什麼，另一句說明哪項工序還不知道由誰完成。",
+    "training": "拿一件家中量產物重做三段式展牌；每個署名都要有資料支持，分清設計者、製作者和販售者。",
+    "questions": [
+      "先看名字與先看圖案，會注意到同一處嗎？",
+      "鳥和枝蔓各怎麼參與重複？",
+      "哪個分工能由館藏頁證實？",
+      "哪個工序只知道技法而不知道人名？",
+      "設計完成與第一次販售是同一天嗎？",
+      "把合作者移到圖案旁會改變閱讀順序嗎？",
+      "品牌字體放大時，哪項訊息被擠走？",
+      "你如何在一分鐘內檢查自己的展牌有沒有說過頭？",
+      "如果只剩一個帶圖標籤，該留什麼？",
+      "聽眾講出哪句話才算真的理解分工？"
+    ],
+    "caseStudy": "【來源事實】The Met 記載，威廉・莫里斯於 1862 年構思首款壁紙圖案《Trellis》，菲利普・韋布參與設計其中的藍松鴉；圖案至 1864 年才上市。館方記錄所用技法為木版印製。\n【待驗證推論】把『誰做了什麼』放在相應圖像細節旁，比只在末端列人名更能讓讀者辨識不同貢獻。\n【原創實作】打開《Trellis》館藏圖，圈一隻鳥和一段玫瑰枝。寫出兩句 40 字內的展牌：一句交代韋布做了什麼，另一句說明哪項工序還不知道由誰完成。",
+    "statusAsOf": "2026-12-30",
+    "latestUpdate": "2026-12-30 回查官方公開資料；查核日不代表案例發生更新。館方回顧 1862 年構思、1864 年上市；本題的展牌比較是原創實驗。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/384020"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/384020/1298856/main-image",
+        "caption": "威廉・莫里斯《Trellis》｜館藏主圖，觀察枝蔓與藍松鴉如何共有一格重複單元。",
+        "credit": "William Morris；藍松鴉圖案：Philip Webb；數位圖像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/384020",
+        "verified": "2026-12-30"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/384020/768587/main-image",
+        "caption": "威廉・莫里斯《Trellis》｜同一館藏的第二張影像，對照花葉、藤蔓與鳥的位置。",
+        "credit": "William Morris、Philip Webb；數位圖像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/384020",
+        "verified": "2026-12-30"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜圈出鳥的位置，再沿同樣的枝走一輪。\n張力｜品牌辨識方便，卻不應蓋掉已知分工。\n關係｜把鳥、木版製作與展牌署名接起來。\n想像｜讓署名隨圖案出現，而不是全擠在下方。",
+    "quiz": [
+      {
+        "question": "館藏記下了技法，是否等於知道每個印製者？",
+        "answer": "不是；技法可以確認，沒有工序署名時就明說未查明。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 記載，威廉・莫里斯於 1862 年構思首款壁紙圖案《Trellis》，菲利普・韋布參與設計其中的藍松鴉；圖案至 1864 年才上市。館方記錄所用技法為木版印製。\n【待驗證推論】把『誰做了什麼』放在相應圖像細節旁，比只在末端列人名更能讓讀者辨識不同貢獻。\n【原創實作】打開《Trellis》館藏圖，圈一隻鳥和一段玫瑰枝。寫出兩句 40 字內的展牌：一句交代韋布做了什麼，另一句說明哪項工序還不知道由誰完成。\n【訓練】拿一件家中量產物重做三段式展牌；每個署名都要有資料支持，分清設計者、製作者和販售者。\n【查核】2026-12-30 回查官方公開資料；查核日不代表案例發生更新。館方回顧 1862 年構思、1864 年上市；本題的展牌比較是原創實驗。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-30-participation-craft-buyer-nonbuyer",
+    "date": "2026-12-30",
+    "category": "國際民眾參與實作",
+    "coreCategory": "教育與參與",
+    "lens": "評選型工藝展中不消費者的參與",
+    "source": "Smithsonian Institution｜Smithsonian Craft Show Opens April 23；Smithsonian Craft Show｜Call for Artists 2026",
+    "title": "在有評選也有交易的工藝展裡，怎麼讓不打算買東西的人也能和工藝師交流，並且在不增加攤位負擔的前提下留下有用的回饋？",
+    "summary": "把購買選擇與學習回饋拆開，測試不阻礙成交、也不逼迫消費的參與路徑。",
+    "sourceFact": "史密森學會於 2026 年 3 月 24 日公布，第 44 屆工藝展於 4 月 22–26 日在華盛頓特區國家建築博物館舉辦，專家評審選出 120 位美國創作者，現場作品展示並販售。",
+    "coreHypothesis": "把一個工法問題加在展桌外側，讓不買的人也能先看再寫，可增加具體提問而不拉長攤前交談。",
+    "underlyingNeed": "不購買也能理解工藝；工藝師保有接待與工作的節奏。",
+    "realConstraints": "不能替現場或主辦方聲稱已實測；模擬時回饋匿名、不阻塞動線、可隨時退出。",
+    "leverage": "讓『看懂』成為獨立的參與入口，把提問和成交分開計數。",
+    "strategy": "用原有動線對照『展桌外側的一張工法卡』，同時記錄具體工法問題與攤前等待。",
+    "task": "拿一件手作物模擬攤位。貼一張不必購買也能回答的卡：『你覺得這件作品最費工的是哪一步？你的線索是什麼？』請兩人試走，記錄一則具體回饋和一次是否打斷對話。",
+    "training": "各做兩輪五分鐘角色互換：工藝師、來看的人、觀察員。把『好漂亮』和『我想知道接縫怎麼收』分開記，若排隊受阻就移卡不加人力。",
+    "questions": [
+      "不買就離開的人有哪些不同目的？",
+      "哪個工法問題不必懂專有名詞就能回答？",
+      "什麼線索比好看或不好看更能幫助工藝師？",
+      "誰決定問題能否被公開？",
+      "什麼位置會造成卡片與結帳的人流交叉？",
+      "如何讓不願留字的人參與？",
+      "如何避免把未留下回饋的人算成沒有收穫？",
+      "什麼記錄能示警增加了攤位負擔？",
+      "不同語言的觀眾如何回答同一個問題？",
+      "哪項回饋值得下次調整，誰可以決定？"
+    ],
+    "caseStudy": "【來源事實】史密森學會於 2026 年 3 月 24 日公布，第 44 屆工藝展於 4 月 22–26 日在華盛頓特區國家建築博物館舉辦，專家評審選出 120 位美國創作者，現場作品展示並販售。\n【待驗證推論】把一個工法問題加在展桌外側，讓不買的人也能先看再寫，可增加具體提問而不拉長攤前交談。\n【原創實作】拿一件手作物模擬攤位。貼一張不必購買也能回答的卡：『你覺得這件作品最費工的是哪一步？你的線索是什麼？』請兩人試走，記錄一則具體回饋和一次是否打斷對話。",
+    "statusAsOf": "2026-12-30",
+    "latestUpdate": "2026-12-30 回查官方公開資料；查核日不代表案例發生更新。2026 年 4 月展期已過；練習不是史密森的活動安排或成果。",
+    "references": [
+      "https://www.si.edu/newsdesk/releases/smithsonian-craft-show-opens-april-23",
+      "https://smithsoniancraftshow.org/call-artists-2026",
+      "https://www.smithsoniancraftshow.org/craft-show-awards"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://www.smithsoniancraftshow.org/craft-show-awards",
+        "caption": "史密森工藝展 2026 得獎頁附有作品圖，與展覽評選相關；非展場照。",
+        "reason": "圖片未嵌入：可開啟頁首作品圖，但未查到可供重用的授權標示。",
+        "verified": "2026-12-30",
+        "count": 1
+      }
+    ],
+    "roundtable": "觀察｜看誰在攤前停，又有誰不好意思靠近。\n張力｜工藝師要能接待買家，也有權不被連續打斷。\n關係｜把工法卡放到成交隊伍外側。\n想像｜給純觀看的人一個可以送回去的好問題。",
+    "quiz": [
+      {
+        "question": "如果多收到二十張卡，但攤前堵住了，算成功嗎？",
+        "answer": "不能只看回收量；工法問題品質與攤位負擔都要驗收。"
+      }
+    ],
+    "rawText": "【來源事實】史密森學會於 2026 年 3 月 24 日公布，第 44 屆工藝展於 4 月 22–26 日在華盛頓特區國家建築博物館舉辦，專家評審選出 120 位美國創作者，現場作品展示並販售。\n【待驗證推論】把一個工法問題加在展桌外側，讓不買的人也能先看再寫，可增加具體提問而不拉長攤前交談。\n【原創實作】拿一件手作物模擬攤位。貼一張不必購買也能回答的卡：『你覺得這件作品最費工的是哪一步？你的線索是什麼？』請兩人試走，記錄一則具體回饋和一次是否打斷對話。\n【訓練】各做兩輪五分鐘角色互換：工藝師、來看的人、觀察員。把『好漂亮』和『我想知道接縫怎麼收』分開記，若排隊受阻就移卡不加人力。\n【查核】2026-12-30 回查官方公開資料；查核日不代表案例發生更新。2026 年 4 月展期已過；練習不是史密森的活動安排或成果。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-30-family-bouquet-two-labels",
+    "date": "2026-12-30",
+    "category": "親子觀展訓練",
+    "coreCategory": "教育與參與",
+    "lens": "商店標籤與作品標籤的雙重閱讀",
+    "source": "The Metropolitan Museum of Art｜Clara Peeters, A Bouquet of Flowers",
+    "title": "和孩子看克拉拉・彼得斯的《一束花》時，如果先把它當成花店商品，再把它當成一幅畫，我們會漏看哪些不完美卻最值得靠近的細節？",
+    "summary": "讓孩子自己做兩張標籤，用三個看得見的線索分辨『想買』與『想看久一點』。",
+    "sourceFact": "The Met 將《一束花》標為約 1612 年。館方解說指出彼得斯描繪露珠、蟲咬與垂頭的鬱金香，並把簽名畫在花束下的石臺上。",
+    "coreHypothesis": "先寫花店卡再回看作品，能讓孩子找到一處不利於販售、卻能說出畫家觀察的細節。",
+    "underlyingNeed": "孩子能依自己的證據說出喜歡什麼，不讓價錢或標籤代替觀看。",
+    "realConstraints": "不要求猜花種，也不替孩子解讀成象徵；可以放大圖片或只挑一藏得深的細節。",
+    "leverage": "同一張圖，換兩個用途，各留一句以眼見為據的說法。",
+    "strategy": "先讓孩子寫花店卡；換角色再寫博物館卡，最後只分享兩張卡裡不同的一個詞。",
+    "task": "打開館藏圖，和孩子各找一片下垂的花瓣、一個蟲咬或一道水光。寫兩張標籤：『我會怎麼賣它』和『我希望你看哪裡』，再讀給彼此聽。",
+    "training": "下次看水果或花草的畫，用手遮住三分之一畫面再放開，比較哪個被漏掉的細節最改變判斷。",
+    "questions": [
+      "你先想把哪朵花放在花店門口？",
+      "哪一朵看起來快垂下來？",
+      "你在哪裡看見小小的亮點？",
+      "葉子好像被咬過，你的線索是什麼？",
+      "如果只寫『最新鮮』，畫上哪個細節會反對？",
+      "畫家把名字藏在哪裡？",
+      "把畫拿遠一點，最先消失的是哪個細節？",
+      "跟家人選不同的花，兩個答案可以都成立嗎？",
+      "你會怎麼寫一張不提價錢的標籤？",
+      "回家後可以拿哪個日常物品練一次？"
+    ],
+    "caseStudy": "【來源事實】The Met 將《一束花》標為約 1612 年。館方解說指出彼得斯描繪露珠、蟲咬與垂頭的鬱金香，並把簽名畫在花束下的石臺上。\n【待驗證推論】先寫花店卡再回看作品，能讓孩子找到一處不利於販售、卻能說出畫家觀察的細節。\n【原創實作】打開館藏圖，和孩子各找一片下垂的花瓣、一個蟲咬或一道水光。寫兩張標籤：『我會怎麼賣它』和『我希望你看哪裡』，再讀給彼此聽。",
+    "statusAsOf": "2026-12-30",
+    "latestUpdate": "2026-12-30 回查官方公開資料；查核日不代表案例發生更新。館藏標示約 1612 年；兩種標籤是親子原創活動。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/827660"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/827660/1989968/main-image",
+        "caption": "克拉拉・彼得斯《一束花》｜留意垂下的花、石臺上的簽名，以及花葉的小缺口。",
+        "credit": "Clara Peeters；數位圖像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/827660",
+        "verified": "2026-12-30"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜讓眼睛從盛開移到垂下的花。\n張力｜適合賣的花與畫裡值得看的一朵可能不同。\n關係｜用光點、蟲痕和簽名連回畫家。\n想像｜讓孩子替有缺口的葉子也做一張名牌。",
+    "quiz": [
+      {
+        "question": "沒有要買一束花，還能從標籤得到什麼？",
+        "answer": "它可以指向一個肉眼容易漏掉的細節，幫你回到作品本身。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 將《一束花》標為約 1612 年。館方解說指出彼得斯描繪露珠、蟲咬與垂頭的鬱金香，並把簽名畫在花束下的石臺上。\n【待驗證推論】先寫花店卡再回看作品，能讓孩子找到一處不利於販售、卻能說出畫家觀察的細節。\n【原創實作】打開館藏圖，和孩子各找一片下垂的花瓣、一個蟲咬或一道水光。寫兩張標籤：『我會怎麼賣它』和『我希望你看哪裡』，再讀給彼此聽。\n【訓練】下次看水果或花草的畫，用手遮住三分之一畫面再放開，比較哪個被漏掉的細節最改變判斷。\n【查核】2026-12-30 回查官方公開資料；查核日不代表案例發生更新。館藏標示約 1612 年；兩種標籤是親子原創活動。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-30-life-protect-unfinished-work",
+    "date": "2026-12-30",
+    "category": "人生策展課題",
+    "coreCategory": "人生策展",
+    "lens": "給尚無成果的嘗試一個展示位置",
+    "source": "The Metropolitan Museum of Art｜Georges Seurat, Study for A Sunday on La Grande Jatte",
+    "title": "做年度回顧時，怎麼替一項還沒做完、也沒有漂亮成果的嘗試留一席，讓明年的自己讀得到它曾經驗證了什麼？",
+    "summary": "把年度回顧中的一個空位留給具體的嘗試與修改，分開記錄進度、學到的事和下一步。",
+    "sourceFact": "The Met 將秀拉的《大碗島的星期日下午》館藏版本列為大畫的最後一件習作，使用較短、不規則的筆觸；大畫後來採用更緊密的點狀筆觸。該習作與成畫不是同一件。",
+    "coreHypothesis": "把習作和改過的一個決定並排，比列『完成／尚未完成』更容易找出明年可接續的一步。",
+    "underlyingNeed": "未完成的練習不靠成敗結案，也能留下可接續的知識。",
+    "realConstraints": "只記自己的過程；不必公開私人草稿，不把畫家工作節奏套成通用規範。",
+    "leverage": "以『我試了什麼／因此改了什麼／下一輪要看什麼』為未完成項做標籤。",
+    "strategy": "只選一項，拿一個保留下來的草稿或前後版本當證據；以實際改變取代自我評分。",
+    "task": "挑今年一件未完成的事，找到它的一則草稿或筆記，寫三行：我試了什麼、因此改了什麼、下一次花 20 分鐘要驗證什麼。",
+    "training": "兩週後重讀三行，拿新證據改寫最後一行；仍沒進展時，也可以明確記下要停做與停做理由。",
+    "questions": [
+      "今年有哪件事因未完成而沒被放進回顧？",
+      "你第一次試它的證據還在哪裡？",
+      "過程裡改過的哪個決定最小卻最重要？",
+      "如果不展示成品，哪件草稿能說明問題？",
+      "哪個選擇是真的被試過，而非事後合理化？",
+      "私人材料能換成哪句不暴露細節的描述？",
+      "明年回看最容易忘掉哪個條件？",
+      "下一次二十分鐘先做什麼？",
+      "什麼證據會說服你不必再投入？",
+      "放進這項未完成的事後，需要挪走哪則重複的成功故事？"
+    ],
+    "caseStudy": "【來源事實】The Met 將秀拉的《大碗島的星期日下午》館藏版本列為大畫的最後一件習作，使用較短、不規則的筆觸；大畫後來採用更緊密的點狀筆觸。該習作與成畫不是同一件。\n【待驗證推論】把習作和改過的一個決定並排，比列『完成／尚未完成』更容易找出明年可接續的一步。\n【原創實作】挑今年一件未完成的事，找到它的一則草稿或筆記，寫三行：我試了什麼、因此改了什麼、下一次花 20 分鐘要驗證什麼。",
+    "statusAsOf": "2026-12-30",
+    "latestUpdate": "2026-12-30 回查官方公開資料；查核日不代表案例發生更新。史實只限畫作及習作的館藏記錄；年度回顧方法為原創類比。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/437658",
+      "https://archive.artic.edu/seurat/seurat_overview.html"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/437658/802352/main-image",
+        "caption": "喬治・秀拉《大碗島的星期日下午》習作｜這是 The Met 館藏的最後習作，不是芝加哥所藏成畫。",
+        "credit": "Georges Seurat；數位圖像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "source": "https://www.metmuseum.org/art/collection/search/437658",
+        "verified": "2026-12-30"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜把改過的草稿放到眼前。\n張力｜未做完與沒學到不能畫等號。\n關係｜用一個實際改變連到下一次練習。\n想像｜將年度回顧最後一格命名為『工作中』。",
+    "quiz": [
+      {
+        "question": "標示未完成時，還需要留什麼才有用？",
+        "answer": "保留試過的那一步、據此做的改變，以及下一次的查驗目標。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 將秀拉的《大碗島的星期日下午》館藏版本列為大畫的最後一件習作，使用較短、不規則的筆觸；大畫後來採用更緊密的點狀筆觸。該習作與成畫不是同一件。\n【待驗證推論】把習作和改過的一個決定並排，比列『完成／尚未完成』更容易找出明年可接續的一步。\n【原創實作】挑今年一件未完成的事，找到它的一則草稿或筆記，寫三行：我試了什麼、因此改了什麼、下一次花 20 分鐘要驗證什麼。\n【訓練】兩週後重讀三行，拿新證據改寫最後一行；仍沒進展時，也可以明確記下要停做與停做理由。\n【查核】2026-12-30 回查官方公開資料；查核日不代表案例發生更新。史實只限畫作及習作的館藏記錄；年度回顧方法為原創類比。",
+    "daily": true
   }
 ]
