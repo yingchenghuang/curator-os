@@ -9243,5 +9243,257 @@
       ],
       "reading": "倉庫量體遠處易辨，沿岸行走仍可能找不到可進的門。在第一個轉角標出入口方向、剩餘距離與折返點。"
     }
+  },
+  {
+    "svg": "dortmunder-u-fermentation-tower",
+    "t": "多特蒙德 U 塔｜釀酒樓的垂直再生",
+    "sub": "德國多特蒙德",
+    "data": "原聯合釀酒廠的發酵、冷藏與儲存大樓改為藝術文化中心。",
+    "move": "以塔樓輪廓定向，再在樓層節點分流。",
+    "take": "在一張剖面上標記入口、轉乘與回程視線。",
+    "kind": "工業再生",
+    "beats": [
+      "從街道接近",
+      "辨識塔樓",
+      "進入大廳",
+      "選擇樓層",
+      "回到街面"
+    ],
+    "link": "https://stadt-bauten-ruhr.tu-dortmund.de/en/objects/dortmunder-u/",
+    "src": "TU Dortmund",
+    "date": "2026-12-31",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Dortmund_-_Dortmunder_U.jpg",
+    "alt": "多特蒙德 U 塔的磚造外觀",
+    "credit": "Fred Romero｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dortmund_-_Dortmunder_U.jpg",
+    "system": {
+      "form": [
+        "城市街道",
+        "磚造塔樓",
+        "文化樓層"
+      ],
+      "route": [
+        "從街道接近",
+        "辨識塔樓",
+        "進入大廳",
+        "選擇樓層"
+      ],
+      "perception": [
+        "街面輪廓",
+        "入口亮區",
+        "樓層標示"
+      ],
+      "reading": "塔樓能從遠處吸引人，進館後仍需要新的方向參照。可在每一層重複標示返回地面的位置，降低折返成本。"
+    }
+  },
+  {
+    "svg": "birmingham-thinktank-spitfire",
+    "t": "伯明罕 Thinktank｜噴火式飛機的尺度閱讀",
+    "sub": "英國伯明罕",
+    "data": "館方以噴火式飛機與相關故事介紹其設計及與伯明罕的連結。",
+    "move": "用飛機輪廓建立尺度，再把構件解說放到側邊。",
+    "take": "在入口及翼側分別測試能看到哪些構件。",
+    "kind": "展示設計",
+    "beats": [
+      "入展間",
+      "辨認全機",
+      "接近翼側",
+      "閱讀故事",
+      "回望機身"
+    ],
+    "link": "https://www.birminghammuseums.org.uk/thinktank/highlights/spitfire-gallery",
+    "src": "Birmingham Museums",
+    "date": "2026-12-31",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/84/Supermarine_Spitfire_in_Birmingham%27s_Thinktank_museum_-_geograph.org.uk_-_7915148.jpg",
+    "alt": "伯明罕 Thinktank 展出的噴火式飛機",
+    "credit": "Roy Hughes｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Supermarine_Spitfire_in_Birmingham%27s_Thinktank_museum_-_geograph.org.uk_-_7915148.jpg",
+    "system": {
+      "form": [
+        "入口",
+        "飛機展示區",
+        "解說帶"
+      ],
+      "route": [
+        "入展間",
+        "辨認全機",
+        "接近翼側",
+        "閱讀故事"
+      ],
+      "perception": [
+        "遠距輪廓",
+        "翼側視線",
+        "局部構件"
+      ],
+      "reading": "大型物件容易形成視覺焦點，但近距只能讀到局部。可在遠望點給一張索引圖，讓觀眾帶著問題走到側邊。"
+    }
+  },
+  {
+    "svg": "canterbury-cathedral-nave",
+    "t": "坎特伯里主教座堂｜中殿柱跨與仰視",
+    "sub": "英國坎特伯里",
+    "data": "教堂歷經數世紀修建，中殿可見連續的柱列和拱頂。",
+    "move": "沿中軸讀進深，側移後比較柱跨。",
+    "take": "選兩個視點畫仰視草圖，標出重疊與遮擋。",
+    "kind": "歷史建築",
+    "beats": [
+      "入中殿",
+      "對準長軸",
+      "抬頭讀拱頂",
+      "側移",
+      "回看柱列"
+    ],
+    "link": "https://www.canterbury-cathedral.org/visit/what-will-you-discover/architecture/",
+    "src": "Canterbury Cathedral",
+    "date": "2026-12-31",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Nave%2C_Canterbury_Cathedral_2024-12-29.jpg",
+    "alt": "坎特伯里主教座堂中殿與拱頂",
+    "credit": "Andy Li｜CC0 1.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nave%2C_Canterbury_Cathedral_2024-12-29.jpg",
+    "system": {
+      "form": [
+        "中殿",
+        "柱列",
+        "側廊"
+      ],
+      "route": [
+        "入中殿",
+        "對準長軸",
+        "抬頭讀拱頂",
+        "側移"
+      ],
+      "perception": [
+        "長軸",
+        "高處窗光",
+        "拱頂"
+      ],
+      "reading": "連續柱跨讓進深可被步行感知，仰視則會使觀眾放慢。可將停讀點放在主流線側方，維持通行。"
+    }
+  },
+  {
+    "svg": "guildhall-roman-amphitheatre",
+    "t": "倫敦市政廳羅馬圓形劇場｜地面標線與地下遺構",
+    "sub": "英國倫敦",
+    "data": "市政廳廣場以深色鋪面標示古劇場橢圓輪廓，部分遺構保存在藝廊地下。",
+    "move": "用地面輪廓提示全局，再用地下照明呈現局部。",
+    "take": "用同一張剖面對照地上標線、樓梯和遺構停讀點。",
+    "kind": "地下光庭",
+    "beats": [
+      "進廣場",
+      "讀地面輪廓",
+      "從藝廊下行",
+      "辨讀遺構",
+      "回地面核對"
+    ],
+    "link": "https://www.guildhall.cityoflondon.gov.uk/spaces/roman-amphitheatre-undercroft-gallery",
+    "src": "City of London Guildhall",
+    "date": "2026-12-31",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/View_of_a_section_of_the_Roman_Amphitheatre_in_the_basement_of_the_Guildhall_Art_Gallery_-_geograph.org.uk_-_4585983.jpg",
+    "alt": "市政廳藝廊地下的羅馬劇場遺構",
+    "credit": "Robert Lamb｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:View_of_a_section_of_the_Roman_Amphitheatre_in_the_basement_of_the_Guildhall_Art_Gallery_-_geograph.org.uk_-_4585983.jpg",
+    "system": {
+      "form": [
+        "廣場標線",
+        "下降段",
+        "地下遺構"
+      ],
+      "route": [
+        "進廣場",
+        "讀地面輪廓",
+        "從藝廊下行",
+        "辨讀遺構"
+      ],
+      "perception": [
+        "地面天光",
+        "亮度過渡",
+        "遺構焦點"
+      ],
+      "reading": "地面標線能補足地下可見遺構的範圍限制。如果入場前沒有提示，兩層資訊容易失去連結。可在下行前放小型剖面，讓兩個尺度互相對照。"
+    }
+  },
+  {
+    "svg": "clyfford-still-daylight",
+    "t": "丹佛克里福德・史提爾美術館｜穿孔天花與典藏光線",
+    "sub": "美國丹佛",
+    "data": "展廳採用穿孔混凝土天花、濾紫外線天窗與可調遮簾。",
+    "move": "以可變日光塑造觀看，另以監測支持典藏保護。",
+    "take": "在作品高度記錄兩時段照度並比較遮簾前後。",
+    "kind": "光線與典藏",
+    "beats": [
+      "抵達前庭",
+      "入遮蔭入口",
+      "上行",
+      "停讀畫作",
+      "比較相鄰展間"
+    ],
+    "link": "https://clyffordstillmuseum.org/about-us/architecture/",
+    "src": "Clyfford Still Museum",
+    "date": "2026-12-31",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Clyfford_Still_Museum_by_CSM_staff.jpg",
+    "alt": "史提爾美術館外觀和前庭",
+    "credit": "Sandersenvie｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Clyfford_Still_Museum_by_CSM_staff.jpg",
+    "system": {
+      "form": [
+        "屋面天窗",
+        "穿孔天花",
+        "館藏展廳"
+      ],
+      "route": [
+        "抵達前庭",
+        "入遮蔭入口",
+        "上行",
+        "停讀畫作"
+      ],
+      "perception": [
+        "天光",
+        "遮簾與擴散",
+        "畫面亮度"
+      ],
+      "reading": "穿孔層使日光分散，單靠擴散仍不足以處理日照波動。可用照度紀錄檢查遮簾設定，並從主要站位檢視光斑。"
+    }
+  },
+  {
+    "svg": "baltimore-artscape-performance",
+    "t": "巴爾的摩 Artscape｜街區表演的停留與通行",
+    "sub": "美國巴爾的摩",
+    "data": "Artscape 是免費戶外藝術節，設有展演活動。照片記錄歌手 Ethel Ennis 於 2000 年在該節演出。",
+    "move": "用演出焦點組織停留，另保留通行帶。",
+    "take": "沿活動街區試走，記錄兩個可側向停看的站位。",
+    "kind": "地方藝術祭",
+    "beats": [
+      "抵達街區",
+      "辨認節目",
+      "移到觀看點",
+      "短停",
+      "前往下一站"
+    ],
+    "link": "https://www.artscape.org/faq/",
+    "src": "Artscape",
+    "date": "2026-12-31",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ethel_Ennis_2000.jpg",
+    "alt": "Ethel Ennis 於 2000 年巴爾的摩 Artscape 演出",
+    "credit": "John Mathew Smith & www.celebrity-photos.com｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ethel_Ennis_2000.jpg",
+    "system": {
+      "form": [
+        "街區入口",
+        "演出區",
+        "側向通行帶"
+      ],
+      "route": [
+        "抵達街區",
+        "辨認節目",
+        "移到觀看點",
+        "短停"
+      ],
+      "perception": [
+        "街面遠景",
+        "表演焦點",
+        "側向出口"
+      ],
+      "reading": "演出會形成共同焦點，但圍觀可能切斷街區動線。可在場地配置圖先留連續通行線，再用側向觀看點分散觀眾。"
+    }
   }
 ]
