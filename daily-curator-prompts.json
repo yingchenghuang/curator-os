@@ -39568,5 +39568,369 @@
     ],
     "rawText": "【來源事實】The Met 將秀拉的《大碗島的星期日下午》館藏版本列為大畫的最後一件習作，使用較短、不規則的筆觸；大畫後來採用更緊密的點狀筆觸。該習作與成畫不是同一件。\n【待驗證推論】把習作和改過的一個決定並排，比列『完成／尚未完成』更容易找出明年可接續的一步。\n【原創實作】挑今年一件未完成的事，找到它的一則草稿或筆記，寫三行：我試了什麼、因此改了什麼、下一次花 20 分鐘要驗證什麼。\n【訓練】兩週後重讀三行，拿新證據改寫最後一行；仍沒進展時，也可以明確記下要停做與停做理由。\n【查核】2026-12-30 回查官方公開資料；查核日不代表案例發生更新。史實只限畫作及習作的館藏記錄；年度回顧方法為原創類比。",
     "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-pro-revise-gallery-verdict",
+    "date": "2026-12-31",
+    "category": "專業策展人課題",
+    "coreCategory": "研究與評估",
+    "lens": "以修正推論驗收學習",
+    "source": "The Metropolitan Museum of Art｜Winslow Homer, The Gulf Stream",
+    "title": "當展場互動讓觀眾先看畫、再讀歷史資料，策展人怎麼判斷他真的修正了自己的解讀，而不只是把展牌上的答案抄回來？",
+    "summary": "用前後兩張解讀卡觀察學習：保留最初的判斷，說清楚哪一條新證據讓它改變，哪一部分仍不確定。",
+    "sourceFact": "The Met 記錄霍默的《墨西哥灣流》作於 1899 年、至 1906 年曾修改。畫中男子在受損船上；館方把船上的甘蔗、加勒比貿易與跨大西洋奴隸制放進歷史解讀。",
+    "coreHypothesis": "要求觀眾指出哪一條證據改變哪一句，比請他複述展牌更能顯示是否真的重新判斷。",
+    "underlyingNeed": "學習評估要看得見思考過程，且容許觀眾有理由地保留原判斷。",
+    "realConstraints": "不測私人身分或經驗；不以同意館方為唯一正解。畫面可見線索和歷史資料不可混稱。",
+    "leverage": "使用『原句→新線索→修訂句→剩餘疑問』四欄，可重用於其他展場。",
+    "strategy": "先看輪廓，再看船上細節，最後才讀館方歷史說明。以指出證據、說明修訂、保留未知各記一分。",
+    "task": "開啟《墨西哥灣流》，先匿名寫一句詮釋；讀館方說明後，只改其中一句並圈出促成修改的證據。找一位同伴盲讀，請他找出你新增的理由。",
+    "training": "讓兩組在相同時間內分別用展牌摘要與修訂卡。抽換作品做一次沒有範例的轉用測試，先驗三人能否指出自己的線索，不把小樣本當成整體成效。",
+    "questions": [
+      "你第一眼讀到什麼事件？",
+      "哪一項是看到的，哪一項是推想的？",
+      "預先公布展牌會改變你觀察哪裡？",
+      "甘蔗是畫面細節，還是歷史資料？",
+      "怎麼辨認館方所補的外部脈絡？",
+      "有人不同意展牌時，哪種理由仍可得分？",
+      "不改答案和沒學到是同一件事嗎？",
+      "能否想出一條推翻原句的反證？",
+      "換作品還能指出自己修改的原因嗎？",
+      "哪項資料應匿名保留，哪項不該收集？"
+    ],
+    "caseStudy": "【來源事實】The Met 記錄霍默的《墨西哥灣流》作於 1899 年、至 1906 年曾修改。畫中男子在受損船上；館方把船上的甘蔗、加勒比貿易與跨大西洋奴隸制放進歷史解讀。\n【策展推論・待驗證】要求觀眾指出哪一條證據改變哪一句，比請他複述展牌更能顯示是否真的重新判斷。\n【原創實作】開啟《墨西哥灣流》，先匿名寫一句詮釋；讀館方說明後，只改其中一句並圈出促成修改的證據。找一位同伴盲讀，請他找出你新增的理由。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/11122"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060454/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜船身中央局部，可辨認受損船隻、乘員與船板上的甘蔗。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060427/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜右側海面局部，對照人物視線與海面動勢。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060455/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜船尾局部，辨認木構件與甘蔗。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060456/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜乘員近照，留意姿態與腳旁甘蔗。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2018692/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜畫布背面與框架，供辨認實體作品與數位裁切的差別。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "《墨西哥灣流》館藏主要視圖及另一個館方影像檔",
+        "reason": "圖片未嵌入：館藏正面全圖與另一個原始檔連結未能載入；已嵌入五張查證過的局部與背面影像。",
+        "verified": "2026-12-31",
+        "count": 2
+      }
+    ],
+    "roundtable": "觀察｜先把甘蔗和背景說明分開記。\n張力｜有修改可能是學到，也可能只是順從。\n關係｜把原句與修訂句逐一配對。\n想像｜給讀者一個可以留下反證的位置。",
+    "quiz": [
+      {
+        "question": "複述展牌就能證明重新理解嗎？",
+        "answer": "不能；還應說出是哪項證據改變了自己哪個判斷，或為何維持原判斷。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 記錄霍默的《墨西哥灣流》作於 1899 年、至 1906 年曾修改。畫中男子在受損船上；館方把船上的甘蔗、加勒比貿易與跨大西洋奴隸制放進歷史解讀。\n【策展推論・待驗證】要求觀眾指出哪一條證據改變哪一句，比請他複述展牌更能顯示是否真的重新判斷。\n【原創實作】開啟《墨西哥灣流》，先匿名寫一句詮釋；讀館方說明後，只改其中一句並圈出促成修改的證據。找一位同伴盲讀，請他找出你新增的理由。\n【訓練】讓兩組在相同時間內分別用展牌摘要與修訂卡。抽換作品做一次沒有範例的轉用測試，先驗三人能否指出自己的線索，不把小樣本當成整體成效。\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-thinking-rain-print-evidence",
+    "date": "2026-12-31",
+    "category": "策展思考訓練",
+    "coreCategory": "策展方法",
+    "lens": "相同圖樣、不同印本與觀看條件",
+    "source": "The Metropolitan Museum of Art｜Utagawa Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake",
+    "title": "同一幅廣重版畫的不同印本並排時，怎麼設計一個互動，讓觀眾分得出哪些差異看得見、哪些成因還不能從螢幕判定？",
+    "summary": "用同尺寸的兩張圖做證據辨讀，把『察覺不同』與『知道為什麼不同』分開。",
+    "sourceFact": "The Met 著錄多張歌川廣重 1857 年《大橋安宅驟雨》的木版畫，並指出交錯細雨線是難度高的木版表現。",
+    "coreHypothesis": "先對齊畫面再提成因，能減少把掃描差異直接當成印刷年代證據。",
+    "underlyingNeed": "讓觀眾在版本比較中練會說明證據與不確定性。",
+    "realConstraints": "不同館藏影像的曝光、裁切與螢幕設定未必一致；不憑色深判斷哪張先印。",
+    "leverage": "對齊→指位置→標信心→查館藏，做成可重用的比對卡。",
+    "strategy": "兩人各指一處橋欄、雨線或遠岸，另補一條『若要解釋成因，還需要查什麼』。",
+    "task": "並排打開 55433 和 37386 兩張館藏圖。在相同區域各圈一組雨線，寫下一個看得見的差異與一個不能單靠螢幕證實的原因。",
+    "training": "加進第三印本做盲比。若同伴不能在圖上重找到位置，就把差異重寫得更具體；最後核對媒材和館藏編號。",
+    "questions": [
+      "三張作品名相同就是同一張紙嗎？",
+      "雨線和橋欄哪一處最好對齊？",
+      "看得出差異，等於知道成因嗎？",
+      "哪種差異可能只是亮度不同？",
+      "裁切會讓比較少掉什麼？",
+      "同伴能從你的描述找到同一處嗎？",
+      "館方如何說明雨線技法？",
+      "能用照片推斷哪張先印嗎？",
+      "還要哪些證據才能提出印製順序？",
+      "互動應先顯示標籤，還是先讓人看圖？"
+    ],
+    "caseStudy": "【來源事實】The Met 著錄多張歌川廣重 1857 年《大橋安宅驟雨》的木版畫，並指出交錯細雨線是難度高的木版表現。\n【策展推論・待驗證】先對齊畫面再提成因，能減少把掃描差異直接當成印刷年代證據。\n【原創實作】並排打開 55433 和 37386 兩張館藏圖。在相同區域各圈一組雨線，寫下一個看得見的差異與一個不能單靠螢幕證實的原因。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/55433",
+      "https://www.metmuseum.org/art/collection/search/37386",
+      "https://www.metmuseum.org/art/collection/search/37094"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/55433/134439/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/55433",
+        "caption": "歌川廣重《大橋安宅驟雨》｜The Met 印本 55433，看雨線、橋欄與遠岸的對位。",
+        "credit": "Utagawa Hiroshige；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/37386/131706/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/37386",
+        "caption": "歌川廣重《大橋安宅驟雨》｜The Met 印本 37386，看雨線、橋欄與遠岸的對位。",
+        "credit": "Utagawa Hiroshige；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/37094/130953/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/37094",
+        "caption": "歌川廣重《大橋安宅驟雨》｜The Met 印本 37094，看雨線、橋欄與遠岸的對位。",
+        "credit": "Utagawa Hiroshige；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜先沿橋欄找同一個位置。\n張力｜顏色不一樣，原因還不能確定。\n關係｜把館藏編號和畫面位置連在一起。\n想像｜讓觀眾用『待解釋』而非『錯』標記差異。",
+    "quiz": [
+      {
+        "question": "某張圖看起來更深，能說它更早印嗎？",
+        "answer": "不能；要先排除影像與顯示差異，再求證印紙、顏料或版次等資料。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 著錄多張歌川廣重 1857 年《大橋安宅驟雨》的木版畫，並指出交錯細雨線是難度高的木版表現。\n【策展推論・待驗證】先對齊畫面再提成因，能減少把掃描差異直接當成印刷年代證據。\n【原創實作】並排打開 55433 和 37386 兩張館藏圖。在相同區域各圈一組雨線，寫下一個看得見的差異與一個不能單靠螢幕證實的原因。\n【訓練】加進第三印本做盲比。若同伴不能在圖上重找到位置，就把差異重寫得更具體；最後核對媒材和館藏編號。\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-participation-space-food-two-contexts",
+    "date": "2026-12-31",
+    "category": "國際民眾參與實作",
+    "coreCategory": "教育與參與",
+    "lens": "跨語共編與物件證據",
+    "source": "Smithsonian Learning Lab｜Seeing, Thinking and Wondering About Space Food；National Air and Space Museum｜Friendship 7",
+    "title": "不同語言的小組為同一件太空食物共寫一句展牌時，怎麼保留兩邊看見的證據，而不讓英文最流利的人替全組定稿？",
+    "summary": "借用史密森 Learning Lab 的物件探究形式，設計先各自記錄、再合寫的一次小型共編。",
+    "sourceFact": "Smithsonian Learning Lab 支援學習者組織資源、加註並分享。其 Space Food 教學集合提供相關探究案例；館藏另記錄 1962 年 Friendship 7 使用的太空食品，包括配發給約翰・葛倫的管裝牛肉蔬菜泥與用過的蘋果泥管。",
+    "coreHypothesis": "先獨立提交語言自選的物件線索、再交叉覆述，可使第二個聲音進入定稿。",
+    "underlyingNeed": "不熟共同語言的人也能決定展牌保留什麼，並檢查自己的意思有沒有被改掉。",
+    "realConstraints": "可以用畫、箭頭或口述；未獲同意不公開署名。不要把有不同觀察當作翻譯錯誤。",
+    "leverage": "採『各記一個→互述確認→共同定稿→保留異議』，可移植到不同物件。",
+    "strategy": "每人用習慣的語言或畫符記一處，合寫前須用自己的話覆述對方線索，經對方確認。",
+    "task": "兩人打開一筆太空食品館藏，各記一個在包裝看到的細節。交換線索，讓對方先覆述，再合寫 40 字展牌，留一個沒被解決的問題。",
+    "training": "做原有自由討論和先個別記錄兩版。驗收每個人是否在展牌留下一條可定位的線索，以及雙方能否辨認其出處。",
+    "questions": [
+      "哪項物件細節可以用箭頭、不一定要用字？",
+      "誰最先提出解釋？",
+      "誰覆述誰的話？",
+      "不識英文時還可以怎麼指出部位？",
+      "包裝能告訴我們內容物味道嗎？",
+      "兩個觀察互相衝突時能否都保留？",
+      "除成品外，要怎麼留下兩邊都有參與的痕跡？",
+      "翻譯把一個詞換掉後，誰應有權確認？",
+      "不想公開名字仍可共同署名嗎？",
+      "下一組能沿著哪條線索查核展牌？"
+    ],
+    "caseStudy": "【來源事實】Smithsonian Learning Lab 支援學習者組織資源、加註並分享。其 Space Food 教學集合提供相關探究案例；館藏另記錄 1962 年 Friendship 7 使用的太空食品，包括配發給約翰・葛倫的管裝牛肉蔬菜泥與用過的蘋果泥管。\n【策展推論・待驗證】先獨立提交語言自選的物件線索、再交叉覆述，可使第二個聲音進入定稿。\n【原創實作】兩人打開一筆太空食品館藏，各記一個在包裝看到的細節。交換線索，讓對方先覆述，再合寫 40 字展牌，留一個沒被解決的問題。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://learninglab.si.edu/collections/seeing-thinking-and-wondering-about-space-food/rgu8u0Xt3KK238Tp",
+      "https://learninglab.si.edu/about",
+      "https://www.si.edu/object/space-food-beef-and-vegetables-mercury-friendship-7%3Anasm_A19670206000",
+      "https://www.si.edu/object/space-food-applesauce-friendship-7%3Anasm_A19630328000"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://www.si.edu/object/space-food-beef-and-vegetables-mercury-friendship-7%3Anasm_A19670206000",
+        "caption": "Friendship 7 管裝牛肉蔬菜泥",
+        "reason": "圖片未嵌入：館藏媒體標為公有領域，但尚未核驗可嵌入的官方影像原檔。",
+        "verified": "2026-12-31",
+        "count": 1
+      },
+      {
+        "url": "https://www.si.edu/object/space-food-applesauce-friendship-7%3Anasm_A19630328000",
+        "caption": "Friendship 7 用過的管裝蘋果泥",
+        "reason": "圖片未嵌入：館藏將影像標為 Usage Conditions Apply，未確認再利用授權。",
+        "verified": "2026-12-31",
+        "count": 1
+      }
+    ],
+    "roundtable": "觀察｜先看包裝並標出自己看到的部位。\n張力｜語言流利不該決定誰的線索留下。\n關係｜拿兩種表達互相確認意思。\n想像｜允許最終展牌留下一個雙語問題。",
+    "quiz": [
+      {
+        "question": "最順口的句子可直接當結論嗎？",
+        "answer": "不一定；它可能把另一人的物件線索漏掉。先請雙方確認句子保留了什麼。"
+      }
+    ],
+    "rawText": "【來源事實】Smithsonian Learning Lab 支援學習者組織資源、加註並分享。其 Space Food 教學集合提供相關探究案例；館藏另記錄 1962 年 Friendship 7 使用的太空食品，包括配發給約翰・葛倫的管裝牛肉蔬菜泥與用過的蘋果泥管。\n【策展推論・待驗證】先獨立提交語言自選的物件線索、再交叉覆述，可使第二個聲音進入定稿。\n【原創實作】兩人打開一筆太空食品館藏，各記一個在包裝看到的細節。交換線索，讓對方先覆述，再合寫 40 字展牌，留一個沒被解決的問題。\n【訓練】做原有自由討論和先個別記錄兩版。驗收每個人是否在展牌留下一條可定位的線索，以及雙方能否辨認其出處。\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-family-boat-point-of-view",
+    "date": "2026-12-31",
+    "category": "親子觀展訓練",
+    "coreCategory": "教育與參與",
+    "lens": "觀眾站位與視角遊戲",
+    "source": "National Gallery of Art｜Winslow Homer, Breezing Up",
+    "title": "和孩子看霍默的《順風》素描時，怎麼用一張紙船換三個觀看位置，讓他自己說出畫裡的船為什麼像在動？",
+    "summary": "用紙船與手指做小實驗，從水線、船身斜角和遠近位置找出動勢。",
+    "sourceFact": "美國國家藝廊的《Breezing Up》素描著錄約為 1879 年；館藏描述船上有四人，右方遠處另見一張帆，水面用有動勢的筆觸表現。館方將此素描的影像標為公有領域。",
+    "coreHypothesis": "先換眼睛的位置，再沿線說明，比先用『海浪很大』給答案更能保留孩子的證據。",
+    "underlyingNeed": "孩子可以先畫、先指再說，並擁有自己的解讀。",
+    "realConstraints": "紙船是觀察裝置，不是原作重建；孩子無須認得船種，手作可改為畫圖。",
+    "leverage": "一物三站位：正面、側面、低視點，各記一條線。",
+    "strategy": "兩人先分別用手指描一條水紋，再以紙船找角度，最後回看畫面找證據。",
+    "task": "折一艘紙船，和孩子輪流站在船頭、側邊，再把眼睛放低。各畫一條看見的斜線，再指出原圖裡哪條線讓船像在動。",
+    "training": "換一張有自行車或風箏的圖，讓孩子只選兩條線說出動勢；大人只問『你在哪裡看到？』",
+    "questions": [
+      "最靠近你的是哪一條線？",
+      "船頭朝向哪邊？",
+      "遠處那張帆為什麼比較小？",
+      "你能用手比出船身的斜度嗎？",
+      "船沒真的動，我們為什麼覺得在動？",
+      "換到側面又看到什麼？",
+      "人和船哪個先吸引你？",
+      "如果擦掉水紋會怎麼樣？",
+      "我和你找到不同的線，能同時成立嗎？",
+      "下一張圖想用哪一種站位先看？"
+    ],
+    "caseStudy": "【來源事實】美國國家藝廊的《Breezing Up》素描著錄約為 1879 年；館藏描述船上有四人，右方遠處另見一張帆，水面用有動勢的筆觸表現。館方將此素描的影像標為公有領域。\n【策展推論・待驗證】先換眼睛的位置，再沿線說明，比先用『海浪很大』給答案更能保留孩子的證據。\n【原創實作】折一艘紙船，和孩子輪流站在船頭、側邊，再把眼睛放低。各畫一條看見的斜線，再指出原圖裡哪條線讓船像在動。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://www.nga.gov/artworks/60367-breezing"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/a965289f-191d-4a34-af1e-3e34e4901473/full/%21800%2C800/0/default.jpg",
+        "source": "https://www.nga.gov/artworks/60367-breezing",
+        "caption": "霍默《順風》素描（約 1879）｜觀察近船與遠帆；不是同名油畫。",
+        "credit": "Winslow Homer；數位影像：National Gallery of Art",
+        "rights": "NGA Open Access：公有領域",
+        "verified": "2026-12-31"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜指給彼此看一條斜線。\n張力｜看起來在動不等於圖真的在動。\n關係｜拿紙船的視點對照畫面水線。\n想像｜讓孩子替自己的站位取一個名字。",
+    "quiz": [
+      {
+        "question": "怎麼說明哪條線讓船更像在動？",
+        "answer": "先在圖上指出它，再說擦掉它時你會不會改變判斷。"
+      }
+    ],
+    "rawText": "【來源事實】美國國家藝廊的《Breezing Up》素描著錄約為 1879 年；館藏描述船上有四人，右方遠處另見一張帆，水面用有動勢的筆觸表現。館方將此素描的影像標為公有領域。\n【策展推論・待驗證】先換眼睛的位置，再沿線說明，比先用『海浪很大』給答案更能保留孩子的證據。\n【原創實作】折一艘紙船，和孩子輪流站在船頭、側邊，再把眼睛放低。各畫一條看見的斜線，再指出原圖裡哪條線讓船像在動。\n【訓練】換一張有自行車或風箏的圖，讓孩子只選兩條線說出動勢；大人只問『你在哪裡看到？』\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-life-rehearsal-feedback-side-view",
+    "date": "2026-12-31",
+    "category": "人生策展課題",
+    "coreCategory": "人生策展",
+    "lens": "把演練的回饋轉成可修正的動作",
+    "source": "The Metropolitan Museum of Art｜Edgar Degas, The Dance Class / The Dancing Class",
+    "title": "練一段展場導覽或教案時，怎樣讓旁聽者的回饋指向一個可重做的動作，而不只留下『很順』或『不夠有趣』？",
+    "summary": "用一輪演練、兩種站位、一項修改，把籠統評語拆成下一次做得到的事。",
+    "sourceFact": "The Met 的兩筆德加館藏，一件是 1874 年《舞蹈課》，描繪考試與等待，館方指出其場景為畫家構想；另一件約 1870 年《舞蹈課》取材於到工作室擺姿勢的人。兩作都不當作真實教學現場的照片。",
+    "coreHypothesis": "請旁聽者指出某一瞬間與具體反應，比給整體分數更容易帶出可驗驗的修改。",
+    "underlyingNeed": "把回饋當成下一次演練的材料，而不是對個人表現打分數。",
+    "realConstraints": "只改一處；不要求錄影。如需記錄，徵得同意後只留必要片段或文字。",
+    "leverage": "以『瞬間→旁聽者做了什麼→改一個提示→重演』迴圈取代泛評語。",
+    "strategy": "安排旁聽者站在第一排和靠出口處各聽一次，先記行動再講印象，用修訂前後做比較。",
+    "task": "演練一分鐘導覽。請旁聽者指出他在第幾句知道要看哪裡；只改那句，重講一次，驗收方向是否更清楚。",
+    "training": "為版畫或藍曬教案選一句最易誤會的開場。用『聽者找對位置需要幾秒』作回饋，下次只換動詞重測。",
+    "questions": [
+      "旁聽者在哪一句知道要往哪看？",
+      "『很順』指哪一個具體動作？",
+      "如果沒有猜到方向，原因是詞還是站位？",
+      "誰沒能聽見問題？",
+      "德加描繪的是現場紀錄嗎？",
+      "觀察者可否只報動作、不評性格？",
+      "一輪練習只改哪個動詞？",
+      "重演時最值得量什麼？",
+      "哪個不確定可以等下一輪？",
+      "何時該保留明確但不討喜的回饋？"
+    ],
+    "caseStudy": "【來源事實】The Met 的兩筆德加館藏，一件是 1874 年《舞蹈課》，描繪考試與等待，館方指出其場景為畫家構想；另一件約 1870 年《舞蹈課》取材於到工作室擺姿勢的人。兩作都不當作真實教學現場的照片。\n【策展推論・待驗證】請旁聽者指出某一瞬間與具體反應，比給整體分數更容易帶出可驗驗的修改。\n【原創實作】演練一分鐘導覽。請旁聽者指出他在第幾句知道要看哪裡；只改那句，重講一次，驗收方向是否更清楚。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/438817",
+      "https://www.metmuseum.org/art/collection/search/436141"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/438817/2007191/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/438817",
+        "caption": "德加《舞蹈課》（1874）｜受考舞者與等待者分布在排練室；並非現場照片。",
+        "credit": "Edgar Degas；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436141/2118812/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/436141",
+        "caption": "德加《舞蹈課》（約 1870）｜對照練習者之間的位置與旁觀。",
+        "credit": "Edgar Degas；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/438817",
+        "caption": "德加《舞蹈課》（1874）館藏頁的附加影像",
+        "reason": "圖片未嵌入：3 個個別檔案以 restricted 提供，未確認可重用。",
+        "verified": "2026-12-31",
+        "count": 3
+      }
+    ],
+    "roundtable": "觀察｜看哪一刻觀眾頭轉向。\n張力｜喜歡，不證明指示清楚。\n關係｜將評語接回某一句話。\n想像｜用一次重演代替整篇重寫。",
+    "quiz": [
+      {
+        "question": "『不夠有趣』可以直接當修改指令嗎？",
+        "answer": "不行；先請旁聽者指出哪一刻分心、原本期待什麼，再用一個可改動作來驗證。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 的兩筆德加館藏，一件是 1874 年《舞蹈課》，描繪考試與等待，館方指出其場景為畫家構想；另一件約 1870 年《舞蹈課》取材於到工作室擺姿勢的人。兩作都不當作真實教學現場的照片。\n【策展推論・待驗證】請旁聽者指出某一瞬間與具體反應，比給整體分數更容易帶出可驗驗的修改。\n【原創實作】演練一分鐘導覽。請旁聽者指出他在第幾句知道要看哪裡；只改那句，重講一次，驗收方向是否更清楚。\n【訓練】為版畫或藍曬教案選一句最易誤會的開場。用『聽者找對位置需要幾秒』作回饋，下次只換動詞重測。\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "daily": true
   }
 ]
