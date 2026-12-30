@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-30T20:05:39Z",
   "items": [
     {
       "id": "daily-2026-12-30-family-bouquet-two-labels",
@@ -40,6 +40,46 @@
       "credit": "William Morris；藍松鴉圖案：Philip Webb；數位圖像：The Metropolitan Museum of Art",
       "caption": "威廉・莫里斯《Trellis》｜館藏主圖，觀察枝蔓與藍松鴉如何共有一格重複單元。",
       "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "daily-2026-12-31-pro-revise-gallery-verdict",
+      "case": "霍默《墨西哥灣流》｜船身中央局部，可辨認受損船隻、乘員與船板上的甘蔗。",
+      "caption": "霍默《墨西哥灣流》｜船身中央局部，可辨認受損船隻、乘員與船板上的甘蔗。",
+      "rights": "館藏標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060454/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/11122",
+      "credit": "Winslow Homer；數位影像：The Met",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "daily-2026-12-31-thinking-rain-print-evidence",
+      "case": "歌川廣重《大橋安宅驟雨》｜The Met 印本 55433，看雨線、橋欄與遠岸的對位。",
+      "caption": "歌川廣重《大橋安宅驟雨》｜The Met 印本 55433，看雨線、橋欄與遠岸的對位。",
+      "rights": "館藏標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/55433/134439/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/55433",
+      "credit": "Utagawa Hiroshige；數位影像：The Met",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "daily-2026-12-31-family-boat-point-of-view",
+      "case": "霍默《順風》素描（約 1879）｜觀察近船與遠帆；不是同名油畫。",
+      "caption": "霍默《順風》素描（約 1879）｜觀察近船與遠帆；不是同名油畫。",
+      "rights": "NGA Open Access：公有領域",
+      "image": "https://api.nga.gov/iiif/a965289f-191d-4a34-af1e-3e34e4901473/full/%21800%2C800/0/default.jpg",
+      "source": "https://www.nga.gov/artworks/60367-breezing",
+      "credit": "Winslow Homer；數位影像：National Gallery of Art",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "daily-2026-12-31-life-rehearsal-feedback-side-view",
+      "case": "德加《舞蹈課》（1874）｜受考舞者與等待者分布在排練室；並非現場照片。",
+      "caption": "德加《舞蹈課》（1874）｜受考舞者與等待者分布在排練室；並非現場照片。",
+      "rights": "館藏標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/438817/2007191/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/438817",
+      "credit": "Edgar Degas；數位影像：The Met",
+      "checkedAt": "2026-12-31"
     }
   ]
 }
