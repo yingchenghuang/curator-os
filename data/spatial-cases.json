@@ -9495,5 +9495,257 @@
       ],
       "reading": "演出會形成共同焦點，但圍觀可能切斷街區動線。可在場地配置圖先留連續通行線，再用側向觀看點分散觀眾。"
     }
+  },
+  {
+    "svg": "salts-mill-art-reuse",
+    "t": "索爾泰爾 Salts Mill｜紡織廠轉為藝術場館",
+    "sub": "英國索爾泰爾",
+    "data": "1853 年開業的紡織廠如今容納藝廊、商店和餐飲。",
+    "move": "舊廠提供大面積展間，多用途也可能讓藝廊入口被商店動線淹沒。",
+    "take": "在交會點實測兩條參觀線，先讓藝術展間入口可辨。",
+    "kind": "工業再生",
+    "beats": [
+      "抵達街區",
+      "辨舊廠",
+      "入館",
+      "停讀展件",
+      "回街"
+    ],
+    "link": "https://saltsmill.org.uk/",
+    "src": "Salts Mill",
+    "date": "2027-01-01",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Salts_Mill%2C_Saltaire.jpg",
+    "alt": "Salts Mill 紡織廠再生場域外觀",
+    "credit": "Jeff hgt｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Salts_Mill%2C_Saltaire.jpg",
+    "system": {
+      "form": [
+        "街面",
+        "舊廠體",
+        "藝廊"
+      ],
+      "route": [
+        "抵達街區",
+        "辨舊廠",
+        "入館",
+        "停讀展件"
+      ],
+      "perception": [
+        "外牆輪廓",
+        "入口辨識",
+        "展間焦點"
+      ],
+      "reading": "舊廠提供大面積展間，多用途也可能讓藝廊入口被商店動線淹沒。在交會點實測兩條參觀線，先讓藝術展間入口可辨。"
+    }
+  },
+  {
+    "svg": "oxford-skeleton-parade",
+    "t": "牛津大學自然史博物館｜骨骼列陳的比較視線",
+    "sub": "英國牛津",
+    "data": "館方在主庭陳列一系列哺乳動物骨骼，適合比較演化適應。",
+    "move": "並列讓形態差異可快速辨認，若標籤只說物種名稱，觀眾可能忽略比較部位。",
+    "take": "在兩件相鄰展品上標記同一骨骼部位，測試觀眾是否能自行比較。",
+    "kind": "展示設計",
+    "beats": [
+      "進主庭",
+      "辨整列",
+      "比較相鄰標本",
+      "近讀關節",
+      "回看序列"
+    ],
+    "link": "https://www.oumnh.ox.ac.uk/learn-the-skeleton-parade-0",
+    "src": "Oxford University Museum of Natural History",
+    "date": "2027-01-01",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/15/Skeletons_in_the_Oxford_University_Museum_of_Natural_History_2.jpg",
+    "alt": "牛津大學自然史博物館的骨骼列陳",
+    "credit": "Christian Michelides｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Skeletons_in_the_Oxford_University_Museum_of_Natural_History_2.jpg",
+    "system": {
+      "form": [
+        "主庭",
+        "骨骼列陳",
+        "近讀區"
+      ],
+      "route": [
+        "進主庭",
+        "辨整列",
+        "比較相鄰標本",
+        "近讀關節"
+      ],
+      "perception": [
+        "整列輪廓",
+        "相鄰骨架",
+        "個別關節"
+      ],
+      "reading": "並列讓形態差異可快速辨認，若標籤只說物種名稱，觀眾可能忽略比較部位。在兩件相鄰展品上標記同一骨骼部位，測試觀眾是否能自行比較。"
+    }
+  },
+  {
+    "svg": "wells-cathedral-scissor-arches",
+    "t": "威爾斯主教座堂｜剪刀拱與中殿視線",
+    "sub": "英國薩默塞特郡威爾斯",
+    "data": "剪刀拱位於塔樓交叉部，形成中殿看向交叉部的醒目構造。",
+    "move": "剪刀拱在中軸可讀成完整輪廓，側向則能看清拱與柱的接合。集中在中軸停讀可能干擾前行。",
+    "take": "分設正面與側面兩個觀察點，用一張剖面連結兩種讀法。",
+    "kind": "歷史建築",
+    "beats": [
+      "入中殿",
+      "辨拱形",
+      "靠近交叉部",
+      "側移停看",
+      "回望中軸"
+    ],
+    "link": "https://www.wellscathedral.org.uk/visit",
+    "src": "Wells Cathedral",
+    "date": "2027-01-01",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/49/Scissor_arches%2C_Wells_Cathedral.JPG",
+    "alt": "威爾斯主教座堂中殿的剪刀拱",
+    "credit": "Nessy-Pic｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Scissor_arches%2C_Wells_Cathedral.JPG",
+    "system": {
+      "form": [
+        "中殿",
+        "剪刀拱",
+        "塔樓交叉部"
+      ],
+      "route": [
+        "入中殿",
+        "辨拱形",
+        "靠近交叉部",
+        "側移停看"
+      ],
+      "perception": [
+        "長軸",
+        "拱形框景",
+        "遠端焦點"
+      ],
+      "reading": "剪刀拱在中軸可讀成完整輪廓，側向則能看清拱與柱的接合。集中在中軸停讀可能干擾前行。分設正面與側面兩個觀察點，用一張剖面連結兩種讀法。"
+    }
+  },
+  {
+    "svg": "billingsgate-roman-bath-light",
+    "t": "倫敦比林斯門羅馬浴場｜地下遺構與局部照明",
+    "sub": "英國倫敦",
+    "data": "比林斯門的羅馬住宅與浴場遺構保存在現代建築地下，曾於 1848 年施工時發現。此案聚焦地下照明。",
+    "move": "地下場域容許局部控制光線，斜光可以顯示石砌高差，但陰影也可能讓行走邊緣不易辨認。",
+    "take": "把通行照明與石牆示意照明分組，再從轉角與停看點測試。",
+    "kind": "地下光庭",
+    "beats": [
+      "街面集結",
+      "下行",
+      "辨遺構邊界",
+      "停讀浴場",
+      "返回街面"
+    ],
+    "link": "https://news.cityoflondon.gov.uk/uncover-roman-ruins-in-the-heart-of-the-square-mile/",
+    "src": "City of London Corporation",
+    "date": "2027-01-01",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/64/Billingsgate_Roman_Bath_House_5.jpg",
+    "alt": "比林斯門羅馬浴場地下遺構",
+    "credit": "HeritageDaily｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Billingsgate_Roman_Bath_House_5.jpg",
+    "system": {
+      "form": [
+        "街面入口",
+        "地下層",
+        "浴場遺構"
+      ],
+      "route": [
+        "街面集結",
+        "下行",
+        "辨遺構邊界",
+        "停讀浴場"
+      ],
+      "perception": [
+        "地面天光",
+        "下降過渡",
+        "遺構斜光"
+      ],
+      "reading": "地下場域容許局部控制光線，斜光可以顯示石砌高差，但陰影也可能讓行走邊緣不易辨認。把通行照明與石牆示意照明分組，再從轉角與停看點測試。"
+    }
+  },
+  {
+    "svg": "bilbao-guggenheim-atrium-light",
+    "t": "畢爾包古根漢美術館｜採光中庭與典藏轉場",
+    "sub": "西班牙畢爾包",
+    "data": "館方記載中央中庭由玻璃帷幕和大型天窗採光，並串接不同展廳。",
+    "move": "明亮中庭有助於回程定位，進展廳時若明暗反差過大，會拖慢標籤閱讀。",
+    "take": "在入口、中庭及展廳門口各設觀看測點，比較過渡亮度。",
+    "kind": "光線與典藏",
+    "beats": [
+      "從廣場接近",
+      "入大廳",
+      "在中庭辨位",
+      "轉進展廳",
+      "回中庭"
+    ],
+    "link": "https://www.guggenheim-bilbao.eus/en/the-building/inside-the-museum",
+    "src": "Guggenheim Museum Bilbao",
+    "date": "2027-01-01",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/31/Guggenheim_-_Bilbao.jpg",
+    "alt": "畢爾包古根漢美術館館舍外觀",
+    "credit": "Thomas Fabian｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Guggenheim_-_Bilbao.jpg",
+    "system": {
+      "form": [
+        "入口大廳",
+        "採光中庭",
+        "典藏展廳"
+      ],
+      "route": [
+        "從廣場接近",
+        "入大廳",
+        "在中庭辨位",
+        "轉進展廳"
+      ],
+      "perception": [
+        "帷幕天光",
+        "中庭遠景",
+        "展間局部光"
+      ],
+      "reading": "明亮中庭有助於回程定位，進展廳時若明暗反差過大，會拖慢標籤閱讀。在入口、中庭及展廳門口各設觀看測點，比較過渡亮度。"
+    }
+  },
+  {
+    "svg": "berlin-festival-of-lights-gate",
+    "t": "柏林燈光藝術節｜布蘭登堡門的廣場觀看",
+    "sub": "德國柏林",
+    "data": "藝術節以布蘭登堡門為展點，歷屆有不同立面燈光節目。照片記錄 2009 年現場。",
+    "move": "正面觀看容易集中在廣場中軸，停留與穿越可能彼此干擾。",
+    "take": "用兩個側向停看點分流，夜間實測連續通行帶。",
+    "kind": "地方藝術祭",
+    "beats": [
+      "沿街抵達",
+      "遠辨門樓",
+      "側移找站位",
+      "停看立面",
+      "續至下一站"
+    ],
+    "link": "https://festival-of-lights.de/en/galerie/brandenburg-gate/",
+    "src": "Festival of Lights",
+    "date": "2027-01-01",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1b/2009-10-23_-_Festival_of_Lights_-_Brandenburger_Tor_1.JPG",
+    "alt": "2009 年柏林燈光藝術節的布蘭登堡門",
+    "credit": "Michael F. Mehnert｜CC BY-SA 3.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2009-10-23_-_Festival_of_Lights_-_Brandenburger_Tor_1.JPG",
+    "system": {
+      "form": [
+        "城市街道",
+        "門前廣場",
+        "歷史立面"
+      ],
+      "route": [
+        "沿街抵達",
+        "遠辨門樓",
+        "側移找站位",
+        "停看立面"
+      ],
+      "perception": [
+        "街道暗背景",
+        "立面亮區",
+        "周邊出口"
+      ],
+      "reading": "正面觀看容易集中在廣場中軸，停留與穿越可能彼此干擾。用兩個側向停看點分流，夜間實測連續通行帶。"
+    }
   }
 ]
