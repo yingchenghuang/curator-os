@@ -1,233 +1,5 @@
 [
   {
-    "id": "daily-2026-10-31-curator",
-    "daily": true,
-    "date": "2026-10-31",
-    "category": "專業策展人提問思考課題",
-    "lens": "跨時序策展與政治語境",
-    "source": "MoMA Sergei Loznitsa影展與2026年10月31日日曆官方資料（查證截至2026-10-31）",
-    "title": "當同一位導演以《Maidan》與《The Invasion》記錄相距十年的烏克蘭，策展如何比較拍攝位置與歷史語境，而不把兩部片壓成單一戰爭敘事？",
-    "summary": "以時間、拍攝者位置、素材來源、敘事方法與作品完成時的政治條件建立雙片對照；先說明差異，再討論連續性，避免用後來事件替早期作品補上它當時尚未知道的結論。",
-    "questions": [
-      "兩部片各自在哪一年、哪個政治條件下完成？",
-      "導演在兩次拍攝中的位置與可接近範圍有何不同？",
-      "哪些畫面來自現場觀察，哪些依賴後來編排？",
-      "長鏡頭、剪輯與聲音如何改變事件時間感？",
-      "早期作品有哪些不應由後來戰事倒推的意義？",
-      "相同人物、地點或口號是否真的構成歷史連續性？",
-      "缺席的地區、族群與政治立場有哪些？",
-      "策展標籤如何區分影片事實、導演觀點與機構詮釋？",
-      "同日放映順序會讓觀眾先相信哪一種因果？",
-      "若交換放映順序，展覽核心論點會如何改變？"
-    ],
-    "strategy": "建立「跨時序五欄表」：事件時間、製作時間、拍攝位置、形式方法、後見風險；每項連續性判斷都需列出一項差異與一項反證。",
-    "task": "選同一創作者相隔五年以上的兩件作品，完成跨時序五欄表；寫一段先談差異、再談連續性的120字標籤，刪除兩個由後見之明產生的因果詞。",
-    "training": "做90分鐘「不要把十年剪成一條線」：20分鐘建立雙時間軸、20分鐘比較拍攝位置、20分鐘分析形式、15分鐘列缺席視角，最後15分鐘重排放映順序並改寫論點。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "美國",
-      "location": "紐約",
-      "title": "Sergei Loznitsa：Maidan / The Invasion",
-      "statusAsOf": "2026-10-31",
-      "latestUpdate": "MoMA的Sergei Loznitsa回顧影展持續至2026年11月24日；官方日曆排定2026年10月31日16時放映2014年的《Maidan》，19時放映2024年的《The Invasion》，同日另有《Donbass》與短片節目。",
-      "references": [
-        {
-          "title": "MoMA｜Sergei Loznitsa",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/film/5937",
-          "accessedAt": "2026-10-31"
-        },
-        {
-          "title": "MoMA｜Events, October 31, 2026",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/?date=2026-10-31&happening_filter=All+events",
-          "accessedAt": "2026-10-31"
-        }
-      ]
-    },
-    "rawText": "【來源事實】MoMA的Sergei Loznitsa回顧影展持續至2026年11月24日；官方日曆排定2026年10月31日16時放映2014年的《Maidan》，19時放映2024年的《The Invasion》，同日另有《Donbass》與短片節目。\n【事實／推論界線】官方資料可證實系列期間、片名、年份與10月31日放映時間；兩片之間的歷史連續性、導演位置與政治因果仍需回到影片、製作資料及多方史料判斷。\n【原創模擬】跨時序五欄表、任務與訓練由Curator OS設計。"
-  },
-  {
-    "id": "daily-2026-10-31-family",
-    "daily": true,
-    "date": "2026-10-31",
-    "category": "親子觀展教育訓練",
-    "lens": "材料選擇與親子共同觀察",
-    "source": "Guggenheim Art Cart官方資料（查證截至2026-10-31）",
-    "title": "當Art Cart把材料直接推進展廳，親子如何讓「選什麼工具」也成為觀察的一部分，而不是先做完手作再回頭替作品找理由？",
-    "summary": "先由孩子從作品找一個需要測試的線索，再依線條、重量、透明或連接方式選材料；製作中保留換工具與不完成的權利，最後回到作品檢查材料選擇帶來的新發現。",
-    "questions": [
-      "孩子想測試作品的哪一個具體線索？",
-      "為什麼選這種材料，而不是另一種？",
-      "工具的阻力、透明與重量改變了什麼觀察？",
-      "成人是否先決定了成品類型？",
-      "孩子能否中途換工具、拆掉或停止？",
-      "創作桌與原作之間是否有回看路徑？",
-      "材料活動會不會讓注意力離開作品太久？",
-      "不同年齡與手部能力有哪些替代工具？",
-      "親子各自選的材料透露了哪些觀看差異？",
-      "離場時能否說出一個新發現，而不只帶走成品？"
-    ],
-    "strategy": "使用「線索—材料—回看」卡：先寫作品線索，再預測材料能測到什麼，製作後回看並記錄支持、推翻或無關；成品不作為成功標準。",
-    "task": "和孩子選一件作品及三種不同阻力的材料，先各自預測哪一種最能回應作品線索；試作後回看原作，記錄一次換工具與一個被推翻的想法。",
-    "training": "做45分鐘「材料要回答問題」：10分鐘無材料觀看、10分鐘選材與預測、15分鐘試作、5分鐘回看，最後5分鐘由孩子決定保留成品還是只保留發現。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "美國",
-      "location": "紐約",
-      "title": "Art Cart",
-      "statusAsOf": "2026-10-31",
-      "latestUpdate": "Guggenheim New York官方日曆列出2026年10月31日10時30分與15時兩場全齡Art Cart。館方將Art Cart描述為在展廳透過動手創作探索館藏與當期展覽的家庭活動，隨博物館門票免費參加。",
-      "references": [
-        {
-          "title": "Guggenheim｜Art Cart",
-          "publisher": "Solomon R. Guggenheim Museum",
-          "url": "https://www.guggenheim.org/event/art-cart",
-          "accessedAt": "2026-10-31"
-        },
-        {
-          "title": "Guggenheim｜For Families",
-          "publisher": "Solomon R. Guggenheim Museum",
-          "url": "https://www.guggenheim.org/event/event_series/for-families",
-          "accessedAt": "2026-10-31"
-        }
-      ]
-    },
-    "rawText": "【來源事實】Guggenheim New York官方日曆列出2026年10月31日10時30分與15時兩場全齡Art Cart。館方將Art Cart描述為在展廳透過動手創作探索館藏與當期展覽的家庭活動，隨博物館門票免費參加。\n【事實／推論界線】官方可證實日期、兩個時段、全齡、展廳創作與票務條件；公開頁面未提供10月31日特定作品、材料清單或親子對話成效。\n【原創模擬】線索—材料—回看卡、換工具規則與訓練由Curator OS設計。"
-  },
-  {
-    "id": "daily-2026-10-31-life",
-    "daily": true,
-    "date": "2026-10-31",
-    "category": "人生策展課題",
-    "lens": "安靜時段與注意力邊界",
-    "source": "MoMA Member Early Hour官方日曆資料（查證截至2026-10-31）",
-    "title": "當會員晨間專場用較早的一小時換取較少干擾，你如何判斷自己需要的是慢速觀看、身份特權，還是可以自行建立的注意力邊界？",
-    "summary": "把晨間專場的價值拆成安靜、時間、社交、身份與費用五欄；比較一次會員時段與一次自行安排的離峰觀看，只保留真正改善身體與注意力的條件。",
-    "questions": [
-      "較少干擾真的讓你多看見了什麼？",
-      "提早到館對睡眠與交通造成什麼成本？",
-      "你需要的是安靜、座位、時間還是被優先對待？",
-      "會員身份帶來支持感還是比較焦慮？",
-      "同樣效果能否用平日離峰或減少行程取得？",
-      "你停留更久，還是只是更急著利用專屬時段？",
-      "與一般時段相比，身體疲勞有何差異？",
-      "專場讓哪些人更容易進入，又排除哪些人？",
-      "付費會籍有多少實際使用、多少身份訊號？",
-      "下一次你能建立哪一條不需購買的注意力邊界？"
-    ],
-    "strategy": "建立「慢看五欄帳」：安靜、時間、身體、身份、費用；用兩次對照觀看記錄實際差異，不把專屬感直接當成專注。",
-    "task": "安排一次專屬或付費離峰時段與一次自行選擇的普通離峰時段，各記錄停留時間、看見細節、身體疲勞與花費；一週後決定真正需要保留的條件。",
-    "training": "做兩週「安靜不一定要購買」：第一週記專屬時段，第二週自行設計慢看邊界；最後比較注意力收益、費用與身份焦慮，只留一項可持續習慣。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "美國",
-      "location": "紐約",
-      "title": "Member Early Hour",
-      "statusAsOf": "2026-10-31",
-      "latestUpdate": "MoMA官方日曆列出2026年10月31日9時30分至10時30分的Member Early Hour，作為會員在一般開館前進入館舍的時段。",
-      "references": [
-        {
-          "title": "MoMA｜Events, October 31, 2026",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/?date=2026-10-31&happening_filter=All+events",
-          "accessedAt": "2026-10-31"
-        }
-      ]
-    },
-    "rawText": "【來源事實】MoMA官方日曆列出2026年10月31日9時30分至10時30分的Member Early Hour，作為會員在一般開館前進入館舍的時段。\n【事實／推論界線】官方日曆可證實日期、時間與會員對象；它未證明人流一定較少、觀看一定更深，也未說明個別會員的注意力或歸屬成效。\n【原創模擬】慢看五欄帳、兩次對照與生活訓練由Curator OS設計。"
-  },
-  {
-    "id": "daily-2026-10-31-participation",
-    "daily": true,
-    "date": "2026-10-31",
-    "category": "國際民眾參與策展實作",
-    "lens": "青少年共看與議程權",
-    "source": "Middle School Movie Club: Edward Scissorhands官方資料（查證截至2026-10-31）",
-    "title": "當中學生電影俱樂部以《Edward Scissorhands》共看，參與式策展如何讓青少年決定問題、討論規則與回應形式，而不只回答成人設計的觀後題？",
-    "summary": "把選片理由、討論問題、發言規則與回應媒介各交出一部分決定權；允許畫、寫、沉默或離場，並記錄哪一項青少年意見會改變下一場。",
-    "questions": [
-      "青少年能否理解並質疑本次選片理由？",
-      "第一個討論問題由成人還是參與者提出？",
-      "怪物、異類與社區等標籤會讓誰被簡化？",
-      "不想發言的人能用哪些方式留下回應？",
-      "討論規則能否在現場由青少年修改？",
-      "片中性別、階級與郊區形象如何避免被當成常識？",
-      "誰決定哪些意見被記錄或公開？",
-      "參與者能否提名或投票下一部片？",
-      "安全與分級限制如何透明說明？",
-      "哪一項今日意見會在下一場看見可驗證改變？"
-    ],
-    "strategy": "建立「四權電影俱樂部」：選片權、提問權、規則權、後續權；每場至少把其中兩項交給青少年，並於下一場開頭回報採納與未採納理由。",
-    "task": "設計一場60分鐘共看討論，只預先準備一個成人問題；讓參與者匿名提出問題、共同選兩題、修改一條規則，並投票決定下一次回應媒介。",
-    "training": "做75分鐘「觀後不考試」：15分鐘說明選片與界線、20分鐘觀看片段、15分鐘匿名出題、15分鐘共議規則，最後10分鐘完成下一場承諾表。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "美國",
-      "location": "明尼亞波利斯",
-      "title": "Middle School Movie Club: Edward Scissorhands",
-      "statusAsOf": "2026-10-31",
-      "latestUpdate": "Walker Art Center官方節目頁將《Middle School Movie Club: Edward Scissorhands》列於2026年10月31日，作為面向中學生的電影俱樂部放映活動。",
-      "references": [
-        {
-          "title": "Walker Art Center｜Middle School Movie Club: Edward Scissorhands",
-          "publisher": "Walker Art Center",
-          "url": "https://www.walkerart.org/whats-on/middle-school-movie-club-edward-scissorhands/",
-          "accessedAt": "2026-10-31"
-        },
-        {
-          "title": "Walker Art Center｜Calendar",
-          "publisher": "Walker Art Center",
-          "url": "https://www.walkerart.org/calendar/",
-          "accessedAt": "2026-10-31"
-        }
-      ]
-    },
-    "rawText": "【來源事實】Walker Art Center官方節目頁將《Middle School Movie Club: Edward Scissorhands》列於2026年10月31日，作為面向中學生的電影俱樂部放映活動。\n【事實／推論界線】官方資料可證實日期、節目名稱、影片與中學生對象；公開摘要不足以證明青少年實際掌握選片、提問或後續決策權，這些是本條目提出的待驗證參與設計。\n【原創模擬】四權電影俱樂部、承諾表與訓練流程由Curator OS原創。"
-  },
-  {
-    "id": "daily-2026-10-31-thinking",
-    "daily": true,
-    "date": "2026-10-31",
-    "category": "策展思考訓練",
-    "lens": "專家知識與證據分層",
-    "source": "Before-Hours Tours with an Art Historian官方日曆資料（查證截至2026-10-31）",
-    "title": "當藝術史家在開館前帶領一小時導覽，策展訓練如何把專家說明拆成作品證據、歷史來源與個人詮釋，而不是整包當成標準答案？",
-    "summary": "聽導覽時同步做三色筆記：作品現場可驗證、需外部來源支持、講者提出的詮釋；導覽後只追查一個關鍵來源，並保留一項合理不同意。",
-    "questions": [
-      "哪一句能直接由眼前作品確認？",
-      "哪一句需要年代、書信、技術或展覽史來源？",
-      "講者使用了哪些推論詞與價值判斷？",
-      "作品標籤與口頭說明是否互相支持？",
-      "專家是否說明資料的不確定性或爭議？",
-      "你最先看見的細節是否被導覽保留？",
-      "團體移動與時間限制讓哪些作品被忽略？",
-      "不同學派會如何解釋同一證據？",
-      "你合理不同意的一句話依據是什麼？",
-      "導覽後最值得回查的原始來源是哪一項？"
-    ],
-    "strategy": "使用「三色導覽筆記」：綠色記現場可驗證、藍色記需查來源、橘色記詮釋與疑問；結束後只選一項藍色資料回查，避免資訊堆積。",
-    "task": "聽一段20分鐘線上或現場導覽，至少記下三項作品證據、三項外部事實與三項詮釋；回查一個來源，寫出一項同意與一項保留。",
-    "training": "做60分鐘「專家也要標示證據」：15分鐘先看作品、20分鐘聽導覽做三色筆記、15分鐘回查一項來源，最後10分鐘把一段說明改寫成證據與詮釋分層版本。",
-    "caseStudy": {
-      "realWorld": true,
-      "country": "美國",
-      "location": "紐約",
-      "title": "Before-Hours Tours with an Art Historian",
-      "statusAsOf": "2026-10-31",
-      "latestUpdate": "MoMA官方日曆列出2026年10月31日9時30分至10時30分的《Before-Hours Tours with an Art Historian》，安排在一般開館前由藝術史家帶領參觀。",
-      "references": [
-        {
-          "title": "MoMA｜Events, October 31, 2026",
-          "publisher": "The Museum of Modern Art",
-          "url": "https://www.moma.org/calendar/?date=2026-10-31&happening_filter=All+events",
-          "accessedAt": "2026-10-31"
-        }
-      ]
-    },
-    "rawText": "【來源事實】MoMA官方日曆列出2026年10月31日9時30分至10時30分的《Before-Hours Tours with an Art Historian》，安排在一般開館前由藝術史家帶領參觀。\n【事實／推論界線】官方日曆可證實日期、時間、導覽形式與帶領者類型；公開日曆未提供當日完整路線、逐句來源或觀眾學習成效，因此不能推定專家說明均為唯一解釋。\n【原創模擬】三色導覽筆記、不同意練習與回查任務由Curator OS設計。"
-  },
-  {
     "id": "daily-2026-11-01-curator",
     "daily": true,
     "date": "2026-11-01",
@@ -15686,6 +15458,370 @@
       }
     ],
     "rawText": "【來源事實】The Met 記載，威廉・莫里斯於 1862 年構思首款壁紙圖案《Trellis》，菲利普・韋布參與設計其中的藍松鴉；圖案至 1864 年才上市。館方記錄所用技法為木版印製。\n【待驗證推論】把『誰做了什麼』放在相應圖像細節旁，比只在末端列人名更能讓讀者辨識不同貢獻。\n【原創實作】打開《Trellis》館藏圖，圈一隻鳥和一段玫瑰枝。寫出兩句 40 字內的展牌：一句交代韋布做了什麼，另一句說明哪項工序還不知道由誰完成。\n【訓練】拿一件家中量產物重做三段式展牌；每個署名都要有資料支持，分清設計者、製作者和販售者。\n【查核】2026-12-30 回查官方公開資料；查核日不代表案例發生更新。館方回顧 1862 年構思、1864 年上市；本題的展牌比較是原創實驗。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-family-boat-point-of-view",
+    "date": "2026-12-31",
+    "category": "親子觀展訓練",
+    "coreCategory": "教育與參與",
+    "lens": "觀眾站位與視角遊戲",
+    "source": "National Gallery of Art｜Winslow Homer, Breezing Up",
+    "title": "和孩子看霍默的《順風》素描時，怎麼用一張紙船換三個觀看位置，讓他自己說出畫裡的船為什麼像在動？",
+    "summary": "用紙船與手指做小實驗，從水線、船身斜角和遠近位置找出動勢。",
+    "sourceFact": "美國國家藝廊的《Breezing Up》素描著錄約為 1879 年；館藏描述船上有四人，右方遠處另見一張帆，水面用有動勢的筆觸表現。館方將此素描的影像標為公有領域。",
+    "coreHypothesis": "先換眼睛的位置，再沿線說明，比先用『海浪很大』給答案更能保留孩子的證據。",
+    "underlyingNeed": "孩子可以先畫、先指再說，並擁有自己的解讀。",
+    "realConstraints": "紙船是觀察裝置，不是原作重建；孩子無須認得船種，手作可改為畫圖。",
+    "leverage": "一物三站位：正面、側面、低視點，各記一條線。",
+    "strategy": "兩人先分別用手指描一條水紋，再以紙船找角度，最後回看畫面找證據。",
+    "task": "折一艘紙船，和孩子輪流站在船頭、側邊，再把眼睛放低。各畫一條看見的斜線，再指出原圖裡哪條線讓船像在動。",
+    "training": "換一張有自行車或風箏的圖，讓孩子只選兩條線說出動勢；大人只問『你在哪裡看到？』",
+    "questions": [
+      "最靠近你的是哪一條線？",
+      "船頭朝向哪邊？",
+      "遠處那張帆為什麼比較小？",
+      "你能用手比出船身的斜度嗎？",
+      "船沒真的動，我們為什麼覺得在動？",
+      "換到側面又看到什麼？",
+      "人和船哪個先吸引你？",
+      "如果擦掉水紋會怎麼樣？",
+      "我和你找到不同的線，能同時成立嗎？",
+      "下一張圖想用哪一種站位先看？"
+    ],
+    "caseStudy": "【來源事實】美國國家藝廊的《Breezing Up》素描著錄約為 1879 年；館藏描述船上有四人，右方遠處另見一張帆，水面用有動勢的筆觸表現。館方將此素描的影像標為公有領域。\n【策展推論・待驗證】先換眼睛的位置，再沿線說明，比先用『海浪很大』給答案更能保留孩子的證據。\n【原創實作】折一艘紙船，和孩子輪流站在船頭、側邊，再把眼睛放低。各畫一條看見的斜線，再指出原圖裡哪條線讓船像在動。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://www.nga.gov/artworks/60367-breezing"
+    ],
+    "photos": [
+      {
+        "url": "https://api.nga.gov/iiif/a965289f-191d-4a34-af1e-3e34e4901473/full/%21800%2C800/0/default.jpg",
+        "source": "https://www.nga.gov/artworks/60367-breezing",
+        "caption": "霍默《順風》素描（約 1879）｜觀察近船與遠帆；不是同名油畫。",
+        "credit": "Winslow Homer；數位影像：National Gallery of Art",
+        "rights": "NGA Open Access：公有領域",
+        "verified": "2026-12-31"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜指給彼此看一條斜線。\n張力｜看起來在動不等於圖真的在動。\n關係｜拿紙船的視點對照畫面水線。\n想像｜讓孩子替自己的站位取一個名字。",
+    "quiz": [
+      {
+        "question": "怎麼說明哪條線讓船更像在動？",
+        "answer": "先在圖上指出它，再說擦掉它時你會不會改變判斷。"
+      }
+    ],
+    "rawText": "【來源事實】美國國家藝廊的《Breezing Up》素描著錄約為 1879 年；館藏描述船上有四人，右方遠處另見一張帆，水面用有動勢的筆觸表現。館方將此素描的影像標為公有領域。\n【策展推論・待驗證】先換眼睛的位置，再沿線說明，比先用『海浪很大』給答案更能保留孩子的證據。\n【原創實作】折一艘紙船，和孩子輪流站在船頭、側邊，再把眼睛放低。各畫一條看見的斜線，再指出原圖裡哪條線讓船像在動。\n【訓練】換一張有自行車或風箏的圖，讓孩子只選兩條線說出動勢；大人只問『你在哪裡看到？』\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-life-rehearsal-feedback-side-view",
+    "date": "2026-12-31",
+    "category": "人生策展課題",
+    "coreCategory": "人生策展",
+    "lens": "把演練的回饋轉成可修正的動作",
+    "source": "The Metropolitan Museum of Art｜Edgar Degas, The Dance Class / The Dancing Class",
+    "title": "練一段展場導覽或教案時，怎樣讓旁聽者的回饋指向一個可重做的動作，而不只留下『很順』或『不夠有趣』？",
+    "summary": "用一輪演練、兩種站位、一項修改，把籠統評語拆成下一次做得到的事。",
+    "sourceFact": "The Met 的兩筆德加館藏，一件是 1874 年《舞蹈課》，描繪考試與等待，館方指出其場景為畫家構想；另一件約 1870 年《舞蹈課》取材於到工作室擺姿勢的人。兩作都不當作真實教學現場的照片。",
+    "coreHypothesis": "請旁聽者指出某一瞬間與具體反應，比給整體分數更容易帶出可驗驗的修改。",
+    "underlyingNeed": "把回饋當成下一次演練的材料，而不是對個人表現打分數。",
+    "realConstraints": "只改一處；不要求錄影。如需記錄，徵得同意後只留必要片段或文字。",
+    "leverage": "以『瞬間→旁聽者做了什麼→改一個提示→重演』迴圈取代泛評語。",
+    "strategy": "安排旁聽者站在第一排和靠出口處各聽一次，先記行動再講印象，用修訂前後做比較。",
+    "task": "演練一分鐘導覽。請旁聽者指出他在第幾句知道要看哪裡；只改那句，重講一次，驗收方向是否更清楚。",
+    "training": "為版畫或藍曬教案選一句最易誤會的開場。用『聽者找對位置需要幾秒』作回饋，下次只換動詞重測。",
+    "questions": [
+      "旁聽者在哪一句知道要往哪看？",
+      "『很順』指哪一個具體動作？",
+      "如果沒有猜到方向，原因是詞還是站位？",
+      "誰沒能聽見問題？",
+      "德加描繪的是現場紀錄嗎？",
+      "觀察者可否只報動作、不評性格？",
+      "一輪練習只改哪個動詞？",
+      "重演時最值得量什麼？",
+      "哪個不確定可以等下一輪？",
+      "何時該保留明確但不討喜的回饋？"
+    ],
+    "caseStudy": "【來源事實】The Met 的兩筆德加館藏，一件是 1874 年《舞蹈課》，描繪考試與等待，館方指出其場景為畫家構想；另一件約 1870 年《舞蹈課》取材於到工作室擺姿勢的人。兩作都不當作真實教學現場的照片。\n【策展推論・待驗證】請旁聽者指出某一瞬間與具體反應，比給整體分數更容易帶出可驗驗的修改。\n【原創實作】演練一分鐘導覽。請旁聽者指出他在第幾句知道要看哪裡；只改那句，重講一次，驗收方向是否更清楚。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/438817",
+      "https://www.metmuseum.org/art/collection/search/436141"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/438817/2007191/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/438817",
+        "caption": "德加《舞蹈課》（1874）｜受考舞者與等待者分布在排練室；並非現場照片。",
+        "credit": "Edgar Degas；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436141/2118812/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/436141",
+        "caption": "德加《舞蹈課》（約 1870）｜對照練習者之間的位置與旁觀。",
+        "credit": "Edgar Degas；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/438817",
+        "caption": "德加《舞蹈課》（1874）館藏頁的附加影像",
+        "reason": "圖片未嵌入：3 個個別檔案以 restricted 提供，未確認可重用。",
+        "verified": "2026-12-31",
+        "count": 3
+      }
+    ],
+    "roundtable": "觀察｜看哪一刻觀眾頭轉向。\n張力｜喜歡，不證明指示清楚。\n關係｜將評語接回某一句話。\n想像｜用一次重演代替整篇重寫。",
+    "quiz": [
+      {
+        "question": "『不夠有趣』可以直接當修改指令嗎？",
+        "answer": "不行；先請旁聽者指出哪一刻分心、原本期待什麼，再用一個可改動作來驗證。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 的兩筆德加館藏，一件是 1874 年《舞蹈課》，描繪考試與等待，館方指出其場景為畫家構想；另一件約 1870 年《舞蹈課》取材於到工作室擺姿勢的人。兩作都不當作真實教學現場的照片。\n【策展推論・待驗證】請旁聽者指出某一瞬間與具體反應，比給整體分數更容易帶出可驗驗的修改。\n【原創實作】演練一分鐘導覽。請旁聽者指出他在第幾句知道要看哪裡；只改那句，重講一次，驗收方向是否更清楚。\n【訓練】為版畫或藍曬教案選一句最易誤會的開場。用『聽者找對位置需要幾秒』作回饋，下次只換動詞重測。\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-participation-space-food-two-contexts",
+    "date": "2026-12-31",
+    "category": "國際民眾參與實作",
+    "coreCategory": "教育與參與",
+    "lens": "跨語共編與物件證據",
+    "source": "Smithsonian Learning Lab｜Seeing, Thinking and Wondering About Space Food；National Air and Space Museum｜Friendship 7",
+    "title": "不同語言的小組為同一件太空食物共寫一句展牌時，怎麼保留兩邊看見的證據，而不讓英文最流利的人替全組定稿？",
+    "summary": "借用史密森 Learning Lab 的物件探究形式，設計先各自記錄、再合寫的一次小型共編。",
+    "sourceFact": "Smithsonian Learning Lab 支援學習者組織資源、加註並分享。其 Space Food 教學集合提供相關探究案例；館藏另記錄 1962 年 Friendship 7 使用的太空食品，包括配發給約翰・葛倫的管裝牛肉蔬菜泥與用過的蘋果泥管。",
+    "coreHypothesis": "先獨立提交語言自選的物件線索、再交叉覆述，可使第二個聲音進入定稿。",
+    "underlyingNeed": "不熟共同語言的人也能決定展牌保留什麼，並檢查自己的意思有沒有被改掉。",
+    "realConstraints": "可以用畫、箭頭或口述；未獲同意不公開署名。不要把有不同觀察當作翻譯錯誤。",
+    "leverage": "採『各記一個→互述確認→共同定稿→保留異議』，可移植到不同物件。",
+    "strategy": "每人用習慣的語言或畫符記一處，合寫前須用自己的話覆述對方線索，經對方確認。",
+    "task": "兩人打開一筆太空食品館藏，各記一個在包裝看到的細節。交換線索，讓對方先覆述，再合寫 40 字展牌，留一個沒被解決的問題。",
+    "training": "做原有自由討論和先個別記錄兩版。驗收每個人是否在展牌留下一條可定位的線索，以及雙方能否辨認其出處。",
+    "questions": [
+      "哪項物件細節可以用箭頭、不一定要用字？",
+      "誰最先提出解釋？",
+      "誰覆述誰的話？",
+      "不識英文時還可以怎麼指出部位？",
+      "包裝能告訴我們內容物味道嗎？",
+      "兩個觀察互相衝突時能否都保留？",
+      "除成品外，要怎麼留下兩邊都有參與的痕跡？",
+      "翻譯把一個詞換掉後，誰應有權確認？",
+      "不想公開名字仍可共同署名嗎？",
+      "下一組能沿著哪條線索查核展牌？"
+    ],
+    "caseStudy": "【來源事實】Smithsonian Learning Lab 支援學習者組織資源、加註並分享。其 Space Food 教學集合提供相關探究案例；館藏另記錄 1962 年 Friendship 7 使用的太空食品，包括配發給約翰・葛倫的管裝牛肉蔬菜泥與用過的蘋果泥管。\n【策展推論・待驗證】先獨立提交語言自選的物件線索、再交叉覆述，可使第二個聲音進入定稿。\n【原創實作】兩人打開一筆太空食品館藏，各記一個在包裝看到的細節。交換線索，讓對方先覆述，再合寫 40 字展牌，留一個沒被解決的問題。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://learninglab.si.edu/collections/seeing-thinking-and-wondering-about-space-food/rgu8u0Xt3KK238Tp",
+      "https://learninglab.si.edu/about",
+      "https://www.si.edu/object/space-food-beef-and-vegetables-mercury-friendship-7%3Anasm_A19670206000",
+      "https://www.si.edu/object/space-food-applesauce-friendship-7%3Anasm_A19630328000"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://www.si.edu/object/space-food-beef-and-vegetables-mercury-friendship-7%3Anasm_A19670206000",
+        "caption": "Friendship 7 管裝牛肉蔬菜泥",
+        "reason": "圖片未嵌入：館藏媒體標為公有領域，但尚未核驗可嵌入的官方影像原檔。",
+        "verified": "2026-12-31",
+        "count": 1
+      },
+      {
+        "url": "https://www.si.edu/object/space-food-applesauce-friendship-7%3Anasm_A19630328000",
+        "caption": "Friendship 7 用過的管裝蘋果泥",
+        "reason": "圖片未嵌入：館藏將影像標為 Usage Conditions Apply，未確認再利用授權。",
+        "verified": "2026-12-31",
+        "count": 1
+      }
+    ],
+    "roundtable": "觀察｜先看包裝並標出自己看到的部位。\n張力｜語言流利不該決定誰的線索留下。\n關係｜拿兩種表達互相確認意思。\n想像｜允許最終展牌留下一個雙語問題。",
+    "quiz": [
+      {
+        "question": "最順口的句子可直接當結論嗎？",
+        "answer": "不一定；它可能把另一人的物件線索漏掉。先請雙方確認句子保留了什麼。"
+      }
+    ],
+    "rawText": "【來源事實】Smithsonian Learning Lab 支援學習者組織資源、加註並分享。其 Space Food 教學集合提供相關探究案例；館藏另記錄 1962 年 Friendship 7 使用的太空食品，包括配發給約翰・葛倫的管裝牛肉蔬菜泥與用過的蘋果泥管。\n【策展推論・待驗證】先獨立提交語言自選的物件線索、再交叉覆述，可使第二個聲音進入定稿。\n【原創實作】兩人打開一筆太空食品館藏，各記一個在包裝看到的細節。交換線索，讓對方先覆述，再合寫 40 字展牌，留一個沒被解決的問題。\n【訓練】做原有自由討論和先個別記錄兩版。驗收每個人是否在展牌留下一條可定位的線索，以及雙方能否辨認其出處。\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-pro-revise-gallery-verdict",
+    "date": "2026-12-31",
+    "category": "專業策展人課題",
+    "coreCategory": "研究與評估",
+    "lens": "以修正推論驗收學習",
+    "source": "The Metropolitan Museum of Art｜Winslow Homer, The Gulf Stream",
+    "title": "當展場互動讓觀眾先看畫、再讀歷史資料，策展人怎麼判斷他真的修正了自己的解讀，而不只是把展牌上的答案抄回來？",
+    "summary": "用前後兩張解讀卡觀察學習：保留最初的判斷，說清楚哪一條新證據讓它改變，哪一部分仍不確定。",
+    "sourceFact": "The Met 記錄霍默的《墨西哥灣流》作於 1899 年、至 1906 年曾修改。畫中男子在受損船上；館方把船上的甘蔗、加勒比貿易與跨大西洋奴隸制放進歷史解讀。",
+    "coreHypothesis": "要求觀眾指出哪一條證據改變哪一句，比請他複述展牌更能顯示是否真的重新判斷。",
+    "underlyingNeed": "學習評估要看得見思考過程，且容許觀眾有理由地保留原判斷。",
+    "realConstraints": "不測私人身分或經驗；不以同意館方為唯一正解。畫面可見線索和歷史資料不可混稱。",
+    "leverage": "使用『原句→新線索→修訂句→剩餘疑問』四欄，可重用於其他展場。",
+    "strategy": "先看輪廓，再看船上細節，最後才讀館方歷史說明。以指出證據、說明修訂、保留未知各記一分。",
+    "task": "開啟《墨西哥灣流》，先匿名寫一句詮釋；讀館方說明後，只改其中一句並圈出促成修改的證據。找一位同伴盲讀，請他找出你新增的理由。",
+    "training": "讓兩組在相同時間內分別用展牌摘要與修訂卡。抽換作品做一次沒有範例的轉用測試，先驗三人能否指出自己的線索，不把小樣本當成整體成效。",
+    "questions": [
+      "你第一眼讀到什麼事件？",
+      "哪一項是看到的，哪一項是推想的？",
+      "預先公布展牌會改變你觀察哪裡？",
+      "甘蔗是畫面細節，還是歷史資料？",
+      "怎麼辨認館方所補的外部脈絡？",
+      "有人不同意展牌時，哪種理由仍可得分？",
+      "不改答案和沒學到是同一件事嗎？",
+      "能否想出一條推翻原句的反證？",
+      "換作品還能指出自己修改的原因嗎？",
+      "哪項資料應匿名保留，哪項不該收集？"
+    ],
+    "caseStudy": "【來源事實】The Met 記錄霍默的《墨西哥灣流》作於 1899 年、至 1906 年曾修改。畫中男子在受損船上；館方把船上的甘蔗、加勒比貿易與跨大西洋奴隸制放進歷史解讀。\n【策展推論・待驗證】要求觀眾指出哪一條證據改變哪一句，比請他複述展牌更能顯示是否真的重新判斷。\n【原創實作】開啟《墨西哥灣流》，先匿名寫一句詮釋；讀館方說明後，只改其中一句並圈出促成修改的證據。找一位同伴盲讀，請他找出你新增的理由。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/11122"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060454/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜船身中央局部，可辨認受損船隻、乘員與船板上的甘蔗。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060427/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜右側海面局部，對照人物視線與海面動勢。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060455/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜船尾局部，辨認木構件與甘蔗。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060456/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜乘員近照，留意姿態與腳旁甘蔗。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2018692/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "霍默《墨西哥灣流》｜畫布背面與框架，供辨認實體作品與數位裁切的差別。",
+        "credit": "Winslow Homer；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/11122",
+        "caption": "《墨西哥灣流》館藏主要視圖及另一個館方影像檔",
+        "reason": "圖片未嵌入：館藏正面全圖與另一個原始檔連結未能載入；已嵌入五張查證過的局部與背面影像。",
+        "verified": "2026-12-31",
+        "count": 2
+      }
+    ],
+    "roundtable": "觀察｜先把甘蔗和背景說明分開記。\n張力｜有修改可能是學到，也可能只是順從。\n關係｜把原句與修訂句逐一配對。\n想像｜給讀者一個可以留下反證的位置。",
+    "quiz": [
+      {
+        "question": "複述展牌就能證明重新理解嗎？",
+        "answer": "不能；還應說出是哪項證據改變了自己哪個判斷，或為何維持原判斷。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 記錄霍默的《墨西哥灣流》作於 1899 年、至 1906 年曾修改。畫中男子在受損船上；館方把船上的甘蔗、加勒比貿易與跨大西洋奴隸制放進歷史解讀。\n【策展推論・待驗證】要求觀眾指出哪一條證據改變哪一句，比請他複述展牌更能顯示是否真的重新判斷。\n【原創實作】開啟《墨西哥灣流》，先匿名寫一句詮釋；讀館方說明後，只改其中一句並圈出促成修改的證據。找一位同伴盲讀，請他找出你新增的理由。\n【訓練】讓兩組在相同時間內分別用展牌摘要與修訂卡。抽換作品做一次沒有範例的轉用測試，先驗三人能否指出自己的線索，不把小樣本當成整體成效。\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2026-12-31-thinking-rain-print-evidence",
+    "date": "2026-12-31",
+    "category": "策展思考訓練",
+    "coreCategory": "策展方法",
+    "lens": "相同圖樣、不同印本與觀看條件",
+    "source": "The Metropolitan Museum of Art｜Utagawa Hiroshige, Sudden Shower over Shin-Ōhashi Bridge and Atake",
+    "title": "同一幅廣重版畫的不同印本並排時，怎麼設計一個互動，讓觀眾分得出哪些差異看得見、哪些成因還不能從螢幕判定？",
+    "summary": "用同尺寸的兩張圖做證據辨讀，把『察覺不同』與『知道為什麼不同』分開。",
+    "sourceFact": "The Met 著錄多張歌川廣重 1857 年《大橋安宅驟雨》的木版畫，並指出交錯細雨線是難度高的木版表現。",
+    "coreHypothesis": "先對齊畫面再提成因，能減少把掃描差異直接當成印刷年代證據。",
+    "underlyingNeed": "讓觀眾在版本比較中練會說明證據與不確定性。",
+    "realConstraints": "不同館藏影像的曝光、裁切與螢幕設定未必一致；不憑色深判斷哪張先印。",
+    "leverage": "對齊→指位置→標信心→查館藏，做成可重用的比對卡。",
+    "strategy": "兩人各指一處橋欄、雨線或遠岸，另補一條『若要解釋成因，還需要查什麼』。",
+    "task": "並排打開 55433 和 37386 兩張館藏圖。在相同區域各圈一組雨線，寫下一個看得見的差異與一個不能單靠螢幕證實的原因。",
+    "training": "加進第三印本做盲比。若同伴不能在圖上重找到位置，就把差異重寫得更具體；最後核對媒材和館藏編號。",
+    "questions": [
+      "三張作品名相同就是同一張紙嗎？",
+      "雨線和橋欄哪一處最好對齊？",
+      "看得出差異，等於知道成因嗎？",
+      "哪種差異可能只是亮度不同？",
+      "裁切會讓比較少掉什麼？",
+      "同伴能從你的描述找到同一處嗎？",
+      "館方如何說明雨線技法？",
+      "能用照片推斷哪張先印嗎？",
+      "還要哪些證據才能提出印製順序？",
+      "互動應先顯示標籤，還是先讓人看圖？"
+    ],
+    "caseStudy": "【來源事實】The Met 著錄多張歌川廣重 1857 年《大橋安宅驟雨》的木版畫，並指出交錯細雨線是難度高的木版表現。\n【策展推論・待驗證】先對齊畫面再提成因，能減少把掃描差異直接當成印刷年代證據。\n【原創實作】並排打開 55433 和 37386 兩張館藏圖。在相同區域各圈一組雨線，寫下一個看得見的差異與一個不能單靠螢幕證實的原因。",
+    "statusAsOf": "2026-12-31",
+    "latestUpdate": "2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/55433",
+      "https://www.metmuseum.org/art/collection/search/37386",
+      "https://www.metmuseum.org/art/collection/search/37094"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/55433/134439/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/55433",
+        "caption": "歌川廣重《大橋安宅驟雨》｜The Met 印本 55433，看雨線、橋欄與遠岸的對位。",
+        "credit": "Utagawa Hiroshige；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/37386/131706/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/37386",
+        "caption": "歌川廣重《大橋安宅驟雨》｜The Met 印本 37386，看雨線、橋欄與遠岸的對位。",
+        "credit": "Utagawa Hiroshige；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/37094/130953/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/37094",
+        "caption": "歌川廣重《大橋安宅驟雨》｜The Met 印本 37094，看雨線、橋欄與遠岸的對位。",
+        "credit": "Utagawa Hiroshige；數位影像：The Met",
+        "rights": "館藏標示 Public Domain",
+        "verified": "2026-12-31"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜先沿橋欄找同一個位置。\n張力｜顏色不一樣，原因還不能確定。\n關係｜把館藏編號和畫面位置連在一起。\n想像｜讓觀眾用『待解釋』而非『錯』標記差異。",
+    "quiz": [
+      {
+        "question": "某張圖看起來更深，能說它更早印嗎？",
+        "answer": "不能；要先排除影像與顯示差異，再求證印紙、顏料或版次等資料。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 著錄多張歌川廣重 1857 年《大橋安宅驟雨》的木版畫，並指出交錯細雨線是難度高的木版表現。\n【策展推論・待驗證】先對齊畫面再提成因，能減少把掃描差異直接當成印刷年代證據。\n【原創實作】並排打開 55433 和 37386 兩張館藏圖。在相同區域各圈一組雨線，寫下一個看得見的差異與一個不能單靠螢幕證實的原因。\n【訓練】加進第三印本做盲比。若同伴不能在圖上重找到位置，就把差異重寫得更具體；最後核對媒材和館藏編號。\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
     "daily": true
   }
 ]
