@@ -39932,5 +39932,363 @@
     ],
     "rawText": "【來源事實】The Met 的兩筆德加館藏，一件是 1874 年《舞蹈課》，描繪考試與等待，館方指出其場景為畫家構想；另一件約 1870 年《舞蹈課》取材於到工作室擺姿勢的人。兩作都不當作真實教學現場的照片。\n【策展推論・待驗證】請旁聽者指出某一瞬間與具體反應，比給整體分數更容易帶出可驗驗的修改。\n【原創實作】演練一分鐘導覽。請旁聽者指出他在第幾句知道要看哪裡；只改那句，重講一次，驗收方向是否更清楚。\n【訓練】為版畫或藍曬教案選一句最易誤會的開場。用『聽者找對位置需要幾秒』作回饋，下次只換動詞重測。\n【查核】2026-12-31 回查官方館藏或教學資源；是查證日期，不是作品或計畫更新日期。",
     "daily": true
+  },
+  {
+    "id": "daily-2027-01-01-pro-room-visible-routine",
+    "date": "2027-01-01",
+    "category": "專業策展人課題",
+    "coreCategory": "展覽設計",
+    "lens": "用動作而不是風格重建生活",
+    "source": "The Met｜Shaker Retiring Room",
+    "title": "策展一間歷史生活房間時，怎麼讓觀眾從一排掛鉤讀出收納、清掃與共用空間的順序，又不把館方陳列當成當年某一天的原樣？",
+    "summary": "把復原房間拆成構件、日常用法與仍待查證的配置，讓觀眾看到行為如何塑造空間。",
+    "sourceFact": "The Met 的震顫派寢室展間採用紐約州 Mount Lebanon 北家族住所的建築構件，館藏約 1830–1840 年。館方指出壁上掛條有助於把物件掛離地面以便收納、清掃；原房間曾由數名女性共用。",
+    "coreHypothesis": "把用途和未確定的歷史配置分開標記，比只寫「簡樸」更能讓觀眾說明空間如何被使用。",
+    "underlyingNeed": "讓觀眾讀懂家具背後的清理與共用規則，同時知道陳列證據的界限。",
+    "realConstraints": "不把展場家具的位置當成年代定論；照片只證明館內陳列，不顯示歷史住民本人。",
+    "leverage": "為每一場景寫『構件／可能動作／證據層級』三欄。",
+    "strategy": "先看牆面掛條與地面淨空，再模擬把椅子掛起來前後的行走和掃地路線。把共用人數、站位與無法證實的時序標在不同區層。",
+    "task": "拿一張紙畫出一面掛鉤牆與一把椅子，疊上「坐用」和「清掃」兩條動線。請一人只看圖，指出哪個位置有來源證據、哪個是你的推演。",
+    "training": "各做一張風格牌與動作牌，請三位讀者各提出一個可由畫面定位的生活動作，並標出一項未知；兩關都過才算讀懂。",
+    "questions": [
+      "展間哪一部分是已知的歷史構件？",
+      "照片能證實哪個年代的家具位置？",
+      "椅子抬離地面後，哪段地面變好清掃？",
+      "一排掛鉤改變了哪一條動線？",
+      "共用房間中的清掃是誰決定的？",
+      "原房間的床位和展場一樣嗎？",
+      "牆角櫃體會怎麼改變動作？",
+      "哪一個詞是風格，哪一個是在說用法？",
+      "如果沒有行動示意，觀眾會漏掉什麼？",
+      "哪份新史料會讓你重畫平面？"
+    ],
+    "caseStudy": "【來源事實】The Met 的震顫派寢室展間採用紐約州 Mount Lebanon 北家族住所的建築構件，館藏約 1830–1840 年。館方指出壁上掛條有助於把物件掛離地面以便收納、清掃；原房間曾由數名女性共用。\n【策展推論・待驗證】把用途和未確定的歷史配置分開標記，比只寫「簡樸」更能讓觀眾說明空間如何被使用。\n【原創實作】拿一張紙畫出一面掛鉤牆與一把椅子，疊上「坐用」和「清掃」兩條動線。請一人只看圖，指出哪個位置有來源證據、哪個是你的推演。",
+    "statusAsOf": "2027-01-01",
+    "latestUpdate": "2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/134"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/134/48727/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/134",
+        "caption": "The Met 震顫派寢室｜總覽：床、掛條、爐具與中央活動區。",
+        "credit": "Shaker 社群；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/134/48730/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/134",
+        "caption": "The Met 震顫派寢室｜斜向全景：補看右側盥洗器物及地面餘量。",
+        "credit": "Shaker 社群；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/134/48731/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/134",
+        "caption": "The Met 震顫派寢室｜左壁正面：掛起的椅子與近窗桌椅形成兩種地面使用方式。",
+        "credit": "Shaker 社群；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/134/48725/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/134",
+        "caption": "The Met 震顫派寢室｜右側斜視：收納櫃、爐管與盥洗家具的相對位置。",
+        "credit": "Shaker 社群；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/134",
+        "caption": "震顫派寢室館藏頁另列 6 張底片格式照片",
+        "reason": "圖片未嵌入：部分底片帶館方版權標記，未確認各檔再利用標示。",
+        "verified": "2027-01-01",
+        "count": 6
+      }
+    ],
+    "roundtable": "觀察｜先標掛條和地面。\n張力｜整理房間與展示房間不是同一件事。\n關係｜把構件和清掃動作連起來。\n想像｜讓椅子有一張掛起與放下的雙面卡。",
+    "quiz": [
+      {
+        "question": "館內照片能證明 1835 年那天家具就在相同位置嗎？",
+        "answer": "不能。它記錄館內陳列；歷史配置需要獨立資料。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 的震顫派寢室展間採用紐約州 Mount Lebanon 北家族住所的建築構件，館藏約 1830–1840 年。館方指出壁上掛條有助於把物件掛離地面以便收納、清掃；原房間曾由數名女性共用。\n【策展推論・待驗證】把用途和未確定的歷史配置分開標記，比只寫「簡樸」更能讓觀眾說明空間如何被使用。\n【原創實作】拿一張紙畫出一面掛鉤牆與一把椅子，疊上「坐用」和「清掃」兩條動線。請一人只看圖，指出哪個位置有來源證據、哪個是你的推演。\n【訓練】各做一張風格牌與動作牌，請三位讀者各提出一個可由畫面定位的生活動作，並標出一項未知；兩關都過才算讀懂。\n【查核】2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2027-01-01-thinking-shoes-label-two-evidences",
+    "date": "2027-01-01",
+    "category": "策展思考訓練",
+    "coreCategory": "策展方法",
+    "lens": "從物證走到身分推論",
+    "source": "The Met｜Vincent van Gogh, Shoes",
+    "title": "當一雙舊鞋很容易讓人替穿鞋的人編出一段人生，展牌如何讓觀眾說清楚：哪些是可見痕跡、哪些是有來源的推測、哪些只是投射？",
+    "summary": "用三色標註拆開觀察、館方推測和自己的故事，避免把舊物磨損直接當成主人身世。",
+    "sourceFact": "The Met 記載梵谷《鞋》作於 1888 年，畫面中的紅地磚與他在亞爾的黃屋相連。館方只提出鞋可能屬於梵谷曾畫過的 Patience Escalier，並未把身分當成定論。",
+    "coreHypothesis": "把「畫面可見」和「誰擁有」分層，能保留猜想的趣味又不混淆史實。",
+    "underlyingNeed": "保存替代詮釋，讓觀眾在寫故事之前先標出依據。",
+    "realConstraints": "無法僅靠畫中磨損認定職業、收入或主人；不把畫家選擇的顏色當實物量測。",
+    "leverage": "每則展牌使用『看見／資料說／我猜』並保留可更正的位置。",
+    "strategy": "初稿不看作者與題名；讀館方後只能升格那些有來源支持的句子，其他保留可能或刪除。",
+    "task": "打開梵谷《鞋》，各寫一句「我看見」「館方推測」「我編的故事」。把最後一句換成另一種同樣說得通的人生，檢查它有沒有被你誤寫成事實。",
+    "training": "請同伴將三句話匿名分類，再指給你看哪句缺少證據。下一次換自己的畫筆、工具袋或外套重做。",
+    "questions": [
+      "鞋的哪個部位最吸引你？",
+      "你如何描述鞋面而不先說職業？",
+      "暗色是磨損、陰影，還是兩者都可能？",
+      "紅磚證明了什麼，又不證明什麼？",
+      "館方怎麼標示可能的主人？",
+      "猜出職業需要什麼額外資料？",
+      "換一種故事後，畫面線索有變嗎？",
+      "展牌能同時保留兩種解讀嗎？",
+      "猜想寫在哪裡最不會被誤讀？",
+      "遇到新來源時要改的是哪一句？"
+    ],
+    "caseStudy": "【來源事實】The Met 記載梵谷《鞋》作於 1888 年，畫面中的紅地磚與他在亞爾的黃屋相連。館方只提出鞋可能屬於梵谷曾畫過的 Patience Escalier，並未把身分當成定論。\n【策展推論・待驗證】把「畫面可見」和「誰擁有」分層，能保留猜想的趣味又不混淆史實。\n【原創實作】打開梵谷《鞋》，各寫一句「我看見」「館方推測」「我編的故事」。把最後一句換成另一種同樣說得通的人生，檢查它有沒有被你誤寫成事實。",
+    "statusAsOf": "2027-01-01",
+    "latestUpdate": "2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/436533"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436533/796180/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/436533",
+        "caption": "梵谷《鞋》（1888）｜鞋身、鞋帶與紅地磚是可指認的畫面線索，主人身分仍屬推測。",
+        "credit": "Vincent van Gogh；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜先說鞋帶與地磚。\n張力｜同理心可能滑向替對方編故事。\n關係｜把人名與館方語氣連起來。\n想像｜寫出一個相反但同樣說得通的主人。",
+    "quiz": [
+      {
+        "question": "有名字出現在館方說明，就等於確認主人嗎？",
+        "answer": "不等於。資料用「可能」時，展牌也要保留這個限制。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 記載梵谷《鞋》作於 1888 年，畫面中的紅地磚與他在亞爾的黃屋相連。館方只提出鞋可能屬於梵谷曾畫過的 Patience Escalier，並未把身分當成定論。\n【策展推論・待驗證】把「畫面可見」和「誰擁有」分層，能保留猜想的趣味又不混淆史實。\n【原創實作】打開梵谷《鞋》，各寫一句「我看見」「館方推測」「我編的故事」。把最後一句換成另一種同樣說得通的人生，檢查它有沒有被你誤寫成事實。\n【訓練】請同伴將三句話匿名分類，再指給你看哪句缺少證據。下一次換自己的畫筆、工具袋或外套重做。\n【查核】2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2027-01-01-participation-life-archive-verbatim",
+    "date": "2027-01-01",
+    "category": "國際民眾參與實作",
+    "coreCategory": "教育與參與",
+    "lens": "群眾轉錄、異讀與可回查的生活檔案",
+    "source": "Library of Congress｜By the People：Wordsmithing Whitman",
+    "title": "大家一起轉錄一頁生活手稿時，怎麼讓最熟作者的人也不能替原稿補字，並保留另一位讀者提出異讀的空間？",
+    "summary": "借鑑美國國會圖書館群眾轉錄，把可辨字、待確認字、解讀三者分開存放。",
+    "sourceFact": "美國國會圖書館於 2021 年 5 月 26 日推出 By the People 的惠特曼日記與筆記轉錄計畫。館方指出志工可轉錄及複核數位頁面；手寫觀察與詩句草稿是該批資料的一部分。",
+    "coreHypothesis": "先各自轉錄，再用行號核對歧異，能減少第一個讀法主導全組。",
+    "underlyingNeed": "把人的日常記錄變得可搜尋而不被擅自改寫；不確定也可留下。",
+    "realConstraints": "只做本地原創練習，不對歷史專案狀態作承諾；不用可識別他人的私人筆記，不因成句較順就悄悄補字。",
+    "leverage": "原圖對位→個別轉錄→標示異讀→由第二人覆核。",
+    "strategy": "先各自抄錄三行，核對行號，把補註放到欄外，再由第二人復核 A/B 讀法。",
+    "task": "找一頁可分享的手寫稿，和一人各抄三行。對照後圈出一處異讀，標「待辨」，並留下原圖行號，不先投票刪掉少數讀法。",
+    "training": "給第三人只有行號與兩個版本，測他能否回原圖找到歧異處；無法找到便補位置，不先補字。",
+    "questions": [
+      "忠實轉錄與修正文法有什麼不同？",
+      "兩個版本在哪一行開始不同？",
+      "圖像的折痕會影響哪個字？",
+      "共同認可的詞就一定正確嗎？",
+      "最熟作者的人有什麼偏見？",
+      "標待辨對未來搜尋有何代價？",
+      "甚麼時候該保留另一讀法？",
+      "誰可以看原圖，誰可以看轉錄？",
+      "修訂是否要留下原版本？",
+      "怎麼讓第三人不問你也能回查？"
+    ],
+    "caseStudy": "【來源事實】美國國會圖書館於 2021 年 5 月 26 日推出 By the People 的惠特曼日記與筆記轉錄計畫。館方指出志工可轉錄及複核數位頁面；手寫觀察與詩句草稿是該批資料的一部分。\n【策展推論・待驗證】先各自轉錄，再用行號核對歧異，能減少第一個讀法主導全組。\n【原創實作】找一頁可分享的手寫稿，和一人各抄三行。對照後圈出一處異讀，標「待辨」，並留下原圖行號，不先投票刪掉少數讀法。",
+    "statusAsOf": "2027-01-01",
+    "latestUpdate": "2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "references": [
+      "https://blogs.loc.gov/catbird/2021/05/wordsmithing-whitman-diaries-and-notebooks-from-the-feinberg-whitman-papers/",
+      "https://www.loc.gov/item/mss1863001146/",
+      "https://www.loc.gov/collections/feinberg-whitman/about-this-collection/rights-and-access/"
+    ],
+    "photos": [],
+    "photoNotes": [
+      {
+        "url": "https://www.loc.gov/item/mss1863001146/",
+        "caption": "惠特曼 1855–1856 年筆記數位影像",
+        "reason": "圖片未嵌入：保留官方影像入口；未確認選定手稿頁的可用原檔及再利用條件。",
+        "verified": "2027-01-01",
+        "count": 1
+      }
+    ],
+    "roundtable": "觀察｜先對照哪一行看不清。\n張力｜讓文字好讀與忠於原稿可能衝突。\n關係｜以行號把不同讀法連到同一頁。\n想像｜把待辨標記留給下一位志工。",
+    "quiz": [
+      {
+        "question": "看不清但很像某個字，可以直接補上嗎？",
+        "answer": "不行；保留待辨與行號，讓複核者查原圖。"
+      }
+    ],
+    "rawText": "【來源事實】美國國會圖書館於 2021 年 5 月 26 日推出 By the People 的惠特曼日記與筆記轉錄計畫。館方指出志工可轉錄及複核數位頁面；手寫觀察與詩句草稿是該批資料的一部分。\n【策展推論・待驗證】先各自轉錄，再用行號核對歧異，能減少第一個讀法主導全組。\n【原創實作】找一頁可分享的手寫稿，和一人各抄三行。對照後圈出一處異讀，標「待辨」，並留下原圖行號，不先投票刪掉少數讀法。\n【訓練】給第三人只有行號與兩個版本，測他能否回原圖找到歧異處；無法找到便補位置，不先補字。\n【查核】2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2027-01-01-family-soap-bubble-next-moment",
+    "date": "2027-01-01",
+    "category": "親子觀展訓練",
+    "coreCategory": "教育與參與",
+    "lens": "把靜態畫面排成有證據的三格",
+    "source": "The Met｜Jean Siméon Chardin, Soap Bubbles",
+    "title": "和孩子看夏爾丹《肥皂泡》時，怎樣用三格圖把「剛才、現在、下一秒」排出來，並讓孩子指給你看哪一格有畫面證據、哪一格是想像？",
+    "summary": "用泡泡邊緣、吹管和探頭姿態，分辨畫已呈現的現在與孩子推想的前後。",
+    "sourceFact": "The Met 將《肥皂泡》著錄為約 1733–1734 年。館方描述畫中一人吹出泡泡，另一名孩子從矮牆後探看。",
+    "coreHypothesis": "把想像分配到前後格，再回原作找中間格，能讓孩子清楚說出觀察和故事的差異。",
+    "underlyingNeed": "孩子有權選自己的下一秒，也知道怎麼用畫面的證據回答。",
+    "realConstraints": "畫外時間沒有標準答案；不用真的吹泡泡，尤其在館內。",
+    "leverage": "『前一秒／畫面現在／下一秒』三格，只要求中間格標原圖線索。",
+    "strategy": "大人和孩子各畫一次，先比較中格證據，再分享不同的後一格，不替對方裁定。",
+    "task": "把紙分三格，和孩子在中間格圈出泡泡與吹管；前後兩格各畫一個想像，並請孩子說出哪一筆是原圖有的。",
+    "training": "換一張有人伸手的作品再做三格；讓孩子用不同顏色標記「我看到」和「我猜」。",
+    "questions": [
+      "泡泡在哪裡？",
+      "你看見吹管的哪一端？",
+      "孩子從哪裡探出頭？",
+      "上一秒一定有泡泡嗎？",
+      "下一秒能畫兩種嗎？",
+      "你選哪個線索證明中格？",
+      "把泡泡遮住，你的猜法會變嗎？",
+      "可以用手勢代替畫嗎？",
+      "家人想的下一秒不同，誰要改？",
+      "你怎麼把一個猜想改得更有根據？"
+    ],
+    "caseStudy": "【來源事實】The Met 將《肥皂泡》著錄為約 1733–1734 年。館方描述畫中一人吹出泡泡，另一名孩子從矮牆後探看。\n【策展推論・待驗證】把想像分配到前後格，再回原作找中間格，能讓孩子清楚說出觀察和故事的差異。\n【原創實作】把紙分三格，和孩子在中間格圈出泡泡與吹管；前後兩格各畫一個想像，並請孩子說出哪一筆是原圖有的。",
+    "statusAsOf": "2027-01-01",
+    "latestUpdate": "2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/435888",
+      "https://www.nga.gov/artworks/994-soap-bubbles",
+      "https://collections.lacma.org/object/36946"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435888/1507010/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/435888",
+        "caption": "夏爾丹《肥皂泡》（約 1733–1734）｜比對吹管、泡泡邊緣與矮牆後探看的孩子。",
+        "credit": "Jean Siméon Chardin；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      },
+      {
+        "url": "https://api.nga.gov/iiif/4e9f8ae3-d333-487c-8120-adeb9d4c84e9/full/%21800%2C800/0/default.jpg",
+        "source": "https://www.nga.gov/artworks/994-soap-bubbles",
+        "caption": "夏爾丹《肥皂泡》｜美國國家藝廊另藏版本，可比較吹管、人物與泡泡位置；不是 The Met 館藏同一件。",
+        "credit": "Jean Siméon Chardin；數位影像：National Gallery of Art",
+        "rights": "NGA Open Access：公有領域",
+        "verified": "2027-01-01"
+      }
+    ],
+    "photoNotes": [
+      {
+        "url": "https://collections.lacma.org/object/36946",
+        "caption": "LACMA 另藏《肥皂泡》版本",
+        "reason": "圖片未嵌入：官方圖說標有 Museum Associates/LACMA 版權，未確認可重用。",
+        "verified": "2027-01-01",
+        "count": 1
+      }
+    ],
+    "roundtable": "觀察｜先找圓弧和吹管。\n張力｜畫面靜止，故事可以有很多下一秒。\n關係｜用三格分開畫面與虛構。\n想像｜替同一個泡泡畫兩種結局。",
+    "quiz": [
+      {
+        "question": "能確定下一秒泡泡破掉嗎？",
+        "answer": "不能。你可以畫它破掉，但那一格是想像。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 將《肥皂泡》著錄為約 1733–1734 年。館方描述畫中一人吹出泡泡，另一名孩子從矮牆後探看。\n【策展推論・待驗證】把想像分配到前後格，再回原作找中間格，能讓孩子清楚說出觀察和故事的差異。\n【原創實作】把紙分三格，和孩子在中間格圈出泡泡與吹管；前後兩格各畫一個想像，並請孩子說出哪一筆是原圖有的。\n【訓練】換一張有人伸手的作品再做三格；讓孩子用不同顏色標記「我看到」和「我猜」。\n【查核】2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "daily": true
+  },
+  {
+    "id": "daily-2027-01-01-life-series-one-field-at-a-time",
+    "date": "2027-01-01",
+    "category": "人生策展課題",
+    "coreCategory": "人生策展",
+    "lens": "用一個可比欄位留下創作證據",
+    "source": "The Met｜Anna Atkins, Photographs of British Algae",
+    "title": "新年想做一系列自己的藍曬或創作紀錄時，怎麼選一個可重複的記錄規則，讓每次留下的不是漂亮成品，而是能與下一次比較的證據？",
+    "summary": "用固定卡片配對每次採集與觀察。新年先做一張可接續的紀錄，不急著訂出全年產量。",
+    "sourceFact": "The Met 記載安娜・阿特金斯自 1843 年起分冊發行《英國藻類照片》，把濕藻直接放在感光紙上曝光；館方分別著錄多張約 1853 年的藍曬圖版。",
+    "coreHypothesis": "固定一種視角與一個可比較欄位，一個月後更容易辨認變化，不必靠回憶挑出最好看的作品。",
+    "underlyingNeed": "讓零散嘗試可累積、可重看，並清楚區分手法改變與材料差異。",
+    "realConstraints": "自訂紙卡不是歷史工藝還原；先記普通物件即可。不採集受管制物種，不用公開住址。",
+    "leverage": "固定『拍攝位置／尺度／日期』，每輪只改一個自選觀察變數。",
+    "strategy": "把收集邊界縮成一週三張。有空也不加欄，先驗不同日期的照片能不能被放回同一張比對表。",
+    "task": "選手邊一件材料，拍一張帶尺的照片，寫下日期和唯一比對欄位，例如「邊緣清晰度」。預留下一張空格，下一次用同一視角補拍。",
+    "training": "七天後盲看兩張卡，試說出一個可比差異及一個仍不可比較的因素；若只剩漂亮與否，就再縮小欄位。",
+    "questions": [
+      "你要收集的是物件還是變化？",
+      "哪個欄位每次都能留？",
+      "哪個視角最容易重拍？",
+      "紙卡一定需要完整日誌嗎？",
+      "哪些改變源於材料，而不是技法？",
+      "空白資料要補猜想嗎？",
+      "如果沒有作品可拍，這次還能留下什麼？",
+      "第幾張才開始有可比資料？",
+      "哪張雖不漂亮，卻最有證據？",
+      "下一週何時最容易維持同一個習慣？"
+    ],
+    "caseStudy": "【來源事實】The Met 記載安娜・阿特金斯自 1843 年起分冊發行《英國藻類照片》，把濕藻直接放在感光紙上曝光；館方分別著錄多張約 1853 年的藍曬圖版。\n【策展推論・待驗證】固定一種視角與一個可比較欄位，一個月後更容易辨認變化，不必靠回憶挑出最好看的作品。\n【原創實作】選手邊一件材料，拍一張帶尺的照片，寫下日期和唯一比對欄位，例如「邊緣清晰度」。預留下一張空格，下一次用同一視角補拍。",
+    "statusAsOf": "2027-01-01",
+    "latestUpdate": "2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "references": [
+      "https://www.metmuseum.org/art/collection/search/286656",
+      "https://www.metmuseum.org/art/collection/search/291498",
+      "https://www.metmuseum.org/art/collection/search/291629",
+      "https://www.metmuseum.org/art/collection/search/291598"
+    ],
+    "photos": [
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/291498/1897715/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/291498",
+        "caption": "安娜・阿特金斯｜《英國藻類照片》藍曬圖版，辨認標記與紙面留白。",
+        "credit": "Anna Atkins；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/291629/1904105/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/291629",
+        "caption": "安娜・阿特金斯｜Lyngbya majuscula 圖版，對照形態與圖版識別資訊。",
+        "credit": "Anna Atkins；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/291598/1904074/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/291598",
+        "caption": "安娜・阿特金斯｜Batrachospermum alpestre 圖版，比較如何使用相同媒材呈現另一種形態。",
+        "credit": "Anna Atkins；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      },
+      {
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/286656/2003833/main-image",
+        "source": "https://www.metmuseum.org/art/collection/search/286656",
+        "caption": "安娜・阿特金斯《英國藻類照片》｜書名頁，與單張藻類圖版屬不同物件層級。",
+        "credit": "Anna Atkins；數位影像：The Metropolitan Museum of Art",
+        "rights": "The Met 館藏標示 Public Domain",
+        "verified": "2027-01-01"
+      }
+    ],
+    "photoNotes": [],
+    "roundtable": "觀察｜先選能重拍的一面。\n張力｜漂亮與可比不必同時達成。\n關係｜讓今日一張對得上明日一張。\n想像｜把下一張空格當成新年計畫的第一步。",
+    "quiz": [
+      {
+        "question": "每次同時改紙、改材料、改觀看條件，能判斷哪個改動造成差異嗎？",
+        "answer": "通常不能；先固定一部分條件，每輪只改一個主要變數。"
+      }
+    ],
+    "rawText": "【來源事實】The Met 記載安娜・阿特金斯自 1843 年起分冊發行《英國藻類照片》，把濕藻直接放在感光紙上曝光；館方分別著錄多張約 1853 年的藍曬圖版。\n【策展推論・待驗證】固定一種視角與一個可比較欄位，一個月後更容易辨認變化，不必靠回憶挑出最好看的作品。\n【原創實作】選手邊一件材料，拍一張帶尺的照片，寫下日期和唯一比對欄位，例如「邊緣清晰度」。預留下一張空格，下一次用同一視角補拍。\n【訓練】七天後盲看兩張卡，試說出一個可比差異及一個仍不可比較的因素；若只剩漂亮與否，就再縮小欄位。\n【查核】2027-01-01 回查官方來源，為查證日期，非作品或計畫更新日期。",
+    "daily": true
   }
 ]
