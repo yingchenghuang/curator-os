@@ -9747,5 +9747,257 @@
       ],
       "reading": "正面觀看容易集中在廣場中軸，停留與穿越可能彼此干擾。用兩個側向停看點分流，夜間實測連續通行帶。"
     }
+  },
+  {
+    "svg": "marseille-friche-belle-de-mai",
+    "t": "馬賽 Friche la Belle de Mai｜菸廠與文化園區",
+    "sub": "法國馬賽",
+    "data": "原 Seita 菸廠轉為多用途文化場域。",
+    "move": "廠區尺度能容納多種活動，但初訪者容易在館舍之間失去方位。",
+    "take": "在第一個分岔設節目總覽，實走檢查能否沿原路返回。",
+    "kind": "工業再生",
+    "beats": [
+      "從街道接近",
+      "辨廠房入口",
+      "在前場分流",
+      "進入展演空間",
+      "返回前場"
+    ],
+    "link": "https://www.lafriche.org/la-friche-in-english/",
+    "src": "Friche la Belle de Mai",
+    "date": "2027-01-02",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Ancienne_Manufacture_des_Tabacs_et_nouvelle_Friche_de_la_Belle_de_Mai.jpg",
+    "alt": "馬賽舊菸廠與再生文化園區外觀",
+    "credit": "Charlotte Noblet｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ancienne_Manufacture_des_Tabacs_et_nouvelle_Friche_de_la_Belle_de_Mai.jpg",
+    "system": {
+      "form": [
+        "舊廠群",
+        "公共前場",
+        "展演空間"
+      ],
+      "route": [
+        "從街道接近",
+        "辨廠房入口",
+        "在前場分流",
+        "進入展演空間"
+      ],
+      "perception": [
+        "街道遠景",
+        "入口標誌",
+        "展演焦點"
+      ],
+      "reading": "廠區尺度能容納多種活動，但初訪者容易在館舍之間失去方位。在第一個分岔設節目總覽，實走檢查能否沿原路返回。"
+    }
+  },
+  {
+    "svg": "shildon-locomotion-new-hall",
+    "t": "希爾登 Locomotion｜新館與鐵道車輛展線",
+    "sub": "英國希爾登",
+    "data": "館方導覽圖將 New Hall 標為館區的獨立展點，展示鐵道車輛。",
+    "move": "車輛並列便於比較尺度，但靠近後容易只看到單車局部。",
+    "take": "設一個可同時看兩輛車的比較點，再給一張構件索引。",
+    "kind": "展示設計",
+    "beats": [
+      "抵達館區",
+      "辨認新館",
+      "先看車列",
+      "沿側面比較",
+      "回到館區主路"
+    ],
+    "link": "https://www.locomotion.org.uk/sites/default/files/2024-05/Locomotion_MuseumMap_Mar24%20v7.pdf#page=3",
+    "src": "Locomotion",
+    "date": "2027-01-02",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2e/The_New_Hall_at_Locomotion_-_geograph.org.uk_-_8206083.jpg",
+    "alt": "Locomotion 的 New Hall 實景",
+    "credit": "Trevor Littlewood｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:The_New_Hall_at_Locomotion_-_geograph.org.uk_-_8206083.jpg",
+    "system": {
+      "form": [
+        "館區路徑",
+        "新館入口",
+        "車輛列陳"
+      ],
+      "route": [
+        "抵達館區",
+        "辨認新館",
+        "先看車列",
+        "沿側面比較"
+      ],
+      "perception": [
+        "建築輪廓",
+        "車列遠景",
+        "構件近景"
+      ],
+      "reading": "車輛並列便於比較尺度，但靠近後容易只看到單車局部。設一個可同時看兩輛車的比較點，再給一張構件索引。"
+    }
+  },
+  {
+    "svg": "ely-cathedral-octagon-lantern",
+    "t": "伊利主教座堂｜八角交叉部與木構燈塔",
+    "sub": "英國伊利",
+    "data": "座堂的八角塔上方設木構燈塔，是中央交叉部的重要構造。",
+    "move": "八角交叉部讓長向動線出現向上焦點，集中仰視也可能擋住通行。",
+    "take": "分設中軸預覽點與側向詳讀點，畫剖面核對兩處視線。",
+    "kind": "歷史建築",
+    "beats": [
+      "進入中殿",
+      "辨識交叉部",
+      "仰望燈塔",
+      "側移看接點",
+      "回看長軸"
+    ],
+    "link": "https://www.elycathedral.org/about/history-heritage/the-octagon",
+    "src": "Ely Cathedral",
+    "date": "2027-01-02",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/The_Octagon_in_Ely_Cathedral.jpg",
+    "alt": "伊利主教座堂八角交叉部與上方燈塔",
+    "credit": "Steve Cadman｜CC BY-SA 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:The_Octagon_in_Ely_Cathedral.jpg",
+    "system": {
+      "form": [
+        "中殿",
+        "八角交叉部",
+        "上方燈塔"
+      ],
+      "route": [
+        "進入中殿",
+        "辨識交叉部",
+        "仰望燈塔",
+        "側移看接點"
+      ],
+      "perception": [
+        "中殿長軸",
+        "八角開展",
+        "上方天光"
+      ],
+      "reading": "八角交叉部讓長向動線出現向上焦點，集中仰視也可能擋住通行。分設中軸預覽點與側向詳讀點，畫剖面核對兩處視線。"
+    }
+  },
+  {
+    "svg": "rome-torlonia-bunker-light",
+    "t": "羅馬托洛尼亞別墅｜地下掩體的光線轉場",
+    "sub": "義大利羅馬",
+    "data": "Casino Nobile 下方設有第二次世界大戰的掩體，館方導入多媒體展覽。本案聚焦地下人工照明，照片呈現地面館舍。",
+    "move": "狹窄地下通道的視覺焦點能集中觀看，但也容易讓停讀與通行重疊。",
+    "take": "在剖面標出轉角與加寬處，分開測試通行光及展覽光。",
+    "kind": "地下光庭",
+    "beats": [
+      "抵達館舍",
+      "辨入口",
+      "下行",
+      "停讀多媒體",
+      "回地面"
+    ],
+    "link": "https://www.museivillatorlonia.it/en/node/1019135",
+    "src": "Musei di Villa Torlonia",
+    "date": "2027-01-02",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/57/Le_Casino_Nobile_%28Villa_Torlonia%2C_Rome%29_%2833989535982%29.jpg",
+    "alt": "地下掩體所在的 Casino Nobile 地面館舍",
+    "credit": "Jean-Pierre Dalbéra｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Le_Casino_Nobile_%28Villa_Torlonia%2C_Rome%29_%2833989535982%29.jpg",
+    "system": {
+      "form": [
+        "地面館舍",
+        "下降段",
+        "地下掩體"
+      ],
+      "route": [
+        "抵達館舍",
+        "辨入口",
+        "下行",
+        "停讀多媒體"
+      ],
+      "perception": [
+        "地面亮區",
+        "低照度通道",
+        "多媒體焦點"
+      ],
+      "reading": "狹窄地下通道的視覺焦點能集中觀看，但也容易讓停讀與通行重疊。在剖面標出轉角與加寬處，分開測試通行光及展覽光。"
+    }
+  },
+  {
+    "svg": "dusseldorf-k21-glass-piazza",
+    "t": "杜塞道夫 K21｜玻璃頂中庭與典藏轉場",
+    "sub": "德國杜塞道夫",
+    "data": "K21 位於原邦議會大樓，中庭有玻璃頂及周邊廊道。",
+    "move": "亮中庭提供方向參照，展室門前的亮度落差可能延遲文字辨識。",
+    "take": "在中庭、門口與展籤各取一個測點，對照亮度過渡。",
+    "kind": "光線與典藏",
+    "beats": [
+      "進館",
+      "在中庭定向",
+      "沿廊找展室",
+      "停看作品",
+      "回中庭"
+    ],
+    "link": "https://www.kunstsammlung.de/en/museum/renting/k21-photo-location",
+    "src": "Kunstsammlung NRW",
+    "date": "2027-01-02",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dc/D%C3%BCsseldorf_-_K21_St%C3%A4ndehaus%2C_Kunstsammlung_Nordrhein-Westfalen_%284%29.jpg",
+    "alt": "杜塞道夫 K21 圍繞公共中庭的館舍",
+    "credit": "Fred Romero｜CC BY 2.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf_-_K21_St%C3%A4ndehaus%2C_Kunstsammlung_Nordrhein-Westfalen_%284%29.jpg",
+    "system": {
+      "form": [
+        "玻璃頂",
+        "公共中庭",
+        "周邊展廳"
+      ],
+      "route": [
+        "進館",
+        "在中庭定向",
+        "沿廊找展室",
+        "停看作品"
+      ],
+      "perception": [
+        "頂光",
+        "廊道亮度",
+        "作品照明"
+      ],
+      "reading": "亮中庭提供方向參照，展室門前的亮度落差可能延遲文字辨識。在中庭、門口與展籤各取一個測點，對照亮度過渡。"
+    }
+  },
+  {
+    "svg": "canberra-enlighten-moad",
+    "t": "坎培拉 Enlighten｜舊國會大廈立面與夜間動線",
+    "sub": "澳洲坎培拉",
+    "data": "Enlighten 2027 官方列出舊國會大廈立面燈光作品。照片記錄展點白天外觀。",
+    "move": "立面光可從遠處引導人流，也可能讓停留集中在正面。",
+    "take": "活動前沿側邊試走兩條路線，標出觀賞點與通行帶。",
+    "kind": "地方藝術祭",
+    "beats": [
+      "從街區抵達",
+      "遠辨立面",
+      "側移選站位",
+      "停留觀看",
+      "續往下一站"
+    ],
+    "link": "https://enlightencanberra.com/illuminations/museum-of-australian-democracy",
+    "src": "Enlighten Festival",
+    "date": "2027-01-02",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/31/Old_Parliament_House%2C_Canberra%2C_ACT.jpg",
+    "alt": "坎培拉舊國會大廈白天外觀，Enlighten 立面展點",
+    "credit": "BriMiDra｜CC BY-SA 4.0｜Wikimedia Commons",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Old_Parliament_House%2C_Canberra%2C_ACT.jpg",
+    "system": {
+      "form": [
+        "街區進路",
+        "館前場地",
+        "投影立面"
+      ],
+      "route": [
+        "從街區抵達",
+        "遠辨立面",
+        "側移選站位",
+        "停留觀看"
+      ],
+      "perception": [
+        "夜間背景",
+        "立面焦點",
+        "側向出口"
+      ],
+      "reading": "立面光可從遠處引導人流，也可能讓停留集中在正面。活動前沿側邊試走兩條路線，標出觀賞點與通行帶。"
+    }
   }
 ]
