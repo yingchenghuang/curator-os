@@ -1,84 +1,44 @@
 {
-  "generatedAt": "2026-12-31T20:07:48Z",
+  "generatedAt": "2027-01-01",
   "items": [
-    {
-      "id": "daily-2026-12-31-family-boat-point-of-view",
-      "case": "霍默《順風》素描（約 1879）｜觀察近船與遠帆；不是同名油畫。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://api.nga.gov/iiif/a965289f-191d-4a34-af1e-3e34e4901473/full/%21800%2C800/0/default.jpg",
-      "source": "https://www.nga.gov/artworks/60367-breezing",
-      "credit": "Winslow Homer；數位影像：National Gallery of Art",
-      "caption": "霍默《順風》素描（約 1879）｜觀察近船與遠帆；不是同名油畫。",
-      "checkedAt": "2026-12-31"
-    },
-    {
-      "id": "daily-2026-12-31-life-rehearsal-feedback-side-view",
-      "case": "德加《舞蹈課》（1874）｜受考舞者與等待者分布在排練室；並非現場照片。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/438817/2007191/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/438817",
-      "credit": "Edgar Degas；數位影像：The Met",
-      "caption": "德加《舞蹈課》（1874）｜受考舞者與等待者分布在排練室；並非現場照片。",
-      "checkedAt": "2026-12-31"
-    },
-    {
-      "id": "daily-2026-12-31-pro-revise-gallery-verdict",
-      "case": "霍默《墨西哥灣流》｜船身中央局部，可辨認受損船隻、乘員與船板上的甘蔗。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11122/2060454/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/11122",
-      "credit": "Winslow Homer；數位影像：The Met",
-      "caption": "霍默《墨西哥灣流》｜船身中央局部，可辨認受損船隻、乘員與船板上的甘蔗。",
-      "checkedAt": "2026-12-31"
-    },
-    {
-      "id": "daily-2026-12-31-thinking-rain-print-evidence",
-      "case": "歌川廣重《大橋安宅驟雨》｜The Met 印本 55433，看雨線、橋欄與遠岸的對位。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/55433/134439/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/55433",
-      "credit": "Utagawa Hiroshige；數位影像：The Met",
-      "caption": "歌川廣重《大橋安宅驟雨》｜The Met 印本 55433，看雨線、橋欄與遠岸的對位。",
-      "checkedAt": "2026-12-31"
-    },
-    {
-      "id": "daily-2027-01-01-pro-room-visible-routine",
-      "case": "The Met 震顫派寢室｜總覽：床、掛條、爐具與中央活動區。",
-      "caption": "The Met 震顫派寢室｜總覽：床、掛條、爐具與中央活動區。",
-      "rights": "The Met 館藏標示 Public Domain",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/134/48727/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/134",
-      "credit": "Shaker 社群；數位影像：The Metropolitan Museum of Art",
-      "checkedAt": "2027-01-01"
-    },
-    {
-      "id": "daily-2027-01-01-thinking-shoes-label-two-evidences",
-      "case": "梵谷《鞋》（1888）｜鞋身、鞋帶與紅地磚是可指認的畫面線索，主人身分仍屬推測。",
-      "caption": "梵谷《鞋》（1888）｜鞋身、鞋帶與紅地磚是可指認的畫面線索，主人身分仍屬推測。",
-      "rights": "The Met 館藏標示 Public Domain",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436533/796180/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/436533",
-      "credit": "Vincent van Gogh；數位影像：The Metropolitan Museum of Art",
-      "checkedAt": "2027-01-01"
-    },
     {
       "id": "daily-2027-01-01-family-soap-bubble-next-moment",
       "case": "夏爾丹《肥皂泡》（約 1733–1734）｜比對吹管、泡泡邊緣與矮牆後探看的孩子。",
-      "caption": "夏爾丹《肥皂泡》（約 1733–1734）｜比對吹管、泡泡邊緣與矮牆後探看的孩子。",
-      "rights": "The Met 館藏標示 Public Domain",
+      "rights": "Official-source image preview; reuse rights not established",
       "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435888/1507010/main-image",
       "source": "https://www.metmuseum.org/art/collection/search/435888",
       "credit": "Jean Siméon Chardin；數位影像：The Metropolitan Museum of Art",
+      "caption": "夏爾丹《肥皂泡》（約 1733–1734）｜比對吹管、泡泡邊緣與矮牆後探看的孩子。",
       "checkedAt": "2027-01-01"
     },
     {
       "id": "daily-2027-01-01-life-series-one-field-at-a-time",
       "case": "安娜・阿特金斯｜《英國藻類照片》藍曬圖版，辨認標記與紙面留白。",
-      "caption": "安娜・阿特金斯｜《英國藻類照片》藍曬圖版，辨認標記與紙面留白。",
-      "rights": "The Met 館藏標示 Public Domain",
+      "rights": "Official-source image preview; reuse rights not established",
       "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/291498/1897715/main-image",
       "source": "https://www.metmuseum.org/art/collection/search/291498",
       "credit": "Anna Atkins；數位影像：The Metropolitan Museum of Art",
+      "caption": "安娜・阿特金斯｜《英國藻類照片》藍曬圖版，辨認標記與紙面留白。",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "daily-2027-01-01-pro-room-visible-routine",
+      "case": "The Met 震顫派寢室｜總覽：床、掛條、爐具與中央活動區。",
+      "rights": "Official-source image preview; reuse rights not established",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/134/48727/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/134",
+      "credit": "Shaker 社群；數位影像：The Metropolitan Museum of Art",
+      "caption": "The Met 震顫派寢室｜總覽：床、掛條、爐具與中央活動區。",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "daily-2027-01-01-thinking-shoes-label-two-evidences",
+      "case": "梵谷《鞋》（1888）｜鞋身、鞋帶與紅地磚是可指認的畫面線索，主人身分仍屬推測。",
+      "rights": "Official-source image preview; reuse rights not established",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436533/796180/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/436533",
+      "credit": "Vincent van Gogh；數位影像：The Metropolitan Museum of Art",
+      "caption": "梵谷《鞋》（1888）｜鞋身、鞋帶與紅地磚是可指認的畫面線索，主人身分仍屬推測。",
       "checkedAt": "2027-01-01"
     }
   ]
