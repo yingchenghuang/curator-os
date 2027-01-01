@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-01T20:03:47Z",
   "items": [
     {
       "id": "daily-2027-01-01-family-soap-bubble-next-moment",
@@ -40,6 +40,36 @@
       "credit": "Vincent van Gogh；數位影像：The Metropolitan Museum of Art",
       "caption": "梵谷《鞋》（1888）｜鞋身、鞋帶與紅地磚是可指認的畫面線索，主人身分仍屬推測。",
       "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "daily-2027-01-02-pro-drawing-approval-boundary",
+      "case": "尤利烏斯二世陵墓設計｜示意圖全幅，讀整體層次，不當成竣工影像。",
+      "caption": "尤利烏斯二世陵墓設計｜示意圖全幅，讀整體層次，不當成竣工影像。",
+      "rights": "館藏標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/334655/787247/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/334655",
+      "credit": "Michelangelo Buonarroti；The Met",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "daily-2027-01-02-family-pitch-one-move-first",
+      "case": "霍默《甩鞭遊戲》（1872）｜油畫正面，留意人鏈斷開與各人的姿勢。",
+      "caption": "霍默《甩鞭遊戲》（1872）｜油畫正面，留意人鏈斷開與各人的姿勢。",
+      "rights": "The Met 標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11140/34221/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/11140",
+      "credit": "Winslow Homer；The Met",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "daily-2027-01-02-life-series-brief-one-variable",
+      "case": "塞尚《聖維克多山》｜觀察畫布擴大後的前景與右側。",
+      "caption": "塞尚《聖維克多山》｜觀察畫布擴大後的前景與右側。",
+      "rights": "館藏標示 Public Domain",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435878/795031/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/435878",
+      "credit": "Paul Cézanne；The Met",
+      "checkedAt": "2027-01-02"
     }
   ]
 }
