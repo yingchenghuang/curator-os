@@ -1,74 +1,42 @@
 {
-  "generatedAt": "2027-01-01T20:03:47Z",
+  "generatedAt": "2027-01-02",
   "items": [
-    {
-      "id": "daily-2027-01-01-family-soap-bubble-next-moment",
-      "case": "夏爾丹《肥皂泡》（約 1733–1734）｜比對吹管、泡泡邊緣與矮牆後探看的孩子。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435888/1507010/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/435888",
-      "credit": "Jean Siméon Chardin；數位影像：The Metropolitan Museum of Art",
-      "caption": "夏爾丹《肥皂泡》（約 1733–1734）｜比對吹管、泡泡邊緣與矮牆後探看的孩子。",
-      "checkedAt": "2027-01-01"
-    },
-    {
-      "id": "daily-2027-01-01-life-series-one-field-at-a-time",
-      "case": "安娜・阿特金斯｜《英國藻類照片》藍曬圖版，辨認標記與紙面留白。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/291498/1897715/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/291498",
-      "credit": "Anna Atkins；數位影像：The Metropolitan Museum of Art",
-      "caption": "安娜・阿特金斯｜《英國藻類照片》藍曬圖版，辨認標記與紙面留白。",
-      "checkedAt": "2027-01-01"
-    },
-    {
-      "id": "daily-2027-01-01-pro-room-visible-routine",
-      "case": "The Met 震顫派寢室｜總覽：床、掛條、爐具與中央活動區。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/134/48727/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/134",
-      "credit": "Shaker 社群；數位影像：The Metropolitan Museum of Art",
-      "caption": "The Met 震顫派寢室｜總覽：床、掛條、爐具與中央活動區。",
-      "checkedAt": "2027-01-01"
-    },
-    {
-      "id": "daily-2027-01-01-thinking-shoes-label-two-evidences",
-      "case": "梵谷《鞋》（1888）｜鞋身、鞋帶與紅地磚是可指認的畫面線索，主人身分仍屬推測。",
-      "rights": "Official-source image preview; reuse rights not established",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436533/796180/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/436533",
-      "credit": "Vincent van Gogh；數位影像：The Metropolitan Museum of Art",
-      "caption": "梵谷《鞋》（1888）｜鞋身、鞋帶與紅地磚是可指認的畫面線索，主人身分仍屬推測。",
-      "checkedAt": "2027-01-01"
-    },
-    {
-      "id": "daily-2027-01-02-pro-drawing-approval-boundary",
-      "case": "尤利烏斯二世陵墓設計｜示意圖全幅，讀整體層次，不當成竣工影像。",
-      "caption": "尤利烏斯二世陵墓設計｜示意圖全幅，讀整體層次，不當成竣工影像。",
-      "rights": "館藏標示 Public Domain",
-      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/334655/787247/main-image",
-      "source": "https://www.metmuseum.org/art/collection/search/334655",
-      "credit": "Michelangelo Buonarroti；The Met",
-      "checkedAt": "2027-01-02"
-    },
     {
       "id": "daily-2027-01-02-family-pitch-one-move-first",
       "case": "霍默《甩鞭遊戲》（1872）｜油畫正面，留意人鏈斷開與各人的姿勢。",
-      "caption": "霍默《甩鞭遊戲》（1872）｜油畫正面，留意人鏈斷開與各人的姿勢。",
-      "rights": "The Met 標示 Public Domain",
+      "rights": "Official-source image preview; reuse rights not established",
       "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/11140/34221/main-image",
       "source": "https://www.metmuseum.org/art/collection/search/11140",
       "credit": "Winslow Homer；The Met",
+      "caption": "霍默《甩鞭遊戲》（1872）｜油畫正面，留意人鏈斷開與各人的姿勢。",
       "checkedAt": "2027-01-02"
     },
     {
       "id": "daily-2027-01-02-life-series-brief-one-variable",
       "case": "塞尚《聖維克多山》｜觀察畫布擴大後的前景與右側。",
-      "caption": "塞尚《聖維克多山》｜觀察畫布擴大後的前景與右側。",
-      "rights": "館藏標示 Public Domain",
+      "rights": "Official-source image preview; reuse rights not established",
       "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435878/795031/main-image",
       "source": "https://www.metmuseum.org/art/collection/search/435878",
       "credit": "Paul Cézanne；The Met",
+      "caption": "塞尚《聖維克多山》｜觀察畫布擴大後的前景與右側。",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "daily-2027-01-02-participation-memorial-brief-clear",
+      "case": "把一份公共紀念空間提案交給第一次看到它的人，怎麼收回能修正設計的意見，而不把『我喜不喜歡』當成唯一答案？",
+      "rights": "Official-source image preview; reuse rights not established",
+      "image": "https://www.nps.gov/vive/learn/images/vietnam-half-staff.jpg",
+      "source": "https://home.nps.gov/vive/learn/historyculture/vvmoverview.htm",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "daily-2027-01-02-pro-drawing-approval-boundary",
+      "case": "尤利烏斯二世陵墓設計｜示意圖全幅，讀整體層次，不當成竣工影像。",
+      "rights": "Official-source image preview; reuse rights not established",
+      "image": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/334655/787247/main-image",
+      "source": "https://www.metmuseum.org/art/collection/search/334655",
+      "credit": "Michelangelo Buonarroti；The Met",
+      "caption": "尤利烏斯二世陵墓設計｜示意圖全幅，讀整體層次，不當成竣工影像。",
       "checkedAt": "2027-01-02"
     }
   ]
